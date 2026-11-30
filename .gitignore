@@ -18,6 +18,10 @@ expo-env.d.ts
 *.key
 *.mobileprovision
 
+# Signing secrets kept locally (keystore passwords, Play service account key)
+/heystore
+google-service-account*.json
+
 # Metro
 .metro-health-check*
 
