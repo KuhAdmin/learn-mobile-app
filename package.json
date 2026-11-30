@@ -51,7 +51,8 @@
     "typecheck": "tsc --noEmit",
     "test": "jest",
     "lesson:overlap": "node scripts/lesson-overlap.js",
-    "art:cutout": "node scripts/art-cutout.js"
+    "art:cutout": "node scripts/art-cutout.js",
+    "reels:check": "node scripts/reel-check.js"
   },
   "private": true,
   "jest": {
