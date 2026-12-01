@@ -46,7 +46,8 @@
           "defaultChannel": "daily-reminder",
           "enableRemoteNotifications": false
         }
-      ]
+      ],
+      "expo-image"
     ],
     "experiments": {
       "typedRoutes": true,

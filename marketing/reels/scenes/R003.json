@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "jay": "talk",
+      "june": "freeze",
+      "say": "[casually] Nothing much, I'm so boring this weekend.",
+      "banner": null,
+      "cutaway": {
+        "bg": "#FFF1E0",
+        "label": "POV: your date asks about your weekend",
+        "items": [
+          { "character": "jay", "pose": "proud", "x": 0.22, "y": 0.42, "size": 0.32, "delay": 0 },
+          { "emoji": "☕", "x": 0.42, "y": 0.6, "size": 0.12, "delay": 0.1 },
+          { "emoji": "🍰", "x": 0.56, "y": 0.6, "size": 0.12, "delay": 0.15 },
+          { "emoji": "👩", "x": 0.78, "y": 0.42, "size": 0.26, "delay": 0.05 },
+          { "emoji": "😐", "x": 0.9, "y": 0.16, "size": 0.13, "delay": 1.0, "rotate": 8 }
+        ]
+      }
+    },
+    { "jay": "proud", "say": "[casually] So that's what I told her. [proudly] Honest, right?" },
+    { "june": "eyebrow", "jay": "proud", "say": "[curious] And how long did the date last?" },
+    {
+      "jay": "confused",
+      "june": "eyebrow",
+      "say": "[cheerfully] Ten minutes! She had an 'emergency'.",
+      "cutaway": {
+        "bg": "#FFF1E0",
+        "items": [
+          { "emoji": "🚪", "x": 0.12, "y": 0.45, "size": 0.24, "delay": 0 },
+          { "emoji": "🚶‍♀️", "x": 0.38, "y": 0.47, "size": 0.26, "delay": 0.1, "bob": true },
+          { "emoji": "💨", "x": 0.56, "y": 0.58, "size": 0.12, "delay": 0.4 },
+          { "emoji": "⌚", "x": 0.42, "y": 0.14, "size": 0.12, "delay": 0.6, "rotate": -10 },
+          { "character": "jay", "pose": "confused", "x": 0.8, "y": 0.42, "size": 0.32, "delay": 0.2 },
+          { "emoji": "☕", "x": 0.66, "y": 0.66, "size": 0.1, "delay": 0.3 }
+        ]
+      }
+    },
+    { "june": "smile", "jay": "confused", "say": "[gently] Jay, you told her you're boring. [laughs] She believed you." },
+    { "june": "lean-in", "say": "[warmly] Things are boring; people feel bored. A weekend with no plans is boring. You feel bored." },
+    { "jay": "spell", "say": "[thoughtfully] I'm bored. My weekend is boring." },
+    { "jay": "proud", "say": "[confidently] Got it! Next date, I'll say: I'm so exciting!" },
+    { "june": "eyebrow", "jay": "proud", "say": "[sighs] Excited, Jay. Excited." },
+    null
+  ]
+}

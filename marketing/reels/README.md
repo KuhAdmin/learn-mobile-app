@@ -15,6 +15,9 @@ Every reel is tied to **one lesson the app ships today**. Its fix uses that less
 - **`scripts/R###-slug.md`:** one script per reel. Its frontmatter is the record.
 - **`registry.md`:** the index of every reel, generated from the frontmatter, plus a hand-kept backlog of ideas.
 - **`scripts/reel-check.js`** (repo root): the checker, run with `npm run reels:check`.
+- **`scenes/R###.json`:** poses and the cutaway gag for each row of a script's Beats table (see Producing a reel).
+- **`studio/`:** the renderer, a separate package (Remotion + local voices). It never ships in the app.
+- **`out/`:** rendered videos (not committed).
 
 ## Workflow for a new batch
 
@@ -30,7 +33,77 @@ Every reel is tied to **one lesson the app ships today**. Its fix uses that less
 5. **Write the script** from the template below. Pick a context and comic device that keeps the rotation rules.
 6. **Run `npm run reels:check`** and fix every problem.
 7. **Run `npm run reels:check -- --write-registry`** to refresh the index.
-8. **After posting:** set `status: posted` and `posted_on`, fill in the Metrics table, and refresh the registry.
+8. **Write the scene file and render** (see Producing a reel). Watch the whole video before setting `status: approved`.
+9. **After posting:** set `status: posted` and `posted_on`, fill in the Metrics table, and refresh the registry.
+
+## Producing a reel
+
+Everything runs on this Mac except the voices, which come from ElevenLabs. The local Kokoro voices are a free fallback.
+
+**One-time setup:**
+- Run `npm --prefix marketing/reels/studio install`. It needs ffmpeg, which `art:cutout` already uses.
+- Put your ElevenLabs API key in `marketing/reels/studio/.env.local` as `ELEVENLABS_API_KEY=sk_…`. That file is never committed.
+
+**Render:**
+
+```sh
+npm run reels:render -- R001             # → marketing/reels/out/R001.mp4
+npm run reels:render -- R001 --stills    # also writes one frame per row to out/stills/R001/ for a quick look
+npm run reels:render -- --all            # every reel that has a scene file
+```
+
+**Output:** 1080×1920, 30 fps, H.264 with AAC at 48 kHz, loudness about −14 LUFS. Each render takes about 40 s.
+
+**Steps in a render:**
+1. **Read the script.** The Beats table is the timeline. Each row's Line is spoken, captions are burned in, and the fix card comes from the row whose On-screen text is `✗ wrong → ✓ right · Card: rule`.
+2. **Voice the lines.** `studio/voices.json` picks the provider and the voices.
+   - **ElevenLabs** (default): model `eleven_v3`, which performs audio tags such as `[excited]`, `[laughs]` and `[sighs]`. Voices: June `kvQSb3naDTi3sgHwwBC1`, Jay `P1bg08DkjqiVEzOn76yG`.
+   - **Kokoro:** free and offline, but flat. Use it for a quick draft with `REEL_VOICES=kokoro npm run reels:render -- R001`.
+   - Every line is cached in `studio/.cache/tts/`, so a re-render only pays for lines that changed.
+3. **Time it.** Timing follows the audio, so the reel is as long as the lines take. The renderer warns outside 30–45 s.
+4. **Animate.** The mouths move with the voice's loudness. June and Jay blink and breathe, and take the pose the scene file gives them.
+5. **Lay out the text in one reading zone.** All on-screen text sits in a single column at the top. There's one card at a time (the hook banner, the cutaway bubble, or the fix card with its rule), with word-pop captions under it. When a card appears, the set (characters, desk, mics) slides down just far enough to clear it, and slides back up when the card goes. The mouths always stay above the platforms' bottom overlay. A countdown to the end card runs in the top-right corner.
+6. **Add sound and music.** Sound effects are read from the SFX column: record scratch, ding, sting, boing, pop, whoosh, thud, chime, buzzer, beep and sad trombone. Labels with no match (a moo, a crowd) are listed and skipped. No music is baked in; add it from the platform's library when posting.
+
+**Scene file:** `scenes/R###.json` has one entry per Beats row, in order, or `null` for the defaults (speaker talks, the other listens).
+
+```json
+{ "rows": [
+  { "jay": "wave", "june": "freeze" },
+  null,
+  { "jay": "peek", "june": "eyebrow", "cutaway": {
+      "bg": "#DDF5EC",
+      "items": [
+        { "emoji": "🪑", "x": 0.22, "y": 0.62, "size": 0.26 },
+        { "character": "jay", "pose": "wave", "x": 0.55, "y": 0.6, "size": 0.38, "delay": 0.15, "bob": true }
+      ] } }
+] }
+```
+
+- **June's poses:** `talk`, `listen`, `smile`, `freeze` (mug in both hands), `eyebrow`, `point`, `lean-in`, `double-take`, `toast`, `look-around`, `laugh`, `shrug`, `wide`.
+- **Jay's poses:** `talk`, `listen`, `wave`, `wide` (arms spread), `proud`, `thumbs-up`, `peek`, `double-take`, `spell`, `shrug`, `confused`, `count`.
+- **Cutaway:** shows the literal meaning in a thought bubble that grows out of the speaker.
+  - Items are Noto emoji, or a small June or Jay in any pose.
+  - `x`, `y` and `size` are fractions of the bubble.
+  - `delay` is in seconds.
+  - Optional: `rotate`, `flip`, `label`.
+- **`say`:** the line as the voice should perform it, with audio tags, e.g. `"say": "[excited] Hi everyone, myself Jay!"`.
+  - Without `say`, the voice reads the script line as written.
+  - Its words must match the script line, so captions and speech can't drift. The build stops if they don't.
+  - Keep tags to one or two per line, at the start of a phrase.
+- **Banners:** a row's On-screen text shows as a banner at the top. Override it with `"banner": "…"`, or hide it with `"banner": null`.
+- **When it's required:** `reels:check` requires a scene file once a script's status is `approved` or `posted`.
+
+**Licences:**
+
+| Part | Licence |
+|---|---|
+| Remotion | Free for individuals and companies of up to 3 people. A larger team needs a [company licence](https://www.remotion.pro/license). |
+| ElevenLabs voices | Commercial use needs a paid plan. The free plan is non-commercial and must credit ElevenLabs. |
+| Kokoro-82M voices (fallback) | Apache-2.0 |
+| Noto Emoji | Apache-2.0 |
+| Nunito font | OFL |
+| Sound effects | Synthesised with ffmpeg, so they're our own |
 
 ## Characters (model sheet)
 

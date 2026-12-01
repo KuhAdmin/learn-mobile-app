@@ -5,19 +5,19 @@
   "dependencies": {
     "@expo-google-fonts/fraunces": "^0.4.1",
     "@expo-google-fonts/inter": "^0.4.2",
-    "@expo/ui": "~58.0.29",
+    "@expo/ui": "~58.0.30",
     "@expo/vector-icons": "^15.0.2",
     "@react-native-community/datetimepicker": "9.2.1",
-    "expo": "~58.0.26",
+    "expo": "~58.1.0",
     "expo-constants": "~58.0.16",
     "expo-device": "~58.0.5",
     "expo-font": "~58.0.12",
-    "expo-glass-effect": "~58.0.5",
-    "expo-image": "~58.0.18",
+    "expo-glass-effect": "~58.0.6",
+    "expo-image": "~58.0.19",
     "expo-linking": "~58.0.17",
-    "expo-notifications": "~58.1.9",
-    "expo-router": "~58.0.32",
-    "expo-splash-screen": "~58.0.14",
+    "expo-notifications": "~58.1.10",
+    "expo-router": "~58.0.33",
+    "expo-splash-screen": "~58.0.15",
     "expo-sqlite": "~58.0.18",
     "expo-status-bar": "~58.0.5",
     "expo-symbols": "~58.0.5",
@@ -52,10 +52,20 @@
     "test": "jest",
     "lesson:overlap": "node scripts/lesson-overlap.js",
     "art:cutout": "node scripts/art-cutout.js",
-    "reels:check": "node scripts/reel-check.js"
+    "reels:check": "node scripts/reel-check.js",
+    "reels:render": "npm --prefix marketing/reels/studio run render --",
+    "creatives:store": "npm --prefix marketing/reels/studio run store --",
+    "creatives:explainer": "npm --prefix marketing/reels/studio run explainer --"
   },
   "private": true,
   "jest": {
-    "preset": "jest-expo"
+    "preset": "jest-expo",
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "<rootDir>/marketing/reels/studio/"
+    ],
+    "modulePathIgnorePatterns": [
+      "<rootDir>/marketing/reels/studio/"
+    ]
   }
 }

@@ -1,0 +1,27 @@
+{
+  "voice": "June",
+  "beats": [
+    {
+      "kind": "hook",
+      "say": "[warmly] Want your English grammar to finally make sense?",
+      "caption": "English grammar, made *clear*",
+      "sub": "Short lessons with real practice",
+      "accent": "mint"
+    },
+    { "slide": 1, "say": "Learn Grammar Bit by Bit follows one clear path, lesson by lesson.", "focus": { "x": 540, "y": 1350, "scale": 1.08 } },
+    { "slide": 2, "say": "Short pages explain each rule, with pictures and examples.", "focus": { "x": 540, "y": 1080, "scale": 1.1 } },
+    { "slide": 3, "say": "Side-by-side examples show the difference at a glance.", "focus": { "x": 540, "y": 980, "scale": 1.1 } },
+    { "slide": 4, "say": "After every idea, there's a quick check.", "focus": { "x": 540, "y": 1180, "scale": 1.08 } },
+    { "slide": 5, "say": "[pleased] And every answer tells you why.", "focus": { "x": 540, "y": 1700, "scale": 1.1 }, "tap": { "x": 540, "y": 1395, "at": 0.15 } },
+    { "slide": 6, "say": "A final quiz brings each lesson together.", "focus": { "x": 540, "y": 1350, "scale": 1.06 }, "tap": { "x": 685, "y": 931, "at": 0.2 } },
+    { "slide": 7, "say": "Then practise with mixed questions from your lessons.", "focus": { "x": 540, "y": 1150, "scale": 1.1 }, "tap": { "x": 540, "y": 837, "at": 0.15 } },
+    { "slide": 8, "say": "[softly] Just a few minutes a day.", "focus": { "x": 540, "y": 1200, "scale": 1.1 } },
+    {
+      "kind": "end",
+      "say": "[cheerfully] Start learning today.",
+      "caption": "Start learning *today*",
+      "sub": "Learn Grammar BitbyBit",
+      "accent": "salmon"
+    }
+  ]
+}

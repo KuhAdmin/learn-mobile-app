@@ -6,5 +6,7 @@ const { getDefaultConfig } = require('expo/metro-config');
 
 const config = getDefaultConfig(__dirname);
 config.resolver.assetExts.push('wasm');
+// The reel studio (marketing/reels/studio) is a separate Remotion package with its own node_modules: keep it out of the app bundle.
+config.resolver.blockList = [].concat(config.resolver.blockList ?? [], /marketing[/\\]reels[/\\]studio[/\\].*/);
 
 module.exports = config;
