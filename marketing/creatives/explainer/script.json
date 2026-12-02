@@ -8,7 +8,7 @@
       "sub": "Short lessons with real practice",
       "accent": "mint"
     },
-    { "slide": 1, "say": "Learn Grammar Bit by Bit follows one clear path, lesson by lesson.", "focus": { "x": 540, "y": 1350, "scale": 1.08 } },
+    { "slide": 1, "say": "Learn Grammar, made easy by Kuhedu, follows one clear path, lesson by lesson.", "focus": { "x": 540, "y": 1350, "scale": 1.08 } },
     { "slide": 2, "say": "Short pages explain each rule, with pictures and examples.", "focus": { "x": 540, "y": 1080, "scale": 1.1 } },
     { "slide": 3, "say": "Side-by-side examples show the difference at a glance.", "focus": { "x": 540, "y": 980, "scale": 1.1 } },
     { "slide": 4, "say": "After every idea, there's a quick check.", "focus": { "x": 540, "y": 1180, "scale": 1.08 } },
@@ -20,7 +20,7 @@
       "kind": "end",
       "say": "[cheerfully] Start learning today.",
       "caption": "Start learning *today*",
-      "sub": "Learn Grammar BitbyBit",
+      "sub": "Grammar Made Easy by Kuhedu",
       "accent": "salmon"
     }
   ]

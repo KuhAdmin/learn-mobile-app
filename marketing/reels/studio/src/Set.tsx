@@ -78,9 +78,9 @@ export function Desk() {
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 34 }}>
-          {/* the app logo, large, on the desk front */}
-          <div style={{ width: 200, height: 200, borderRadius: 46, overflow: 'hidden', border: `6px solid ${INK}`, background: C.white, flexShrink: 0, boxShadow: '0 8px 0 rgba(42,42,53,0.25)' }}>
-            <Img src={staticFile('brand/app-logo.png')} style={{ width: '100%', height: '100%' }} />
+          {/* the full Kuhedu "Learn" logo on a white tile (teal on the teal desk would vanish); padding kept tight so it reads */}
+          <div style={{ width: 216, height: 200, borderRadius: 46, overflow: 'hidden', border: `6px solid ${INK}`, background: C.white, flexShrink: 0, boxShadow: '0 8px 0 rgba(42,42,53,0.25)' }}>
+            <Img src={staticFile('brand/learn-logo.png')} style={{ width: '100%', height: '100%', objectFit: 'contain', padding: 6.5, boxSizing: 'border-box' }} />
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 16 }}>
             <div

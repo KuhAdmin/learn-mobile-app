@@ -78,3 +78,17 @@ test('brand: no marketing source uses the discontinued Learn wordmark', async ()
   const offenders = [...files(path.join(studio, 'src')), ...files(path.join(studio, 'pipeline'))].filter((f) => /\b(logo-wordmark|splash-brand)\.png\b/.test(readFileSync(f, 'utf8').replace(/\/\/.*$/gm, '')));
   assert.deepEqual(offenders, []);
 });
+
+test('brand: BitbyBit is discontinued; creatives use the Kuhedu "Learn" logo and "Grammar Made Easy by Kuhedu"', async () => {
+  const { readdirSync, readFileSync } = await import('node:fs');
+  const path = await import('node:path');
+  const studio = path.join(import.meta.dirname, '..');
+  const creatives = path.join(studio, '..', '..', 'creatives');
+  const files = (dir: string): string[] =>
+    readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? files(path.join(dir, e.name)) : /\.(ts|tsx)$/.test(e.name) && !e.name.endsWith('.test.ts') ? [path.join(dir, e.name)] : []));
+  const sources = [...files(path.join(studio, 'src')), ...files(path.join(studio, 'pipeline')), path.join(creatives, 'play-store', 'slides.json'), path.join(creatives, 'explainer', 'script.json')];
+  const offenders = sources.filter((f) => /\bapp-logo\.png\b|bit ?by ?bit/i.test(readFileSync(f, 'utf8').replace(/\/\/.*$/gm, '')));
+  assert.deepEqual(offenders.map((f) => path.relative(studio, f)), []);
+  const script = JSON.parse(readFileSync(path.join(creatives, 'explainer', 'script.json'), 'utf8'));
+  assert.equal(script.beats.at(-1).sub, 'Grammar Made Easy by Kuhedu');
+});

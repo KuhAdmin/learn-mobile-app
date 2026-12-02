@@ -54,7 +54,8 @@ export async function build(id: string): Promise<{ propsFile: string; props: Ree
   rmSync(pubDir, { recursive: true, force: true });
   mkdirSync(pubDir, { recursive: true });
   mkdirSync(path.join(STUDIO, 'public', 'brand'), { recursive: true });
-  copyFileSync(path.join(ROOT, 'assets', 'brand', 'app-logo.png'), path.join(STUDIO, 'public', 'brand', 'app-logo.png'));
+  // Brand: the Kuhedu "Learn" lockup and its K mark (the BitbyBit app-logo.png is discontinued).
+  for (const f of ['learn-logo.png', 'learn-mark.png']) copyFileSync(path.join(ROOT, 'assets', 'brand', f), path.join(STUDIO, 'public', 'brand', f));
   ensureSfx();
 
   // 1. Voices.

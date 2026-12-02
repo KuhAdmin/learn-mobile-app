@@ -1,5 +1,10 @@
 import React from 'react';
 import { Composition } from 'remotion';
+import { FEATURE, FeatureGraphic } from './store/FeatureGraphic';
+import { LiveOnPlay, type LiveOnPlayProps } from './announce/LiveOnPlay';
+
+const LIVE: LiveOnPlayProps = { screen: 'announce/01-path.png', rawW: 1080, rawH: 2400, social: [] };
+const LiveWide = (p: LiveOnPlayProps) => <LiveOnPlay {...p} wide />;
 import { Explainer } from './explainer/Explainer';
 import type { ExplainerProps } from './explainer/layout';
 import { Reel } from './Reel';
@@ -10,7 +15,7 @@ import type { ReelProps } from './types';
 
 const EMPTY: ReelProps = { id: 'R000', title: 'Empty', rows: [], sfx: [], total: 30, emoji: {}, cover: { episode: 0, title: 'Empty' }, social: [] };
 const SAMPLE_SHOT: StoreShotProps = {
-  slide: { raw: '01-path.png', screen: 'Learning path', caption: 'Grammar, *bit by bit*', sub: 'A clear path from the basics up', accent: 'mint' },
+  slide: { raw: '01-path.png', screen: 'Learning path', caption: 'Grammar, made *easy*', sub: 'A clear path from the basics up', accent: 'mint' },
   src: null,
   rawW: 1080,
   rawH: 2400,
@@ -72,6 +77,9 @@ export function Root() {
         defaultProps={NO_BEATS as unknown as Record<string, unknown>}
         calculateMetadata={explainerLength}
       />
+      <Composition id="LiveOnPlay" component={LiveOnPlay as unknown as React.FC<Record<string, unknown>>} width={1080} height={1920} fps={30} durationInFrames={1} defaultProps={LIVE as unknown as Record<string, unknown>} />
+      <Composition id="LiveOnPlayWide" component={LiveWide as unknown as React.FC<Record<string, unknown>>} width={1920} height={1080} fps={30} durationInFrames={1} defaultProps={LIVE as unknown as Record<string, unknown>} />
+      <Composition id="FeatureGraphic" component={FeatureGraphic} width={FEATURE.w} height={FEATURE.h} fps={30} durationInFrames={1} />
     </>
   );
 }

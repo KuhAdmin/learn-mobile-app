@@ -131,7 +131,7 @@ Both are drawn in the app's lesson-art style: flat colours, clean outlines and t
 Jay is never the butt of the joke for who he is, only for the words.
 
 **The set:**
-- a podcast desk with two mics and pop filters;
+- a podcast desk with two mics and pop filters, the full Kuhedu "Learn" logo on a white tile at the front (visible from frame 0, so it is on every cover);
 - a glowing ON AIR sign;
 - the brand logo on the back wall;
 - a mint plant.
@@ -214,7 +214,7 @@ To add a value, add it here and to the list in `scripts/reel-check.js`.
 ## End card and call to action
 
 - **Cover (frame 0):** every reel opens on an "EPISODE n" pill and the script's `title` (with a red squiggle), fully drawn on the first frame so it works as the thumbnail. It leaves after about 0.5 s while the first line is already playing, so no time is added. Every render also saves it as `out/covers/<id>.png` (1080×1920, no alpha) for platforms that take an uploaded cover (Instagram, YouTube). Episode numbers come from the id (R001 → 1); titles must be unique, which the tests check.
-- **End card (3.2 s):** the BitbyBit logo (`assets/brand/app-logo.png`) on the app's pale aqua, "Get the basics right.", our "Get it on Google Play" badge and the "Follow us" row. The usernames come from `studio/.env.social`; blank ones are hidden. See "End cards" in `marketing/creatives/README.md`.
+- **End card (3.2 s):** the Kuhedu "Learn" lockup (`assets/brand/learn-logo.png`) on the app's pale aqua, "Get the basics right.", "Grammar Made Easy by Kuhedu", our "Get it on Google Play" badge and the "Follow us" row. The usernames come from `studio/.env.social`; blank ones are hidden. See "End cards" in `marketing/creatives/README.md`.
 - **Caption call to action:** "Get the basics right. Link in bio."
 - **Story link sticker:** the same line.
 - **Play link per reel** (per-reel installs show in Play Console's acquisition reports):

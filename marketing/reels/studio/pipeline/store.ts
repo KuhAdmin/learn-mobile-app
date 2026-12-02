@@ -71,4 +71,12 @@ if (process.argv[1] === import.meta.filename) {
       console.log(`✓ ${path.relative(path.join(STORE_DIR, '..', '..', '..'), final)}${props.src ? '' : '  (placeholder)'}`);
     }
   }
+  // Feature graphic (1024×500, required by Play): the Kuhedu "Learn" lockup and "Grammar Made Easy by Kuhedu".
+  copyFileSync(path.join(STORE_DIR, '..', '..', '..', 'assets', 'brand', 'learn-logo.png'), path.join(pub, 'learn-logo.png'));
+  const fgTmp = path.join(STORE_DIR, '.feature-graphic.png');
+  const fg = path.join(STORE_DIR, 'feature-graphic.png');
+  run(remotion, ['still', 'src/index.ts', 'FeatureGraphic', fgTmp, '--frame=0', '--image-format=png', '--log=error']);
+  run('ffmpeg', ['-v', 'error', '-y', '-i', fgTmp, '-pix_fmt', 'rgb24', fg]);
+  rmSync(fgTmp, { force: true });
+  console.log(`✓ ${path.relative(path.join(STORE_DIR, '..', '..', '..'), fg)}`);
 }

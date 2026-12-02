@@ -80,12 +80,25 @@ npm run creatives:explainer -- --stills   # plus one still per beat and a contac
   - The free key, `ELEVENLABS_API_KEY`, is for the Slip Happens reels only.
   - Clips made with one key are never reused for the other.
   - The paid key needs the **Text to Speech** permission in ElevenLabs.
-- **End card:** a plain-text "Get it on Google Play" pill, not Google's badge artwork. Google's official badge may only be used under its brand guidelines.
+- **End card:** the Learn lockup, "Grammar Made Easy by Kuhedu" and our "Get it on Google Play" badge, not Google's badge artwork. Google's official badge may only be used under its brand guidelines.
+
+## Announcements (`announcements/`)
+- **"We're live on Google Play":** `live-on-play-9x16.png` (1080×1920, for stories, statuses and reel covers) and `live-on-play-16x9.png` (1920×1080, for LinkedIn, X, Facebook and YouTube posts). No alpha, so every platform takes them.
+- Shows the Learn logo, a "NOW LIVE" pill, "Easy English Grammar by Kuhedu", the learning-path screen in a phone, our Play badge and the Follow-us row from `reels/studio/.env.social`.
+- Rebuild: `npm run creatives:announce` (`reels/studio/src/announce/LiveOnPlay.tsx`, `pipeline/announce.ts`).
 
 ## Brand
-- **Logo:** the BitbyBit logo, `assets/brand/app-logo.png`. `play-store-icon.png` is the same design as a square store icon.
-- **Name:** "Learn Grammar BitbyBit". In voice lines, write it "Learn Grammar Bit by Bit" so the voice says the words.
-- **Discontinued:** the "Learn" wordmark (`logo-wordmark.png`, and `splash-brand.png`, which uses it). Don't use it in creatives; the studio tests fail if code references it.
+- **Names:** company **Kuhedu** → app series **Learn** → series item **English Grammar**.
+  - Google Play title: **"Learn Easy English Grammar"** (the store listing only).
+  - Tagline everywhere else (app, videos, graphics): **"Grammar Made Easy by Kuhedu"**. Spoken: "Learn Grammar, made easy by Kuhedu".
+  - Label under the installed icon: **"English Grammar"** (`app.json` `name`). The Android package id stays `com.kuhedu.learnenglishbitbybit` (the app is published).
+- **Logo files** (`assets/brand/`), made from the master `kuhedu-learn-logo-master.webp`:
+  - `learn-logo.png`: full lockup (K mark, "Learn", swoosh) on transparency. It's teal, so don't put it on teal; use the mark on a white tile there.
+  - `learn-mark.png`: the K mark alone, for small sizes.
+  - Icons: `learn-icon.png` (1024, app + iOS), `learn-adaptive-foreground.png` + `learn-monochrome.png` (Android, background #EBF5F7), `learn-play-icon-512.png` (Play listing), `learn-favicon.png`.
+- **Feature graphic:** `play-store/feature-graphic.png` (1024×500, no alpha), rendered by `npm run creatives:store` (`src/store/FeatureGraphic.tsx`).
+- **Colours:** the app's own palette (`src/theme/tokens.ts`), which the logo's teal and salmon already match.
+- **Discontinued:** the BitbyBit logo (`app-logo.png`, `ios-icon.png`, `android-icon-foreground.png`, `play-store-icon.png`, `assets/images/learn grammar bitbybit icon 512x512 final.png`), the name "Learn Grammar BitbyBit", and the older "Learn" wordmark (`logo-wordmark.png`, `splash-brand.png`). The studio tests fail if code, slides or the explainer script use them.
 
 ## End cards (every reel and explainer)
 Every video ends with our **"Get it on Google Play" badge** and a **"Follow us" row**, both drawn in our branding.

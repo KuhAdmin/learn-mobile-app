@@ -55,7 +55,8 @@
     "reels:check": "node scripts/reel-check.js",
     "reels:render": "npm --prefix marketing/reels/studio run render --",
     "creatives:store": "npm --prefix marketing/reels/studio run store --",
-    "creatives:explainer": "npm --prefix marketing/reels/studio run explainer --"
+    "creatives:explainer": "npm --prefix marketing/reels/studio run explainer --",
+    "creatives:announce": "npm --prefix marketing/reels/studio run announce --"
   },
   "private": true,
   "jest": {

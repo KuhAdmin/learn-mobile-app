@@ -11,7 +11,8 @@
     "test": "node --test pipeline/*.test.ts",
     "typecheck": "tsc --noEmit",
     "store": "node pipeline/store.ts",
-    "explainer": "node pipeline/explainer.ts"
+    "explainer": "node pipeline/explainer.ts",
+    "announce": "node pipeline/announce.ts"
   },
   "dependencies": {
     "@remotion/cli": "4.0.543",

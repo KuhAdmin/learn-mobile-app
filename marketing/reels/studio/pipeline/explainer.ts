@@ -62,8 +62,8 @@ async function build(): Promise<{ propsFile: string; props: ExplainerProps }> {
 
   const pub = path.join(STUDIO, 'public', 'explainer');
   mkdirSync(pub, { recursive: true });
-  // The brand logo is BitbyBit (app-logo.png). The Learn wordmark (logo-wordmark.png, splash-brand.png) is discontinued.
-  copyFileSync(path.join(ROOT, 'assets', 'brand', 'app-logo.png'), path.join(pub, 'app-logo.png'));
+  // The brand logo is the Kuhedu "Learn" lockup (learn-logo.png). BitbyBit (app-logo.png) and the old Learn wordmark are discontinued.
+  copyFileSync(path.join(ROOT, 'assets', 'brand', 'learn-logo.png'), path.join(pub, 'learn-logo.png'));
 
   const voices = loadVoices();
   const parts: Omit<BeatProps, 'from' | 'frames' | 'voiceAt' | 'voiceFrames'>[] = [];

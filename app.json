@@ -1,27 +1,28 @@
 {
   "expo": {
-    "name": "Learn",
+    "name": "English Grammar",
     "slug": "learn",
     "version": "1.0",
     "orientation": "portrait",
-    "icon": "./assets/brand/app-logo.png",
+    "icon": "./assets/brand/learn-icon.png",
     "scheme": "learn",
     "userInterfaceStyle": "light",
     "ios": {
-      "icon": "./assets/brand/ios-icon.png"
+      "icon": "./assets/brand/learn-icon.png"
     },
     "android": {
       "package": "com.kuhedu.learnenglishbitbybit",
       "versionCode": 1,
       "adaptiveIcon": {
-        "backgroundColor": "#F0F2FD",
-        "foregroundImage": "./assets/brand/android-icon-foreground.png"
+        "backgroundColor": "#EBF5F7",
+        "foregroundImage": "./assets/brand/learn-adaptive-foreground.png",
+        "monochromeImage": "./assets/brand/learn-monochrome.png"
       },
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "output": "single",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/brand/learn-favicon.png"
     },
     "plugins": [
       "expo-router",
@@ -29,8 +30,8 @@
         "expo-splash-screen",
         {
           "backgroundColor": "#EBF5F7",
-          "image": "./assets/brand/app-logo.png",
-          "imageWidth": 200,
+          "image": "./assets/brand/learn-logo.png",
+          "imageWidth": 220,
           "android": {
             "imageWidth": 140
           }
@@ -42,7 +43,7 @@
       [
         "expo-notifications",
         {
-          "icon": "./assets/images/android-icon-monochrome.png",
+          "icon": "./assets/brand/learn-monochrome.png",
           "defaultChannel": "daily-reminder",
           "enableRemoteNotifications": false
         }

@@ -31,9 +31,14 @@ function Backdrop({ stage, accent }: { stage: Stage; accent: 'mint' | 'salmon' }
   );
 }
 
+/** Frames after which every entrance animation has finished. */
+const SETTLED = 120;
+
 /** Caption with each word springing in; `*highlighted*` words in teal. */
 function Caption({ beat, stage, top, center, width }: { beat: BeatProps; stage: Stage; top?: number; center?: boolean; width?: number }) {
-  const f = useCurrentFrame() - beat.from;
+  // The hook opens the video: it is fully drawn on frame 0 so the first frame works as the thumbnail.
+  const now = useCurrentFrame() - beat.from;
+  const f = beat.kind === 'hook' ? SETTLED : now;
   const { fps } = useVideoConfig();
   const t = stage.text;
   const align = center ? 'center' : t.align;
@@ -96,23 +101,27 @@ function Screen({ beat, opacity }: { beat: BeatProps; opacity: number }) {
   );
 }
 
+/** learn-logo.png is 937×816. */
+const LOGO_RATIO = 816 / 937;
+
 /** Logo moment for the hook. */
 function Brand({ beat, stage }: { beat: BeatProps; stage: Stage }) {
+  // Fully drawn on frame 0 (the thumbnail), with a gentle breathe instead of a pop-in from nothing.
   const f = useCurrentFrame() - beat.from;
-  const { fps } = useVideoConfig();
-  const s = spring({ frame: f, fps, config: { damping: 12, stiffness: 140 } });
+  const s = 1 + 0.02 * Math.sin((f / 30) * Math.PI);
   const wide = stage.w > stage.h;
-  // The BitbyBit logo (assets/brand/app-logo.png).
-  const logoW = wide ? 300 : 380;
-  const block = logoW + 60 + captionHeight(beat, stage, stage.w - 120);
+  // The Kuhedu "Learn" lockup (assets/brand/learn-logo.png).
+  const logoW = wide ? 340 : 440;
+  const logoH = logoW * LOGO_RATIO;
+  const block = logoH + 60 + captionHeight(beat, stage, stage.w - 120);
   const top = (stage.h - block) / 2;
   return (
     <>
       <Img
-        src={staticFile('explainer/app-logo.png')}
-        style={{ position: 'absolute', left: (stage.w - logoW) / 2, top, width: logoW, height: logoW, transform: `scale(${s})`, filter: 'drop-shadow(0 18px 28px rgba(17,17,17,0.18))' }}
+        src={staticFile('explainer/learn-logo.png')}
+        style={{ position: 'absolute', left: (stage.w - logoW) / 2, top, width: logoW, height: logoH, transform: `scale(${s})`, filter: 'drop-shadow(0 18px 28px rgba(17,17,17,0.18))' }}
       />
-      <Caption beat={beat} stage={stage} top={top + logoW + 60} center />
+      <Caption beat={beat} stage={stage} top={top + logoH + 60} center />
     </>
   );
 }
@@ -129,10 +138,10 @@ function EndBrand({ beat, stage, social }: { beat: BeatProps; stage: Stage; soci
   const wide = stage.w > stage.h;
   const follow = followHeight(social) > 0;
   const twoCols = wide && follow;
-  const logoW = wide ? (twoCols ? 240 : 260) : follow ? 300 : 360;
+  const logoW = wide ? (twoCols ? 280 : 300) : follow ? 340 : 420;
   const brand = (
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: wide ? 36 : 48 }}>
-      <Img src={staticFile('explainer/app-logo.png')} style={{ width: logoW, height: logoW, transform: `scale(${s})`, filter: 'drop-shadow(0 18px 28px rgba(17,17,17,0.18))' }} />
+      <Img src={staticFile('explainer/learn-logo.png')} style={{ width: logoW, height: logoW * LOGO_RATIO, transform: `scale(${s})`, filter: 'drop-shadow(0 18px 28px rgba(17,17,17,0.18))' }} />
       <Caption beat={beat} stage={stage} center width={twoCols ? 1060 : stage.w - 120} />
       <div style={{ transform: `scale(${badge})` }}>
         <PlayBadge font={sans} />
