@@ -1,0 +1,31 @@
+{
+  "name": "slip-happens-studio",
+  "private": true,
+  "description": "Renders Slip Happens reels (Remotion, ElevenLabs or local Kokoro voices) and the Play Store screenshots. Kept apart from the Expo app.",
+  "type": "module",
+  "scripts": {
+    "audition": "node pipeline/audition.ts",
+    "build": "node pipeline/build.ts",
+    "render": "node pipeline/render.ts",
+    "studio": "remotion studio src/index.ts",
+    "test": "node --test pipeline/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "store": "node pipeline/store.ts",
+    "explainer": "node pipeline/explainer.ts",
+    "announce": "node pipeline/announce.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.543",
+    "@remotion/google-fonts": "4.0.543",
+    "kokoro-js": "1.2.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.543"
+  },
+  "devDependencies": {
+    "@fortawesome/free-brands-svg-icons": "7.3.1",
+    "@types/node": "22.18.0",
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}

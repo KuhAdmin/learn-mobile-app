@@ -1,0 +1,43 @@
+{
+  "rows": [
+    { "jay": "talk", "june": "freeze", "say": "[cheerfully] I am having two brothers." },
+    { "june": "smile", "say": "[curious] So, big family?" },
+    { "jay": "wide", "say": "[excited] Huge! I am having two brothers, and since last week I am having a sister-in-law too." },
+    {
+      "june": "eyebrow",
+      "jay": "listen",
+      "say": "[slowly] Having them? [horrified] Like… for lunch?",
+      "cutaway": {
+        "bg": "#FFF1E0",
+        "items": [
+          { "emoji": "🍽️", "x": 0.5, "y": 0.68, "size": 0.62, "delay": 0 },
+          { "character": "jay", "pose": "wave", "x": 0.4, "y": 0.5, "size": 0.3, "delay": 0.2, "bob": true },
+          { "character": "jay", "pose": "wave", "x": 0.62, "y": 0.5, "size": 0.3, "delay": 0.35, "bob": true, "flip": true },
+          { "emoji": "🍴", "x": 0.13, "y": 0.55, "size": 0.2, "delay": 0.5, "rotate": -15 }
+        ]
+      }
+    },
+    { "jay": "confused", "june": "eyebrow", "say": "[panicked] What? No! I just… own them?" },
+    { "june": "double-take", "jay": "confused", "say": "[shocked] Own them?!" },
+    { "june": "lean-in", "say": "[warmly] Have takes -ing only when it means an activity. [playfully] You're having lunch. But you have two brothers." },
+    { "jay": "spell", "say": "[cheerfully] I have two brothers. And a sister-in-law." },
+    {
+      "jay": "confused",
+      "june": "listen",
+      "say": "[gasps] Oh no. [dramatically] My brothers are having lunch without me!",
+      "cutaway": {
+        "bg": "#E8F0FF",
+        "label": "New photo from: Brothers",
+        "items": [
+          { "character": "jay", "pose": "laugh", "x": 0.33, "y": 0.45, "size": 0.32, "delay": 0.1 },
+          { "character": "jay", "pose": "laugh", "x": 0.67, "y": 0.45, "size": 0.32, "delay": 0.2, "flip": true },
+          { "emoji": "🍕", "x": 0.42, "y": 0.78, "size": 0.17, "delay": 0.35 },
+          { "emoji": "🍔", "x": 0.6, "y": 0.78, "size": 0.17, "delay": 0.45 },
+          { "emoji": "📸", "x": 0.86, "y": 0.18, "size": 0.14, "delay": 0.55, "rotate": 12 }
+        ]
+      }
+    },
+    { "june": "shrug", "jay": "confused", "say": "[deadpan] Perfect grammar. [laughs] Terrible brothers." },
+    null
+  ]
+}

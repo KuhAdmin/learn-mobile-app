@@ -1,0 +1,26 @@
+{
+  "rows": [
+    { "jay": "wave", "june": "freeze", "say": "[excited] Hi everyone, myself Jay!" },
+    { "june": "smile", "say": "[warmly] Welcome to Slip Happens! [curious] Tell us about you." },
+    { "jay": "count", "say": "[proudly] Myself Jay, myself a designer, [excited] myself a big coffee fan." },
+    { "june": "look-around", "say": "[slowly] Three myselfs… [mischievously] Is there another Jay hiding under the desk?" },
+    {
+      "jay": "peek",
+      "june": "eyebrow",
+      "say": "[confused] …Should there be?",
+      "cutaway": {
+        "bg": "#DDF5EC",
+        "items": [
+          { "emoji": "🪑", "x": 0.22, "y": 0.62, "size": 0.26, "delay": 0 },
+          { "character": "jay", "pose": "wave", "x": 0.55, "y": 0.6, "size": 0.38, "delay": 0.15, "bob": true },
+          { "emoji": "👋", "x": 0.8, "y": 0.36, "size": 0.16, "delay": 0.45, "rotate": -12 }
+        ]
+      }
+    },
+    { "june": "lean-in", "say": "[warmly] Myself needs an I earlier in the same sentence, like 'I made it myself.' [cheerfully] To introduce yourself, just say: I'm Jay." },
+    { "jay": "spell", "say": "[slowly, carefully] I'm Jay. I'm a designer. I'm a big coffee fan." },
+    { "jay": "thumbs-up", "june": "double-take", "say": "[amazed] Wow. [proudly] I introduced myself all by myself!" },
+    { "june": "toast", "jay": "proud", "say": "[laughs] …And that one's actually right." },
+    null
+  ]
+}

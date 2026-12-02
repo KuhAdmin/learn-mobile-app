@@ -45,3 +45,14 @@ example
 # generated native folders
 /ios
 /android
+
+# Reel studio: rendered videos, caches and generated public assets
+marketing/reels/out/
+marketing/reels/studio/.cache/
+marketing/reels/studio/public/
+
+# Play Store screenshot previews (placeholders; out/ is what gets uploaded)
+marketing/creatives/play-store/preview/
+# Explainer render leftovers (the two final MP4s are kept)
+marketing/creatives/explainer/out/*.raw.mp4
+marketing/creatives/explainer/out/stills/

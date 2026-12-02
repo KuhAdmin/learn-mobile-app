@@ -25,10 +25,10 @@ export default function ProfileScreen() {
   return (
     <Screen>
       <Image
-        source={require('../../../assets/brand/app-logo.png')}
+        source={require('../../../assets/brand/learn-logo.png')}
         style={styles.logo}
         contentFit="contain"
-        accessibilityLabel="Learn Grammar BitbyBit"
+        accessibilityLabel="Learn: Grammar Made Easy by Kuhedu"
       />
       <ScreenTitle>{name ? `Hi, ${name}!` : 'Your profile'}</ScreenTitle>
 
@@ -81,14 +81,14 @@ export default function ProfileScreen() {
       </View>
 
       <AppText variant="caption" align="center" style={styles.version}>
-        {`Learn :: Grammar BitbyBit · version ${Constants.expoConfig?.version ?? ''}`}
+        {`Grammar Made Easy by Kuhedu · version ${Constants.expoConfig?.version ?? ''}`}
       </AppText>
     </Screen>
   );
 }
 
 const styles = StyleSheet.create({
-  logo: { width: 112, height: 112, alignSelf: 'center', marginBottom: space.lg },
+  logo: { width: 129, height: 112, alignSelf: 'center', marginBottom: space.lg },
   card: {
     gap: space.sm,
     padding: space.lg,

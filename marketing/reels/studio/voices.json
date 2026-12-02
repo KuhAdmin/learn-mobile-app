@@ -1,0 +1,14 @@
+{
+  "provider": "elevenlabs",
+  "elevenlabs": {
+    "model": "eleven_v3",
+    "stability": 0.5,
+    "June": "kvQSb3naDTi3sgHwwBC1",
+    "Jay": "P1bg08DkjqiVEzOn76yG"
+  },
+  "kokoro": {
+    "speed": 1,
+    "June": "af_heart",
+    "Jay": "am_puck"
+  }
+}

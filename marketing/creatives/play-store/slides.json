@@ -1,0 +1,60 @@
+{
+  "slides": [
+    {
+      "raw": "01-path.png",
+      "screen": "Learning path: two lessons done, the next one current (Learn tab)",
+      "caption": "Grammar, made *easy*",
+      "sub": "A clear path from the basics up",
+      "accent": "mint"
+    },
+    {
+      "raw": "02-concept.png",
+      "screen": "Lesson page with an illustration and example sentences (\"A Word Can Change Its Job\")",
+      "caption": "Understand the rule, not just *memorise* it",
+      "sub": "Short pages with pictures and examples",
+      "accent": "salmon"
+    },
+    {
+      "raw": "03-compare.png",
+      "screen": "Lesson comparison page (\"Adjective or Adverb?\", part 2)",
+      "caption": "See the *difference* at a glance",
+      "sub": "Side-by-side examples make each rule clear",
+      "accent": "mint"
+    },
+    {
+      "raw": "04-quick-check.png",
+      "screen": "Quick Check question, unanswered (header pill \"Check 1/1\")",
+      "caption": "Check yourself after *every idea*",
+      "sub": "A quick check ends each part of a lesson",
+      "accent": "salmon"
+    },
+    {
+      "raw": "05-feedback.png",
+      "screen": "Quick Check answered: \"Correct!\" with its explanation",
+      "caption": "Know *why* an answer is right",
+      "sub": "Every answer explains itself",
+      "accent": "mint"
+    },
+    {
+      "raw": "06-final.png",
+      "screen": "Final check matching question, answered (header pill \"Quiz 2/6\")",
+      "caption": "Finish each lesson with *confidence*",
+      "sub": "A final quiz brings it all together",
+      "accent": "salmon"
+    },
+    {
+      "raw": "07-practice.png",
+      "screen": "Practice session question, answered",
+      "caption": "Practise what *you've learned*",
+      "sub": "Mixed questions from your finished lessons",
+      "accent": "mint"
+    },
+    {
+      "raw": "08-plan.png",
+      "screen": "Onboarding: \"Your 10 minutes daily goal plan is ready!\"",
+      "caption": "A few minutes *a day* is enough",
+      "sub": "Set a daily goal that fits your day",
+      "accent": "salmon"
+    }
+  ]
+}

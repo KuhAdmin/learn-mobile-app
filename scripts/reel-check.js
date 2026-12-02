@@ -14,6 +14,7 @@
  *   - its lesson is used by another script fewer than LESSON_GAP reels apart, or ever with the same context
  *   - a context or comic device appears more than MAX_IN_WINDOW times in any WINDOW consecutive reels
  *   - utm_campaign isn't slip_<id>, a body section is missing, or the beats don't end between 30 and 40 seconds
+ *   - its status is approved or posted but it has no scene file (marketing/reels/scenes/<id>.json) for the studio
  * Plain Node, no build step; the pure functions are exported for tests.
  */
 const fs = require('fs');
@@ -21,6 +22,7 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const SCRIPTS_DIR = path.join(ROOT, 'marketing/reels/scripts');
+const SCENES_DIR = path.join(ROOT, 'marketing/reels/scenes');
 const REGISTRY_MD = path.join(ROOT, 'marketing/reels/registry.md');
 const LESSON_REGISTRY = path.join(ROOT, 'src/lessons/registry.ts');
 const CONTENT_DIR = path.join(ROOT, 'src/lessons/content');
@@ -127,6 +129,13 @@ function checkScripts(scripts, shipped, titleOf) {
   return [...new Set(problems)];
 }
 
+/** Approved and posted reels need a scene file (poses + cutaway) so the studio can render them. */
+function missingScenes(scripts, hasScene) {
+  return scripts
+    .filter(({ meta }) => meta.status && meta.status !== 'draft' && !hasScene(meta.id))
+    .map(({ file, meta }) => `${file}: status is ${meta.status} but marketing/reels/scenes/${meta.id}.json is missing`);
+}
+
 const cell = (s) => String(s ?? '').replace(/\|/g, '\\|');
 
 /** The generated registry table, one row per script in id order. */
@@ -166,6 +175,7 @@ function main(argv) {
     return 0;
   }
   const problems = checkScripts(scripts, shipped, titleOf);
+  problems.push(...missingScenes(scripts, (id) => fs.existsSync(path.join(SCENES_DIR, `${id}.json`))));
   if (argv.includes('--write-registry')) {
     const text = fs.readFileSync(REGISTRY_MD, 'utf8');
     const i = text.indexOf(MARKER);
@@ -182,6 +192,6 @@ function main(argv) {
   return 0;
 }
 
-module.exports = { parseScript, norm, shippedLessons, beatsEnd, checkScripts, registryTable };
+module.exports = { parseScript, norm, shippedLessons, beatsEnd, checkScripts, missingScenes, registryTable };
 
 if (require.main === module) process.exitCode = main(process.argv.slice(2));
