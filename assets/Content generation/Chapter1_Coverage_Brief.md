@@ -1970,3 +1970,293 @@ Do not reuse any sentence, focus word, page title or key takeaway listed below. 
   - Nobody was at the bus stop. _(focus: Nobody was)_
   - We have never seen a real tiger. _(focus: have never seen)_
 
+### 2.5.1 Introduction to Sentence Classification
+
+- **Pages:** Three Ways to Sort Sentences · Four Jobs a Sentence Can Do · The End Mark Shows the Kind · Saying Yes or Saying No · Four Ways to Build a Sentence · The Map of This Chapter · Sorting Sentences: Recap
+- **Key takeaways:** Purpose, form and structure. · Tell, ask, command, exclaim. · Full stop, question mark, exclamation mark. · Affirmative says yes; negative says no. · Simple, compound, complex, compound-complex. · Purpose, form, structure, then fixing. · Every sentence can be sorted three ways.
+- **Example sentences:**
+  - Please pass the pickle jar. _(focus: Please pass the pickle jar)_
+  - The guest room is ready.
+  - The guest room is not ready.
+
+### 2.5.2 Declarative Sentences
+
+- **Pages:** Sentences That Tell · Facts, Opinions, Feelings and Plans · A Full Stop at the End · Statements That Ask for Things · In Writing, Use Question Order · Statement or Exclamation? · Statements: Recap
+- **Key takeaways:** A statement tells something. · Statements tell four kinds of thing. · Short or long, a statement ends with a full stop. · A statement can be a request or a hint. · Speech can ask with a rising voice; writing can't. · A statement tells calmly. · Tell it, then end with a full stop.
+- **Example sentences:**
+  - The museum is closed on Mondays. _(focus: The museum is closed on Mondays)_
+  - My grandmother still walks to the market every morning at six. _(focus: every morning at six.)_
+  - I'd like a glass of water, please. _(focus: I'd like a glass of water)_
+  - It's chilly in here. _(focus: It's chilly in here)_
+  - Are you coming to the party? _(focus: Are you coming)_
+  - The view from the hill is beautiful.
+  - What a beautiful view this is!
+
+### 2.5.3 Interrogative Sentences
+
+- **Pages:** Sentences That Ask · Three Kinds of Question · Choice Questions · Short Answers Use the Helper · Short Answers With No · A Question Mark for Direct Questions Only · Direct or Inside a Statement? · Questions: Recap
+- **Key takeaways:** Questions ask and end with a question mark. · Yes / no, wh-, and choice. · A choice question offers options with or. · Yes or no + pronoun + helper. · No + pronoun + helper + not. · A question inside a statement takes a full stop. · Only a direct question gets a question mark. · Know the kind, answer short, mark it right.
+- **Example sentences:**
+  - Have you fed the goldfish? _(focus: Have you fed the goldfish?)_
+  - Shall we walk or take the bus? _(focus: walk or take the bus)_
+  - "Does Ravi like football?" "Yes, he does." _(focus: Yes, he does)_
+  - "Is the chemist open?" "No, it isn't." _(focus: No, it isn't)_
+  - "Can your brother skate?" "No, he can't." _(focus: No, he can't)_
+  - I wonder where the cat is hiding. _(focus: I wonder where the cat is hiding.)_
+  - Where is the cat hiding?
+  - Tell me where the cat is hiding.
+
+### 2.5.4 Imperative Sentences
+
+- **Pages:** Sentences That Tell Someone to Act · What Commands Do · Instructions in Order · Don't + Base · Let's for Suggestions · Add Please · Command or Polite Request? · Commands: Recap
+- **Key takeaways:** Commands start with the base form. · Orders, instructions, advice and more. · Recipes and directions are commands. · Negative command: Don't + base. · Let's + base includes you and me. · Please makes a command polite. · Could you…? sounds softer. · Base verb first; add please to be polite.
+- **Example sentences:**
+  - Stir the dal gently. _(focus: Stir)_
+  - Fold the paper in half, then cut along the line. _(focus: Fold, cut)_
+  - Don't feed the monkeys. _(focus: Don't feed)_
+  - Let's play carrom after dinner. _(focus: Let's play)_
+  - Please wait here for a moment. _(focus: Please wait)_
+  - Carry these bags upstairs.
+  - Could you carry these bags upstairs, please?
+
+### 2.5.5 Exclamatory Sentences
+
+- **Pages:** Sentences That Show Strong Feeling · What a / an + Adjective + Noun · What + Plural or Uncountable Noun · How + Adjective or Adverb · Not Question Order · One Exclamation Mark · Other Ways to Exclaim · Exclamations: Recap
+- **Key takeaways:** Exclamations show surprise, joy or wonder. · Singular noun: What a or What an. · No a or an with plurals or uncountables. · How + describing word, then subject and verb. · Subject before verb in exclamations. · One mark is enough. · Short phrases and strong commands can exclaim. · What or How, statement order, one mark.
+- **Example sentences:**
+  - What a noisy market this is! _(focus: What a noisy market)_
+  - What an enormous watermelon! _(focus: What an enormous watermelon)_
+  - What delicious mangoes these are! _(focus: What delicious mangoes)_
+  - What awful weather we're having! _(focus: What awful weather)_
+  - How quickly the holidays went! _(focus: How quickly)_
+  - How beautiful is the sunset!
+  - What a lucky escape we had! _(focus: What a lucky escape)_
+
+### 2.5.6 Affirmative and Negative Sentences
+
+- **Pages:** Yes-Sentences and No-Sentences · Negatives of Every Kind · Negative Questions · Some Becomes Any · Too Becomes Either; Already Becomes Yet · Nearly Negative Words · No Not With Hardly · Affirmative and Negative: Recap
+- **Key takeaways:** Affirmative says it is so; negative says it isn't. · Statements, questions, commands, suggestions. · A negative question often expects yes. · Negative: any, not some. · Negative: either and yet. · Hardly, rarely, few: almost no. · Hardly is already nearly negative. · Change the sentence, and the words that go with it.
+- **Example sentences:**
+  - Our team didn't lose the match. _(focus: didn't lose)_
+  - Isn't that your cousin over there? _(focus: Isn't that your cousin)_
+  - Didn't you hear the doorbell? _(focus: Didn't you hear)_
+  - We don't have any milk left. _(focus: any milk)_
+  - I don't like bitter gourd either. _(focus: either)_
+  - The guests haven't arrived yet. _(focus: yet)_
+  - I could hardly see the stage from the back row. _(focus: hardly)_
+  - Few shops stay open after ten. _(focus: Few shops)_
+  - I can't hardly hear you.
+
+### 2.5.7 Simple Sentences
+
+- **Pages:** One Clause, One Sentence · Count the Subject–Verb Pairs · Short and Simple · Two Subjects, One Verb · One Subject, Two Verbs · Long but Simple · Simple or Not? · Simple Sentences: Recap
+- **Key takeaways:** A simple sentence has one clause. · One pair: one clause. · A clause can be very short. · Two subjects sharing a verb: still simple. · Two verbs sharing a subject: still simple. · Phrases add length, not clauses. · A second subject means a second clause. · Count the pairs to check.
+- **Example sentences:**
+  - The peacock spread its feathers. _(focus: The peacock, spread)_
+  - My uncle drives a tractor on the farm. _(focus: My uncle drives)_
+  - Our neighbour's rooster crows at dawn. _(focus: Our neighbour's rooster crows)_
+  - Ravi and Asha sang at the festival. _(focus: Ravi and Asha sang)_
+  - The children laughed and clapped. _(focus: laughed and clapped)_
+  - After a long day at the fair, the tired children fell asleep in the car. _(focus: the tired children fell asleep)_
+  - Dad and I washed and dried the dishes.
+  - Dad washed the dishes, and I dried them.
+
+### 2.5.8 Compound Sentences
+
+- **Pages:** Two Sentences Joined as Equals · Seven Joining Words · A Comma Before the Joining Word · A Semicolon Can Join Them · Compound or Simple? · Each Half Can Stand Alone · Compound Sentences: Recap
+- **Key takeaways:** Two independent clauses make a compound sentence. · For, and, nor, but, or, yet, so. · Clause, comma, joining word, clause. · A semicolon joins two close ideas. · A second subject means compound. · Cover the joining word and test both halves. · Two equal clauses, joined.
+- **Example sentences:**
+  - The bus was late, so we took an auto. _(focus: The bus was late, we took an auto)_
+  - Nisha practised every day, yet she felt nervous. _(focus: yet she felt nervous)_
+  - The lights went out; everyone gasped. _(focus: The lights went out; everyone gasped)_
+  - Arun cooked, and Meera washed up.
+  - Arun cooked and washed up.
+  - We can take the train, or we can drive. _(focus: we can drive)_
+
+### 2.5.9 Complex Sentences
+
+- **Pages:** A Main Clause and a Dependent Clause · Words That Start a Dependent Clause · It Can't Stand Alone · Dependent Clause First: Add a Comma · Dependent Clause Last: Usually No Comma · Who and Which Clauses · Complex or Compound? · Complex Sentences: Recap
+- **Key takeaways:** One clause leans on the other. · Because, when, if, although, while, until. · A dependent clause leaves you waiting. · Dependent first? Comma after it. · Dependent last? Usually no comma. · A who or which clause can be dependent too. · Equal halves: compound. A leaning clause: complex. · A main clause and a dependent clause.
+- **Example sentences:**
+  - The match stopped because the floodlights failed. _(focus: because the floodlights failed)_
+  - If it rains tomorrow, the picnic is off. _(focus: If it rains tomorrow)_
+  - When the guests arrive, we will serve the snacks. _(focus: When the guests arrive,)_
+  - We will serve the snacks when the guests arrive. _(focus: when the guests arrive)_
+  - The girl who won the quiz lives next door. _(focus: who won the quiz)_
+  - It was cold, so we lit a fire.
+  - Because it was cold, we lit a fire.
+
+### 2.5.10 Compound-Complex Sentences
+
+- **Pages:** Two Main Clauses and a Dependent Clause · The Recipe · Four Structures Side by Side · Count the Clauses · Spot the Type · Add a Dependent Clause · Add a Main Clause · Compound-Complex: Recap
+- **Key takeaways:** Compound plus complex. · At least two main clauses, at least one dependent. · Count main and dependent clauses. · Find each pair, then test it. · Two that stand, one that leans. · Compound + dependent clause. · Complex + another main clause. · Count, test, then build.
+- **Example sentences:**
+  - When the bell rang, the students packed up, and the teacher wiped the board. _(focus: When the bell rang, the students packed up, the teacher wiped the board)_
+  - I wanted to swim, but the pool was closed because it was being cleaned. _(focus: because it was being cleaned)_
+  - Ravi stayed home because he was ill, so Asha brought him his homework. _(focus: because he was ill)_
+  - If it rains, we will stay in, or we will visit the museum. _(focus: If it rains)_
+  - After the storm passed, the shops opened, and people came out. _(focus: After the storm passed)_
+  - Although the film was long, the children loved it, and they asked to watch it again. _(focus: and they asked to watch it again)_
+
+### 2.5.11 Sentence Fragments
+
+- **Pages:** Pieces That Break Off · -ing Fragments · Fixing an -ing Fragment · Add-On Fragments · Fixing an Add-On Fragment · Two Ways to Fix a Fragment · Speech or Writing? · Fragments: Recap
+- **Key takeaways:** Some fragments break off from their sentence. · An -ing phrase alone is not a sentence. · Join the -ing phrase to its sentence. · Such as, especially, for example: watch out. · Join the add-on with a comma. · Join it, or give it a subject and verb. · Short answers are fine when talking. · Find the piece that broke off and fix it.
+- **Example sentences:**
+  - We waited at the gate. Hoping to see the elephants. _(focus: Hoping to see the elephants.)_
+  - Searching everywhere for the lost key. _(focus: Searching everywhere for the lost key.)_
+  - Meera practised every evening. Hoping to win the prize.
+  - Such as kites and marbles. _(focus: Such as kites and marbles.)_
+  - Especially on Sundays. _(focus: Especially on Sundays.)_
+  - We grow many fruits. Such as mangoes and guavas.
+  - "Where are you going?" "To the library."
+  - I am going to the library.
+
+### 2.5.12 Run-on Sentences
+
+- **Pages:** Two Sentences Squashed Together · Fused Sentences · Comma Splices · Fix 1: A Full Stop · Fix 2: A Comma and a Joining Word · Fix 3: A Semicolon · Fix 4: Make One Part Depend · Run-ons: Recap
+- **Key takeaways:** A run-on joins sentences the wrong way. · No mark at all between two sentences. · A comma alone can't join two sentences. · Split it into two sentences. · Comma + and, but or so. · A semicolon joins two close sentences. · Because, when or although turns one half into a dependent clause. · Spot the squash, then choose a fix.
+- **Example sentences:**
+  - The rain stopped the children ran outside. _(focus: The rain stopped, the children ran outside)_
+  - My brother loves cricket he plays every evening. _(focus: he plays every evening)_
+  - The bakery was shut, we went home hungry. _(focus: The bakery was shut, we went home hungry.)_
+  - The milkman rang the bell. Mum opened the door. _(focus: The milkman rang the bell. Mum opened the door.)_
+  - The library was full, so we sat on the steps. _(focus: so we sat on the steps)_
+  - The road was flooded; the buses stopped running. _(focus: The road was flooded; the buses stopped running.)_
+  - Because the alarm didn't ring, I overslept. _(focus: Because the alarm didn't ring)_
+
+### 2.5.13 Complete and Incomplete Sentences
+
+- **Pages:** Is the Sentence Complete? · The Completeness Checklist · Checking a Sentence · A Missing Helper · To + Verb Alone · A Missing Complement · A Missing Object · Complete Sentences: Recap
+- **Key takeaways:** A complete sentence has everything it needs. · Four checks for every sentence. · Run every check. · -ing needs is, am or are. · To + verb isn't a finite verb. · A linking verb needs a complement. · Some verbs need an object. · Check all four before you finish.
+- **Example sentences:**
+  - The farmer is planting rice. _(focus: The farmer, is planting, rice)_
+  - Grandma is knitting a sweater for me. _(focus: is knitting)_
+  - My cousin going to Delhi tomorrow.
+  - To win the cup next year.
+  - The soup tastes.
+  - Ravi really enjoys.
+
+### 2.5.14 Sentence Construction and Transformation – Introduction
+
+- **Pages:** Changing One Kind Into Another · Statement to Question · Statement to Exclamation · Two Sentences Into One · More Ways to Combine · Simple to Compound · Compound to Complex · Transforming Sentences: Recap
+- **Key takeaways:** Change the kind, keep the meaning. · Move the helper, or add do, does or did. · What a… or How…, then statement order. · Turn one sentence into a describing word. · A phrase can carry a whole sentence. · Join two simple sentences with so, and or but. · Swap so for because. · Pick the kind you need, then rebuild.
+- **Example sentences:**
+  - Does the museum open at ten? _(focus: Does the museum open)_
+  - Has the plumber fixed the tap? _(focus: Has the plumber)_
+  - What a beautiful day it is! _(focus: What a beautiful day)_
+  - How cold the water is! _(focus: How cold)_
+  - The tall boy plays basketball. _(focus: The tall boy)_
+  - My cousin, a doctor, lives in Pune. _(focus: a doctor)_
+  - The shop on the corner sells kites. _(focus: on the corner)_
+  - It started to rain, so we went inside. _(focus: so we went inside)_
+  - Because the drizzle turned to rain, we went indoors. _(focus: Because the drizzle turned to rain)_
+
+### 3.1.1 Introduction to Tense and Time
+
+- **Pages:** When Did It Happen? · Tense Isn't Always Time · Three Times · Four Aspects · Twelve Tenses · Time Words as Clues · What Lies Ahead in Tenses · Tense and Time: Recap
+- **Key takeaways:** Tense shows time with the verb form. · A present form can talk about the future. · Past, present and future. · Simple, continuous, perfect, perfect continuous. · Three times times four aspects. · Time words point to a tense. · Tenses first, then choosing and fixing. · Form, aspect, then time words.
+- **Example sentences:**
+  - My grandmother visited the old temple yesterday. _(focus: visited)_
+  - The school bus leaves at 7.30 tomorrow. _(focus: leaves)_
+
+### 3.1.2 Present Simple
+
+- **Pages:** Habits, Facts and States · Habits and Routines · Time Words for Habits · Facts and General Truths · Permanent Situations · States · Present Simple: Recap
+- **Key takeaways:** Base form, or -s after he, she, it. · Things we do again and again. · Usually, every day, on Saturdays. · Things that are always true. · Long-term situations use the present simple. · Know, love, own: present simple. · Habits, facts and states.
+- **Example sentences:**
+  - Ravi delivers newspapers every morning. _(focus: delivers)_
+  - Our family eats idli on Sundays. _(focus: eats)_
+  - My aunt usually walks to the office. _(focus: usually walks)_
+  - Dad cooks dinner on Saturdays. _(focus: cooks dinner on Saturdays)_
+  - Water freezes at zero degrees Celsius. _(focus: freezes)_
+  - My uncle works at a bank in Pune. _(focus: works)_
+  - Ananya loves spicy food. _(focus: loves)_
+  - I understand the question now. _(focus: understand)_
+
+### 3.1.3 Present Continuous
+
+- **Pages:** Happening Now · Right Now · Around Now: Just for a While · Changing Situations · Habit or Now? · Long-Term or Just for Now? · Present Continuous: Recap
+- **Key takeaways:** Am, is or are + -ing. · In progress at this moment. · Temporary situations use the continuous. · Getting, growing, rising: change in progress. · Habit: simple. Now: continuous. · Long-term: simple. Temporary: continuous. · Now, around now, and changing.
+- **Example sentences:**
+  - Look, the monkeys are stealing our bananas! _(focus: are stealing)_
+  - Grandpa is feeding the parrots right now. _(focus: is feeding)_
+  - My cousin is staying with us this week. _(focus: is staying)_
+  - Arun is learning to drive these days. _(focus: is learning)_
+  - The days are getting shorter. _(focus: are getting shorter)_
+  - Our little town is growing fast. _(focus: is growing)_
+  - Meera walks to school.
+  - Meera is walking to school.
+  - My father works in Chennai.
+  - My father is working in Chennai this month.
+
+### 3.1.4 Present Perfect
+
+- **Pages:** The Past Connected to Now · Experiences: Ever and Never · A Result Now · Unfinished Time · For and Since · Been or Gone? · Present Perfect: Recap
+- **Key takeaways:** Have or has + past participle. · Ever and never: in your life so far. · Past action, present result. · Today, this week, this year: not over yet. · For a length; since a starting point. · Gone: still there. Been: and back again. · Past actions that matter now.
+- **Example sentences:**
+  - Oh no, I have lost my house key! _(focus: have lost)_
+  - Have you ever eaten jackfruit? _(focus: Have you ever eaten)_
+  - My grandmother has never flown in a plane. _(focus: has never flown)_
+  - Someone has broken the classroom window. _(focus: has broken)_
+  - I have drunk three glasses of water today. _(focus: have drunk)_
+  - We have lived in this flat for six years. _(focus: have lived, for six years)_
+  - Asha has known Meera since 2019. _(focus: has known, since 2019)_
+  - Aunt Rekha has gone to Delhi.
+  - Aunt Rekha has been to Delhi.
+
+### 3.1.5 Present Perfect Continuous
+
+- **Pages:** An Activity Up to Now · Started in the Past, Still Going On · How Long…? · A Recent Activity, a Visible Result · The Activity or the Result? · How Many? Use the Present Perfect · Present Perfect Continuous: Recap
+- **Key takeaways:** Have / has been + -ing. · For or since + an activity that continues. · How long asks about the duration. · We can see the effect now. · Activity: continuous. Result: simple. · Counting? No continuous. · An activity up to now.
+- **Example sentences:**
+  - It has been drizzling since the morning. _(focus: has been drizzling, since the morning)_
+  - Nikhil has been tuning his guitar for twenty minutes. _(focus: has been tuning, for twenty minutes)_
+  - How long have you been waiting for the bus? _(focus: have you been waiting)_
+  - Your hands are muddy. Have you been gardening? _(focus: Have you been gardening)_
+  - I'm out of breath because I have been running. _(focus: have been running)_
+  - I have been reading the novel all afternoon.
+  - I have read three chapters of the novel.
+  - Dad has written four emails this morning. _(focus: has written four emails)_
+
+### 3.1.6 Past Simple
+
+- **Pages:** Finished and Done · Finished Time, Finished Action · One Thing After Another · Past Time Words · Past Habits · Finished Time or Connected to Now? · No Present Perfect With a Past Time · Past Simple: Recap
+- **Key takeaways:** A finished action at a finished time. · Regular -ed, or an irregular form. · A sequence uses the past simple. · These words point to the past simple. · The past simple can show a past habit. · A past time: past simple. Now: present perfect. · Yesterday, ago, last week: past simple only. · Finished time, past simple.
+- **Example sentences:**
+  - The Diwali fair ended on Sunday night. _(focus: ended)_
+  - Grandpa planted this mango tree in 1990. _(focus: planted)_
+  - We took the night train to Kolkata. _(focus: took)_
+  - She opened the box, smiled and hugged her brother. _(focus: opened, smiled, hugged)_
+  - As children, we walked to school every day. _(focus: walked)_
+  - I lost my bus pass last week.
+  - I have lost my bus pass.
+  - We saw the new film on Saturday. _(focus: saw)_
+
+### 3.1.7 Past Continuous
+
+- **Pages:** In Progress in the Past · At a Past Moment · Setting the Scene · Interrupted Actions · When or While? · Two Things at the Same Time · Past Continuous: Recap
+- **Key takeaways:** Was or were + -ing. · At noon, at eight: in progress then. · Stories use it for the background. · Long action: continuous. Short interruption: simple. · When + the short action; while + the long one. · While + two past continuous verbs. · In progress in the past.
+- **Example sentences:**
+  - At eight o'clock last night, I was doing my homework. _(focus: was doing)_
+  - At noon, the farmers were resting under the trees. _(focus: were resting)_
+  - The wind was howling and the rain was beating on the roof. _(focus: was howling, was beating)_
+  - I was having a bath when the doorbell rang. _(focus: was having a bath, rang)_
+  - When the lights went out, we were eating dinner.
+  - While we were eating dinner, the lights went out.
+  - While Dad was cooking, Mum was setting the table. _(focus: was cooking, was setting)_
+
+### 3.1.8 Past Perfect
+
+- **Pages:** The Past Before the Past · Two Past Events · Explaining the Past · By the Time… · Already and Never Before · At That Moment or Before? · Past Perfect: Recap
+- **Key takeaways:** Had + past participle: the earlier event. · The earlier one takes had. · Had + past participle gives the reason. · By the time + past simple, then had + past participle. · Had already; had never … before. · Had changes the order. · Had + past participle: what came first.
+- **Example sentences:**
+  - When we reached the station, the train had left. _(focus: had left)_
+  - Meena had finished her lunch before the bell rang. _(focus: had finished)_
+  - I recognised the man because I had seen him on TV. _(focus: had seen)_
+  - By the time the doctor arrived, the fever had gone down. _(focus: had gone down)_
+  - The guests had already eaten when we got home. _(focus: had already eaten)_
+  - Asha had never seen the sea before that trip. _(focus: had never seen)_
+  - When we arrived, the film started.
+  - When we arrived, the film had already started.
+
