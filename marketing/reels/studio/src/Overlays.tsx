@@ -56,16 +56,16 @@ export function FixCard({ fix, from }: { fix: NonNullable<RowProps['fix']>; from
         transform: `scale(${inCard})`, transformOrigin: 'top center',
       }}
     >
-      {line('✗', fix.wrong, C.red, strike)}
-      <div style={{ opacity: inRight, transform: `translateY(${(1 - inRight) * 30}px)` }}>{line('✓', fix.right, C.green, 0)}</div>
+      {line('✗', fix.wrong, C.wrong, strike)}
+      <div style={{ opacity: inRight, transform: `translateY(${(1 - inRight) * 30}px)` }}>{line('✓', fix.right, C.right, 0)}</div>
       {fix.rule ? (
         <div
           style={{
-            marginTop: 16 - fixCard.gap, background: C.mint, border: `5px solid ${INK}`, borderRadius: 24, padding: '18px 22px',
+            marginTop: 16 - fixCard.gap, background: C.mintCard, border: `5px solid ${C.teal}`, borderRadius: 24, padding: '18px 22px',
             fontFamily, fontWeight: 900, fontSize: fixCard.ruleSize, lineHeight: 1.18, color: INK, opacity: inRule, transform: `translateY(${(1 - inRule) * 24}px)`,
           }}
         >
-          <div style={{ fontSize: 24, letterSpacing: 2, color: '#1E5E4C', height: 30 }}>THE RULE</div>
+          <div style={{ fontSize: 24, letterSpacing: 2, color: C.tealDeep, height: 30 }}>THE RULE</div>
           {fix.rule}
         </div>
       ) : null}
@@ -86,7 +86,7 @@ export function WordPop({ row, top }: { row: RowProps; top: number }) {
   const chunk = chunks[chunkAt(chunks, progress)];
   const total = chunk.words.reduce((n, w) => n + w.length + 1, 0);
   const span = chunk.end - chunk.start;
-  const colour = row.who === 'June' ? C.purple : C.mintDark;
+  const colour = row.who === 'June' ? C.salmon : C.mint;
   let before = 0;
   const words = chunk.words.map((w) => {
     const at = chunk.start + (before / total) * span;
@@ -100,7 +100,7 @@ export function WordPop({ row, top }: { row: RowProps; top: number }) {
       <div
         style={{
           height: caption.chip - 8, padding: '0 20px', display: 'flex', alignItems: 'center', borderRadius: 999, background: colour, border: `4px solid ${INK}`,
-          fontFamily, fontWeight: 900, fontSize: 26, letterSpacing: 2, color: C.white, transform: `scale(${chipIn})`, marginBottom: 8,
+          fontFamily, fontWeight: 900, fontSize: 26, letterSpacing: 2, color: INK, transform: `scale(${chipIn})`, marginBottom: 8,
         }}
       >
         {row.who.toUpperCase()}

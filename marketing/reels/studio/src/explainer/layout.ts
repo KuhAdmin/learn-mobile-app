@@ -1,4 +1,5 @@
 // Explainer video: types, the timeline and the geometry for both aspect ratios (pure, unit-tested).
+import type { Social } from '../brand/social.ts';
 import { CAPTION, PHONE, SUB, type Accent } from '../store/slides.ts';
 
 export const FPS = 30;
@@ -25,12 +26,12 @@ export type BeatProps = {
   tap?: Tap;
 };
 
-export type ExplainerProps = { beats: BeatProps[]; sfx: { src: string; from: number; volume: number }[]; total: number };
+export type ExplainerProps = { beats: BeatProps[]; sfx: { src: string; from: number; volume: number }[]; total: number; social: Social[] };
 
 // ---- timeline ----
 export const LEAD_S = 0.3; // the screen changes, then the voice starts
 export const HOLD_S = 0.45; // after the line ends, before the next beat
-export const MIN_S = { hook: 2.6, screen: 2.4, end: 3.4 } as const;
+export const MIN_S = { hook: 2.6, screen: 2.4, end: 4.2 } as const; // the end card also carries the Play badge and Follow-us row
 
 /** Lays beats end to end from their voice lengths (seconds). */
 export function timeline(beats: { kind: BeatProps['kind']; seconds: number }[]) {

@@ -38,7 +38,7 @@ export function Cutaway({ cut, from, frames, emoji, origin, offset }: { cut: Cut
       ))}
       <div
         style={{
-          position: 'absolute', ...BOX, borderRadius: 90, background: cut.bg ?? '#DDF5EC', border: `8px solid ${INK}`, overflow: 'hidden',
+          position: 'absolute', ...BOX, borderRadius: 90, background: cut.bg ?? '#DDF0EA', border: `8px solid ${INK}`, overflow: 'hidden',
           clipPath: `circle(${r}px at ${ox - BOX.left}px ${BOX.height}px)`, boxShadow: '0 14px 0 rgba(42,42,53,0.18)',
         }}
       >

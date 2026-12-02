@@ -8,6 +8,7 @@ import path from 'node:path';
 import { FPS, timeline, type BeatProps, type ExplainerProps, type Focus, type Tap } from '../src/explainer/layout.ts';
 import { captionProblems, type Accent, type Slide } from '../src/store/slides.ts';
 import { ensureSfx } from './sfx.ts';
+import { loadSocial } from './social.ts';
 import { STORE_DIR, loadSlides, pngSize } from './store.ts';
 import { decodeWav, loadVoices, stripTags, synthesize, type Speaker } from './tts.ts';
 
@@ -97,7 +98,7 @@ async function build(): Promise<{ propsFile: string; props: ExplainerProps }> {
     if (b.kind === 'end') sfx.push({ src: 'sfx/chime.wav', from: b.from + 4, volume: 0.3 });
   });
 
-  const props: ExplainerProps = { beats, sfx, total };
+  const props: ExplainerProps = { beats, sfx, total, social: loadSocial() };
   const propsDir = path.join(STUDIO, '.cache', 'props');
   mkdirSync(propsDir, { recursive: true });
   const propsFile = path.join(propsDir, 'explainer.json');

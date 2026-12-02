@@ -107,11 +107,11 @@ npm run reels:render -- --all            # every reel that has a scene file
 
 ## Characters (model sheet)
 
-Both are drawn in the app's lesson-art style: flat colours, clean outlines and the pale mint blob behind a figure. Brand colours are lavender (#F0F2FD, with the logo's purple for accents) and mint.
+Both are drawn in the app's lesson-art style: flat colours, clean outlines and the pale mint blob behind a figure. Colours come from the app itself (`src/theme/tokens.ts`), not the logo: pale aqua background (#EBF5F7), path teal (#2A9D8F) for the desk, pills and countdown, mint (#9FD3C7) and salmon (#F2A08B) accents, and the app's wrong-answer colour (#D9694F) for ✗, the slip squiggle and ON AIR. `studio/src/theme.ts` holds them; `pipeline/palette.test.ts` fails on the old logo lavender/purple.
 
 **June (host)**
 - Late twenties, curly hair in a high bun, round glasses.
-- Lavender cardigan over a white tee; mint over-ear headphones.
+- Salmon cardigan over a white tee; teal over-ear headphones.
 - Personality: warm, quick, a little theatrical. She is never smug.
 - Signature moves:
   - the slow freeze (mid-sip, mug at her lips);
@@ -213,7 +213,8 @@ To add a value, add it here and to the list in `scripts/reel-check.js`.
 
 ## End card and call to action
 
-- **End card:** the brand logo (`assets/brand/app-logo.png`) on lavender, with "Get the basics right." and a small "On Google Play".
+- **Cover (frame 0):** every reel opens on an "EPISODE n" pill and the script's `title` (with a red squiggle), fully drawn on the first frame so it works as the thumbnail. It leaves after about 0.5 s while the first line is already playing, so no time is added. Every render also saves it as `out/covers/<id>.png` (1080×1920, no alpha) for platforms that take an uploaded cover (Instagram, YouTube). Episode numbers come from the id (R001 → 1); titles must be unique, which the tests check.
+- **End card (3.2 s):** the BitbyBit logo (`assets/brand/app-logo.png`) on the app's pale aqua, "Get the basics right.", our "Get it on Google Play" badge and the "Follow us" row. The usernames come from `studio/.env.social`; blank ones are hidden. See "End cards" in `marketing/creatives/README.md`.
 - **Caption call to action:** "Get the basics right. Link in bio."
 - **Story link sticker:** the same line.
 - **Play link per reel** (per-reel installs show in Play Console's acquisition reports):

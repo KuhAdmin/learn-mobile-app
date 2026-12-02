@@ -2,6 +2,7 @@
 //   npm run reels:render -- R001            (from the repo root)
 //   npm run reels:render -- R001 R002 R003
 //   npm run reels:render -- --all          every script that has a scene file
+//   also writes out/covers/<id>.png (frame 0: episode + title) for uploading as the cover
 //   add --stills to also write key frames to out/stills/<id>/ for a quick visual check
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, renameSync, rmSync } from 'node:fs';
@@ -24,6 +25,10 @@ async function renderOne(id: string, stills: boolean) {
   run('ffmpeg', ['-v', 'error', '-y', '-i', raw, '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', `${final}.tmp.mp4`]);
   renameSync(`${final}.tmp.mp4`, final);
   rmSync(raw, { force: true });
+  // Frame 0 is the cover (episode + title). Save it for platforms that take an uploaded cover; no alpha.
+  const covers = path.join(OUT, 'covers');
+  mkdirSync(covers, { recursive: true });
+  run('ffmpeg', ['-v', 'error', '-y', '-i', final, '-frames:v', '1', '-pix_fmt', 'rgb24', path.join(covers, `${id}.png`)]);
   if (stills) {
     const dir = path.join(OUT, 'stills', id);
     mkdirSync(dir, { recursive: true });

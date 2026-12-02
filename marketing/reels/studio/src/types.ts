@@ -1,4 +1,5 @@
 // Props passed from the build pipeline (pipeline/build.ts) to the Remotion composition. Plain data only.
+import type { Social } from './brand/social';
 
 export type JunePose =
   | 'talk' | 'listen' | 'smile' | 'freeze' | 'eyebrow' | 'point' | 'lean-in' | 'double-take' | 'toast' | 'look-around' | 'laugh' | 'shrug' | 'wide';
@@ -59,4 +60,8 @@ export type ReelProps = {
   total: number;
   /** Emoji file names available under public/emoji, keyed by the emoji string. */
   emoji: Record<string, string>;
+  /** Opening cover (frame 0 = thumbnail): episode number and title. */
+  cover: { episode: number; title: string };
+  /** "Follow us" accounts for the end card (from .env.social). */
+  social: Social[];
 };

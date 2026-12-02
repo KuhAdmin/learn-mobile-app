@@ -86,3 +86,15 @@ npm run creatives:explainer -- --stills   # plus one still per beat and a contac
 - **Logo:** the BitbyBit logo, `assets/brand/app-logo.png`. `play-store-icon.png` is the same design as a square store icon.
 - **Name:** "Learn Grammar BitbyBit". In voice lines, write it "Learn Grammar Bit by Bit" so the voice says the words.
 - **Discontinued:** the "Learn" wordmark (`logo-wordmark.png`, and `splash-brand.png`, which uses it). Don't use it in creatives; the studio tests fail if code references it.
+
+## End cards (every reel and explainer)
+Every video ends with our **"Get it on Google Play" badge** and a **"Follow us" row**, both drawn in our branding.
+- **Usernames:** fill them in at `marketing/reels/studio/.env.social` (`SOCIAL_INSTAGRAM`, `SOCIAL_YOUTUBE`, `SOCIAL_LINKEDIN`, `SOCIAL_X`, `SOCIAL_FACEBOOK`), username only.
+  - A pasted "@name" or profile URL is cleaned up too.
+  - Blank platforms are hidden. If all are blank, the whole row is hidden and the render prints a warning.
+  - After editing, re-render: `npm run reels:render -- R001 …` and `npm run creatives:explainer`.
+- **Handles:** if all platforms share one username, a row of icons shows with that "@handle" underneath. If they differ, each platform gets its own icon-and-handle line.
+- **Badge:** an ink pill reading "GET IT ON / Google Play" beside our teal play glyph (`studio/src/brand/PlayBadge.tsx`). It is not Google's badge artwork, which may not be recoloured or restyled; a test rejects official badge files.
+- **Icons:** Font Awesome Free brand icons by Fonticons, Inc. ([CC BY 4.0](https://fontawesome.com/license/free)), in our colours (`studio/src/brand/socialIcons.ts`).
+  - Reels use white chips with teal glyphs on the app's pale aqua.
+  - Explainers use teal chips with white glyphs on aqua.

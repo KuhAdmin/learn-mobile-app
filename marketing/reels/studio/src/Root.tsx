@@ -8,7 +8,7 @@ import { STORE_H, STORE_W, type StoreShotProps } from './store/slides';
 import { H, W } from './theme';
 import type { ReelProps } from './types';
 
-const EMPTY: ReelProps = { id: 'R000', title: 'Empty', rows: [], sfx: [], total: 30, emoji: {} };
+const EMPTY: ReelProps = { id: 'R000', title: 'Empty', rows: [], sfx: [], total: 30, emoji: {}, cover: { episode: 0, title: 'Empty' }, social: [] };
 const SAMPLE_SHOT: StoreShotProps = {
   slide: { raw: '01-path.png', screen: 'Learning path', caption: 'Grammar, *bit by bit*', sub: 'A clear path from the basics up', accent: 'mint' },
   src: null,
@@ -16,7 +16,7 @@ const SAMPLE_SHOT: StoreShotProps = {
   rawH: 2400,
 };
 
-const NO_BEATS: ExplainerProps = { beats: [], sfx: [], total: 30 };
+const NO_BEATS: ExplainerProps = { beats: [], sfx: [], total: 30, social: [] };
 const explainerLength = ({ props }: { props: Record<string, unknown> }) => ({ durationInFrames: Math.max(1, (props as unknown as ExplainerProps).total) });
 const Tall = (p: ExplainerProps) => <Explainer {...p} />;
 const Wide = (p: ExplainerProps) => <Explainer {...p} wide />;

@@ -6,8 +6,10 @@ import type { Cutaway, JayPose, JunePose, ReelProps, RowProps, SfxCue } from '..
 import { ensureEmoji } from './emoji.ts';
 import { SCENES_DIR, loadScript, speakable, type Row } from './script.ts';
 import { ensureSfx, sfxFor } from './sfx.ts';
+import { loadSocial } from './social.ts';
 import { CUTAWAY_HOLD_S, FIX_HOLD_S, FPS, frameRms, layout, mouthLevels, seconds } from './timing.ts';
 import { decodeWav, loadVoices, stripTags, synthesize } from './tts.ts';
+import { episodeOf } from '../src/coverLayout.ts';
 
 const STUDIO = path.join(import.meta.dirname, '..');
 const ROOT = path.join(STUDIO, '..', '..', '..');
@@ -128,7 +130,9 @@ export async function build(id: string): Promise<{ propsFile: string; props: Ree
   // 5. Emoji for cutaways.
   const emoji = await ensureEmoji(rows.flatMap((r) => r.cutaway?.items.map((it) => it.emoji).filter((e): e is string => !!e) ?? []));
 
-  const props: ReelProps = { id, title: script.meta.title, rows, sfx, total, emoji };
+  if (!script.meta.title?.trim()) fail(`${id}: the script needs a title (it's the cover)`);
+  const cover = { episode: episodeOf(id), title: script.meta.title.trim() };
+  const props: ReelProps = { id, title: script.meta.title, rows, sfx, total, emoji, cover, social: loadSocial() };
   const secs = total / FPS;
   if (secs < 30 || secs > 45) console.warn(`! ${id} runs ${secs.toFixed(1)} s (aim for 30–45 s)`);
   mkdirSync(PROPS_DIR, { recursive: true });

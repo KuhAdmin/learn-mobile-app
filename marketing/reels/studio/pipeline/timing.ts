@@ -6,7 +6,7 @@ export const BEAT_GAP_S = 0.35; // extra pause when a new beat starts
 export const SILENT_S = 1.2; // a row with an action but no line
 export const FIX_HOLD_S = 0.8; // extra time to read the fix card
 export const CUTAWAY_HOLD_S = 0.5; // extra time on a cutaway gag
-export const END_CARD_S = 2.6;
+export const END_CARD_S = 3.2; // logo, tagline, Play badge and the Follow-us row
 
 export type Slot = { from: number; frames: number; voiceFrames: number };
 

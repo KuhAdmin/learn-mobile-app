@@ -8,9 +8,9 @@ import { C, DESK_TOP, H, W, fontFamily } from './theme';
 export function BackWall() {
   return (
     <>
-      <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(180deg, ${C.lavender} 0%, ${C.lavender2} 100%)` }} />
-      <div style={{ position: 'absolute', left: -160, top: 460, width: 520, height: 520, borderRadius: '50%', background: C.mintPale, opacity: 0.8 }} />
-      <div style={{ position: 'absolute', right: -140, top: 580, width: 460, height: 460, borderRadius: '50%', background: '#E9E1FF' }} />
+      <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(180deg, ${C.bg} 0%, ${C.bg2} 100%)` }} />
+      <div style={{ position: 'absolute', left: -160, top: 460, width: 520, height: 520, borderRadius: '50%', background: C.mintCard, opacity: 0.9 }} />
+      <div style={{ position: 'absolute', right: -140, top: 580, width: 460, height: 460, borderRadius: '50%', background: C.peach, opacity: 0.8 }} />
     </>
   );
 }
@@ -20,9 +20,9 @@ export function Plant() {
   return (
     <svg style={{ position: 'absolute', left: 890, top: DESK_TOP - 360 }} width={180} height={380} viewBox="0 0 180 380">
       {[[-38, 40], [-14, 10], [12, 0], [36, 30], [-30, 90], [32, 100]].map(([dx, dy], i) => (
-        <ellipse key={i} cx={90 + dx} cy={150 + dy} rx={24} ry={60} transform={`rotate(${dx} ${90 + dx} ${150 + dy})`} fill="#6FCFAE" stroke={INK} strokeWidth={6} />
+        <ellipse key={i} cx={90 + dx} cy={150 + dy} rx={24} ry={60} transform={`rotate(${dx} ${90 + dx} ${150 + dy})`} fill={C.mint} stroke={INK} strokeWidth={6} />
       ))}
-      <path d="M40,250 L140,250 L128,370 L52,370 Z" fill="#B9A6F3" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      <path d="M40,250 L140,250 L128,370 L52,370 Z" fill={C.salmon} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
     </svg>
   );
 }
@@ -73,7 +73,7 @@ export function Desk() {
       <div style={{ position: 'absolute', left: 20, right: 20, top: DESK_TOP, height: 34, borderRadius: 18, background: '#FFFFFF', border: `6px solid ${INK}` }} />
       <div
         style={{
-          position: 'absolute', left: 50, right: 50, top: DESK_TOP + 34, height: 240, background: C.purple, border: `6px solid ${INK}`,
+          position: 'absolute', left: 50, right: 50, top: DESK_TOP + 34, height: 240, background: C.teal, border: `6px solid ${INK}`,
           borderTop: 'none', borderRadius: '0 0 28px 28px', display: 'flex', alignItems: 'center', justifyContent: 'center',
         }}
       >
@@ -85,21 +85,21 @@ export function Desk() {
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 16 }}>
             <div
               style={{
-                padding: '8px 24px', borderRadius: 14, background: '#FF5A5F', border: `5px solid ${INK}`, color: C.white,
+                padding: '8px 24px', borderRadius: 14, background: C.wrong, border: `5px solid ${INK}`, color: C.white,
                 fontFamily, fontWeight: 900, fontSize: 32, letterSpacing: 4, display: 'flex', alignItems: 'center', gap: 12,
-                boxShadow: `0 0 ${36 * glow}px rgba(255,90,95,${0.8 * glow})`,
+                boxShadow: `0 0 ${36 * glow}px rgba(217,105,79,${0.8 * glow})`,
               }}
             >
               <span style={{ width: 16, height: 16, borderRadius: 8, background: C.white, opacity: 0.55 + 0.45 * glow }} />
               ON AIR
             </div>
             <div style={{ fontFamily, fontWeight: 900, fontSize: 72, lineHeight: 1, color: C.white, letterSpacing: 1 }}>
-              Slip <span style={{ color: C.mint }}>Happens</span>
+              Slip <span style={{ color: C.peach }}>Happens</span>
             </div>
           </div>
         </div>
       </div>
-      <div style={{ position: 'absolute', left: 0, right: 0, top: DESK_TOP + 274, height: H, background: C.lavender2 }} />
+      <div style={{ position: 'absolute', left: 0, right: 0, top: DESK_TOP + 274, height: H, background: C.bg2 }} />
     </>
   );
 }

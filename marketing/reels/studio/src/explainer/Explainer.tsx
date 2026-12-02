@@ -4,12 +4,15 @@ import { loadFont as loadFraunces } from '@remotion/google-fonts/Fraunces';
 import { loadFont as loadInter } from '@remotion/google-fonts/Inter';
 import React from 'react';
 import { AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { FollowUs, STORE_FOLLOW, followHeight } from '../brand/FollowUs';
+import { PlayBadge } from '../brand/PlayBadge';
+import type { Social } from '../brand/social';
 import { PhoneFrame } from '../store/PhoneFrame';
 import { P, lines, plain, runs } from '../store/slides';
 import { PHONE_W, TALL, WIDE, beatAt, phoneH, screenPoint, view, type BeatProps, type ExplainerProps, type Stage } from './layout';
 
 const serif = loadFraunces('normal', { weights: ['700'], subsets: ['latin'] }).fontFamily;
-const sans = loadInter('normal', { weights: ['500', '600'], subsets: ['latin'] }).fontFamily;
+const sans = loadInter('normal', { weights: ['500', '600', '700', '800'], subsets: ['latin'] }).fontFamily;
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
 /** Soft shapes that drift slowly; the accent decides which colour leads. */
@@ -29,7 +32,7 @@ function Backdrop({ stage, accent }: { stage: Stage; accent: 'mint' | 'salmon' }
 }
 
 /** Caption with each word springing in; `*highlighted*` words in teal. */
-function Caption({ beat, stage, top, center }: { beat: BeatProps; stage: Stage; top: number; center?: boolean }) {
+function Caption({ beat, stage, top, center, width }: { beat: BeatProps; stage: Stage; top?: number; center?: boolean; width?: number }) {
   const f = useCurrentFrame() - beat.from;
   const { fps } = useVideoConfig();
   const t = stage.text;
@@ -38,7 +41,7 @@ function Caption({ beat, stage, top, center }: { beat: BeatProps; stage: Stage; 
   let k = 0;
   const sub = spring({ frame: f - 10, fps, config: { damping: 200 } });
   return (
-    <div style={{ position: 'absolute', left: center ? 60 : t.x, width: center ? stage.w - 120 : t.w, top, textAlign: align }}>
+    <div style={top === undefined ? { position: 'relative', width: width ?? stage.w - 120, textAlign: align } : { position: 'absolute', left: center ? 60 : t.x, width: center ? stage.w - 120 : t.w, top, textAlign: align }}>
       <div style={{ fontFamily: serif, fontWeight: 700, fontSize: t.captionSize, lineHeight: 1.1, color: P.ink, letterSpacing: -1 }}>
         {words.map((x, i) => {
           if (/^\s+$/.test(x.w)) return <span key={i}>{x.w}</span>;
@@ -93,39 +96,59 @@ function Screen({ beat, opacity }: { beat: BeatProps; opacity: number }) {
   );
 }
 
-/** Logo moment for the hook and the end card. */
+/** Logo moment for the hook. */
 function Brand({ beat, stage }: { beat: BeatProps; stage: Stage }) {
   const f = useCurrentFrame() - beat.from;
   const { fps } = useVideoConfig();
   const s = spring({ frame: f, fps, config: { damping: 12, stiffness: 140 } });
-  const end = beat.kind === 'end';
   const wide = stage.w > stage.h;
-  // The BitbyBit logo (assets/brand/app-logo.png) on both the hook and the end card.
+  // The BitbyBit logo (assets/brand/app-logo.png).
   const logoW = wide ? 300 : 380;
-  const logoH = logoW;
-  const capW = stage.w - 120;
-  const block = logoH + 60 + captionHeight(beat, stage, capW) + (end ? 150 : 0);
+  const block = logoW + 60 + captionHeight(beat, stage, stage.w - 120);
   const top = (stage.h - block) / 2;
-  const badge = spring({ frame: f - 24, fps, config: { damping: 13, stiffness: 160 } });
   return (
     <>
       <Img
         src={staticFile('explainer/app-logo.png')}
-        style={{ position: 'absolute', left: (stage.w - logoW) / 2, top, width: logoW, height: logoH, transform: `scale(${s})`, filter: 'drop-shadow(0 18px 28px rgba(17,17,17,0.18))' }}
+        style={{ position: 'absolute', left: (stage.w - logoW) / 2, top, width: logoW, height: logoW, transform: `scale(${s})`, filter: 'drop-shadow(0 18px 28px rgba(17,17,17,0.18))' }}
       />
-      <Caption beat={beat} stage={stage} top={top + logoH + 60} center />
-      {end ? (
-        <div style={{ position: 'absolute', left: 0, right: 0, top: top + block - 100, display: 'flex', justifyContent: 'center' }}>
-          <div style={{ transform: `scale(${badge})`, background: P.ink, color: P.white, borderRadius: 999, padding: '22px 48px', fontFamily: sans, fontWeight: 600, fontSize: 40 }}>
-            Get it on Google Play
-          </div>
-        </div>
-      ) : null}
+      <Caption beat={beat} stage={stage} top={top + logoW + 60} center />
     </>
   );
 }
 
-export function Explainer({ beats, sfx, wide }: ExplainerProps & { wide?: boolean }) {
+/**
+ * End card: logo, call to action, our Google Play badge and the Follow-us row.
+ * 9:16 stacks everything; 16:9 puts the follow block in a second column when there is one.
+ */
+function EndBrand({ beat, stage, social }: { beat: BeatProps; stage: Stage; social: Social[] }) {
+  const f = useCurrentFrame() - beat.from;
+  const { fps } = useVideoConfig();
+  const s = spring({ frame: f, fps, config: { damping: 12, stiffness: 140 } });
+  const badge = spring({ frame: f - 18, fps, config: { damping: 13, stiffness: 160 } });
+  const wide = stage.w > stage.h;
+  const follow = followHeight(social) > 0;
+  const twoCols = wide && follow;
+  const logoW = wide ? (twoCols ? 240 : 260) : follow ? 300 : 360;
+  const brand = (
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: wide ? 36 : 48 }}>
+      <Img src={staticFile('explainer/app-logo.png')} style={{ width: logoW, height: logoW, transform: `scale(${s})`, filter: 'drop-shadow(0 18px 28px rgba(17,17,17,0.18))' }} />
+      <Caption beat={beat} stage={stage} center width={twoCols ? 1060 : stage.w - 120} />
+      <div style={{ transform: `scale(${badge})` }}>
+        <PlayBadge font={sans} />
+      </div>
+    </div>
+  );
+  const followBlock = follow ? <FollowUs social={social} theme={STORE_FOLLOW(sans)} from={beat.from + 26} /> : null;
+  return (
+    <div style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: twoCols ? 'row' : 'column', alignItems: 'center', justifyContent: 'center', gap: twoCols ? 90 : 56 }}>
+      {brand}
+      {followBlock}
+    </div>
+  );
+}
+
+export function Explainer({ beats, sfx, social = [], wide }: ExplainerProps & { wide?: boolean }) {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const stage = wide ? WIDE : TALL;
@@ -157,7 +180,7 @@ export function Explainer({ beats, sfx, wide }: ExplainerProps & { wide?: boolea
   return (
     <AbsoluteFill style={{ background: P.bg, overflow: 'hidden' }}>
       <Backdrop stage={stage} accent={beat.accent} />
-      {beat.kind === 'screen' ? <Caption key={i} beat={beat} stage={stage} top={textTop} /> : <Brand key={i} beat={beat} stage={stage} />}
+      {beat.kind === 'screen' ? <Caption key={i} beat={beat} stage={stage} top={textTop} /> : beat.kind === 'end' ? <EndBrand key={i} beat={beat} stage={stage} social={social} /> : <Brand key={i} beat={beat} stage={stage} />}
       {showPhone && cur ? (
         <div style={{ position: 'absolute', left: stage.phone.x, top: phoneY, width: PHONE_W, height: phoneH(rawW, rawH), transform: `scale(${stage.phone.k})`, transformOrigin: 'top left' }}>
           <PhoneFrame src={null} rawW={rawW} rawH={rawH} top={0} label="">

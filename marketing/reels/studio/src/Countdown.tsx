@@ -21,7 +21,7 @@ export function Countdown({ end }: { end: number }) {
   const sinceTick = (fps - ((end - f) % fps)) % fps; // 0 on the frame the number changes
   const tick = interpolate(sinceTick, [0, 6], [1.14, 1], { extrapolateRight: 'clamp' });
   const hurry = left <= 5;
-  const ringColor = hurry ? C.red : C.purple;
+  const ringColor = hurry ? C.wrong : C.teal;
   const pulse = hurry ? 1 + 0.04 * Math.sin((f / fps) * Math.PI * 4) : 1;
   const appear = interpolate(f, [0, 8], [0, 1], { extrapolateRight: 'clamp' });
   const leave = interpolate(f, [end, end + 8], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
@@ -33,7 +33,7 @@ export function Countdown({ end }: { end: number }) {
         <rect x={-5} y={-82} width={10} height={10} fill={INK} />
         <rect x={46} y={-70} width={18} height={12} rx={4} transform="rotate(45 55 -64)" fill={ringColor} stroke={INK} strokeWidth={4} />
         <circle r={72} fill={C.white} stroke={INK} strokeWidth={6} />
-        <circle r={R} fill="none" stroke="#E6E3F7" strokeWidth={13} />
+        <circle r={R} fill="none" stroke={C.divider} strokeWidth={13} />
         <circle
           r={R}
           fill="none"
@@ -51,7 +51,7 @@ export function Countdown({ end }: { end: number }) {
           fontFamily={fontFamily}
           fontWeight={900}
           fontSize={left >= 10 ? 54 : 62}
-          fill={hurry ? C.red : INK}
+          fill={hurry ? C.wrong : INK}
           transform={`scale(${tick})`}
         >
           {left}

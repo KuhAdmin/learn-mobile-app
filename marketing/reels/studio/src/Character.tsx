@@ -12,8 +12,8 @@ type Look = {
   torso: string;
   blush: string;
 };
-const JUNE: Look = { skin: '#D69B74', sleeve: '#B9A6F3', torso: '#B9A6F3', blush: '#F09AA0' };
-const JAY: Look = { skin: '#B77A52', sleeve: '#8EDDC4', torso: '#8EDDC4', blush: '#E58C88' };
+const JUNE: Look = { skin: '#D69B74', sleeve: '#F2A08B', torso: '#F2A08B', blush: '#F09AA0' };
+const JAY: Look = { skin: '#B77A52', sleeve: '#9FD3C7', torso: '#9FD3C7', blush: '#E58C88' };
 
 const SHOULDER = { far: [95, 330], near: [305, 330] } as const;
 const UPPER = 100;
@@ -47,14 +47,14 @@ const Capsule = ({ x1, y1, x2, y2, w, fill }: { x1: number; y1: number; x2: numb
   </g>
 );
 
-/** June's mug, centred at (cx, cy): white with a lavender band, handle on the right, a wisp of steam. */
+/** June's mug, centred at (cx, cy): white with a salmon band, handle on the right, a wisp of steam. */
 function Mug({ cx, cy }: { cx: number; cy: number }) {
   return (
     <g transform={`translate(${cx - 27}, ${cy - 32})`}>
       <path d="M50,16 C74,16 74,46 50,46" fill="none" stroke={INK} strokeWidth={14} />
       <path d="M50,16 C74,16 74,46 50,46" fill="none" stroke="#FFFFFF" strokeWidth={5} />
       <rect x={0} y={0} width={54} height={64} rx={10} fill="#FFFFFF" stroke={INK} strokeWidth={SW} />
-      <rect x={3} y={24} width={48} height={14} fill="#B9A6F3" />
+      <rect x={3} y={24} width={48} height={14} fill="#F2A08B" />
       <path d="M17,-8 q6,-8 0,-16 M35,-8 q6,-8 0,-16" stroke="#9AA0B5" strokeWidth={4} fill="none" strokeLinecap="round" />
     </g>
   );
@@ -191,9 +191,9 @@ function JuneHead({ rig, mouth, blink }: { rig: Rig; mouth: { expr: Expr; level:
       <MouthShape {...mouth} cx={200} cy={240} />
       {/* headphones */}
       <path d="M100,196 C88,40 312,40 300,196" stroke={INK} strokeWidth={22} fill="none" strokeLinecap="round" />
-      <path d="M100,196 C88,40 312,40 300,196" stroke="#7FD8BE" strokeWidth={11} fill="none" strokeLinecap="round" />
-      <rect x={78} y={160} width={36} height={66} rx={16} fill="#7FD8BE" stroke={INK} strokeWidth={SW} />
-      <rect x={286} y={160} width={36} height={66} rx={16} fill="#7FD8BE" stroke={INK} strokeWidth={SW} />
+      <path d="M100,196 C88,40 312,40 300,196" stroke="#2A9D8F" strokeWidth={11} fill="none" strokeLinecap="round" />
+      <rect x={78} y={160} width={36} height={66} rx={16} fill="#2A9D8F" stroke={INK} strokeWidth={SW} />
+      <rect x={286} y={160} width={36} height={66} rx={16} fill="#2A9D8F" stroke={INK} strokeWidth={SW} />
     </g>
   );
 }
@@ -238,11 +238,11 @@ function Torso({ who }: { who: 'june' | 'jay' }) {
       {who === 'june' ? (
         <g>
           <path d="M166,298 Q200,338 234,298 L214,600 L186,600 Z" fill="#FFFFFF" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-          {[380, 430].map((y) => <circle key={y} cx={176} cy={y} r={5} fill="#7E66D9" />)}
+          {[380, 430].map((y) => <circle key={y} cx={176} cy={y} r={5} fill="#D9694F" />)}
         </g>
       ) : (
         <g>
-          <path d="M118,306 C150,262 250,262 282,306 C250,330 150,330 118,306 Z" fill="#62C3A6" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+          <path d="M118,306 C150,262 250,262 282,306 C250,330 150,330 118,306 Z" fill="#7FBFB1" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
           <line x1={182} y1={318} x2={176} y2={392} stroke={INK} strokeWidth={5} strokeLinecap="round" />
           <line x1={218} y1={318} x2={224} y2={392} stroke={INK} strokeWidth={5} strokeLinecap="round" />
           <circle cx={176} cy={396} r={6} fill="#FFFFFF" stroke={INK} strokeWidth={3} />

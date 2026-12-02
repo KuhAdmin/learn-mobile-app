@@ -233,3 +233,18 @@ test('tts: reels use the free key, Play Store content the paid key, and their cl
   assert.equal(cacheKey(...elevenCacheParts('reels', 'eleven_v3', 'v', 0.5, 'Hi')), cacheKey('elevenlabs', 'eleven_v3', 'v', 0.5, 'Hi'));
   assert.notEqual(cacheKey(...elevenCacheParts('playstore', 'eleven_v3', 'v', 0.5, 'Hi')), cacheKey(...elevenCacheParts('reels', 'eleven_v3', 'v', 0.5, 'Hi')));
 });
+
+test('covers: episode from the id; every script has a distinct title; the cover clears the heads', async () => {
+  const { episodeOf, cover } = await import('../src/coverLayout.ts');
+  assert.equal(episodeOf('R001'), 1);
+  assert.equal(episodeOf('R050'), 50);
+  assert.throws(() => episodeOf('X1'));
+  const titles = allScriptIds().map((id) => loadScript(id).meta.title?.trim() ?? '');
+  for (const [k, t] of titles.entries()) assert.ok(t, `${allScriptIds()[k]}: no title`);
+  assert.equal(new Set(titles.map((t) => t.toLowerCase())).size, titles.length, 'titles repeat, so covers would too');
+  for (const t of titles) {
+    // Inside Instagram's 3:4 grid crop, and the set can slide far enough to clear it.
+    assert.ok(ZONE_TOP >= 240 && cover.bottom(t) <= 1680, t);
+    assert.ok(cover.bottom(t) + HEAD_CLEAR - HEAD_TOP <= MAX_OFFSET, `${t}: cover too tall for the set to clear`);
+  }
+});
