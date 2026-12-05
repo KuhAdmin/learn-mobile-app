@@ -26,7 +26,16 @@ export interface ComparisonItem {
 export type ContentBlock =
   | { block_id: string; type: 'text'; text: string }
   | { block_id: string; type: 'note'; title?: string; text: string }
-  | { block_id: string; type: 'example'; examples: ExampleItem[] }
+  | {
+      block_id: string;
+      type: 'example';
+      examples: ExampleItem[];
+      /**
+       * Index of the first example group (`groupExamples`), so the part finds its own pictures. Set by `screens.ts`
+       * (never in content) when a long example card continues on the next screen.
+       */
+      start?: number;
+    }
   | {
       block_id: string;
       type: 'list';

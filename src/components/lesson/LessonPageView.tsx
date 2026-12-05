@@ -85,7 +85,9 @@ export function LessonPageView({ lessonTitle, screen, visuals }: LessonPageViewP
                   </>
                 );
               }
-              return <ExampleCard examples={block.examples} arts={visuals?.exampleArt?.[block.block_id]} />;
+              // A card split across screens (`splitExamples`) starts at its own first picture.
+              const arts = visuals?.exampleArt?.[block.block_id]?.slice(block.start ?? 0);
+              return <ExampleCard examples={block.examples} arts={arts} />;
             })()}
           </View>
         );

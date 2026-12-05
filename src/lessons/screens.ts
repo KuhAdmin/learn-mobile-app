@@ -6,6 +6,7 @@
  * - Sentence-picture examples ("A Word Can Change Its Job") keep their pictures with the intro and
  *   break at the explanation.
  * - A comparison too tall for one screen splits into its items, then its points + conclusion.
+ * - A list or an example card too tall for one screen continues on the next screen(s).
  * - A summary page, or a page with no intro text, ends with its picture + Key Takeaway on their own screen.
  * - In-page practice questions are not drawn on screens; the flow turns them into question steps.
  * - A rule's examples are drawn as an example card under the rule (`screenBlocks`).
@@ -189,6 +190,32 @@ export function splitList(block: ListBlock, budget: number): ListBlock[] {
   return parts;
 }
 
+type ExampleBlock = Extract<ContentBlock, { type: 'example' }>;
+
+/**
+ * Splits an example card into parts that each fit `budget`, between example groups (a repeated sentence stays
+ * whole). Each part keeps the block id and records its first group in `start`, so it takes its own pictures.
+ * A single group taller than `budget` still gets a part of its own.
+ */
+export function splitExamples(block: ExampleBlock, budget: number, art: BlockArt = {}): ExampleBlock[] {
+  const groups = groupExamples(block.examples);
+  const first = block.start ?? 0;
+  const make = (from: number, to: number): ExampleBlock => ({
+    ...block,
+    examples: groups.slice(from, to).flat(),
+    start: first + from,
+  });
+  const parts: ExampleBlock[] = [];
+  let from = 0;
+  while (from < groups.length) {
+    let to = from + 1;
+    while (to < groups.length && estimateHeight(make(from, to + 1), art) <= budget) to++;
+    parts.push(make(from, to));
+    from = to;
+  }
+  return parts;
+}
+
 /** Rough rendered height (pt) of a block at phone width, calibrated against rendered screens. */
 export function estimateHeight(block: ContentBlock, art: BlockArt = {}): number {
   switch (block.type) {
@@ -197,7 +224,7 @@ export function estimateHeight(block: ContentBlock, art: BlockArt = {}): number 
     case 'note':
       return 32 + Math.max(52, 34 + lines(block.text, 30) * 22);
     case 'example':
-      return exampleHeight(block, art.examples);
+      return exampleHeight(block, art.examples?.slice(block.start ?? 0));
     case 'list': {
       const { layout, entries } = parseList(block.items);
       const head = block.introduction ? CARD_HEAD : 32;
@@ -299,6 +326,10 @@ export function pageScreens(page: LessonPage, pageIndex: number, opts: PageScree
     } else if (block.type === 'list' && h > SCREEN_BUDGET && block.items.length > 1) {
       // Too tall for any screen: the list continues on the next screen(s), keeping its numbering.
       for (const part of splitList(block, SCREEN_BUDGET)) packed.push({ blocks: [part], height: estimateHeight(part), blockPart: 'all' });
+    } else if (block.type === 'example' && h > SCREEN_BUDGET && groupExamples(block.examples).length > 1) {
+      // Too tall for any screen: the examples continue on the next screen(s), each with its own pictures.
+      for (const part of splitExamples(block, SCREEN_BUDGET, opts.blockArt?.[block.block_id]))
+        packed.push({ blocks: [part], height: height(part), blockPart: 'all' });
     } else if (last && last.blockPart === 'all' && last.height + GAP + h <= SCREEN_BUDGET) {
       last.blocks.push(block);
       last.height += GAP + h;

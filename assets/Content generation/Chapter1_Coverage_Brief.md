@@ -3221,3 +3221,236 @@ Do not reuse any sentence, focus word, page title or key takeaway listed below. 
   - Grandpa said that he had moved there twenty years before. _(focus: twenty years before)_
   - At lunch, I said that Leela would be late today. _(focus: today)_
 
+### 3.5.7 Changes in Place Expressions
+
+- **Pages:** Where Are You Now? · Here Becomes There · Same Place, No Change · Come Becomes Go · Bring Becomes Take · Change or Keep? · Place Words: Recap
+- **Key takeaways:** Place words depend on where you report. · Somewhere else: there. · Still here? Keep here. · Not there yourself? Use go. · Bring here; take there (2-1-13). · Where is the reporter? · Change them only if the place has changed.
+- **Example sentences:**
+  - Asha said that she loved it there. _(focus: there)_
+  - Mum said that she had left her keys there. _(focus: there)_
+  - Standing in the hall, Ravi said the party would be here. _(focus: here)_
+  - Meena said that she would go to the wedding. _(focus: would go)_
+  - Dad said that he would take some sweets to the party. _(focus: would take)_
+  - She said she would go there.
+  - She said she would come here.
+
+### 3.5.8 Changes in Demonstratives
+
+- **Pages:** Near Words Move Away · This Becomes That · These Becomes Those · This Morning, This Week · This One Becomes That One or The · No Change When It's Still Here · This and That: Recap
+- **Key takeaways:** Near words become far words. · This bike → that bike. · These mangoes → those mangoes. · That morning; that week. · This one → that one, or the. · Still holding it? Keep this. · This → that, unless it's still here.
+- **Example sentences:**
+  - Leela said that she liked that dress. _(focus: that dress)_
+  - Ravi said that bike was his. _(focus: that bike)_
+  - Grandma said those mangoes were from her garden. _(focus: those mangoes)_
+  - Dad said he had been busy that morning. _(focus: that morning)_
+  - Asha said she wanted the blue one. _(focus: the blue one)_
+  - Holding up the notebook, Meena said this notebook was hers. _(focus: this notebook)_
+
+### 3.5.9 Reporting Yes/No Questions
+
+- **Pages:** Reporting a Yes / No Question · Asked + If or Whether · Asked + Person + If · Statement Order, No Do · No Question Mark · Wanted to Know and Wondered · Yes/No Questions: Recap
+- **Key takeaways:** Asked if + statement. · If and whether mean the same here. · Asked me if, asked her whether. · If the shop was open, not if was the shop open. · A reported question ends with a full stop. · Other ways to report a question. · Asked if + statement order.
+- **Example sentences:**
+  - Mum asked if I had finished my homework. _(focus: asked if)_
+  - The teacher asked whether we were ready. _(focus: asked whether)_
+  - Ravi asked me if I liked cricket. _(focus: asked me if)_
+  - Asha asked if the chemist was open. _(focus: if the chemist was open)_
+  - She asked if I was coming?
+  - Grandpa wanted to know if the train was on time. _(focus: wanted to know if)_
+  - I wondered whether it would rain. _(focus: wondered whether)_
+
+### 3.5.10 Reporting WH Questions
+
+- **Pages:** Reporting a Wh- Question · Question Word, Then Statement Order · Different Question Words · Who Broke It? Who Had Broken It · Wanted to Know + Wh- · No Question Order · Wh- Questions: Recap
+- **Key takeaways:** Asked + question word + statement. · What time the film started. · Why, how, when, where. · Subject questions keep their order. · Wanted to know where. · Where I lived, not where did I live. · Question word + statement order.
+- **Example sentences:**
+  - The tourist asked where the station was. _(focus: where the station was)_
+  - Ravi asked me what time the film started. _(focus: what time the film started)_
+  - Mum asked why I was late. _(focus: why I was late)_
+  - The doctor asked how I felt. _(focus: how I felt)_
+  - Dad asked who had broken the window. _(focus: who had broken the window)_
+  - The inspector wanted to know where we had been. _(focus: wanted to know where)_
+  - She asked where did I live.
+
+### 3.5.11 Reporting Commands
+
+- **Pages:** Reporting What Someone Was Told to Do · Told + Person + To + Base · Everyday Commands · Don't… Becomes Not To · Not To, Not Don't · Name the Person · Reported Commands: Recap
+- **Key takeaways:** Told + person + to + base. · The command becomes to + base. · Teachers, parents, coaches. · Told … not to + base. · Told me not to, never told me don't. · Told always needs a listener. · Told + person + (not) to + base.
+- **Example sentences:**
+  - The coach told us to run three laps. _(focus: told us to run)_
+  - Mum told me to tidy my room. _(focus: told me to tidy)_
+  - The teacher told the class to open their books. _(focus: told the class to open)_
+  - Dad told us not to touch the wires. _(focus: told us not to touch)_
+  - She told me don't shout.
+  - The guard told the visitors to wait outside. _(focus: told the visitors to wait)_
+
+### 3.5.12 Reporting Requests
+
+- **Pages:** Reporting a Polite Request · Could You…? Becomes Asked … To · Please Disappears · Asked For + Noun · Asked To or Asked For? · Asked … Not To · Requests: Recap
+- **Key takeaways:** Asked + person + to + base. · The question becomes to + base. · Asked already shows it was polite. · A request for a thing. · An action, or a thing. · Please don't → asked … not to. · Asked to, asked for, asked not to.
+- **Example sentences:**
+  - Asha asked me to hold her bag. _(focus: asked me to hold)_
+  - My neighbour asked me to water her plants. _(focus: asked me to water)_
+  - The librarian asked us to speak quietly. _(focus: asked us to speak)_
+  - The child asked for a glass of milk. _(focus: asked for a glass of milk)_
+  - Ravi asked me to pass the salt.
+  - Ravi asked for the salt.
+  - Our neighbour asked us not to play loud music at night. _(focus: asked us not to play)_
+
+### 3.5.13 Reporting Advice and Suggestions
+
+- **Pages:** Reporting Advice and Ideas · Should Becomes Advised … To · Advised … Not To · Suggested + -ing · Suggested That We (Should) · Recommended · Advice and Suggestions: Recap
+- **Key takeaways:** Advised, suggested, recommended. · Advised + person + to + base. · Shouldn't → advised … not to. · Let's go → suggested going. · Suggested that we…, never suggested us to. · Recommended + noun or -ing. · Advised to; suggested -ing; recommended.
+- **Example sentences:**
+  - The doctor advised me to drink more water. _(focus: advised me to drink)_
+  - My teacher advised me to read more. _(focus: advised me to read)_
+  - Dad advised us not to swim after lunch. _(focus: advised us not to swim)_
+  - Ravi suggested going to the beach. _(focus: suggested going)_
+  - Asha suggested that we should leave at six. _(focus: suggested that we should leave)_
+  - The waiter recommended the fish curry. _(focus: recommended the fish curry)_
+  - The guide recommended visiting the fort at sunrise. _(focus: recommended visiting)_
+
+### 3.5.14 Reporting Orders and Instructions
+
+- **Pages:** Orders, Warnings and Reminders · Verbs for Orders and Instructions · Warned and Reminded · Several Steps in One Report · Reporting Signs and Rules · Instructions on Labels · Orders and Instructions: Recap
+- **Key takeaways:** Pick a verb that shows the kind of order. · Ordered, instructed, warned, reminded. · Danger, or something to remember. · One to can cover two steps. · The sign said that…. · The label said to…. · Choose the exact verb.
+- **Example sentences:**
+  - The officer ordered the crowd to move back. _(focus: ordered the crowd to move)_
+  - The lifeguard warned us not to swim near the rocks. _(focus: warned us not to swim)_
+  - Mum reminded me to take my lunch box. _(focus: reminded me to take)_
+  - The chef told us to wash the rice and soak it for an hour. _(focus: to wash the rice and soak it)_
+  - The sign said that visitors must not feed the animals. _(focus: The sign said that)_
+  - The label said to take one tablet after meals. _(focus: The label said to take)_
+
+### 3.5.15 Reporting Exclamations
+
+- **Pages:** Reporting Strong Feelings · What a…! → Exclaimed That It Was… · How…! → Said That … Was Very… · Report the Feeling With a Verb · Report the Feeling With an Adjective · Wow! and Oh No! Disappear · Reported Exclamations: Recap
+- **Key takeaways:** An exclamation becomes a statement. · It was a…, in statement order. · How + adjective becomes very + adjective. · Complained, cried, cheered. · Was amazed, was delighted. · Report the feeling, not the sound. · Turn the feeling into a statement.
+- **Example sentences:**
+  - Asha exclaimed that the view was beautiful. _(focus: exclaimed that)_
+  - Ravi exclaimed that it was a brilliant goal. _(focus: exclaimed that it was a brilliant goal)_
+  - Leela said that the puppy was very cute. _(focus: was very cute)_
+  - Meena complained that the room was freezing. _(focus: complained that)_
+  - Dad was amazed that the tree had grown so tall. _(focus: was amazed that)_
+  - Kiran was delighted when he saw the snow. _(focus: was delighted)_
+
+### 3.5.16 Reporting Wishes and Expressions
+
+- **Pages:** Reporting Set Phrases · Wished + Person + Noun · More Wishes · Thank You Becomes Thanked · Sorry Becomes Apologised · Congratulations and Hello · Wishes and Expressions: Recap
+- **Key takeaways:** Each phrase has its own verb. · Good luck! → wished me luck. · Happy Diwali, a safe journey. · Thanked someone for something. · Apologised for + -ing or noun. · Congratulated on; greeted. · Wished, thanked, apologised, congratulated, greeted.
+- **Example sentences:**
+  - Grandpa wished me a happy birthday. _(focus: wished me a happy birthday)_
+  - My friends wished me luck before the exam. _(focus: wished me luck)_
+  - Our neighbours wished us a happy Diwali. _(focus: wished us a happy Diwali)_
+  - Leela thanked me for the present. _(focus: thanked me for the present)_
+  - Ravi apologised for keeping us waiting. _(focus: apologised for keeping us waiting)_
+  - The principal congratulated the team on their win. _(focus: congratulated the team on their win)_
+  - The host greeted the guests at the door. _(focus: greeted the guests)_
+
+### 3.5.17 Modals in Reported Speech
+
+- **Pages:** Reporting Can, May and Must · Can, May and Shall Shift Back · The Modal Shift Table · Must Stays or Becomes Had To · Modals That Never Change · Shall I…? Becomes Offered To · Reported Modals: Recap
+- **Key takeaways:** Some modals shift; some stay. · Can → could, may → might, shall → should. · Four modals change. · Must or had to, both correct. · Could, would, should, might, ought to stay. · An offer uses offered to. · Shift some, keep others.
+- **Example sentences:**
+  - Nisha said that she could play the tabla. _(focus: she could play)_
+  - The forecaster said that it might snow in the hills. _(focus: it might snow)_
+  - Uncle Raj asked what time we should leave for the airport. _(focus: we should leave)_
+  - The coach said that the team had to train every morning. _(focus: had to train)_
+  - My aunt said that I ought to learn to cook. _(focus: I ought to learn)_
+  - The shopkeeper offered to wrap the gift for us. _(focus: offered to wrap)_
+
+### 3.5.18 Reporting Universal Truths
+
+- **Pages:** Facts That Are Always True · Keep the Present for a Fact · Science and Geography · Backshift Is Also Correct · A Fact or a Passing Situation? · Sayings Stay Present · Universal Truths: Recap
+- **Key takeaways:** A fact can stay present. · Said that + present. · Facts about nature and places. · Correct, but it can sound odd. · Facts may stay; situations shift. · A proverb is always true. · Always true? Keep the present.
+- **Example sentences:**
+  - Our teacher told us that sound travels faster in water than in air. _(focus: sound travels faster)_
+  - Grandpa explained that the moon has no light of its own. _(focus: the moon has no light)_
+  - The guide said that the Ganges flows into the Bay of Bengal. _(focus: the Ganges flows)_
+  - The scientist said that plants need sunlight to make food. _(focus: plants need sunlight)_
+  - Miss Rao said that the heart pumped blood round the body. _(focus: the heart pumped blood)_
+  - Rohan said that bats sleep upside down.
+  - Rohan said that he was sleepy.
+  - My grandmother often said that a stitch in time saves nine. _(focus: a stitch in time saves nine)_
+
+### 3.5.19 When Backshift Is Not Necessary
+
+- **Pages:** No Need to Shift Back · Says, Tells and Has Said · Passing On a Message Now · Still True Now · Lives or Lived? · Past Simple Can Stay · No Backshift: Recap
+- **Key takeaways:** Sometimes the tense stays. · Present reporting verb, no shift. · Messages, notes and phone calls. · If nothing has changed, the tense can stay. · Both can be right. · Went can stay went. · Present verb, still true, or past simple.
+- **Example sentences:**
+  - Asha says that the bus is running late. _(focus: says that the bus is running)_
+  - The weather app says that it will rain this evening. _(focus: says that it will rain)_
+  - Mum has said that we can stay up till ten. _(focus: has said that we can stay)_
+  - Ravi tells me that he wants a new cricket bat. _(focus: tells me that he wants)_
+  - Kabir told me that he lives near the railway station. _(focus: he lives near)_
+  - Leena said that her brother works in Chennai.
+  - Leena said that her brother worked in Chennai.
+  - Meena said that she missed the first bus. _(focus: she missed the first bus)_
+
+### 3.5.20 Direct and Indirect Transformation
+
+- **Pages:** Putting It All Together · The Five-Step Checklist · A Sentence Step by Step · Statement, Question or Command? · Three Types Side by Side · From Reported Back to Direct · Direct to Indirect: Recap
+- **Key takeaways:** One checklist for every sentence. · Verb, link, pronouns, tense, time and place. · Apply each step in turn. · The sentence type picks the pattern. · Same speaker, three patterns. · Reverse each step. · Check every step, every time.
+- **Example sentences:**
+  - Anil told me that he would bring his camera the next day. _(focus: told me that he would bring)_
+  - Riya said that she was waiting there for her cousin. _(focus: she was waiting there)_
+  - Coach Singh said that the match was cancelled. _(focus: said that the match was)_
+  - Coach Singh asked whether we had our boots. _(focus: asked whether we had)_
+  - Coach Singh told us to go home early. _(focus: told us to go)_
+  - Kavya said, "I am returning these library books now." _(focus: "I am returning these library books now.")_
+
+### 3.5.21 Common Errors in Reported Speech
+
+- **Pages:** Six Errors to Watch For · Told Needs Someone · Asked Me, Not Asked to Me · Keep the Tenses Matching · Change the Pronouns Too · No Quotation Marks in Reported Speech · No That Before a Question Word · Reported Speech Errors: Recap
+- **Key takeaways:** Spot it, then fix it. · Told + person + that. · No to after asked. · Shift every verb, not just one. · I becomes he or she. · Reported words lose their quotes. · Asked where, not asked that where. · Check verb, tense, pronoun and punctuation.
+- **Example sentences:**
+  - Neha told her mother that the milk had gone sour. _(focus: told her mother that)_
+  - Vikram told that the lift on our floor had stopped working.
+  - The stranger asked to me where the bank was.
+  - Sunil said that he is hungry and wanted a sandwich.
+  - Mira said that I was going to the dentist.
+  - Farah said that "she was busy that evening."
+  - The driver asked that which road we wanted.
+
+### 4.1.1 Introduction to Prepositions
+
+- **Pages:** Small Words That Link · What a Preposition Links · Preposition + Object · A Map of the Kinds · Three Kinds in One Sentence · Ask Where, When or How · Prepositions: Recap
+- **Key takeaways:** A preposition links a noun to the sentence. · It shows how two things are connected. · The noun after it is its object. · Place, time, movement and more. · One sentence can have several. · The answer often starts with a preposition. · Preposition + object shows a relationship.
+- **Example sentences:**
+  - The kitten is hiding behind the curtain. _(focus: behind the curtain)_
+  - Meera left her umbrella on the bus. _(focus: on the bus)_
+  - Grandpa walked to the temple with us. _(focus: to the temple, with us)_
+  - On Saturday morning we cycled across the bridge to the market. _(focus: On Saturday morning, across the bridge, to the market)_
+  - The parcel arrived during the storm. _(focus: during the storm)_
+
+### 4.1.2 Prepositions of Place
+
+- **Pages:** Where Is It? · At for a Point · In for Inside · On for a Surface · Inside or On Top? · Home, Town and Road · Place: Recap
+- **Key takeaways:** At, in and on show where. · A stop, a door, a desk. · A box, a room, a town. · A wall, a table, a floor. · In means inside; on means on a surface. · At home, in Hubballi, on Lamington Road. · At a point, in a space, on a surface.
+- **Example sentences:**
+  - Nani is waiting at the bus stop. _(focus: at the bus stop)_
+  - Someone is knocking at the back door. _(focus: at the back door)_
+  - There are six eggs in the basket. _(focus: in the basket)_
+  - Ravi stuck a poster on his bedroom wall. _(focus: on his bedroom wall)_
+  - The new kitten is curled up in the shoebox.
+  - The new kitten is sitting on the shoebox.
+  - Our new dentist works in Hubballi, on Lamington Road. _(focus: in Hubballi, on Lamington Road)_
+  - Dad is still at work. _(focus: at work)_
+
+### 4.1.3 Prepositions of Position
+
+- **Pages:** Where Is It Compared With Something Else? · Under and Below · Over and Above · Beside and Next To · At the Back or Ahead? · Opposite and Near · Position: Recap
+- **Key takeaways:** Position words compare two things. · Lower than something. · Higher than something. · At the side of something. · Behind or in front of. · Facing across, or a short way away. · Higher, lower, side, back, front, facing.
+- **Example sentences:**
+  - The lamp hangs above the dining table. _(focus: above the dining table)_
+  - Our dog hides under the bed during thunderstorms. _(focus: under the bed)_
+  - The temperature fell below zero. _(focus: below zero)_
+  - Grandpa hung a mirror over the sink. _(focus: over the sink)_
+  - The kites were high above the rooftops. _(focus: above the rooftops)_
+  - Asha always sits next to the window. _(focus: next to the window)_
+  - A tall palm grows beside our gate. _(focus: beside our gate)_
+  - The cyclist is waiting behind the van.
+  - The cyclist is waiting in front of the van.
+  - The pharmacy is opposite the post office. _(focus: opposite the post office)_
+  - We live near a big lake. _(focus: near a big lake)_
+
