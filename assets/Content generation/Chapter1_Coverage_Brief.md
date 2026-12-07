@@ -60,7 +60,7 @@ Each lesson is generated without seeing the others, so new lessons tend to re-te
 
 Do not reuse any sentence, focus word, page title or key takeaway listed below. Build on these lessons instead of re-teaching them.
 
-**Words already shown doing more than one job** (don't demonstrate them that way again): careful, after, text, book, play, water, answer, poor, clean, dry, fast, hard, early, inside, before, light, watch, patient, drink, help, dance, brush, plant, empty, straight, since, around, cook, late, glass, iron, silver, cousins, daily, will, must, because, so, as, even, if.
+**Words already shown doing more than one job** (don't demonstrate them that way again): careful, after, text, book, play, water, answer, poor, clean, dry, fast, hard, early, inside, before, light, watch, patient, drink, help, dance, brush, plant, empty, straight, since, around, cook, late, glass, iron, silver, cousins, daily, will, must, because, so, as, even, if, except.
 
 ### 1.1.1 Discover Parts of Speech
 
@@ -4377,4 +4377,108 @@ Do not reuse any sentence, focus word, page title or key takeaway listed below. 
   - Let's have juice rather than fizzy drinks. _(focus: juice rather than fizzy drinks)_
   - She chose to cycle rather than drive. _(focus: cycle rather than drive)_
   - I would rather to stay home.
+
+### 4.2.36 No Sooner...Than
+
+- **Pages:** The Moment One Thing Ended · No Sooner … Than · The Phone Again · No Sooner Had + Subject · A Bird Flew In · Than, Not When · No Sooner … Than: Recap
+- **Key takeaways:** No sooner … than: right after. · One thing right after another. · Normal word order. · Had comes before the subject. · Inverted order. · No sooner pairs with than. · Right after; had first; than.
+- **Example sentences:**
+  - No sooner had we sat down than the lights went out. _(focus: No sooner had we sat down than)_
+  - I had no sooner reached the stop than the bus pulled away. _(focus: had no sooner reached the stop than)_
+  - She had no sooner hung up than the phone rang again. _(focus: had no sooner hung up than)_
+  - No sooner had the guests left than it began to pour. _(focus: No sooner had the guests left)_
+  - No sooner had Ravi opened the window than a sparrow flew in. _(focus: No sooner had Ravi opened the window)_
+  - No sooner had I arrived when the meeting began.
+
+### 4.2.37 Hardly/Scarcely...When
+
+- **Pages:** Just After · Hardly … When · Scarcely … When · Hardly Had + Subject · Normal or Inverted? · When, Not Than · Hardly … When: Recap
+- **Key takeaways:** Hardly … when: almost at once. · One thing just after another. · Scarcely means the same. · Inverted at the start. · Both correct; inverted is formal. · Hardly pairs with when. · Just after; when, not than.
+- **Example sentences:**
+  - We had hardly started eating when the guests arrived. _(focus: had hardly started eating when)_
+  - I had hardly closed my eyes when the alarm went off. _(focus: had hardly closed my eyes when)_
+  - The farmer had scarcely sown the seeds when it began to rain. _(focus: had scarcely sown the seeds when)_
+  - Hardly had the match begun when it was called off. _(focus: Hardly had the match begun)_
+  - She had scarcely left the house when it began to snow.
+  - Scarcely had she left the house when it began to snow.
+  - Hardly had I sat down than the bus moved.
+
+### 4.2.38 Conjunctions vs Prepositions
+
+- **Pages:** More Noun-or-Clause Pairs · Like Before a Noun · Like or As? · In Case Of + Noun · In Case Of or In Case? · Except or Except That? · Conjunction or Preposition: Recap
+- **Words shown in more than one job:** except
+- **Key takeaways:** The same test, three new pairs. · Like is a preposition. · Like + noun; as + clause. · A preposition. · Of before a noun. · That before a clause. · Noun or clause decides.
+- **Example sentences:**
+  - Pack a sweater in case the evening turns cold. _(focus: in case the evening turns cold)_
+  - Riya swims like a dolphin. _(focus: like a dolphin)_
+  - The new boy dances like his father.
+  - The new boy dances as his father taught him.
+  - In case of fire, use the stairs. _(focus: In case of fire)_
+  - Call this number in case of an emergency.
+  - Keep this number in case you need help.
+  - The trip was perfect except the long queue.
+  - The trip was perfect except that the queue was long.
+
+### 4.2.39 Conjunctions vs Relative Pronouns
+
+- **Pages:** Joining Word or Relative Word? · That as a Conjunction · Two Jobs for That · The Which Test · When Which Does Not Fit · Two Jobs for When · Conjunction or Relative: Recap
+- **Key takeaways:** That and when can do two jobs. · A complete clause follows. · Complete clause, or stands for a noun. · Can which or who replace it? · Then that is a conjunction. · After a time noun, when is relative. · Test what the word does.
+- **Example sentences:**
+  - I know that the chemist opens at ten. _(focus: that the chemist opens at ten)_
+  - Leena said that the bus was full. _(focus: that the bus was full)_
+  - I heard that the singer was ill.
+  - I heard the song that the singer wrote.
+  - This is the kite that Grandpa made. _(focus: the kite that Grandpa made)_
+  - We think that the kite will fly. _(focus: that the kite will fly)_
+  - Call me when the letter arrives.
+  - I remember the day when the letter arrived.
+
+### 4.2.40 Conjunction Placement and Punctuation
+
+- **Pages:** Where Conjunctions Go, and the Marks Around Them · And or But at the Start · But It Worked · However and Therefore · Not a Comma Before However · No Comma Before That · Placement and Punctuation: Recap
+- **Key takeaways:** Placement changes punctuation. · Fine in stories; join in formal writing. · A short, strong sentence. · Semicolon before, comma after. · A comma cannot join with however. · Said that, not said, that. · Three more punctuation points.
+- **Example sentences:**
+  - We searched the beach for an hour. But nobody found the ring. _(focus: But nobody found the ring)_
+  - The cave was dark and cold. And then we heard a growl. _(focus: And then we heard a growl)_
+  - Everyone said the plan would fail. But it worked. _(focus: But it worked)_
+  - The road was icy; however, the bus kept running. _(focus: however, the bus kept running)_
+  - The shop was closed, however we found another one.
+  - Ravi told me, that the match was cancelled.
+
+### 4.2.41 Conjunction Usage and Common Errors
+
+- **Pages:** Six Joining-Word Slips · Unless or Until, Not Both · Though Without Yet · Such a … That, Not So a … That · The Reason Is That · Supposing, Not Supposing If · Whether or Not, Not If or Not · Conjunction Errors: Recap
+- **Key takeaways:** One joining idea, said once. · Say it once. · Drop the extra contrast word. · Such before a + adjective + noun. · Not the reason is because. · Supposing already means if. · Only whether takes or not. · Say each joining idea once.
+- **Example sentences:**
+  - It was such a hot day that we stayed indoors. _(focus: such a hot day that)_
+  - Unless and until you finish, you cannot go out.
+  - Though he is rich, yet he lives simply.
+  - It was so a long film that I fell asleep.
+  - The reason I am late is because the bus broke down.
+  - Supposing if it rains, what will we do?
+  - I don't know if or not she will come.
+
+### 4.3.1 Introduction to Phrases
+
+- **Pages:** Words That Travel Together · One Unit, No Subject and Verb · Two Phrases in One Sentence · The Head Word · Heads of Different Kinds · A Map of Phrases · Phrases: Recap
+- **Key takeaways:** A phrase is a unit of words. · A phrase has no subject-and-verb pair. · A sentence can hold several phrases. · The head word names the phrase. · An adjective head, a verb head. · Named by the head word. · A unit with a head word.
+- **Example sentences:**
+  - The little brown sparrow hopped onto the sill. _(focus: The little brown sparrow)_
+  - We waited near the old banyan tree. _(focus: near the old banyan tree)_
+  - A tiny grey kitten slept in the laundry basket. _(focus: A tiny grey kitten, in the laundry basket)_
+  - The children were singing very loudly. _(focus: very loudly)_
+  - Our neighbour's dog is extremely friendly. _(focus: extremely friendly)_
+  - The school bus has been waiting. _(focus: has been waiting)_
+
+### 4.3.2 Noun Phrases
+
+- **Pages:** A Noun and Its Company · The Parts of a Noun Phrase · A Phrase After the Noun · The Head Noun · Not the Last Noun · The Pronoun Test · Noun Phrases: Recap
+- **Key takeaways:** A noun phrase grows around a noun. · Determiner, describers, noun, phrase after. · The phrase can continue after the noun. · The main noun. · The head can come before another noun. · One pronoun for the whole phrase. · Head noun plus its words.
+- **Example sentences:**
+  - My grandmother's old sewing machine still works. _(focus: My grandmother's old sewing machine)_
+  - We bought a large wooden bookshelf for the hall. _(focus: a large wooden bookshelf)_
+  - The cyclist in the orange helmet won the race. _(focus: The cyclist in the orange helmet)_
+  - Three tiny brass bells hung over the door. _(focus: Three tiny brass bells)_
+  - The lid of the biscuit tin is stuck. _(focus: The lid of the biscuit tin)_
+  - The new teacher from Shillong speaks four languages. _(focus: The new teacher from Shillong)_
 

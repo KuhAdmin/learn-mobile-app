@@ -318,6 +318,14 @@ const LESSON_LOADERS: Record<string, () => unknown> = {
   's4.2.33': () => require('./content/4-2-33.json'),
   's4.2.34': () => require('./content/4-2-34.json'),
   's4.2.35': () => require('./content/4-2-35.json'),
+  's4.2.36': () => require('./content/4-2-36.json'),
+  's4.2.37': () => require('./content/4-2-37.json'),
+  's4.2.38': () => require('./content/4-2-38.json'),
+  's4.2.39': () => require('./content/4-2-39.json'),
+  's4.2.40': () => require('./content/4-2-40.json'),
+  's4.2.41': () => require('./content/4-2-41.json'),
+  's4.3.01': () => require('./content/4-3-1.json'),
+  's4.3.02': () => require('./content/4-3-2.json'),
 };
 
 /** `1.1.1.EP001` / `1-1-2` → `s1.1.01` / `s1.1.02`. */
