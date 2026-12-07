@@ -60,7 +60,7 @@ Each lesson is generated without seeing the others, so new lessons tend to re-te
 
 Do not reuse any sentence, focus word, page title or key takeaway listed below. Build on these lessons instead of re-teaching them.
 
-**Words already shown doing more than one job** (don't demonstrate them that way again): careful, after, text, book, play, water, answer, poor, clean, dry, fast, hard, early, inside, before, light, watch, patient, drink, help, dance, brush, plant, empty, straight, since, around, cook, late, glass, iron, silver, cousins, daily, will, must.
+**Words already shown doing more than one job** (don't demonstrate them that way again): careful, after, text, book, play, water, answer, poor, clean, dry, fast, hard, early, inside, before, light, watch, patient, drink, help, dance, brush, plant, empty, straight, since, around, cook, late, glass, iron, silver, cousins, daily, will, must, because, so, as, even, if.
 
 ### 1.1.1 Discover Parts of Speech
 
@@ -3453,4 +3453,928 @@ Do not reuse any sentence, focus word, page title or key takeaway listed below. 
   - The cyclist is waiting in front of the van.
   - The pharmacy is opposite the post office. _(focus: opposite the post office)_
   - We live near a big lake. _(focus: near a big lake)_
+
+### 4.1.4 Prepositions of Time
+
+- **Pages:** Pinning Down the Time · At for Clock Times · On for Days and Dates · In for Months, Years and Seasons · Any Morning or One Morning? · No Preposition Before Next and Every · Time: Recap
+- **Key takeaways:** At, on and in show when. · At half past eight, at dusk. · On Friday, on the tenth. · In July, in 1998, in winter. · Name the day, and use on. · Next week, not on next week. · At a time, on a day, in a month.
+- **Example sentences:**
+  - The magic show begins at seven on Friday. _(focus: at seven, on Friday)_
+  - We had dinner at half past eight. _(focus: at half past eight)_
+  - The street lights come on at dusk. _(focus: at dusk)_
+  - My birthday falls on the tenth of May. _(focus: on the tenth of May)_
+  - The school was built in 1998. _(focus: in 1998)_
+  - It rains a lot here in July. _(focus: in July)_
+  - Grandpa does yoga in the morning.
+  - Grandpa missed his yoga on Monday morning.
+  - We are visiting Ooty next week. _(focus: next week)_
+  - The dentist sees patients every Tuesday. _(focus: every Tuesday)_
+
+### 4.1.5 Prepositions of Direction
+
+- **Pages:** Pointing the Way · Towards · To or Towards? · Throw At or Throw To? · Pointing and Shouting · To the Left, in the Direction Of · Direction: Recap
+- **Key takeaways:** Direction words point the way. · The direction, not the end point. · To shows the end; towards shows the way. · At aims; to passes. · Point at, shout at, bark at. · Name the way. · Towards, at, to the left.
+- **Example sentences:**
+  - The goat wandered towards the river. _(focus: towards the river)_
+  - A big wave rolled towards the boat. _(focus: towards the boat)_
+  - Uncle Joe drove to the toll booth.
+  - Uncle Joe drove towards the toll booth.
+  - Kabir threw the ball to his little sister. _(focus: to his little sister)_
+  - The angry monkey threw a mango at the tourist. _(focus: at the tourist)_
+  - The guide pointed at the old fort on the hill. _(focus: at the old fort)_
+  - Please don't shout at the puppy. _(focus: at the puppy)_
+  - Take the second road to the right. _(focus: to the right)_
+  - The birds flew off in the direction of the sea. _(focus: in the direction of the sea)_
+
+### 4.1.6 Prepositions of Movement
+
+- **Pages:** The Path Something Takes · Across · Across or Through? · Along · Past · Over, Up, Down and Round · Movement: Recap
+- **Key takeaways:** Movement words show the route. · From one side to the other. · Through means inside something. · Following a line. · Going by without stopping. · Above, higher, lower, in a circle. · Across, through, along, past, over, round.
+- **Example sentences:**
+  - A squirrel dashed across the lawn. _(focus: across the lawn)_
+  - We rowed across the lake to the island. _(focus: across the lake)_
+  - The cows wandered across the field.
+  - The path winds through the forest.
+  - We strolled along the beach at sunset. _(focus: along the beach)_
+  - The school bus drove past our house. _(focus: past our house)_
+  - The pony leapt over the low hedge. _(focus: over the low hedge)_
+  - The children raced up the hill. _(focus: up the hill)_
+  - The earth moves round the sun. _(focus: round the sun)_
+
+### 4.1.7 Prepositions of Origin and Source
+
+- **Pages:** Where Does It Come From? · From for Origin · From for a Source · Made Of · Made Of or Made From? · Made Out Of · Origin and Source: Recap
+- **Key takeaways:** From shows the starting point. · Come from, be from. · A letter from, news from. · You can still see the material. · Made from: the material has changed. · Something made from a reused thing. · From, made of, made from, made out of.
+- **Example sentences:**
+  - These sweet oranges come from Nagpur. _(focus: from Nagpur)_
+  - Our new classmate is from Shillong. _(focus: from Shillong)_
+  - I got a long letter from my pen friend. _(focus: from my pen friend)_
+  - We heard the news from our neighbour. _(focus: from our neighbour)_
+  - This old table is made of teak. _(focus: made of teak)_
+  - This basket is made of bamboo.
+  - Paper is made from wood.
+  - Riya made a pencil stand out of an old tin. _(focus: out of an old tin)_
+
+### 4.1.8 Prepositions of Destination
+
+- **Pages:** Where Does the Journey End? · To for the End Point · Into and Onto · Arrive At, Arrive In · One Building or a Whole City? · Reach and Leave For · Destination: Recap
+- **Key takeaways:** Destination words show the end point. · Go to, travel to. · To the inside, or to a surface. · At a building; in a city. · Never arrive to. · Reach the top; leave for Delhi. · To, into, onto; arrive at or in; reach.
+- **Example sentences:**
+  - Next month we are flying to Guwahati. _(focus: to Guwahati)_
+  - Grandma takes the ferry to the island every week. _(focus: to the island)_
+  - The frog jumped into the bucket. _(focus: into the bucket)_
+  - The cat sprang onto the kitchen counter. _(focus: onto the kitchen counter)_
+  - Our train arrived at the station late. _(focus: arrived at the station)_
+  - We arrived in Jaipur at dawn. _(focus: arrived in Jaipur)_
+  - The guests arrived at the hotel.
+  - The guests arrived in Shimla.
+  - The climbers reached the summit by noon. _(focus: reached the summit)_
+  - Dad leaves for Delhi tomorrow. _(focus: leaves for Delhi)_
+
+### 4.1.9 Prepositions of Distance
+
+- **Pages:** How Far Is It? · Far From · Near and Close To · Away From · Within · From … To and a Number + From · Distance: Recap
+- **Key takeaways:** Distance words show how far. · A long way. · A short way. · Keeping a distance. · Inside a distance. · Measure the distance. · Far, near, away, within, from … to.
+- **Example sentences:**
+  - The airport is far from the city centre. _(focus: far from the city centre)_
+  - Hostel students live far from their families. _(focus: far from their families)_
+  - Our flat is close to the metro station. _(focus: close to the metro station)_
+  - There's a good bakery near the clinic. _(focus: near the clinic)_
+  - Keep the matches away from the children. _(focus: away from the children)_
+  - Three schools are within walking distance of our home. _(focus: within walking distance)_
+  - It is a long drive from Bengaluru to Chennai. _(focus: from Bengaluru to Chennai)_
+  - The beach is two kilometres from our hotel. _(focus: two kilometres from our hotel)_
+
+### 4.1.10 Prepositions of Duration
+
+- **Pages:** A Stretch of Time · During · Throughout · For + a Length of Time · How Long or Which Period? · From … To and Over · Duration: Recap
+- **Key takeaways:** Duration words show a period. · Inside a period or event. · From start to end. · For tells how long. · For + a length; during + a period. · Start and end; across a period. · During, throughout, for, from … to, over.
+- **Example sentences:**
+  - Nobody spoke during the long drive. _(focus: during the long drive)_
+  - The power went off during the cricket match. _(focus: during the cricket match)_
+  - It drizzled throughout the wedding. _(focus: throughout the wedding)_
+  - Arjun practised the violin for forty minutes. _(focus: for forty minutes)_
+  - We stayed in Goa for a week.
+  - We stayed in Goa during the holidays.
+  - The museum is open from ten to five. _(focus: from ten to five)_
+  - We painted the fence over the weekend. _(focus: over the weekend)_
+
+### 4.1.11 Prepositions of Cause and Reason
+
+- **Pages:** Giving the Reason · Because Of + Noun · Due To and Owing To · Thanks To · Out Of + a Feeling · Die Of, Suffer From, Jump For · Cause and Reason: Recap
+- **Key takeaways:** Cause words give a reason. · A reason as a noun. · More formal reasons. · A reason for something good. · Out of curiosity, out of kindness. · Each verb has its own preposition. · Because of, due to, thanks to, out of.
+- **Example sentences:**
+  - The match was stopped because of bad light. _(focus: because of bad light)_
+  - We stayed indoors because of the heatwave. _(focus: because of the heatwave)_
+  - The exam was postponed owing to the floods. _(focus: owing to the floods)_
+  - Our train was late due to a signal fault. _(focus: due to a signal fault)_
+  - Thanks to your help, we finished early. _(focus: Thanks to your help)_
+  - Meera opened the box out of curiosity. _(focus: out of curiosity)_
+  - Grandpa suffers from back pain. _(focus: suffers from back pain)_
+  - The winners jumped for joy on stage. _(focus: jumped for joy)_
+
+### 4.1.12 Prepositions of Purpose
+
+- **Pages:** What Is It For? · For + Noun · Everyday Purposes · For + -ing for a Use · Never For To · For + Noun or To + Verb? · Purpose: Recap
+- **Key takeaways:** For shows purpose. · For a walk, for lunch. · Lunch, an interview, a check-up. · What a thing is used for. · To + verb, or for + noun. · Both show purpose. · For + noun, for + -ing, to + verb.
+- **Example sentences:**
+  - Let's go for a swim this evening. _(focus: for a swim)_
+  - Grandpa went out for his evening walk. _(focus: for his evening walk)_
+  - We stopped at a dhaba for lunch. _(focus: for lunch)_
+  - Aunt Mala came to the city for an interview. _(focus: for an interview)_
+  - This brush is for painting walls. _(focus: for painting walls)_
+  - We need a knife for cutting the cake. _(focus: for cutting the cake)_
+  - She went to the shop for to buy bread.
+  - Mum sent me to the bakery for bread.
+  - Mum sent me to the bakery to buy bread.
+
+### 4.1.13 Prepositions of Manner
+
+- **Pages:** The Way It Was Done · With + a Noun · Feelings With With · In + a Noun · In a Whisper, In Pairs · By Mistake, By Heart, Like · Manner: Recap
+- **Key takeaways:** Manner words show the way. · With care, with confidence. · A smile, some fear. · In a hurry, in silence. · A voice, a group. · Fixed phrases and likeness. · With, in, by and like.
+- **Example sentences:**
+  - The nurse lifted the baby with great care. _(focus: with great care)_
+  - Ravi answered the question with confidence. _(focus: with confidence)_
+  - The shopkeeper greeted us with a warm smile. _(focus: with a warm smile)_
+  - Leela climbed the ladder with some fear. _(focus: with some fear)_
+  - Dad left the house in a hurry. _(focus: in a hurry)_
+  - The class sat in silence. _(focus: in silence)_
+  - Grandma told the secret in a whisper. _(focus: in a whisper)_
+  - The students worked in pairs. _(focus: in pairs)_
+  - I took your umbrella by mistake. _(focus: by mistake)_
+  - Meena knows the whole poem by heart. _(focus: by heart)_
+  - The puppy howled like a wolf. _(focus: like a wolf)_
+
+### 4.1.14 Prepositions of Means and Instrument
+
+- **Pages:** What Was Used? · By + Transport · By Email, By Post · On Foot · With + a Tool · In Ink, In Tamil · Means and Instrument: Recap
+- **Key takeaways:** Means words show the way or tool. · By train, with no article. · Methods of sending. · On foot, not by foot. · The instrument used. · The medium of writing or speaking. · By, on foot, with, in.
+- **Example sentences:**
+  - Most of my classmates come to school by bus. _(focus: by bus)_
+  - We travelled to Madurai by overnight train. _(focus: by overnight train)_
+  - Please send the form by email. _(focus: by email)_
+  - The invitation came by post. _(focus: by post)_
+  - The village is so small that everyone gets around on foot. _(focus: on foot)_
+  - Grandma cut the cloth with sharp scissors. _(focus: with sharp scissors)_
+  - He opened the coconut with a heavy knife. _(focus: with a heavy knife)_
+  - Sign your name in blue ink. _(focus: in blue ink)_
+  - The guide explained everything in Tamil. _(focus: in Tamil)_
+
+### 4.1.15 Prepositions of Agent
+
+- **Pages:** Who Did It? · The Agent After a Passive Verb · People and Things as Doers · A Noun + By · Songs and Paintings · The Doer or the Tool? · Agent: Recap
+- **Key takeaways:** By names the doer. · After a passive verb. · The doer can be a thing. · A novel by, a song by. · By + the artist. · By + doer; with + tool. · By for the doer or creator.
+- **Example sentences:**
+  - This lovely mural was painted by our art teacher. _(focus: by our art teacher)_
+  - The injured bird was rescued by two schoolgirls. _(focus: by two schoolgirls)_
+  - The new library was opened by the mayor. _(focus: by the mayor)_
+  - Our roof was damaged by the cyclone. _(focus: by the cyclone)_
+  - We are reading a novel by R. K. Narayan. _(focus: by R. K. Narayan)_
+  - The concert ended with a song by A. R. Rahman. _(focus: by A. R. Rahman)_
+  - Have you seen this painting by Amrita Sher-Gil? _(focus: by Amrita Sher-Gil)_
+  - The letter was written by Priya.
+  - The letter was written with a fountain pen.
+
+### 4.1.16 Prepositions of Possession and Relationship
+
+- **Pages:** Parts, Roles and Features · Of for a Part · Tops, Roofs and Ends · Of for a Role · Members and Leaders · With and Without · Possession: Recap
+- **Key takeaways:** Of, with and without show belonging. · One thing is part of another. · Part + of + whole. · Captain of, principal of. · Role + of + group. · What it has, or lacks. · Of, with, without.
+- **Example sentences:**
+  - The handle of this suitcase is broken. _(focus: The handle of this suitcase)_
+  - We sat at the end of the jetty. _(focus: the end of the jetty)_
+  - The roof of the bus shelter leaks. _(focus: The roof of the bus shelter)_
+  - Write your name at the top of the page. _(focus: the top of the page)_
+  - Kavya is the captain of the hockey team. _(focus: the captain of the hockey team)_
+  - Mr Bose is the principal of our school. _(focus: the principal of our school)_
+  - The members of the choir wore white. _(focus: The members of the choir)_
+  - I want a room with a balcony. _(focus: with a balcony)_
+  - Grandpa drinks his coffee without sugar. _(focus: without sugar)_
+
+### 4.1.17 Prepositions of Comparison
+
+- **Pages:** Same or Different? · Like + Noun · Unlike + Noun · As + a Role · A Real Role or Just Similar? · Compared With · Comparison: Recap
+- **Key takeaways:** Comparison words link two things. · Similar to. · Different from. · A real job or use. · As for a role; like for a likeness. · Two things side by side. · Like, unlike, as, compared with.
+- **Example sentences:**
+  - Your laugh sounds just like your mother's. _(focus: like your mother's)_
+  - This fruit tastes like a pear. _(focus: like a pear)_
+  - Unlike his brother, Arun loves maths. _(focus: Unlike his brother)_
+  - My aunt works as a pilot. _(focus: as a pilot)_
+  - Rahul worked as a waiter during the summer.
+  - Rahul carried the plates like a waiter.
+  - Compared with last year, this summer is cooler. _(focus: Compared with last year)_
+
+### 4.1.18 Prepositions of Exception and Inclusion
+
+- **Pages:** In or Out? · Except · But Meaning Except · Apart From · Besides, Not Beside · Including and Excluding · Exception and Inclusion: Recap
+- **Key takeaways:** These words leave out or add in. · Leaves something out. · After all, every, nobody, nothing. · Except, or in addition to. · Besides means in addition to. · Add in, or leave out. · Except, but, apart from, besides, including.
+- **Example sentences:**
+  - Everyone came to the party except Neel. _(focus: except Neel)_
+  - The shop is open every day except Monday. _(focus: except Monday)_
+  - Nobody but Grandpa knew the password. _(focus: Nobody but Grandpa)_
+  - Apart from the rain, the trip was perfect. _(focus: Apart from the rain)_
+  - Apart from tennis, Riya plays the sitar. _(focus: Apart from tennis)_
+  - Besides English, Arjun speaks Telugu and Hindi. _(focus: Besides English)_
+  - Five of us, including my cousin, went rafting. _(focus: including my cousin)_
+  - The ticket costs 500 rupees, excluding lunch. _(focus: excluding lunch)_
+
+### 4.1.19 Prepositions of Support and Opposition
+
+- **Pages:** Taking Sides · For and Against · Supporting or Opposing? · In Favour Of · With You · Despite and In Spite Of · Support and Opposition: Recap
+- **Key takeaways:** For, against, despite. · Support or opposition. · For and against are opposites. · Supporting a choice. · With can mean on your side. · Even though something was against it. · For, against, in favour of, despite.
+- **Example sentences:**
+  - Most of the class voted for a trip to the zoo. _(focus: for a trip to the zoo)_
+  - The villagers protested against the new factory. _(focus: against the new factory)_
+  - Are you for the new school timetable?
+  - Are you against the new school timetable?
+  - The judges decided in favour of the younger team. _(focus: in favour of the younger team)_
+  - Whatever you decide, the whole family is with you. _(focus: with you)_
+  - We played on despite the drizzle. _(focus: despite the drizzle)_
+  - In spite of feeling tired, Nisha finished the race. _(focus: In spite of feeling tired)_
+
+### 4.1.20 Prepositions of Topic and Reference
+
+- **Pages:** What Is It About? · About + a Topic · About or On? · Regarding and Concerning · As For · According To a Source · Topic and Reference: Recap
+- **Key takeaways:** Topic words name the subject. · Stories, talk and feelings. · On suits talks and studies. · Formal words for about. · Moving to a new topic. · Where the information comes from. · About, on, regarding, as for, according to.
+- **Example sentences:**
+  - We watched a short film about honeybees. _(focus: about honeybees)_
+  - Grandpa told us a funny tale about his first bicycle. _(focus: about his first bicycle)_
+  - Asha wrote a poem about the monsoon.
+  - The professor gave a lecture on the monsoon.
+  - The school sent a notice regarding the sports day. _(focus: regarding the sports day)_
+  - I have a question concerning the fees. _(focus: concerning the fees)_
+  - The cake was lovely. As for the samosas, they were gone in minutes. _(focus: As for the samosas)_
+  - According to the forecast, it will be sunny tomorrow. _(focus: According to the forecast)_
+
+### 4.1.21 Simple Prepositions
+
+- **Pages:** The Shortest Prepositions · A Single Word · Common Simple Prepositions · One Word, Several Uses · Three Uses in One Sentence · Finding Simple Prepositions · Simple Prepositions: Recap
+- **Key takeaways:** Simple means one word. · At, by, for, from, in, of, on, to, with. · Sorted by relationship. · On can show place, time or topic. · Read the object to find the use. · One small word before a noun or pronoun. · One word, many uses.
+- **Example sentences:**
+  - Put the letter in the drawer by the door. _(focus: in the drawer, by the door)_
+  - The cat slept on the warm windowsill. _(focus: on the warm windowsill)_
+  - On Sunday we found a book on birds on the top shelf. _(focus: On Sunday, on birds, on the top shelf)_
+  - Leena waved to us from the balcony. _(focus: to us, from the balcony)_
+
+### 4.1.22 Compound Prepositions
+
+- **Pages:** Two Parts, One Word · Two Parts Joined · How They Are Built · Within, Without, Throughout · Underneath and Upon · Into, Not In To · Compound Prepositions: Recap
+- **Key takeaways:** Compound means joined. · In + to = into. · Part + part = one word. · More common compounds. · Under + neath; up + on. · Write the compound as one word. · Two parts, one word.
+- **Example sentences:**
+  - The ducklings waddled into the pond. _(focus: into the pond)_
+  - The lizard ran onto the warm rock. _(focus: onto the warm rock)_
+  - Please reply within two days. _(focus: within two days)_
+  - The cat hid underneath the parked car. _(focus: underneath the parked car)_
+  - The old book was placed upon the altar. _(focus: upon the altar)_
+  - The cat jumped in to the basket.
+
+### 4.1.23 Complex Prepositions
+
+- **Pages:** Prepositions Made of Several Words · Two-Word Groups · Two-Word Groups at Work · Three-Word Groups · Three-Word Groups at Work · One Group, One Object · Complex Prepositions: Recap
+- **Key takeaways:** Complex means a group. · Because of, next to, instead of. · Next to, out of. · In front of, on top of. · In addition to, by means of. · Treat the group like one word. · A group that works as one.
+- **Example sentences:**
+  - We waited in front of the cinema for an hour. _(focus: in front of the cinema)_
+  - Let's have rice instead of chapatis tonight. _(focus: instead of chapatis)_
+  - The bus stop is next to the clock tower. _(focus: next to the clock tower)_
+  - The goats wandered out of the shed. _(focus: out of the shed)_
+  - Someone left a parcel on top of the fridge. _(focus: on top of the fridge)_
+  - In addition to the prize, she got a medal. _(focus: In addition to the prize)_
+  - The boxes were lifted by means of a crane. _(focus: by means of a crane)_
+  - Because of the traffic jam on the highway, we missed the start. _(focus: Because of the traffic jam)_
+
+### 4.1.24 Prepositional Phrases
+
+- **Pages:** A Preposition and Its Group · Preposition + Object + Describers · Short and Long Phrases · A Phrase After a Noun · Which One? · Where, When or How · Prepositional Phrases: Recap
+- **Key takeaways:** The phrase is one unit. · Everything up to the object. · Two words or many. · It describes the noun. · The phrase answers which one. · The phrase can work like an adverb. · One unit, two jobs.
+- **Example sentences:**
+  - The parrot in the cage can whistle a tune. _(focus: in the cage)_
+  - We swam in the cool blue water. _(focus: in the cool blue water)_
+  - Grandpa sat on the old wooden bench. _(focus: on the old wooden bench)_
+  - The house on the hill belongs to my uncle. _(focus: on the hill)_
+  - The boy with the blue backpack is my cousin. _(focus: with the blue backpack)_
+  - I loved the book about the haunted ship. _(focus: about the haunted ship)_
+  - The kittens played under the table in the evening. _(focus: under the table, in the evening)_
+
+### 4.1.25 Prepositions at the End of Sentences
+
+- **Pages:** Finishing With a Preposition · At the End of a Relative Clause · Everyday or Formal? · In a Passive · After To + Verb · Not Twice · End Prepositions: Recap
+- **Key takeaways:** The preposition can come last. · The bench we sat on. · At the end or before which. · Was cared for, was talked about. · A pen to write with. · Before which or at the end, not both. · Last is fine; once only.
+- **Example sentences:**
+  - This is the flat my grandparents lived in. _(focus: lived in)_
+  - That's the bench we sat on yesterday. _(focus: sat on)_
+  - This is the room we sleep in.
+  - This is the room in which we sleep.
+  - The stray dog was finally cared for. _(focus: cared for)_
+  - Our idea was talked about for weeks. _(focus: talked about)_
+  - I need a pen to write with. _(focus: to write with)_
+  - There's nothing to sit on in this room. _(focus: nothing to sit on)_
+  - This is the house in which I live in.
+
+### 4.1.26 Prepositions in Questions
+
+- **Pages:** Questions That End With a Preposition · Question Word … Preposition · Where From? What For? · Preposition First, With Whom · Who … To or To Whom? · What For? and What … Like? · Prepositions in Questions: Recap
+- **Key takeaways:** The preposition often goes last. · Which … on? Who … with? · Origin and purpose questions. · Formal: To whom …? · After a preposition, use whom. · Short replies and descriptions. · At the end, or first with whom.
+- **Example sentences:**
+  - Who are you going to the market with? _(focus: Who are you going to the market with)_
+  - Which shelf did you put the jam on? _(focus: Which shelf did you put the jam on)_
+  - Where does your new teacher come from? _(focus: Where does your new teacher come from)_
+  - What is this little hook for? _(focus: What is this little hook for)_
+  - To whom should I send the report? _(focus: To whom)_
+  - Who did you give the keys to?
+  - To whom did you give the keys?
+  - "I need some money." "What for?" _(focus: What for)_
+  - What is your new school like? _(focus: What is your new school like)_
+
+### 4.1.27 Prepositions Followed by Nouns and Pronouns
+
+- **Pages:** What Comes After a Preposition? · A Whole Noun Phrase · Long Objects · Object Pronouns After a Preposition · Reflexive Pronouns · A Wh- Clause · Nouns and Pronouns: Recap
+- **Key takeaways:** A noun, a pronoun or a clause. · The noun and its describers. · Find the noun at the end. · Towards us, not towards we. · By herself, for myself. · About where to put it. · Phrase, pronoun or clause.
+- **Example sentences:**
+  - The cat sat next to my grandmother's old rocking chair. _(focus: next to my grandmother's old rocking chair)_
+  - We hiked across the wide, dusty plain. _(focus: across the wide, dusty plain)_
+  - Dad hid the gift behind the big blue curtain. _(focus: behind the big blue curtain)_
+  - The puppy ran towards us. _(focus: towards us)_
+  - Anu built the model by herself. _(focus: by herself)_
+  - I bought this scarf for myself. _(focus: for myself)_
+  - We argued about where to put the sofa. _(focus: about where to put the sofa)_
+  - It depends on how much it costs. _(focus: on how much it costs)_
+
+### 4.1.28 Prepositions Followed by Gerunds
+
+- **Pages:** A Verb After a Preposition · Preposition + -ing · No Base Form After a Preposition · Look Forward To + -ing · Be Used To, Object To · Without and Instead Of + -ing · Prepositions + -ing: Recap
+- **Key takeaways:** Add -ing. · About joining, not about join. · Talked about going. · Here, to is a preposition. · To + -ing again. · Not doing; doing something else. · Preposition + -ing, always.
+- **Example sentences:**
+  - Thank you for carrying the heavy boxes. _(focus: for carrying)_
+  - Nisha is thinking about joining the drama club. _(focus: about joining)_
+  - We talked about go to the zoo.
+  - We are looking forward to meeting our new cousins. _(focus: looking forward to meeting)_
+  - Grandpa is used to waking up at five. _(focus: is used to waking)_
+  - My sister objects to sharing her room. _(focus: objects to sharing)_
+  - Kabir left the party without saying goodbye. _(focus: without saying goodbye)_
+  - Let's walk instead of taking the bus. _(focus: instead of taking)_
+
+### 4.1.29 Adjective + Preposition Combinations
+
+- **Pages:** More Adjective Partners · Adjectives With Of · Adjectives With With · Adjectives With To and For · Adjectives With From · Sorry For or Sorry About? · Adjective Pairs: Recap
+- **Key takeaways:** Learn the adjective with its preposition. · Aware of, full of, capable of. · Pleased with, familiar with. · Similar to, famous for. · Different from, absent from. · A person, or a thing. · Learn each pair together.
+- **Example sentences:**
+  - Our cat is very fond of warm milk. _(focus: fond of warm milk)_
+  - Are you aware of the new library rules? _(focus: aware of the new library rules)_
+  - The jar was full of old coins. _(focus: full of old coins)_
+  - The teacher was pleased with our science project. _(focus: pleased with our science project)_
+  - Are you familiar with this old song? _(focus: familiar with this old song)_
+  - Your schoolbag is similar to mine. _(focus: similar to mine)_
+  - Agra is famous for the Taj Mahal. _(focus: famous for the Taj Mahal)_
+  - This puzzle is different from the last one. _(focus: different from the last one)_
+  - Ravi was absent from school yesterday. _(focus: absent from school)_
+  - I felt sorry for the lost puppy. _(focus: sorry for the lost puppy)_
+  - We are sorry about the mess. _(focus: sorry about the mess)_
+  - Swimming is good for your back. _(focus: good for your back)_
+
+### 4.1.30 Verb + Preposition Combinations
+
+- **Pages:** More Verb Partners · Fixed Partners · Believe In, Consist Of, Laugh At · Agree With or Agree On · Think Of or Think About? · Verb + Object + Preposition · Verb Pairs: Recap
+- **Key takeaways:** Learn the verb with its preposition. · Belong to, apply for, rely on. · More fixed partners. · A person, or a decision. · An idea, or a plan in your mind. · Blame X for, remind X of. · Learn each verb with its partner.
+- **Example sentences:**
+  - This red umbrella belongs to my aunt. _(focus: belongs to my aunt)_
+  - My brother applied for a job at the bank. _(focus: applied for a job)_
+  - You can always rely on Meena. _(focus: rely on Meena)_
+  - Grandma believes in hard work. _(focus: believes in hard work)_
+  - The kit consists of six brushes and a palette. _(focus: consists of six brushes)_
+  - Nobody laughed at his joke. _(focus: laughed at his joke)_
+  - I completely agree with Kavya. _(focus: agree with Kavya)_
+  - We finally agreed on a name for the puppy. _(focus: agreed on a name)_
+  - Can you think of a good title?
+  - I am thinking about the school trip.
+  - Don't blame Raju for the spilt paint. _(focus: blame Raju for)_
+  - This song reminds me of summer. _(focus: reminds me of summer)_
+  - Sunscreen protects your skin from the sun. _(focus: protects your skin from)_
+
+### 4.1.31 Noun + Preposition Combinations
+
+- **Pages:** Nouns With Partners · Nouns With For · Nouns With Of · Nouns With In · Nouns With To · Nouns With With · Noun Pairs: Recap
+- **Key takeaways:** Learn the noun with its preposition. · Reason for, demand for, need for. · Cause of, advantage of. · Interest in, rise in. · Answer to, key to, invitation to. · Problem with, relationship with. · Learn each noun with its partner.
+- **Example sentences:**
+  - Nobody knows the reason for the sudden power cut. _(focus: reason for)_
+  - There is a huge demand for mangoes in summer. _(focus: demand for mangoes)_
+  - Burnt toast was the cause of the fire alarm. _(focus: cause of the fire alarm)_
+  - One advantage of cycling is the fresh air. _(focus: advantage of cycling)_
+  - Riya has a keen interest in astronomy. _(focus: interest in astronomy)_
+  - There has been a rise in vegetable prices. _(focus: rise in vegetable prices)_
+  - We got an invitation to their housewarming. _(focus: invitation to their housewarming)_
+  - I lost the key to the garden shed. _(focus: key to the garden shed)_
+  - Is there a problem with the printer? _(focus: problem with the printer)_
+  - She has a good relationship with her neighbours. _(focus: relationship with her neighbours)_
+
+### 4.1.32 Preposition vs Adverb
+
+- **Pages:** Same Word, Different Job · Is There an Object? · Behind With and Without an Object · Below in Two Jobs · Along in Two Jobs · The Move Test for Particles · Preposition or Adverb: Recap
+- **Key takeaways:** Look at what follows the word. · Object: preposition. No object: adverb. · Look for an object. · Below the surface; the notes below. · Along the canal; come along. · If it can move, it is a particle. · Object test and move test.
+- **Example sentences:**
+  - The children waited below the bridge. _(focus: below the bridge)_
+  - The kitten crawled underneath the sofa. _(focus: underneath the sofa)_
+  - Ravi hid behind the door.
+  - Ravi stayed behind to help the teacher.
+  - The divers swam below the surface. _(focus: below the surface)_
+  - Please read the notes below. _(focus: the notes below)_
+  - We walked along the canal. _(focus: along the canal)_
+  - Can my little brother come along? _(focus: come along)_
+  - Please put away your toys. _(focus: put away)_
+  - The ball rolled under the car. _(focus: under the car)_
+
+### 4.1.33 Preposition vs Conjunction
+
+- **Pages:** A Noun or a Clause? · The Noun-or-Clause Test · Until in Two Jobs · Because Of or Because? · During or While? · Despite or Although? · Preposition or Conjunction: Recap
+- **Words shown in more than one job:** because
+- **Key takeaways:** What follows decides the job. · Noun: preposition. Clause: conjunction. · Same word, two jobs. · Because of + noun; because + clause. · During + noun; while + clause. · Despite + noun; although + clause. · Noun or clause?
+- **Example sentences:**
+  - The temple fireworks went on until dawn. _(focus: until dawn)_
+  - We played cricket till sunset. _(focus: till sunset)_
+  - The library stays open until eight.
+  - Stay in the library until your mother arrives.
+  - We left early because of the long queue.
+  - We left early because the queue was long.
+  - Dad fell asleep during the film.
+  - Dad fell asleep while we were watching the film.
+  - Despite the cold, we went swimming.
+  - Although it was cold, we went swimming.
+
+### 4.1.34 Commonly Confused Prepositions
+
+- **Pages:** Pairs That Look Alike · Between or Among? · In the Car or On the Bus? · On Time or In Time? · At the End or In the End? · By or Until? · Confused Pairs: Recap
+- **Key takeaways:** Small changes, different meanings. · Between for two; among for a group. · In a car; on a bus, train or plane. · Punctual, or early enough. · The last part, or finally. · A deadline, or something that continues. · Check the meaning before you choose.
+- **Example sentences:**
+  - Our guests arrived just in time for dinner. _(focus: in time for dinner)_
+  - Share the sweets between the twins.
+  - Share the sweets among all the children.
+  - Mum is waiting in the car.
+  - We chatted all the way on the bus.
+  - The express train left on time.
+  - We reached the station in time to buy snacks.
+  - At the end of the film, everyone clapped.
+  - In the end, we chose the blue paint.
+  - Please return the book by Friday.
+  - You can keep the book until Friday.
+
+### 4.1.35 Preposition Usage and Common Errors
+
+- **Pages:** Six Preposition Slips · Comprises, Not Comprises Of · Cope With, Not Cope Up With · Senior To, Not Senior Than · Prefer One Thing To Another · Married To, Not Married With · In My Opinion, Not According to Me · Preposition Errors: Recap
+- **Key takeaways:** Check the word that comes with the preposition. · Comprises, or consists of. · No up. · Senior, junior, superior + to. · Prefer X to Y. · Married takes to. · According to names another source. · Check the partner word.
+- **Example sentences:**
+  - This tool kit comprises a hammer, pliers and a saw. _(focus: comprises a hammer)_
+  - The house comprises of three bedrooms.
+  - Nikhil could not cope up with the heat.
+  - My cousin is senior than me.
+  - I prefer walking than cycling.
+  - My aunt is married with a doctor.
+  - According to me, the film was too long.
+
+### 4.2.1 Introduction to Conjunctions
+
+- **Pages:** Words That Join · Words, Phrases or Clauses · Phrases and Clauses Joined · Three Families · One From Each Family · Spotting a Conjunction · Conjunctions: Recap
+- **Key takeaways:** A conjunction joins parts of a sentence. · Conjunctions join all three. · Small parts or whole clauses. · Coordinating, subordinating, correlative. · Three ways to join. · Look for the word that links two parts. · Join words, phrases and clauses.
+- **Example sentences:**
+  - Kiran packed sandwiches and lemonade for the trek. _(focus: sandwiches and lemonade)_
+  - The dosa was crisp but a little salty. _(focus: crisp but a little salty)_
+  - We can meet in the library or at the canteen. _(focus: in the library or at the canteen)_
+  - The power failed while Grandma was baking. _(focus: while Grandma was baking)_
+  - Asha sang, and her brother played the drum. _(focus: and her brother played the drum)_
+  - Asha sang although she had a sore throat. _(focus: although she had a sore throat)_
+  - Both Asha and her brother performed. _(focus: Both Asha and her brother)_
+  - Ravi smiled when the results came out. _(focus: when the results came out)_
+
+### 4.2.2 Coordinating Conjunctions
+
+- **Pages:** Joining Equal Parts · Same Kind on Each Side · Phrases and Adjectives Joined · Keep the Same Form · Not Painting and To Sing · Two Words or Two Clauses? · Coordinating Conjunctions: Recap
+- **Key takeaways:** Coordinators join parts of the same kind. · Two nouns, two adjectives, two verbs. · Or joins phrases; but joins adjectives. · Run, stretch and rest. · Match the forms. · Comma only between clauses. · Equal parts, same form.
+- **Example sentences:**
+  - The old fan is noisy yet reliable. _(focus: noisy yet reliable)_
+  - Grandpa grows tomatoes and chillies. _(focus: tomatoes and chillies)_
+  - You can pay at the counter or on the app. _(focus: at the counter or on the app)_
+  - The puppy was tiny but brave. _(focus: tiny but brave)_
+  - Our coach wants us to run, stretch and rest. _(focus: run, stretch and rest)_
+  - Leela likes painting and to sing.
+  - Nikhil swept the floor and mopped it.
+  - Nikhil swept the floor, and his sister dusted the shelves.
+
+### 4.2.3 And
+
+- **Pages:** The Adding Word · And Adds an Idea · Adding a Whole Clause · And Then · Which Came First? · And in a List · And: Recap
+- **Key takeaways:** And adds. · One idea plus another. · And can join two clauses. · Show what happened next. · With and, order often shows time. · Commas, then and before the last. · Add, show order, finish a list.
+- **Example sentences:**
+  - Priya plays the veena and sings in the temple choir. _(focus: and sings in the temple choir)_
+  - Our flat has two bedrooms and a tiny balcony. _(focus: two bedrooms and a tiny balcony)_
+  - The monsoon arrived, and the fields turned green. _(focus: and the fields turned green)_
+  - Raju locked the door and then switched off the lights. _(focus: and then switched off the lights)_
+  - We had a bath and ate dinner.
+  - We ate dinner and had a bath.
+  - Pack a towel, a torch, a water bottle and a cap. _(focus: a towel, a torch, a water bottle and a cap)_
+
+### 4.2.4 But
+
+- **Pages:** The Contrast Word · But Shows Contrast · And or But? · A Result You Did Not Expect · Plans That Went Wrong · Not X But Y · But: Recap
+- **Key takeaways:** But joins ideas that pull apart. · Two ideas that differ. · Use but when the second idea pulls the other way. · But introduces a surprise. · But for disappointments. · Correct one idea with another. · Contrast, surprise, correction.
+- **Example sentences:**
+  - The test was long but easy. _(focus: long but easy)_
+  - My brother loves spicy food, but I prefer mild curries. _(focus: but I prefer mild curries)_
+  - The hotel was cheap and clean.
+  - The hotel was cheap but dirty.
+  - Tara studied hard, but she still failed the spelling test. _(focus: but she still failed)_
+  - We reached the station early, but the train had already left. _(focus: but the train had already left)_
+  - The parcel is not for me but for my neighbour. _(focus: not for me but for my neighbour)_
+
+### 4.2.5 Or
+
+- **Pages:** The Choosing Word · Or Gives a Choice · Choices in Questions · Or Meaning Otherwise · Or Else · Or After Not · Or: Recap
+- **Key takeaways:** Or gives options. · Two or more options. · Or in a question. · After a command, or warns. · A stronger warning. · Doesn't eat onions or garlic. · Choice, warning, negatives.
+- **Example sentences:**
+  - Would you like mango or litchi juice? _(focus: mango or litchi juice)_
+  - We can take the ferry or the bus to the island. _(focus: the ferry or the bus)_
+  - Shall we paint the wall yellow, green or pale blue? _(focus: yellow, green or pale blue)_
+  - Hold the railing, or you might slip. _(focus: or you might slip)_
+  - Finish your vegetables, or else there will be no dessert. _(focus: or else there will be no dessert)_
+  - Grandma doesn't eat onions or garlic. _(focus: onions or garlic)_
+
+### 4.2.6 Nor
+
+- **Pages:** A Second No · Nor Joins Two Negatives · No Call, No Message · Helper Verb Before Subject · Nor Was, Nor Were · Nor or Or? · Nor: Recap
+- **Key takeaways:** Nor adds another negative. · After a negative clause. · Two missing actions. · Nor can our cousins. · Be also comes first. · Nor starts a clause; or joins words. · Negative, then nor + helper + subject.
+- **Example sentences:**
+  - I haven't seen the film, nor do I want to. _(focus: nor do I want to)_
+  - The kiosk doesn't sell stamps, nor does it sell envelopes. _(focus: nor does it sell envelopes)_
+  - Meena didn't call, nor did she send a message. _(focus: nor did she send a message)_
+  - We can't swim, nor can our cousins. _(focus: nor can our cousins)_
+  - The tap wasn't leaking, nor was the pipe. _(focus: nor was the pipe)_
+  - Arjun won't eat the curry, nor will his sister.
+  - Arjun won't eat curry or rice.
+
+### 4.2.7 For
+
+- **Pages:** A Formal Reason Word · For Means Because · For in a Story · In the Middle, After a Comma · Never Start With For · For or Because? · For: Recap
+- **Key takeaways:** For can mean because. · Formal or story-like. · Reasons in story language. · For joins two clauses. · Put for after the first clause. · Because is more common. · Formal because, after a comma.
+- **Example sentences:**
+  - The farmers were happy, for the rains had come early. _(focus: for the rains had come early)_
+  - The travellers rested, for they had walked all day. _(focus: for they had walked all day)_
+  - Grandpa kept the old letters, for they reminded him of his youth. _(focus: for they reminded him of his youth)_
+  - The lake was silent, for the birds had flown south. _(focus: for the birds had flown south)_
+  - For the sea was rough, the fishermen stayed ashore.
+  - We left early because the road was flooded.
+  - We left early, for the road was flooded.
+
+### 4.2.8 So
+
+- **Pages:** The Result Word · So Introduces a Result · Everyday Results · Because or So? · A Fever and a Missed Play · A Comma Before So · So: Recap
+- **Key takeaways:** So shows what happened next because of it. · Cause first, result after so. · Forgot, so got wet. · Because + cause; so + result. · Cause, then so, then result. · Two clauses, one comma. · Cause, comma, so, result.
+- **Example sentences:**
+  - The mangoes were ripe, so Mum made mango lassi. _(focus: so Mum made mango lassi)_
+  - The road was blocked, so the bus took a long detour. _(focus: so the bus took a long detour)_
+  - I forgot my umbrella, so I got soaked. _(focus: so I got soaked)_
+  - We lit the lamps because the power had gone.
+  - The power had gone, so we lit the lamps.
+  - Leela had a fever, so she missed the school play. _(focus: so she missed the school play)_
+  - The ice cream was melting, so we ate it quickly. _(focus: so we ate it quickly)_
+
+### 4.2.9 Yet
+
+- **Pages:** A Contrast That Surprises · Yet Joins a Surprise · But or Yet? · And Yet · A First Try That Worked · A Comma Before Yet · Yet: Recap
+- **Key takeaways:** Yet joins a surprising second idea. · The second idea is unexpected. · Yet is stronger than but. · And yet adds the surprise. · Never cooked, and yet perfect. · Comma, then yet. · A stronger but.
+- **Example sentences:**
+  - The puzzle looked simple, yet nobody could solve it. _(focus: yet nobody could solve it)_
+  - Arjun is only seven, yet he plays chess like an expert. _(focus: yet he plays chess like an expert)_
+  - The flat is small but comfortable.
+  - The flat is tiny, yet six people live in it.
+  - The shop was crowded, and yet the service was quick. _(focus: and yet the service was quick)_
+  - She had never cooked before, and yet the biryani was perfect. _(focus: and yet the biryani was perfect)_
+  - The road was icy, yet the drivers raced on. _(focus: yet the drivers raced on)_
+
+### 4.2.10 Subordinating Conjunctions
+
+- **Pages:** Words That Make a Clause Depend · Sorted by Meaning · Condition and Contrast · One Joining Word Is Enough · Not Because … So · Equal or Dependent? · Subordinating Conjunctions: Recap
+- **Key takeaways:** A subordinator starts a dependent clause. · Five meaning groups. · The meaning comes from the conjunction. · Do not add so or but. · Drop the extra word. · Coordinators join equals. · Meaning, one word, dependence.
+- **Example sentences:**
+  - We will start the game when Kabir arrives. _(focus: when Kabir arrives)_
+  - Unless you hurry, we'll miss the start. _(focus: Unless you hurry)_
+  - Although the hall was cold, nobody left. _(focus: Although the hall was cold)_
+  - As the escalator had stopped, we used the stairs. _(focus: As the escalator had stopped)_
+  - Because the bridge was closed, so we went the long way.
+  - The bell rang, and we went inside.
+  - When the bell rang, we went inside.
+
+### 4.2.11 Because
+
+- **Pages:** The Reason Word · Because + Clause · Because at the Start · A Short Answer in Speech · A Because-Clause Alone in Writing · When Not … Because Is Unclear · Because: Recap
+- **Key takeaways:** Because gives the reason. · The reason for the main idea. · The reason can come first. · Because … alone is fine when talking. · Join it to the main clause. · Put the reason first. · Reason first or second; clear and complete.
+- **Example sentences:**
+  - The baby is crying because her toy fell under the cot. _(focus: because her toy fell under the cot)_
+  - Kabir wore gloves because the handles were hot. _(focus: because the handles were hot)_
+  - Because the river had flooded, the ferry stopped running. _(focus: Because the river had flooded)_
+  - "Why are you late?" "Because the bus broke down." _(focus: Because the bus broke down)_
+  - I took an umbrella. Because the sky was grey.
+  - Because the bike was cheap, he didn't buy it. _(focus: Because the bike was cheap)_
+
+### 4.2.12 Although and Though
+
+- **Pages:** True Anyway · Although + Clause · Although at the Start · Though Means Although · Though at the End · Not Although … But · Although and Though: Recap
+- **Key takeaways:** Although shows a contrast. · The main idea is true anyway. · Contrast first, then the main idea. · A little less formal. · In speech, it can end the sentence. · One contrast word is enough. · Contrast with one word.
+- **Example sentences:**
+  - Although the shop was tiny, it sold everything. _(focus: Although the shop was tiny)_
+  - We enjoyed the trip although it rained every day. _(focus: although it rained every day)_
+  - Although Nani is eighty, she walks to the market every morning. _(focus: Although Nani is eighty)_
+  - Though the tea was strong, Dad drank two cups. _(focus: Though the tea was strong)_
+  - The film was long. It was funny, though. _(focus: funny, though)_
+  - Although the bus was late, but we reached on time.
+
+### 4.2.13 Even Though
+
+- **Pages:** A Stronger Although · Even Though + a Fact · Early but Still Late · Plain or Strong? · Ninety and Still Cycling · Even Though, Not Even · Even Though: Recap
+- **Key takeaways:** Even though adds force. · The fact is true, and still … · A fact that did not help. · Even though is stronger. · A strong surprise at the end. · Even alone cannot join clauses. · A fact, and a strong contrast.
+- **Example sentences:**
+  - Even though it was midnight, the market was busy. _(focus: Even though it was midnight)_
+  - Kiran went to school even though he had a cold. _(focus: even though he had a cold)_
+  - Even though we left early, we missed the ferry. _(focus: Even though we left early)_
+  - Although the exam was hard, Tara passed.
+  - Even though the exam was very hard, Tara got full marks.
+  - Grandpa still cycles to the farm even though he is ninety. _(focus: even though he is ninety)_
+  - Even it was raining, we played outside.
+
+### 4.2.14 While and Whereas
+
+- **Pages:** At the Same Time, or in Contrast · While for Time · While in Requests · Whereas for Contrast · Same Time or Contrast? · A Comma Before Whereas · While and Whereas: Recap
+- **Key takeaways:** While has two uses. · During the time that. · Hold it while I … · Two facts side by side. · Read both clauses. · Comma for contrast. · Time or contrast.
+- **Example sentences:**
+  - The milk boiled over while Mum was on the phone. _(focus: while Mum was on the phone)_
+  - Ravi hummed a tune while he was painting the gate. _(focus: while he was painting the gate)_
+  - Please hold the ladder while I change the bulb. _(focus: while I change the bulb)_
+  - My sister loves maths, whereas I prefer history. _(focus: whereas I prefer history)_
+  - Dad cooked while we laid the table.
+  - Dad likes rice, while Mum prefers rotis.
+  - Coffee keeps me awake, whereas tea calms me down. _(focus: whereas tea calms me down)_
+
+### 4.2.15 If and Unless
+
+- **Pages:** Words for Conditions · If + Condition · If for Facts · Unless Means If Not · If … Not or Unless? · No Not After Unless · If and Unless: Recap
+- **Key takeaways:** If and unless set a condition. · The main idea depends on it. · Always true when the condition is met. · One word for if … not. · Same meaning. · Unless is already negative. · If for a condition; unless for if not.
+- **Example sentences:**
+  - If the chemist is still open, pick up some cough syrup. _(focus: If the chemist is still open)_
+  - We'll fly the kite if the wind picks up. _(focus: if the wind picks up)_
+  - If you mix blue and yellow paint, you get green. _(focus: If you mix blue and yellow paint)_
+  - You can't enter the pool unless you wear a cap. _(focus: unless you wear a cap)_
+  - If it doesn't rain, the match will go ahead.
+  - Unless it rains, the match will go ahead.
+  - Unless you don't water the plants, they will die.
+
+### 4.2.16 Since
+
+- **Pages:** Since Joining Clauses · Since for a Reason · A Birthday Treat · Since for a Starting Time · Since We Last Met · Since or Because? · Since: Recap
+- **Key takeaways:** Since can give a reason or a starting time. · A reason the listener knows. · Since at the start. · Present perfect + since + past. · Change from a starting point. · Because for a new reason. · Reason or starting time.
+- **Example sentences:**
+  - Since you're already up, could you feed the goldfish? _(focus: Since you're already up)_
+  - Since the shop was shut, we bought snacks at the station. _(focus: Since the shop was shut)_
+  - Since it's your birthday, you can choose the film. _(focus: Since it's your birthday)_
+  - We have lived here since I was five. _(focus: since I was five)_
+  - Arjun has grown a lot since we last met. _(focus: since we last met)_
+  - Since we all know the way, let's walk.
+  - We walked because the bus never came.
+
+### 4.2.17 As
+
+- **Pages:** A Small Word, Three Meanings · As for a Reason · As You Are the Oldest · As for the Same Moment · As the Curtain Rose · As for Manner · As: Recap
+- **Key takeaways:** Reason, time or manner. · Often at the start. · A reason everyone can see. · As = while, when. · Two things together. · In the way that. · Reason, time, manner.
+- **Example sentences:**
+  - As the hall was full, some people stood outside. _(focus: As the hall was full)_
+  - As it was getting dark, the children headed home. _(focus: As it was getting dark)_
+  - As you are the oldest, you can carry the keys. _(focus: As you are the oldest)_
+  - The phone rang just as I was leaving. _(focus: just as I was leaving)_
+  - As the curtain rose, the audience fell silent. _(focus: As the curtain rose)_
+  - Fold the paper as I showed you. _(focus: as I showed you)_
+  - Do as your coach says. _(focus: as your coach says)_
+
+### 4.2.18 Before and After
+
+- **Pages:** Putting Events in Order · Before + Clause · Before at the Start · After + Clause · After + Had Finished · Ate First or Left First? · Before and After: Recap
+- **Key takeaways:** Before and after join clauses in time order. · The main action comes earlier. · Before-clause first, then a comma. · The main action comes later. · Stress that it was finished first. · Before and after give opposite orders. · Order of events.
+- **Example sentences:**
+  - Rinse the spinach before you chop it. _(focus: before you chop it)_
+  - Switch off the geyser before you leave the house. _(focus: before you leave the house)_
+  - Before the guests arrived, Mum lit the diyas. _(focus: Before the guests arrived)_
+  - We went for a walk after the rain stopped. _(focus: after the rain stopped)_
+  - After Leela had finished her homework, she watched TV. _(focus: After Leela had finished her homework)_
+  - Ravi ate before he left.
+  - Ravi ate after he left.
+
+### 4.2.19 Until and Till
+
+- **Pages:** Up to That Moment · Until + Clause · Until Your Name Is Called · Not … Until · Understanding Came Later · Till · Until and Till: Recap
+- **Key takeaways:** Until marks the end point. · The action goes on up to that time. · Present for the future. · Only at that time, not before. · Not before then. · Same as until, more informal. · Up to that time.
+- **Example sentences:**
+  - Keep stirring the milk until it thickens. _(focus: until it thickens)_
+  - We sheltered under the bridge until the storm passed. _(focus: until the storm passed)_
+  - Please wait here until your name is called. _(focus: until your name is called)_
+  - The baby didn't sleep until we sang to her. _(focus: until we sang to her)_
+  - I didn't understand the joke until Ravi explained it. _(focus: until Ravi explained it)_
+  - Let's play till it gets dark. _(focus: till it gets dark)_
+
+### 4.2.20 When and Whenever
+
+- **Pages:** One Time or Every Time? · When for One Time · Interrupted by When · Whenever Means Every Time · One Visit or Every Visit? · Whenever Means Any Time · When and Whenever: Recap
+- **Key takeaways:** When and whenever give time. · At the time that. · A longer action, then a short one. · Every time it happens. · Whenever = every time. · Whenever you like. · One time, every time, any time.
+- **Example sentences:**
+  - Call me when you reach the station. _(focus: when you reach the station)_
+  - The crowd cheered when the captain walked out. _(focus: when the captain walked out)_
+  - Grandpa was napping on the sofa when the parcel arrived. _(focus: when the parcel arrived)_
+  - Whenever it rains, our roof leaks. _(focus: Whenever it rains)_
+  - When I visited Nani, she made kheer.
+  - Whenever I visit Nani, she makes kheer.
+  - Come round whenever you like. _(focus: whenever you like)_
+
+### 4.2.21 As Soon As
+
+- **Pages:** Right Away · Immediately After · The Tin and the Cat · When or As Soon As? · Asleep Straight Away · At the Start or the End · As Soon As: Recap
+- **Key takeaways:** As soon as means immediately. · No delay. · One thing straight after another. · As soon as is faster. · A quick reaction. · Comma after it at the start. · Immediately after.
+- **Example sentences:**
+  - As soon as the bell rang, the children rushed out. _(focus: As soon as the bell rang)_
+  - Dad called the plumber as soon as he saw the leak. _(focus: as soon as he saw the leak)_
+  - As soon as I opened the tin, the cat appeared. _(focus: As soon as I opened the tin)_
+  - Tell me when you finish.
+  - Tell me as soon as you finish.
+  - The baby fell asleep as soon as the car started moving. _(focus: as soon as the car started moving)_
+  - As soon as you land, send us a message. _(focus: As soon as you land)_
+
+### 4.2.22 Once
+
+- **Pages:** After That Happens · Once Means As Soon As · Once It Found Its Basket · Once You Have Signed · Once Everyone Has Finished · A Comma After a Once-Clause · Once: Recap
+- **Key takeaways:** Once can join a time clause. · As soon as, or after. · Once at the end. · Finished first, then the next step. · Wait for the first action to end. · At the start, add a comma. · As soon as, after, finished first.
+- **Example sentences:**
+  - Once the paint dries, we can hang the pictures. _(focus: Once the paint dries)_
+  - Once the guests had left, we sat down to eat. _(focus: Once the guests had left)_
+  - The puppy calmed down once it found its basket. _(focus: once it found its basket)_
+  - Once you have signed the form, give it to the clerk. _(focus: Once you have signed the form)_
+  - We'll order dessert once everyone has finished the main course. _(focus: once everyone has finished)_
+  - Once the rain stops, the ferry will sail. _(focus: Once the rain stops)_
+
+### 4.2.23 Whether
+
+- **Pages:** A Yes-or-No Question Inside a Sentence · Whether After Wonder and Decide · Still Deciding · Whether After a Preposition · Depends On Whether · Whether at the Start · Whether: Recap
+- **Key takeaways:** Whether holds the question. · A yes-or-no question inside. · Whether after decide. · About whether, not about if. · Not depends on if. · Whether can be the subject. · Yes-or-no, after prepositions, as a subject.
+- **Example sentences:**
+  - I'm not sure whether the museum is open today. _(focus: whether the museum is open today)_
+  - Nisha wondered whether the parcel had arrived. _(focus: whether the parcel had arrived)_
+  - We haven't decided whether we should repaint the kitchen. _(focus: whether we should repaint the kitchen)_
+  - We argued about whether the shop would deliver. _(focus: about whether the shop would deliver)_
+  - It depends on if the bus is on time.
+  - Whether the match goes ahead depends on the weather. _(focus: Whether the match goes ahead)_
+
+### 4.2.24 So That
+
+- **Pages:** Saying Why With a Clause · So That + Clause · A Note on My Hand · Can and Will, Could and Would · Good Seats · Purpose or Result? · So That: Recap
+- **Words shown in more than one job:** so
+- **Key takeaways:** So that gives the purpose. · Why someone does something. · Purpose in the past. · A modal often follows so that. · Could for the past. · So that = purpose; so = result. · Purpose with a clause.
+- **Example sentences:**
+  - Speak louder so that the back row can hear you. _(focus: so that the back row can hear you)_
+  - Dad fixed a lock on the gate so that the goats can't get out. _(focus: so that the goats can't get out)_
+  - I wrote the date on my hand so that I wouldn't forget. _(focus: so that I wouldn't forget)_
+  - Leave the porch light on so that we can find the door. _(focus: so that we can find the door)_
+  - We left early so that we could get good seats. _(focus: so that we could get good seats)_
+  - We left early so that we could catch the bus.
+  - We left early, so we caught the bus.
+
+### 4.2.25 In Order That
+
+- **Pages:** A Formal Purpose Clause · In Order That + Clause · Notices and Signs · May and Might · Might in the Past · In Order That or In Order To? · In Order That: Recap
+- **Key takeaways:** In order that is formal. · More formal than so that. · Formal purposes. · Formal modals after in order that. · Might after a past verb. · Clause or base verb. · Formal purpose with a clause.
+- **Example sentences:**
+  - The road was closed in order that repairs could be done. _(focus: in order that repairs could be done)_
+  - The school sent letters home in order that parents would know about the trip. _(focus: in order that parents would know)_
+  - Notices were put up in order that visitors could find the exit. _(focus: in order that visitors could find the exit)_
+  - Seats are numbered in order that guests may find them quickly. _(focus: in order that guests may find them quickly)_
+  - The meeting was moved in order that everyone might attend. _(focus: in order that everyone might attend)_
+  - We spoke slowly in order that everyone could follow.
+  - We spoke slowly in order to help everyone follow.
+
+### 4.2.26 Provided That and Providing That
+
+- **Pages:** On One Condition · Provided That Means Only If · Camping by the Lake · Providing, With or Without That · Provided the Chairs Are Back · Present for the Future · Provided That: Recap
+- **Key takeaways:** Provided that sets a strict condition. · Nothing happens without the condition. · Provided that at the start. · Same meaning; that can go. · Provided without that. · No will after provided that. · Only if, with the present.
+- **Example sentences:**
+  - You can borrow my bike provided that you bring it back by six. _(focus: provided that you bring it back by six)_
+  - The trip will go ahead provided that twenty pupils sign up. _(focus: provided that twenty pupils sign up)_
+  - Provided that the weather is fine, we'll camp by the lake. _(focus: Provided that the weather is fine)_
+  - Providing you water it every day, the plant will flower. _(focus: Providing you water it every day)_
+  - You may use the hall provided the chairs are put back. _(focus: provided the chairs are put back)_
+  - The shop will deliver provided that the order is over 500 rupees. _(focus: provided that the order is over 500 rupees)_
+
+### 4.2.27 As Long As
+
+- **Pages:** Only If, or the Whole Time · As Long As Means Only If · Beating the Traffic · For the Whole Time That · While the Car Moved · The Whole Time or Right After? · As Long As: Recap
+- **Words shown in more than one job:** as
+- **Key takeaways:** As long as has two meanings. · Less formal than provided that. · A condition at the start. · As long as I live. · The whole time, then it stops. · Long is not soon. · Only if, or the whole time.
+- **Example sentences:**
+  - You can stay up late as long as you're quiet. _(focus: as long as you're quiet)_
+  - Dogs are allowed in the park as long as they are on a lead. _(focus: as long as they are on a lead)_
+  - As long as we leave by seven, we'll beat the traffic. _(focus: As long as we leave by seven)_
+  - I'll remember this day as long as I live. _(focus: as long as I live)_
+  - The puppy slept as long as the car was moving. _(focus: as long as the car was moving)_
+  - The baby smiled as long as the music played.
+  - The baby smiled as soon as the music played.
+
+### 4.2.28 Even If
+
+- **Pages:** True Either Way · Even If + a Possibility · Too Late to Catch It · Maybe or Really? · Even If He Wins · Depends On It, or True Anyway? · Even If: Recap
+- **Words shown in more than one job:** even, if
+- **Key takeaways:** Even if: it does not matter. · Whether or not it happens. · Even if at the start. · Even if = maybe; even though = it is true. · An unlikely possibility. · If = depends; even if = anyway. · Possibility, true anyway.
+- **Example sentences:**
+  - Even if it rains, the parade will go ahead. _(focus: Even if it rains)_
+  - I'll finish the painting even if it takes all night. _(focus: even if it takes all night)_
+  - Even if you run, you won't catch the bus now. _(focus: Even if you run)_
+  - Even if the shop is closed, we'll still have a nice walk.
+  - Even though the shop was closed, we had a nice walk.
+  - Even if Grandpa wins the lottery, he won't leave his village. _(focus: Even if Grandpa wins the lottery)_
+  - If it's cold, we'll light a fire.
+  - Even if it's cold, we'll swim.
+
+### 4.2.29 Correlative Conjunctions
+
+- **Pages:** Joining Words That Work in Pairs · Five Pairs · Pairs at Work · Fixed Halves · Not Neither … Or · Match the Parts · Correlative Conjunctions: Recap
+- **Key takeaways:** Correlatives come in pairs. · Each pair has its own meaning. · Neither … nor; not only … but also. · Neither with nor; either with or. · Neither needs nor. · The same form after each half. · Fixed pairs, matching parts.
+- **Example sentences:**
+  - We can either walk or cycle to the lake. _(focus: either walk or cycle)_
+  - Neither the map nor the guidebook showed the path. _(focus: Neither the map nor the guidebook)_
+  - Not only the kids but also their parents loved the show. _(focus: Not only the kids but also their parents)_
+  - Either Amma or Appa will pick you up. _(focus: Either Amma or Appa)_
+  - Neither Ravi or Leela came to practice.
+  - You can either call me or an email.
+
+### 4.2.30 Both...And
+
+- **Pages:** This One and That One · Both … And With Nouns · Loved by Both · Both … And With Adjectives · Both Cooks and Cleans · Both … And, Not Both … As Well As · Both … And: Recap
+- **Key takeaways:** Both … and stresses two together. · Two things, both included. · Both … and after a verb. · Both light and waterproof. · Both … and with verbs. · Both pairs with and. · Two together, with and.
+- **Example sentences:**
+  - Both Kavya and her cousin play the sitar. _(focus: Both Kavya and her cousin)_
+  - Both rice and wheat grow in this valley. _(focus: Both rice and wheat)_
+  - The film was loved by both children and grown-ups. _(focus: both children and grown-ups)_
+  - This raincoat is both light and waterproof. _(focus: both light and waterproof)_
+  - Grandpa both cooks and cleans on Sundays. _(focus: both cooks and cleans)_
+  - She speaks both Tamil as well as Hindi.
+
+### 4.2.31 Either...Or
+
+- **Pages:** One or the Other · Either … Or Gives a Choice · Either at the Start · Either … Or With Verbs · Two Possible Reasons · Either … Or as a Warning · Either … Or: Recap
+- **Key takeaways:** Either … or offers two choices. · One of two. · Two people, one will do it. · Either call or text. · Either … or with clauses. · Do this, or that will happen. · A choice, or a warning.
+- **Example sentences:**
+  - You can have either idli or dosa for breakfast. _(focus: either idli or dosa)_
+  - We'll meet either at the gate or in the canteen. _(focus: either at the gate or in the canteen)_
+  - Either Kiran or Tara will read the poem. _(focus: Either Kiran or Tara)_
+  - You can either call or text me. _(focus: either call or text)_
+  - Either the shop has closed, or the owner is on holiday. _(focus: Either the shop has closed, or the owner is on holiday)_
+  - Either you tidy your room, or you stay home tonight. _(focus: Either you tidy your room, or you stay home tonight)_
+
+### 4.2.32 Neither...Nor
+
+- **Pages:** Not This and Not That · None of the Two · Nothing Found · Neither … Nor or Not … Or? · Neither Stamps Nor Envelopes · Neither … Nor With Verbs and Adjectives · Neither … Nor: Recap
+- **Key takeaways:** Neither … nor: none of two. · Neither one, nor the other. · Neither … nor after a verb. · Same meaning, two forms. · A shop that sells neither. · Neither read nor write. · None of two.
+- **Example sentences:**
+  - Neither the fridge nor the oven was working. _(focus: Neither the fridge nor the oven)_
+  - Neither Arun nor Kavya knew the answer. _(focus: Neither Arun nor Kavya)_
+  - We found neither the keys nor the wallet. _(focus: neither the keys nor the wallet)_
+  - I like neither tea nor coffee.
+  - I don't like tea or coffee.
+  - The kiosk sells neither stamps nor envelopes. _(focus: neither stamps nor envelopes)_
+  - The old farmer could neither read nor write. _(focus: neither read nor write)_
+  - The room was neither warm nor cold. _(focus: neither warm nor cold)_
+
+### 4.2.33 Not Only...But Also
+
+- **Pages:** And Something More · Adding a Stressed Second Idea · Players and Coach · But … As Well · But … Too · Put Not Only in the Right Place · Not Only … But Also: Recap
+- **Key takeaways:** Not only … but also adds with force. · Stress the second idea. · With nouns. · Too or as well can replace also. · Too at the end. · Just before the part it adds to. · Add, stress, match.
+- **Example sentences:**
+  - Tara not only paints but also writes poems. _(focus: not only paints but also writes poems)_
+  - The new library is not only bigger but also quieter. _(focus: not only bigger but also quieter)_
+  - Not only the players but also the coach got a medal. _(focus: Not only the players but also the coach)_
+  - Ravi not only fixed the bike but cleaned it as well. _(focus: not only fixed the bike but cleaned it as well)_
+  - He not only baked the bread but sliced it too. _(focus: not only baked the bread but sliced it too)_
+  - Priya not only plays the piano but also the violin.
+
+### 4.2.34 Whether...Or
+
+- **Pages:** This or That? · Whether … Or for Two Choices · Drive or Take the Train? · It Doesn't Matter Which · Sunny or Cloudy · Whether or Not · Whether … Or: Recap
+- **Key takeaways:** Whether … or names two choices. · Two options inside a sentence. · Whether + to + verb. · Whether … or at the start. · The main idea is true either way. · No matter if it happens. · Two choices, either way.
+- **Example sentences:**
+  - I can't decide whether to stay or go. _(focus: whether to stay or go)_
+  - Meena asked whether we wanted tea or coffee. _(focus: whether we wanted tea or coffee)_
+  - We haven't decided whether to drive or take the train. _(focus: whether to drive or take the train)_
+  - Whether you win or lose, enjoy the game. _(focus: Whether you win or lose)_
+  - Whether it's sunny or cloudy, the market opens at six. _(focus: Whether it's sunny or cloudy)_
+  - Whether or not you agree, the rule stays. _(focus: Whether or not you agree)_
+  - We'll go whether it rains or not. _(focus: whether it rains or not)_
+
+### 4.2.35 Rather...Than
+
+- **Pages:** Saying What You Prefer · Would Rather + Verb + Than + Verb · A Comic or TV? · Rather Than = Instead Of · Cycle Rather Than Drive · Would Rather Stay, Not Would Rather To Stay · Rather … Than: Recap
+- **Key takeaways:** Rather … than shows preference. · Two base verbs. · One choice over another. · Two nouns or two verbs. · Two verbs. · No to after would rather. · Preference with base verbs.
+- **Example sentences:**
+  - I'd rather walk than wait for the bus. _(focus: I'd rather walk than wait)_
+  - Grandma would rather cook at home than eat out. _(focus: would rather cook at home than eat out)_
+  - Nikhil would rather read a comic than watch TV. _(focus: would rather read a comic than watch TV)_
+  - Let's have juice rather than fizzy drinks. _(focus: juice rather than fizzy drinks)_
+  - She chose to cycle rather than drive. _(focus: cycle rather than drive)_
+  - I would rather to stay home.
 
