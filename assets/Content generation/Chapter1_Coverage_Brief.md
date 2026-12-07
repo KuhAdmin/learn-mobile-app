@@ -4482,3 +4482,51 @@ Do not reuse any sentence, focus word, page title or key takeaway listed below. 
   - The lid of the biscuit tin is stuck. _(focus: The lid of the biscuit tin)_
   - The new teacher from Shillong speaks four languages. _(focus: The new teacher from Shillong)_
 
+### 4.3.3 Verb Phrases
+
+- **Pages:** More Than One Verb Word · Helpers + Main Verb · Three-Word Verb Phrases · Words That Sit Inside · Not in the Middle · Split by the Subject · Verb Phrases: Recap
+- **Key takeaways:** A verb phrase can have several words. · The main verb comes last. · Modal + have + participle. · Not and never are not part of it. · Leave not out of the verb phrase. · Questions put the subject inside. · Helpers + main verb.
+- **Example sentences:**
+  - The guests have been waiting for an hour. _(focus: have been waiting)_
+  - Our team will be playing in the final. _(focus: will be playing)_
+  - The parcel should have arrived by now. _(focus: should have arrived)_
+  - Arun has never tasted dragon fruit. _(focus: has never tasted)_
+  - The baby was not sleeping well. _(focus: was not sleeping)_
+  - Has your brother finished his exams? _(focus: Has your brother finished)_
+
+### 4.3.4 Adjective Phrases
+
+- **Pages:** An Adjective and Its Company · A Degree Word Before · Slightly Easier · A Prepositional Phrase After · To + Verb After · A Long Phrase Goes After the Noun · Adjective Phrases: Recap
+- **Key takeaways:** An adjective can head a phrase. · How much of the quality. · Degree words with comparatives. · Keen on cricket. · Eager to open. · A basket full of guavas. · Before, head, after.
+- **Example sentences:**
+  - The water in the old bucket was surprisingly warm. _(focus: surprisingly warm)_
+  - Our new puppy is incredibly playful. _(focus: incredibly playful)_
+  - The second test was slightly easier. _(focus: slightly easier)_
+  - Kiran is very keen on cricket. _(focus: very keen on cricket)_
+  - The children were eager to open their presents. _(focus: eager to open their presents)_
+  - We found a basket full of ripe guavas. _(focus: full of ripe guavas)_
+
+### 4.3.5 Adverb Phrases
+
+- **Pages:** An Adverb and Its Company · Degree Word Plus Adverb · Quite Often · Too + Adverb · Adverb + Enough · More … Than · Adverb Phrases: Recap
+- **Key takeaways:** An adverb can head a phrase. · How much of the manner. · Degree words with frequency. · More than is good. · Enough comes after. · Comparing two actions. · Degree word + adverb.
+- **Example sentences:**
+  - The old bus climbed the hill very slowly. _(focus: very slowly)_
+  - Meera finished the puzzle surprisingly quickly. _(focus: surprisingly quickly)_
+  - We visit the farm quite often. _(focus: quite often)_
+  - The speaker talked much too quickly. _(focus: much too quickly)_
+  - Ravi didn't pedal quickly enough to reach the ferry. _(focus: quickly enough)_
+  - Tara writes more neatly than her brother. _(focus: more neatly than her brother)_
+
+### 4.3.6 Prepositional Phrases
+
+- **Pages:** Three More Uses · After Be · In a Good Mood · A Phrase Inside a Phrase · Three Phrases Deep · A Phrase at the Start · More Phrase Uses: Recap
+- **Key takeaways:** After be, nested, at the start. · The phrase completes the sentence. · A state after be. · The object has its own phrase. · Phrases can keep nesting. · Comma after a long one. · After be, nested, first.
+- **Example sentences:**
+  - The spare key is under the flowerpot. _(focus: under the flowerpot)_
+  - Our school trip is on Friday. _(focus: on Friday)_
+  - Everyone was in a cheerful mood after the match. _(focus: in a cheerful mood)_
+  - We stayed at the hotel near the lake. _(focus: at the hotel near the lake)_
+  - Grandma lives in the house at the end of the lane. _(focus: in the house at the end of the lane)_
+  - In the middle of the night, the dog began to bark. _(focus: In the middle of the night)_
+
