@@ -4977,3 +4977,268 @@ Do not reuse any sentence, focus word, page title or key takeaway listed below. 
   - The man who was holding the umbrella waved. _(focus: who was holding the umbrella)_
   - Although the shop was closed, the owner let us in. _(focus: Although the shop was closed)_
 
+### 4.4.25 Clause Identification and Common Errors
+
+- **Pages:** Every Clause, Found and Named · Five Steps to Find Clauses · Five Steps in Practice · Name It by Its Job · All Three in One Sentence · No Extra Subject · Add the Main Verb · Clause Check: Recap
+- **Key takeaways:** Find, name, fix. · Start with the finite verbs. · Three verbs, three clauses. · What, which one, when or why. · One of each kind. · The main clause already has one. · A noun + relative clause is not a sentence. · Verbs first, then jobs.
+- **Example sentences:**
+  - When the guests arrived, Mum served the snacks that she had made. _(focus: When the guests arrived, Mum served the snacks, that she had made)_
+  - The man who sells mangoes says that the season has ended. _(focus: who sells mangoes, that the season has ended)_
+  - Whoever finds my wallet, which is brown, will get a reward when they return it. _(focus: Whoever finds my wallet, which is brown, when they return it)_
+  - The girl who sits next to me she is new.
+  - The bag that I bought from the market last Sunday.
+
+### 4.5.1 Introduction to Conditional Sentences
+
+- **Pages:** Sentences That Depend on Something · If-Clause and Main Clause · If-Clause Second · Real or Imagined? · A Real Chance or a Dream? · Four Types · Conditionals: Recap
+- **Key takeaways:** A result depends on a condition. · Which half is which. · The condition can come last. · Possible, or only in the mind. · The verb forms show which. · Zero, first, second, third. · Condition, result, type.
+- **Example sentences:**
+  - If the monsoon is late, the farmers will worry. _(focus: If the monsoon is late, the farmers will worry)_
+  - If you leave chocolate in the sun, it melts. _(focus: If you leave chocolate in the sun, it melts)_
+  - We'll eat on the terrace if the evening is cool. _(focus: if the evening is cool)_
+  - If I had wings, I would fly to school. _(focus: If I had wings)_
+  - If it snows tonight, we'll build a snowman.
+  - If it snowed in Chennai, we'd build a snowman.
+
+### 4.5.2 The Structure of Conditional Sentences
+
+- **Pages:** How the Halves Fit Together · The Four Tense Pairs · A Third Conditional Pair · Will Stays in the Result · Would Stays in the Result · Commands and Questions · Conditional Structure: Recap
+- **Key takeaways:** Each type has its own verb pair. · If-clause | result clause. · Had + past participle, would have. · Present in the if-clause. · Past in the if-clause. · The result can ask or tell. · Pairs, if-clause, results.
+- **Example sentences:**
+  - If you finish your homework, you can watch a film. _(focus: If you finish your homework, you can watch a film)_
+  - If the river had flooded, the bridge would have collapsed. _(focus: had flooded, would have collapsed)_
+  - If it gets cold tonight, I'll light the heater. _(focus: If it gets cold tonight)_
+  - If we had a bigger flat, we would get a dog. _(focus: If we had a bigger flat)_
+  - If you see Grandpa, give him this letter. _(focus: give him this letter)_
+  - What will you do if the shop is closed? _(focus: What will you do)_
+
+### 4.5.3 Zero Conditional
+
+- **Pages:** Always the Same Result · If + Present, Present · Plants First · Facts and Truths · Routines and Habits · If or When? · Zero Conditional: Recap
+- **Key takeaways:** Zero: the result always follows. · Both halves in the present. · Result before condition. · Science and nature. · What always happens for someone. · Almost the same here. · Present + present, always.
+- **Example sentences:**
+  - If you press this switch, the fan starts. _(focus: If you press this switch, the fan starts)_
+  - If you add lemon to milk, it curdles. _(focus: If you add lemon to milk, it curdles)_
+  - Plants wilt if they get no light. _(focus: Plants wilt, if they get no light)_
+  - If metal gets hot, it expands. _(focus: If metal gets hot, it expands)_
+  - If Grandpa wakes early, he walks to the temple. _(focus: If Grandpa wakes early, he walks to the temple)_
+  - If I eat peanuts, I sneeze.
+  - When I eat peanuts, I sneeze.
+
+### 4.5.4 First Conditional
+
+- **Pages:** A Real Chance in the Future · If + Present, Will + Base · Will Before If · Promises · Warnings · Always or This Time? · First Conditional: Recap
+- **Key takeaways:** First: likely to happen. · Will goes in the result. · Will first, if second. · If you …, I will …. · You'll get hurt. · Zero for always; first for one event. · Present + will.
+- **Example sentences:**
+  - If the train is on time, we will reach Pune by noon. _(focus: If the train is on time, we will reach Pune by noon)_
+  - If Asha practises every day, she will win the contest. _(focus: If Asha practises every day, she will win the contest)_
+  - We'll get wet if we walk home. _(focus: We'll get wet, if we walk home)_
+  - If you help me with the dishes, I'll take you to the fair. _(focus: I'll take you to the fair)_
+  - If you touch that wire, you'll get a shock. _(focus: you'll get a shock)_
+  - If you leave milk out, it goes sour.
+  - If you leave the milk out tonight, it will go sour.
+
+### 4.5.5 Second Conditional
+
+- **Pages:** Imagining the Present · If + Past, Would + Base · A Question With Would · Not True or Very Unlikely · Very Unlikely · Were for Every Person · Second Conditional: Recap
+- **Key takeaways:** Second: not true now. · The past shows imagined, not past time. · What would you …? · Dreams and impossibilities. · Possible, but not expected. · If she were, if it were. · Past + would, imagined.
+- **Example sentences:**
+  - If I had a garden, I would grow tomatoes. _(focus: If I had a garden, I would grow tomatoes)_
+  - If Ravi lived nearer, he would visit more often. _(focus: If Ravi lived nearer, he would visit more often)_
+  - What would you buy if you won a lakh of rupees? _(focus: What would you buy, if you won a lakh of rupees)_
+  - If cats could talk, they would complain all day. _(focus: If cats could talk)_
+  - If I met the Prime Minister, I would ask about schools. _(focus: If I met the Prime Minister)_
+  - If my sister were here, she would know the answer. _(focus: If my sister were here)_
+
+### 4.5.6 Third Conditional
+
+- **Pages:** Imagining a Different Past · Had + Past Participle, Would Have · A Near Miss · Regrets · Soaked · Hadn't and Wouldn't Have · Third Conditional: Recap
+- **Key takeaways:** Third: it did not happen. · Both halves look back. · Result first. · Wishing the past were different. · A small regret. · Negatives in both halves. · Look back with had and would have.
+- **Example sentences:**
+  - If we had left earlier, we would have caught the train. _(focus: If we had left earlier, we would have caught the train)_
+  - If Kiran had studied, he would have passed. _(focus: If Kiran had studied, he would have passed)_
+  - The cake would have burnt if Mum had not checked it. _(focus: The cake would have burnt, if Mum had not checked it)_
+  - If I had saved my pocket money, I would have bought the bike. _(focus: If I had saved my pocket money)_
+  - If we had brought umbrellas, we wouldn't have got soaked. _(focus: we wouldn't have got soaked)_
+  - If the alarm hadn't rung, I wouldn't have woken up. _(focus: If the alarm hadn't rung, I wouldn't have woken up)_
+
+### 4.5.7 Mixed Conditionals
+
+- **Pages:** Two Different Times · Past Condition, Present Result · A Bare Garden Today · Present Condition, Past Result · Too Shy to Join · Result Then or Result Now? · Mixed Conditionals: Recap
+- **Key takeaways:** Condition and result at different times. · Had + past participle, would + base. · Today, not then. · Past form, would have. · A lasting trait, a past result. · Check when the result happens. · Mix the times.
+- **Example sentences:**
+  - If I had taken the job in Mumbai, I would be living by the sea now. _(focus: If I had taken the job in Mumbai, I would be living by the sea now)_
+  - If Leela had caught the early bus, she would be here now. _(focus: If Leela had caught the early bus, she would be here now)_
+  - If we hadn't planted that tree, the garden would be bare today. _(focus: If we hadn't planted that tree, the garden would be bare today)_
+  - If I were braver, I would have spoken up at the meeting. _(focus: If I were braver, I would have spoken up at the meeting)_
+  - If Arun weren't so shy, he would have joined the drama club. _(focus: If Arun weren't so shy, he would have joined the drama club)_
+  - If I had slept well, I would have felt fresh yesterday.
+  - If I had slept well, I would feel fresh now.
+
+### 4.5.8 Real and Unreal Conditions
+
+- **Pages:** Possible or Imagined? · Two Groups · An Unreal Condition · The Speaker Decides · Likely or Unlikely? · The Past Form Shows Distance · Real and Unreal: Recap
+- **Key takeaways:** Real and unreal conditions. · Zero and first; second and third. · Not true. · How likely does it seem? · The choice shows belief. · Knew can mean now. · Real, unreal, distance.
+- **Example sentences:**
+  - If the parcel comes today, I'll open it at once. _(focus: If the parcel comes today)_
+  - If you finish your vegetables, you'll get dessert. _(focus: If you finish your vegetables)_
+  - If dinosaurs still lived, zoos would be very different. _(focus: If dinosaurs still lived)_
+  - If I win the quiz, I'll treat everyone. _(focus: If I win the quiz)_
+  - If our team wins the final, we'll have a party.
+  - If our team won the final, we'd have a party.
+  - If I knew her number, I would call her right now. _(focus: If I knew her number)_
+
+### 4.5.9 Unless
+
+- **Pages:** Unless Inside Conditionals · Unless in Zero and First · Book Today · If … Not When Imagined · Too Far Away · If … Not for Feelings · Unless in Conditionals: Recap
+- **Key takeaways:** Where unless fits best. · Real conditions. · Unless with will. · Second and third conditionals. · If … not in a second conditional. · Not unless. · Unless for real; if … not otherwise.
+- **Example sentences:**
+  - Unless the bakery opens early, we'll have toast for breakfast. _(focus: Unless the bakery opens early)_
+  - Seeds don't sprout unless they get warmth. _(focus: unless they get warmth)_
+  - You won't get a seat unless you book today. _(focus: unless you book today)_
+  - If it hadn't rained, we would have finished the match. _(focus: If it hadn't rained)_
+  - If Grandpa didn't live so far away, we would visit every week. _(focus: If Grandpa didn't live so far away)_
+  - I'll be disappointed if you don't come to my party. _(focus: if you don't come to my party)_
+
+### 4.5.10 Provided That and Providing That
+
+- **Pages:** Formal Conditions · On Condition That · Only If Her Sister Came · Assuming That · Assuming the Weather Holds · Rules With May and Can · Strict Conditions: Recap
+- **Key takeaways:** Relatives of provided that. · Formal and strict. · A condition set by a person. · Take it as true, then plan. · Plans that depend on it. · Provided that in notices. · On condition that, assuming.
+- **Example sentences:**
+  - You can borrow the camera on condition that you return it by Friday. _(focus: on condition that you return it by Friday)_
+  - The landlord agreed, on condition that we kept no pets. _(focus: on condition that we kept no pets)_
+  - Leela joined the trip on condition that her sister came too. _(focus: on condition that her sister came too)_
+  - Assuming the trains run, we'll be home by nine. _(focus: Assuming the trains run)_
+  - Assuming that it doesn't rain, the fair will open on Saturday. _(focus: Assuming that it doesn't rain)_
+  - Visitors may take photos provided that they do not use a flash. _(focus: provided that they do not use a flash)_
+
+### 4.5.11 As Long As
+
+- **Pages:** A Strict but Friendly Condition · So Long As · So Long As at the End · Permission With a Condition · Put the Chairs Back · If or As Long As? · As Long As in Conditionals: Recap
+- **Key takeaways:** As long as in conditionals. · Same meaning, a little formal. · A condition placed last. · Can or may + as long as. · May + as long as. · As long as is stricter. · So long as, permission, strength.
+- **Example sentences:**
+  - So long as you're careful, you can use the oven. _(focus: So long as you're careful)_
+  - So long as the bridge stays open, the buses will run. _(focus: So long as the bridge stays open)_
+  - The deal is fine so long as the price stays the same. _(focus: so long as the price stays the same)_
+  - You can use my laptop as long as you don't install anything. _(focus: as long as you don't install anything)_
+  - You may play in the hall as long as you put the chairs back. _(focus: as long as you put the chairs back)_
+  - You can go out if you finish your homework.
+  - You can go out as long as you finish your homework.
+
+### 4.5.12 Even If
+
+- **Pages:** It Would Not Make a Difference · Even If + Past, Would · Not Even If You Paid Me · Even If + Had, Would Have · The Vet Came Late · Will or Would After Even If? · Even If in Conditionals: Recap
+- **Key takeaways:** Even if in imagined conditions. · An imagined condition, no change. · Even if at the end. · A different past, the same result. · No change to the outcome. · Real chance or imagined. · No difference, real or imagined.
+- **Example sentences:**
+  - Even if I had a million rupees, I wouldn't buy that car. _(focus: Even if I had a million rupees)_
+  - Even if Ravi apologised, Meena wouldn't forgive him. _(focus: Even if Ravi apologised)_
+  - I wouldn't eat that curry even if you paid me. _(focus: even if you paid me)_
+  - Even if we had left earlier, we would have missed the train. _(focus: Even if we had left earlier)_
+  - Even if the vet had come sooner, the cat would have needed surgery. _(focus: Even if the vet had come sooner)_
+  - Even if it rains, we'll go.
+  - Even if it rained, we'd go.
+
+### 4.5.13 Only If
+
+- **Pages:** Nothing Without It · The One Condition · On the List · One Way or the Only Way? · Refunds · Only If at the Start · Only If: Recap
+- **Key takeaways:** Only if: the one condition. · Without it, nothing happens. · Only one way in. · Only if is stronger. · Rules often use only if. · Helper verb before the subject. · Necessary, strong, inverted at the start.
+- **Example sentences:**
+  - The gate opens only if you show your pass. _(focus: only if you show your pass)_
+  - The plant flowers only if it gets full sun. _(focus: only if it gets full sun)_
+  - You'll be allowed in only if your name is on the list. _(focus: only if your name is on the list)_
+  - I'll call you if I finish early.
+  - I'll call you only if I finish early.
+  - Tickets are refunded only if the show is cancelled. _(focus: only if the show is cancelled)_
+  - Only if you finish your homework will you get dessert. _(focus: Only if you finish your homework, will you get dessert)_
+
+### 4.5.14 Whether or Not
+
+- **Pages:** Either Way, the Same Result · Regardless of Whether · Proud Either Way · Present After Whether · Or Not at the End · One Case or Both? · Whether or Not in Conditionals: Recap
+- **Key takeaways:** Both cases lead to one result. · A little more formal. · Win or lose. · Will in the result. · Whether … or not. · Whether or not names both sides. · Either way.
+- **Example sentences:**
+  - Regardless of whether it rains, the fishermen set out at dawn. _(focus: Regardless of whether it rains)_
+  - The fee is the same regardless of whether you attend. _(focus: regardless of whether you attend)_
+  - Regardless of whether the team wins, the coach will be proud. _(focus: Regardless of whether the team wins)_
+  - Whether or not the band turns up, the fair will open at noon. _(focus: Whether or not the band turns up)_
+  - We will finish the mural whether the sun shines or not. _(focus: whether the sun shines or not)_
+  - Even if it rains, we will play.
+  - Whether or not it rains, we will play.
+
+### 4.5.15 In Case
+
+- **Pages:** Ready for What Might Happen · As a Precaution · In Case or If? · A Past Precaution · Extra Pakoras · Just in Case · In Case: Recap
+- **Key takeaways:** In case: a precaution. · Do it now; it might happen later. · Not the same. · Past after in case. · Ready for hungry guests. · Stress, or alone at the end. · Precaution, not if.
+- **Example sentences:**
+  - Take a torch in case the lights go out. _(focus: in case the lights go out)_
+  - Keep some cash in case the card machine is broken. _(focus: in case the card machine is broken)_
+  - I'll pack a jumper in case it gets cold.
+  - I'll wear a jumper if it gets cold.
+  - We booked a taxi in case the trains were late. _(focus: in case the trains were late)_
+  - Mum fried extra pakoras in case the visitors stayed for tea. _(focus: in case the visitors stayed for tea)_
+  - Take an umbrella, just in case. _(focus: just in case)_
+  - I saved the file twice just in case the laptop crashed. _(focus: just in case the laptop crashed)_
+
+### 4.5.16 Suppose and Supposing
+
+- **Pages:** Imagine That … · Suppose + Present · Rain on Sports Day · Suppose + Past · Moving to the Hills · Suppose We …? A Suggestion · Suppose: Recap
+- **Key takeaways:** Suppose sets up a situation. · Possible; will in the result. · Planning ahead. · Less likely; would in the result. · A dream situation. · A polite idea. · Possible, imagined, suggestion.
+- **Example sentences:**
+  - Supposing the bus doesn't come, how will we get home? _(focus: Supposing the bus doesn't come)_
+  - Suppose the shop is closed, what will we do? _(focus: Suppose the shop is closed)_
+  - Supposing it rains on sports day, where will the races be held? _(focus: Supposing it rains on sports day)_
+  - Suppose you found a wallet on the road, what would you do? _(focus: Suppose you found a wallet on the road)_
+  - Supposing we moved to the hills, would you miss the sea? _(focus: Supposing we moved to the hills)_
+  - Suppose we left a little earlier? _(focus: Suppose we left a little earlier)_
+  - Suppose we tried the other road? _(focus: Suppose we tried the other road)_
+
+### 4.5.17 What If
+
+- **Pages:** Asking What Could Happen · What If + Present · A Closed Bridge · What If + Past · Breathing Underwater · What If + Past Perfect · What If: Recap
+- **Key takeaways:** What if asks about a possibility. · A worry about the future. · Planning for trouble. · An imagined or new idea. · Pure imagination. · A past that might have been different. · Worry, idea, look back.
+- **Example sentences:**
+  - What if the ferry doesn't run tomorrow? _(focus: What if the ferry doesn't run tomorrow)_
+  - What if nobody comes to my party? _(focus: What if nobody comes to my party)_
+  - What if the bridge is closed when we get there? _(focus: What if the bridge is closed)_
+  - What if we painted the whole room yellow? _(focus: What if we painted the whole room yellow)_
+  - What if humans could breathe underwater? _(focus: What if humans could breathe underwater)_
+  - What if we had missed that train? _(focus: What if we had missed that train)_
+
+### 4.5.18 If Only
+
+- **Pages:** A Strong Wish · If Only + Past · Grandma Far Away · If Only + Past Perfect · The Last Bus · If Only + Could · If Only: Recap
+- **Key takeaways:** If only shows strong feeling. · Now is not as we want. · Missing someone. · A regret. · A negative regret. · A wish about ability. · Wish, regret, ability.
+- **Example sentences:**
+  - If only I knew the answer! _(focus: If only I knew the answer)_
+  - If only we had a bigger kitchen! _(focus: If only we had a bigger kitchen)_
+  - If only Grandma lived closer! _(focus: If only Grandma lived closer)_
+  - If only I had brought my camera! _(focus: If only I had brought my camera)_
+  - If only we hadn't missed the last bus! _(focus: If only we hadn't missed the last bus)_
+  - If only I could whistle! _(focus: If only I could whistle)_
+  - If only we could stay another week! _(focus: If only we could stay another week)_
+
+### 4.5.19 Wish and If Only in Conditional Contexts
+
+- **Pages:** Wishing Things Were Different · Wish + Past · Wish + Would · Wish + Past Perfect · One Samosa Too Many · Wish or Hope? · Wish: Recap
+- **Key takeaways:** Wish works like if only. · A wish about now. · A complaint. · Looking back with regret. · Hadn't + past participle. · Hope for real chances. · Now, complaint, regret.
+- **Example sentences:**
+  - I wish I had a pet rabbit. _(focus: I wish I had a pet rabbit)_
+  - Meena wishes she lived near the sea. _(focus: wishes she lived near the sea)_
+  - I wish the neighbours would turn their music down. _(focus: I wish the neighbours would turn their music down)_
+  - Arjun wishes he had revised for the test. _(focus: wishes he had revised for the test)_
+  - I wish I hadn't eaten that third samosa. _(focus: I wish I hadn't eaten that third samosa)_
+  - I hope you pass the exam.
+  - I wish you were here.
+
+### 4.5.20 Conditional Inversion
+
+- **Pages:** Dropping If · Should + Subject · Should Anyone Call · Were + Subject · Were the Shop Nearer · Had + Subject + Past Participle · Conditional Inversion: Recap
+- **Key takeaways:** The helper verb moves first. · A formal first conditional. · Notices and instructions. · A formal second conditional. · Were + a noun subject. · A formal third conditional. · Should, were, had.
+- **Example sentences:**
+  - Should you need anything, please ring the bell. _(focus: Should you need anything)_
+  - Should the flight be delayed, we will send a message. _(focus: Should the flight be delayed)_
+  - Should anyone call, take a message. _(focus: Should anyone call)_
+  - Were I the captain, I would change the batting order. _(focus: Were I the captain)_
+  - Were the shop nearer, we would walk there. _(focus: Were the shop nearer)_
+  - Had I known about the party, I would have come. _(focus: Had I known about the party)_
+  - Had we left earlier, we wouldn't have missed the ferry. _(focus: Had we left earlier)_
+
