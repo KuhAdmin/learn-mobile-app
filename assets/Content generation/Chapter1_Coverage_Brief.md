@@ -4530,3 +4530,350 @@ Do not reuse any sentence, focus word, page title or key takeaway listed below. 
   - Grandma lives in the house at the end of the lane. _(focus: in the house at the end of the lane)_
   - In the middle of the night, the dog began to bark. _(focus: In the middle of the night)_
 
+### 4.3.7 Infinitive Phrases
+
+- **Pages:** To + Verb and Its Words · The Whole Unit · Longer Infinitive Phrases · It … To · Phrase First or It First? · After a Noun · Infinitive Phrases: Recap
+- **Key takeaways:** The infinitive brings words with it. · To + verb + its words. · Include the time words too. · It stands in for the phrase. · The It form sounds more natural. · Something to read. · A unit, a subject, a describer.
+- **Example sentences:**
+  - My dream is to sail around the world. _(focus: to sail around the world)_
+  - Kavya hopes to open a small bakery. _(focus: to open a small bakery)_
+  - We need to finish the poster by Monday. _(focus: to finish the poster by Monday)_
+  - It is fun to camp under the stars. _(focus: to camp under the stars)_
+  - To climb that cliff would be dangerous.
+  - It would be dangerous to climb that cliff.
+  - I need something to read on the train. _(focus: something to read on the train)_
+  - Mum gave me a list of jobs to do. _(focus: jobs to do)_
+
+### 4.3.8 Gerund Phrases
+
+- **Pages:** An -ing Phrase Doing a Noun Job · A Gerund Phrase as Subject · Leela's Job · A Gerund Phrase After Be · The Hardest Part · My or His Before -ing · Gerund Phrases: Recap
+- **Key takeaways:** A gerund phrase acts like a noun. · The -ing phrase comes first. · A gerund phrase before is. · Saying what something is. · Another gerund after be. · Careful English uses a possessive. · An -ing phrase doing a noun job.
+- **Example sentences:**
+  - Growing tomatoes on the balcony takes time. _(focus: Growing tomatoes on the balcony)_
+  - Learning a new language opens many doors. _(focus: Learning a new language)_
+  - Feeding the stray cats is Leela's job. _(focus: Feeding the stray cats)_
+  - Her favourite hobby is making paper boats. _(focus: making paper boats)_
+  - The hardest part was waiting for the results. _(focus: waiting for the results)_
+  - Do you mind my opening the window? _(focus: my opening the window)_
+  - We were surprised by his winning the chess match. _(focus: his winning the chess match)_
+
+### 4.3.9 Participial Phrases
+
+- **Pages:** Verb Phrases That Describe · An -ing Phrase After a Noun · The Train on the Bridge · An -ed Phrase · Doing It or Done to It? · Having + Past Participle · Participial Phrases: Recap
+- **Key takeaways:** A participial phrase does an adjective job. · It describes the doer. · What the noun is doing. · Something had the action done to it. · -ing for the doer; -ed for the receiver. · Finished first. · -ing, -ed, having.
+- **Example sentences:**
+  - The boy sitting by the window is my classmate. _(focus: sitting by the window)_
+  - The woman selling flowers at the gate is very kind. _(focus: selling flowers at the gate)_
+  - Can you see the train crossing the bridge? _(focus: crossing the bridge)_
+  - We read a letter written in 1947. _(focus: written in 1947)_
+  - The girl painting the mural is Asha.
+  - The mural painted by Asha is huge.
+  - Having finished their lunch, the workers went back to the field. _(focus: Having finished their lunch)_
+
+### 4.3.10 Appositive Phrases
+
+- **Pages:** A Second Name for a Noun · A Noun Phrase That Renames · In the Middle · Commas for Extra Information · Extra or Which One? · An Appositive at the Start · Appositive Phrases: Recap
+- **Key takeaways:** An appositive renames. · Next to the noun it renames. · Between two commas. · No commas when it tells which one. · Commas only for extra information. · A comma follows it. · Rename, with the right commas.
+- **Example sentences:**
+  - Mr Joshi, the owner of the corner shop, gave us free sweets. _(focus: the owner of the corner shop)_
+  - We visited Hampi, a town full of old temples. _(focus: a town full of old temples)_
+  - My uncle, a pilot with a big airline, flies to Dubai every week. _(focus: a pilot with a big airline)_
+  - Our neighbour, a retired doctor, plays chess with Grandpa. _(focus: a retired doctor)_
+  - My only sister, Riya, loves dancing.
+  - My cousin Tara paints, and my cousin Mohan sings.
+  - A keen gardener, Nani grows twenty kinds of roses. _(focus: A keen gardener)_
+
+### 4.3.11 Absolute Phrases
+
+- **Pages:** A Detail With Its Own Noun · Noun + -ing · At the End · Noun + -ed · Homework Finished · Noun + a Phrase · Absolute Phrases: Recap
+- **Key takeaways:** An absolute phrase describes the whole scene. · It has its own noun, so it does not dangle. · An absolute after a comma at the end. · Often something finished. · Then the next thing. · Hands in his pockets. · Own noun, comma, detail.
+- **Example sentences:**
+  - Her hair blowing in the wind, Priya cycled down the hill. _(focus: Her hair blowing in the wind)_
+  - The sun setting behind the hills, we walked back to camp. _(focus: The sun setting behind the hills)_
+  - Grandpa dozed in his chair, his newspaper sliding to the floor. _(focus: his newspaper sliding to the floor)_
+  - The work done, the children ran outside to play. _(focus: The work done)_
+  - Her homework finished, Leela switched on the radio. _(focus: Her homework finished)_
+  - Dad stood at the gate, hands in his pockets. _(focus: hands in his pockets)_
+  - The toddler napped on the mat, her cheeks pink from the sun. _(focus: her cheeks pink from the sun)_
+
+### 4.3.12 Phrases by Function and Position
+
+- **Pages:** What It Is and What It Does · Type by Head, Job by Use · One Type, Two Jobs · Adverb-Job Phrases Can Move · Start or End? · Adjective-Job Phrases Stay Put · Function and Position: Recap
+- **Key takeaways:** Type and job are different. · Noun, adjective or adverb job. · Same type, different job. · Where, when, how, why. · A comma when it comes first. · Next to the noun they describe. · Type, job, position.
+- **Example sentences:**
+  - On the shelf, the book about dinosaurs caught my eye. _(focus: On the shelf, about dinosaurs)_
+  - To win the trophy was our goal. _(focus: To win the trophy)_
+  - We need a box to store the toys in. _(focus: to store the toys in)_
+  - She saved money to buy a scooter. _(focus: to buy a scooter)_
+  - Every evening, Grandpa feeds the pigeons. _(focus: Every evening)_
+  - With a loud crash, the shelf fell down.
+  - The shelf fell down with a loud crash.
+  - The girl in the green sari is the bride's sister. _(focus: in the green sari)_
+
+### 4.3.13 Phrase Modifiers
+
+- **Pages:** Words That Sharpen a Phrase · Right, Directly, Halfway · Halfway Up the Hill · A Measure Before an Adjective · Older and Shorter · Almost and Nearly · Phrase Modifiers: Recap
+- **Key takeaways:** A modifier can change a whole phrase. · More exact places. · The middle point. · Exactly how much. · A measure with a comparative. · Not quite there. · Exact, measured, nearly.
+- **Example sentences:**
+  - The ball landed right in the middle of the pond. _(focus: right in the middle of the pond)_
+  - The bakery is directly opposite the temple. _(focus: directly opposite the temple)_
+  - We stopped for tea halfway up the hill. _(focus: halfway up the hill)_
+  - The pool is three metres deep at this end. _(focus: three metres deep)_
+  - Kiran is two years older than Mira. _(focus: two years older)_
+  - The new road is a kilometre shorter. _(focus: a kilometre shorter)_
+  - We were almost at the top when it started to rain. _(focus: almost at the top)_
+  - The car is nearly out of petrol. _(focus: nearly out of petrol)_
+
+### 4.3.14 Phrase Expansion and Construction
+
+- **Pages:** Growing a Sentence · Before and After the Noun · A Kite, Step by Step · Growing the Predicate · Object, Manner, Place · Too Many Phrases · Phrase Expansion: Recap
+- **Key takeaways:** Phrases add detail. · Adjectives before, phrases after. · One addition at a time. · Add after the verb. · Several additions in a row. · Split an overloaded sentence. · Add detail, but stay clear.
+- **Example sentences:**
+  - The big brown dog with a red collar barked at the postman. _(focus: The big brown dog with a red collar)_
+  - A small wooden boat painted blue bobbed on the lake. _(focus: A small wooden boat painted blue)_
+  - Nani sang softly to the baby in the hammock. _(focus: sang softly to the baby in the hammock)_
+  - The fishermen pulled the heavy net slowly onto the boat. _(focus: pulled the heavy net slowly onto the boat)_
+  - The thin old man with the long grey beard in the faded blue coat from the village near the river waved.
+
+### 4.3.15 Phrases vs Clauses
+
+- **Pages:** Two Kinds of Word Group · Subject + Finite Verb · At Sunrise or When the Sun Rose? · Describing a Person Two Ways · Purpose Two Ways · Counting Clauses · Phrase or Clause: Recap
+- **Key takeaways:** Phrases and clauses. · A clause has both. · Look for a subject and a verb. · With green eyes, or who has green eyes. · To save time, or so that we could save time. · Count the subject-and-verb pairs. · Subject + verb makes a clause.
+- **Example sentences:**
+  - We met at the station when the train arrived. _(focus: at the station, when the train arrived)_
+  - The puppy slept in its basket. _(focus: in its basket)_
+  - We left at sunrise.
+  - We left when the sun rose.
+  - I know a girl with green eyes.
+  - I know a girl who has green eyes.
+  - We took a shortcut to save time.
+  - We took a shortcut so that we could save time.
+  - During the storm, the children who were outside ran into the hall. _(focus: During the storm, who were outside, into the hall)_
+
+### 4.3.16 Identifying Phrases in Sentences
+
+- **Pages:** Finding Every Phrase · Five Steps · The Method at Work · To + Noun or To + Verb? · Both in One Sentence · Three Jobs for -ing · Identifying Phrases: Recap
+- **Key takeaways:** A sentence is built from phrases. · Verb phrase first. · Every part has a job. · Look at the word after to. · Two different to-phrases. · Verb phrase, gerund or participle. · Method, to, -ing.
+- **Example sentences:**
+  - The old fisherman in the yellow boat is mending his net. _(focus: The old fisherman in the yellow boat, is mending, his net)_
+  - Every morning my grandfather strolls slowly to the temple. _(focus: Every morning, my grandfather, strolls slowly, to the temple)_
+  - Leena went to the library.
+  - Leena went out to borrow a book.
+  - Ravi wants to go to the zoo. _(focus: to go, to the zoo)_
+  - Asha is dancing in the courtyard. _(focus: is dancing)_
+  - Gardening relaxes Grandma. _(focus: Gardening)_
+  - The boy flying the kite is Arjun. _(focus: flying the kite)_
+
+### 4.3.17 Common Errors in Phrase Construction
+
+- **Pages:** Six Phrase Slips · No Comma Before the Verb · Close the Appositive · It Being a Holiday · Having Finished, Not Having Finish · Written, Not Writing · To Buy, Not To Buying · Phrase Errors: Recap
+- **Key takeaways:** Check commas, openers and forms. · However long the subject. · A comma on both sides. · Give the opener its own subject. · Having + past participle. · -ed when it was done to it. · To + base verb. · Commas, openers, forms.
+- **Example sentences:**
+  - Our new neighbour, a cheerful nurse, waved from her balcony. _(focus: a cheerful nurse)_
+  - The tall man in the blue coat, is my uncle.
+  - Mrs Pillai, our music teacher plays the veena.
+  - Being a holiday, the shops were shut.
+  - Having finish the work, we went out.
+  - I found a note writing in pencil.
+  - Ravi went to the market to buying vegetables.
+
+### 4.4.1 Introduction to Clauses
+
+- **Pages:** Sentences Built From Clauses · Two Parts Every Clause Needs · Two Clauses in One Sentence · Independent or Dependent? · Complete or Waiting? · Three Jobs · Clauses: Recap
+- **Key takeaways:** A clause has a subject and a verb. · Every clause has both. · Two pairs make two clauses. · One stands alone; one needs help. · A dependent clause leaves us waiting. · Noun, adjective, adverb. · Subject, verb, job.
+- **Example sentences:**
+  - The kettle whistled while Mum was chopping onions. _(focus: The kettle whistled, while Mum was chopping onions)_
+  - The monkeys on the roof stole our bananas. _(focus: The monkeys on the roof stole our bananas)_
+  - The rain stopped, and the frogs started croaking. _(focus: The rain stopped, the frogs started croaking)_
+  - We stayed indoors until the dust storm ended. _(focus: We stayed indoors, until the dust storm ended)_
+  - The night train pulled in.
+  - until the night train pulled in …
+
+### 4.4.2 Independent Clauses
+
+- **Pages:** Clauses That Stand Alone · Complete on Its Own · Two Independent Clauses · Questions Are Clauses Too · Commands and the Hidden You · Three in a Row · Independent Clauses: Recap
+- **Key takeaways:** An independent clause is complete. · It can be a full sentence. · Each half stands alone. · A question can stand alone. · You is understood. · Commas, then and. · Complete on its own.
+- **Example sentences:**
+  - The ferry left the jetty at dawn. _(focus: The ferry left the jetty at dawn)_
+  - Meena repaired the broken kite. _(focus: Meena repaired the broken kite)_
+  - The baby giggled, and her brother pulled a face. _(focus: The baby giggled, her brother pulled a face)_
+  - Did you feed the goldfish? _(focus: Did you feed the goldfish)_
+  - Bolt the back door before bed. _(focus: Bolt the back door before bed)_
+  - Asha sang, Ravi beat the drum, and Meena clapped. _(focus: Asha sang, Ravi beat the drum, Meena clapped)_
+
+### 4.4.3 Dependent Clauses
+
+- **Pages:** Clauses That Lean on Others · Three Kinds of Starter · One of Each · When the Starter Is Left Out · The Film We Watched · A Clause Inside a Clause · Dependent Clauses: Recap
+- **Key takeaways:** A dependent clause needs a main clause. · Conjunction, relative word, noun-clause starter. · Three starters at work. · That can disappear. · A relative left out. · One dependent clause inside another. · Starters, hidden starters, nesting.
+- **Example sentences:**
+  - The parcel that Grandpa sent arrived late. _(focus: that Grandpa sent)_
+  - We'll start when everyone arrives. _(focus: when everyone arrives)_
+  - The girl whose bag was lost is crying. _(focus: whose bag was lost)_
+  - Nobody knows what happened to the key. _(focus: what happened to the key)_
+  - I think it will rain later. _(focus: it will rain later)_
+  - The film we watched was far too long. _(focus: we watched)_
+  - I know that the shop which sells kites is closed. _(focus: that the shop which sells kites is closed)_
+
+### 4.4.4 Main Clauses and Subordinate Clauses
+
+- **Pages:** The Core and the Extras · Cross Out the Subordinate Clauses · A Clause in the Middle · Which Idea Gets the Stress? · Seats on a Crowded Bus · Several Subordinate Clauses · Main and Subordinate: Recap
+- **Key takeaways:** Main clause plus subordinate clauses. · What is left is the main clause. · Cross out the middle part. · The main clause carries the main idea. · The good news goes in the main clause. · One main clause, many helpers. · Cross out, stress, count.
+- **Example sentences:**
+  - If the dairy is still open, Dad will buy some curd. _(focus: Dad will buy some curd)_
+  - Although the path was muddy, the hikers reached the top. _(focus: the hikers reached the top)_
+  - The tourists who came by bus took photos of the fort. _(focus: who came by bus)_
+  - Although the team won, the captain was injured.
+  - Although the captain was injured, the team won.
+  - Though the bus was crowded, we found two seats. _(focus: we found two seats)_
+  - When we got home, we found the parcel that Asha had sent. _(focus: When we got home, that Asha had sent)_
+
+### 4.4.5 Noun Clauses
+
+- **Pages:** A Clause Doing a Noun Job · A Noun Clause as Subject · That … at the Start · A Noun Clause After Be · My Worry Is Whether · After an Adjective · Noun Clauses: Recap
+- **Key takeaways:** A noun clause acts like a noun. · The clause comes first. · A that-clause as subject. · What the problem is. · Whether after be. · Sure that, glad that. · Subject, after be, after an adjective.
+- **Example sentences:**
+  - What the coach said made everyone laugh. _(focus: What the coach said)_
+  - Where the treasure is buried remains a mystery. _(focus: Where the treasure is buried)_
+  - That Ravi forgot his lines surprised nobody. _(focus: That Ravi forgot his lines)_
+  - The problem is that the bridge is closed. _(focus: that the bridge is closed)_
+  - My worry is whether the shop will be open. _(focus: whether the shop will be open)_
+  - I'm sure that I switched off the geyser. _(focus: that I switched off the geyser)_
+  - We were glad that the rain had stopped. _(focus: that the rain had stopped)_
+
+### 4.4.6 Adjective Clauses
+
+- **Pages:** A Clause That Describes · Straight After Its Noun · Which Puppy? · After a Pronoun · Those Who and Something That · Keep It Next to Its Noun · Adjective Clauses: Recap
+- **Key takeaways:** An adjective clause describes a noun. · Which one, or what kind. · The clause picks one out. · Anyone who, something that. · More pronouns with clauses. · Or the meaning changes. · Describe, after the noun, close by.
+- **Example sentences:**
+  - The tailor who stitched my kurta lives nearby. _(focus: who stitched my kurta)_
+  - We stayed in a cottage that had a red roof. _(focus: that had a red roof)_
+  - The puppy which Leela adopted is very shy. _(focus: which Leela adopted)_
+  - Anyone who finishes early can help the others. _(focus: who finishes early)_
+  - Those who forget their tickets must pay again. _(focus: who forget their tickets)_
+  - Is there something that I can carry? _(focus: that I can carry)_
+  - I bought a bike from the shop that has a bell.
+
+### 4.4.7 Relative Clauses
+
+- **Pages:** Inside a Relative Clause · Subject or Object Inside the Clause · Who Helped, or Whom Ravi Helped? · Leaving Out an Object Relative · The Umbrella You Lost · No Extra It or Him · Relative Clauses: Recap
+- **Key takeaways:** The relative word has a job inside its clause. · Who did it, or who it was done to. · Whom for the object. · The sandals I bought. · No that, no which. · The relative word already stands for the noun. · Subject or object; drop or keep.
+- **Example sentences:**
+  - The mechanic who repaired our scooter charged very little. _(focus: who repaired our scooter)_
+  - The neighbour who feeds our cat is on holiday. _(focus: who feeds our cat)_
+  - The girl who helped Ravi is new.
+  - The girl whom Ravi helped is new.
+  - The sandals I bought last week are already torn. _(focus: I bought last week)_
+  - Is this the umbrella you lost at the station? _(focus: you lost at the station)_
+  - This is the book that I borrowed it from Meena.
+
+### 4.4.8 Defining Relative Clauses
+
+- **Pages:** Clauses That Pick One Out · Telling Us Which One · The Overdue Book · No Commas · Who for a Person · Remove It and See · Defining Clauses: Recap
+- **Key takeaways:** A defining clause identifies. · Without it, we would not know. · One book out of many. · That, who or which. · Still no commas. · The meaning changes. · Which one, no commas.
+- **Example sentences:**
+  - The students who scored full marks got a medal. _(focus: who scored full marks)_
+  - The road that leads to the beach is closed. _(focus: that leads to the beach)_
+  - I returned the library book that was overdue. _(focus: that was overdue)_
+  - Pass me the knife that has a red handle. _(focus: that has a red handle)_
+  - The uncle who lives in Delhi is visiting us. _(focus: who lives in Delhi)_
+  - People who exercise every day sleep better. _(focus: who exercise every day)_
+
+### 4.4.9 Non-Defining Relative Clauses
+
+- **Pages:** Clauses That Add a Detail · Extra Information Between Commas · Whose in a Non-Defining Clause · Never That · Commas Change the Meaning · Which for a Whole Idea · Non-Defining Clauses: Recap
+- **Key takeaways:** Extra information between commas. · We already know who or what. · Whose works too. · Who, which or whose only. · Which brother, or extra detail? · A comma, then which. · Commas, no that, whole ideas.
+- **Example sentences:**
+  - My grandfather, who is eighty, still swims every morning. _(focus: who is eighty)_
+  - The Taj Mahal, which took about twenty years to build, is in Agra. _(focus: which took about twenty years to build)_
+  - Our class teacher, whose son plays cricket, gave us match tickets. _(focus: whose son plays cricket)_
+  - My bicycle, which is ten years old, still runs well. _(focus: which is ten years old)_
+  - My brother who lives in Pune is a chef.
+  - Ravi passed his driving test, which surprised everyone. _(focus: which surprised everyone)_
+
+### 4.4.10 Adverb Clauses of Time
+
+- **Pages:** More Ways to Say When · The Moment and the Minute · The Moment at the End · Every Time and Each Time · Each Time We Visit · Ever Since · Time Clauses: Recap
+- **Key takeaways:** New time connectors. · As soon as. · It can end the sentence too. · Whenever. · A repeated event. · From then until now. · The moment, every time, ever since.
+- **Example sentences:**
+  - The moment the curtain rose, the audience went quiet. _(focus: The moment the curtain rose)_
+  - The minute I got home, the phone rang. _(focus: The minute I got home)_
+  - Call me the moment you hear any news. _(focus: the moment you hear any news)_
+  - Every time Grandpa sneezes, the cat jumps. _(focus: Every time Grandpa sneezes)_
+  - Each time we visit Ooty, it rains. _(focus: Each time we visit Ooty)_
+  - Ever since Leela learnt to swim, she has loved the sea. _(focus: Ever since Leela learnt to swim)_
+
+### 4.4.11 Adverb Clauses of Place
+
+- **Pages:** Clauses That Say Where · Where + Clause · Where You Can See · Wherever · Wherever at the Start · After a Verb or After a Place Noun? · Place Clauses: Recap
+- **Key takeaways:** Where can start an adverb clause. · The place of the action. · A place you choose. · Any place or every place. · Any place at all. · Check the word before where. · Where, wherever.
+- **Example sentences:**
+  - Put the plant where it can get morning sun. _(focus: where it can get morning sun)_
+  - We set up our tent where the river bends. _(focus: where the river bends)_
+  - Sit where you can see the stage. _(focus: where you can see the stage)_
+  - Our puppy follows Asha wherever she goes. _(focus: wherever she goes)_
+  - Wherever you travel, carry a map. _(focus: Wherever you travel)_
+  - Park where the sign says.
+  - This is the car park where we met.
+
+### 4.4.12 Adverb Clauses of Reason
+
+- **Pages:** More Ways to Give a Reason · Now That · Now That at the End · Seeing That · Given That · In That · Reason Clauses: Recap
+- **Key takeaways:** New reason connectors. · Just became true. · It can end the sentence. · A fact everyone can see. · Taking a fact into account. · Formal: in what way. · Now that, given that, in that.
+- **Example sentences:**
+  - Now that the exams are over, we can relax. _(focus: Now that the exams are over)_
+  - Now that Kabir has a bike, he rides to school. _(focus: Now that Kabir has a bike)_
+  - We can play outside now that the rain has stopped. _(focus: now that the rain has stopped)_
+  - Seeing that you're free, will you sort these photos? _(focus: Seeing that you're free)_
+  - Given that the roads were icy, the bus was surprisingly punctual. _(focus: Given that the roads were icy)_
+  - The plan is risky in that nobody has tried it before. _(focus: in that nobody has tried it before)_
+
+### 4.4.13 Adverb Clauses of Purpose
+
+- **Pages:** Purpose: Avoiding Something · So That … Won't · Labelled Jars · Lest · Lest in a Story · For Fear That · Purpose Clauses: Recap
+- **Key takeaways:** Say what you want to avoid. · A negative purpose. · Would not in the past. · Formal; already negative. · Lest + base verb. · Afraid that it might happen. · Avoiding something.
+- **Example sentences:**
+  - We spoke in whispers so that the baby wouldn't wake. _(focus: so that the baby wouldn't wake)_
+  - Cover the sweets so that flies can't land on them. _(focus: so that flies can't land on them)_
+  - Grandpa labelled every jar so that nobody would mix them up. _(focus: so that nobody would mix them up)_
+  - Hold the rail lest you should slip. _(focus: lest you should slip)_
+  - The soldiers marched quietly lest the enemy hear them. _(focus: lest the enemy hear them)_
+  - She kept the letter hidden for fear that her brother would read it. _(focus: for fear that her brother would read it)_
+
+### 4.4.14 Adverb Clauses of Result
+
+- **Pages:** So Much That Something Happened · So + Adjective + That · So + Adverb + That · Such (a) + Adjective + Noun + That · So or Such? · So Many, So Much · Result Clauses: Recap
+- **Key takeaways:** A result clause follows that. · Because of how much. · With an adverb. · With a noun. · So + adjective; such + adjective + noun. · Results about quantity. · So, such, so many, so much.
+- **Example sentences:**
+  - The soup was so salty that nobody could finish it. _(focus: so salty that nobody could finish it)_
+  - The wind was so strong that the tent blew away. _(focus: so strong that the tent blew away)_
+  - Arjun ran so quickly that he lost a shoe. _(focus: so quickly that he lost a shoe)_
+  - It was such a funny film that we laughed all evening. _(focus: such a funny film that)_
+  - The tea was so hot that I waited.
+  - It was such hot tea that I waited.
+  - There were so many people that we couldn't see the stage. _(focus: so many people that)_
+  - I ate so much rice that I felt sleepy. _(focus: so much rice that)_
+
+### 4.4.15 Adverb Clauses of Condition
+
+- **Pages:** If This, Then That · Condition and Result · Result First · Condition Words · Only on That Condition · The Comma and Then · Condition Clauses: Recap
+- **Key takeaways:** A condition and its result. · The result depends on the condition. · The order can change. · A map of the family. · Provided that. · Comma after a front condition. · Condition, comma, result.
+- **Example sentences:**
+  - If the river rises, the village floods. _(focus: If the river rises, the village floods)_
+  - Unless the ferry runs, we will stay on the island. _(focus: Unless the ferry runs, we will stay on the island)_
+  - The alarm sounds if anyone opens the door. _(focus: The alarm sounds, if anyone opens the door)_
+  - Provided that the tickets are cheap, we will go. _(focus: Provided that the tickets are cheap)_
+  - If you are hungry, then help yourself to the fruit. _(focus: If you are hungry, then help yourself to the fruit)_
+
+### 4.4.16 Adverb Clauses of Concession
+
+- **Pages:** It Makes No Difference · However + Adjective · However + Adverb · No Matter What · No Matter How Often · Whatever, Whoever, Wherever · Concession Clauses: Recap
+- **Key takeaways:** The main idea stays true. · It does not matter how much. · Carefully or not, no difference. · The result does not change. · Frequency makes no difference. · It does not matter what, who or where. · No difference.
+- **Example sentences:**
+  - However much he pulled, the jar would not open. _(focus: However much he pulled)_
+  - However tired she is, Nani always reads us a story. _(focus: However tired she is)_
+  - However carefully I fold it, the map tears. _(focus: However carefully I fold it)_
+  - No matter what you say, I won't change my mind. _(focus: No matter what you say)_
+  - No matter how often I practise, that high note escapes me. _(focus: No matter how often I practise)_
+  - Whoever wins, we will celebrate together. _(focus: Whoever wins)_
+  - Whatever happens, stay calm. _(focus: Whatever happens)_
+
