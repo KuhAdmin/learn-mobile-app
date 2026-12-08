@@ -4877,3 +4877,103 @@ Do not reuse any sentence, focus word, page title or key takeaway listed below. 
   - Whoever wins, we will celebrate together. _(focus: Whoever wins)_
   - Whatever happens, stay calm. _(focus: Whatever happens)_
 
+### 4.4.17 Adverb Clauses of Comparison
+
+- **Pages:** Comparing With a Clause · Than + a Full Clause · Than Last Year · Than Usual · Than Expected and Than Ever · The More …, the More … · Comparison Clauses: Recap
+- **Key takeaways:** Than can start a clause. · Its own subject and verb. · Comparing with the past. · A shortened clause. · More shortened forms. · Two things change together. · Than, than usual, the more.
+- **Example sentences:**
+  - The exam was easier than we had feared. _(focus: than we had feared)_
+  - The river was deeper than it looked. _(focus: than it looked)_
+  - Leela sings better than she did last year. _(focus: than she did last year)_
+  - The bus was more crowded than usual. _(focus: than usual)_
+  - The repairs cost more than expected. _(focus: than expected)_
+  - Our team is stronger than ever. _(focus: than ever)_
+  - The more you practise, the better you become. _(focus: The more you practise, the better you become)_
+  - The longer we waited, the angrier Dad got. _(focus: The longer we waited, the angrier Dad got)_
+
+### 4.4.18 Adverb Clauses of Manner
+
+- **Pages:** How It Seems · As If and As Though · It Sounds As If · As If He Were · Maybe True or Not True? · The Way · Manner Clauses: Recap
+- **Key takeaways:** Manner clauses describe how. · How something seems. · With sound and look verbs. · A past form for something not true. · Past form for not true. · The way Grandma showed us. · As if, as though, the way.
+- **Example sentences:**
+  - Dad smiled as if he knew a secret. _(focus: as if he knew a secret)_
+  - The clouds look as though a storm is coming. _(focus: as though a storm is coming)_
+  - It sounds as if the guests have arrived. _(focus: as if the guests have arrived)_
+  - He talks as if he were the boss. _(focus: as if he were the boss)_
+  - She looks as if she is tired.
+  - She acts as if she were a queen.
+  - Fold the napkins the way Grandma showed us. _(focus: the way Grandma showed us)_
+
+### 4.4.19 Relative Pronouns and Relative Adverbs in Clauses
+
+- **Pages:** Finer Points About Relative Words · Whose for Things and Animals · A Bird Whose Wing Was Hurt · Preposition + Which or Whom · In Which, Not In That · That, Not What, After a Noun · Relative Words: Recap
+- **Key takeaways:** Whose, in which, not what. · Not only for people. · Whose for an animal. · Never that after a preposition. · That cannot follow a preposition. · What is not a relative after a noun. · Whose, in which, that.
+- **Example sentences:**
+  - We stayed in a hotel whose pool was on the roof. _(focus: whose pool was on the roof)_
+  - They live in a village whose only road is unpaved. _(focus: whose only road is unpaved)_
+  - I found a bird whose wing was hurt. _(focus: whose wing was hurt)_
+  - The friend with whom I travelled is from Assam. _(focus: with whom I travelled)_
+  - This is the drawer in that I keep my stamps.
+  - The book what I borrowed is overdue.
+
+### 4.4.20 Reduced Relative Clauses
+
+- **Pages:** Making a Relative Clause Shorter · Drop Who + Be · Other Verbs Become -ing · Passive Becomes -ed · Be + a Place · When You Cannot Shorten · Reduced Relative Clauses: Recap
+- **Key takeaways:** A clause can shrink to a phrase. · Who are waiting → waiting. · Who needs → needing. · Which are sold → sold. · That are on → on. · Not when the relative is the object. · Drop who + be.
+- **Example sentences:**
+  - The woman standing by the gate is our principal. _(focus: standing by the gate)_
+  - The children waiting outside are cold. _(focus: waiting outside)_
+  - Anyone needing help should raise a hand. _(focus: needing help)_
+  - The cakes sold at this stall are homemade. _(focus: sold at this stall)_
+  - The books on the top shelf are mine. _(focus: on the top shelf)_
+  - The kite that Ravi made flew highest. _(focus: that Ravi made)_
+
+### 4.4.21 Reduced Adverb Clauses
+
+- **Pages:** Shorter Adverb Clauses · When + -ing · While at the End · Once + Past Participle · If Needed, Unless Told · Keep the Same Subject · Reduced Adverb Clauses: Recap
+- **Key takeaways:** Drop the subject and be. · Same subject, drop it. · It can come last. · Once opened. · Instructions and notices. · Or it dangles. · Same subject, shorter clause.
+- **Example sentences:**
+  - While waiting for the bus, I read a comic. _(focus: While waiting for the bus)_
+  - When crossing the road, look both ways. _(focus: When crossing the road)_
+  - Nisha hummed while washing the dishes. _(focus: while washing the dishes)_
+  - Once opened, keep the jar in the fridge. _(focus: Once opened)_
+  - If needed, call the helpline. _(focus: If needed)_
+  - Unless told otherwise, wait here. _(focus: Unless told otherwise)_
+  - While reading the newspaper, the tea went cold.
+
+### 4.4.22 Clause Position and Punctuation
+
+- **Pages:** Where the Clause Sits · Commas on Both Sides · A Relative Clause in the Middle · No Commas Round a Noun Clause · Not Whoever Broke It, Must · Two Dependent Clauses · Clause Punctuation: Recap
+- **Key takeaways:** Position decides the commas. · An interrupting clause. · Extra detail between commas. · It is part of the main clause. · No comma before the verb. · A comma after each front clause. · Middle, noun, two clauses.
+- **Example sentences:**
+  - The plan, although it was risky, worked perfectly. _(focus: although it was risky)_
+  - Our neighbour, when she heard the news, rushed over. _(focus: when she heard the news)_
+  - The old bridge, which was built in 1890, is closed for repairs. _(focus: which was built in 1890)_
+  - What Nani baked last night was delicious. _(focus: What Nani baked last night)_
+  - Whoever broke the vase, must tell the truth.
+  - When we got to the station, although it was late, the café was still open. _(focus: When we got to the station, although it was late)_
+
+### 4.4.23 Clause Combining
+
+- **Pages:** Joining With Clauses · Share a Noun, Use a Relative · With Whose · Know, Think, Wonder · Everyone Knows That · Choose the Joiner by Meaning · Clause Combining: Recap
+- **Key takeaways:** Turn one into a dependent clause. · The second sentence becomes a relative clause. · His kite → whose kite. · One sentence becomes a noun clause. · A that-clause. · Time, reason, contrast, condition. · Relative, noun or adverb clause.
+- **Example sentences:**
+  - I met a girl who speaks five languages. _(focus: who speaks five languages)_
+  - We visited a temple which is a thousand years old. _(focus: which is a thousand years old)_
+  - The boy whose kite won is my neighbour. _(focus: whose kite won)_
+  - I wonder where Ravi has gone. _(focus: where Ravi has gone)_
+  - Everyone knows that the shop shuts at noon on Sundays. _(focus: that the shop shuts at noon on Sundays)_
+  - Although the tickets were expensive, we bought them. _(focus: Although the tickets were expensive)_
+
+### 4.4.24 Phrases vs Clauses
+
+- **Pages:** Shrinking and Growing · Clause to Phrase · So That → To + Verb · Phrase to Clause · A Participle Grows · Shorter or Clearer? · Phrase to Clause: Recap
+- **Key takeaways:** Convert in both directions. · Although → despite; when → on + -ing. · A purpose clause shrinks. · Add a subject and a finite verb. · Holding → who was holding. · A clause for different subjects. · Shrink, grow, choose.
+- **Example sentences:**
+  - Despite the heavy traffic, we arrived on time. _(focus: Despite the heavy traffic)_
+  - On hearing the news, Asha burst into tears. _(focus: On hearing the news)_
+  - We left early to avoid the crowds. _(focus: to avoid the crowds)_
+  - Since the bridge was closed, we took the ferry. _(focus: Since the bridge was closed)_
+  - The man who was holding the umbrella waved. _(focus: who was holding the umbrella)_
+  - Although the shop was closed, the owner let us in. _(focus: Although the shop was closed)_
+
