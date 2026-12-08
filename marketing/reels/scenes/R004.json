@@ -1,0 +1,47 @@
+{
+  "rows": [
+    {
+      "jay": "proud",
+      "june": "freeze",
+      "say": "[excited] Rohan is one of my best friend!",
+      "banner": null,
+      "cutaway": {
+        "bg": "#FFF1E0",
+        "label": "One of my best… friend?",
+        "items": [
+          { "emoji": "✨", "x": 0.14, "y": 0.14, "size": 0.12, "delay": 0 },
+          { "emoji": "✨", "x": 0.86, "y": 0.12, "size": 0.1, "delay": 0.1 },
+          { "emoji": "💐", "x": 0.14, "y": 0.62, "size": 0.18, "delay": 0.05 },
+          { "character": "jay", "pose": "proud", "x": 0.42, "y": 0.45, "size": 0.36, "delay": 0 },
+          { "emoji": "🥂", "x": 0.6, "y": 0.3, "size": 0.12, "delay": 0.2, "rotate": -12 },
+          { "emoji": "🤵", "x": 0.82, "y": 0.5, "size": 0.24, "delay": 0.1 }
+        ]
+      }
+    },
+    { "jay": "count", "june": "eyebrow", "say": "[proudly] That was my toast. Then I said: Priya is also one of my best friend. And Kabir. And Sam…" },
+    {
+      "june": "eyebrow",
+      "jay": "listen",
+      "say": "[curious] So you have one best friend… [laughs] split into five people?",
+      "cutaway": {
+        "bg": "#FFF1E0",
+        "items": [
+          { "emoji": "🧥", "x": 0.5, "y": 0.62, "size": 0.5, "delay": 0 },
+          { "emoji": "🙂", "x": 0.3, "y": 0.3, "size": 0.12, "delay": 0.1, "bob": true },
+          { "emoji": "😄", "x": 0.4, "y": 0.28, "size": 0.12, "delay": 0.2, "bob": true },
+          { "emoji": "😁", "x": 0.5, "y": 0.27, "size": 0.12, "delay": 0.3, "bob": true },
+          { "emoji": "😊", "x": 0.6, "y": 0.28, "size": 0.12, "delay": 0.4, "bob": true },
+          { "emoji": "🤗", "x": 0.7, "y": 0.3, "size": 0.12, "delay": 0.5, "bob": true },
+          { "emoji": "🪩", "x": 0.86, "y": 0.12, "size": 0.12, "delay": 0.6 }
+        ]
+      }
+    },
+    { "jay": "confused", "june": "eyebrow", "say": "[thoughtfully] That's… actually how it felt on the dance floor." },
+    { "june": "lean-in", "say": "[warmly] One of means one person from a group, so the noun after it must be plural. After one of, use a plural noun." },
+    { "jay": "spell", "say": "[slowly] Rohan is one of my best friends." },
+    { "jay": "wide", "june": "smile", "say": "[warmly] June, you're one of my favourite hosts!" },
+    { "june": "shrug", "jay": "listen", "say": "[deadpan] I'm your only host." },
+    { "jay": "thumbs-up", "june": "double-take", "say": "[grinning] …One of my only hosts." },
+    null
+  ]
+}

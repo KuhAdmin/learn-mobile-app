@@ -39,6 +39,8 @@ export type StoreShotProps = {
   rawH: number;
   /** 16:9 landscape layout instead of 9:16. */
   wide?: boolean;
+  /** 9:16 phone scale, shared by the whole set (phoneScale); defaults to fitting this slide alone. */
+  phoneK?: number;
 };
 
 // ---- layout ----
@@ -48,13 +50,39 @@ export const CAPTION = { size: 82, lineHeight: 1.1, charW: 0.5 };
 export const SUB = { size: 38, lineHeight: 1.25, charW: 0.52, gap: 26 };
 export const PHONE = { screenW: 700, bezel: 20, radius: 62, gapAbove: 64 };
 
-/** 16:9 (1920×1080) landscape version: phone on the left (bleeding off the bottom a little), caption ranged left on the right. */
+/** Clear space kept under the phone, so its bezel and rounded corners are never cut by the frame edge. */
+export const BOTTOM_MARGIN = 72;
+
+/** The framed phone's full-size width and height for a raw screenshot of rawW×rawH. */
+export function phoneSize(rawW: number, rawH: number): { w: number; h: number } {
+  return { w: PHONE.screenW + 2 * PHONE.bezel, h: (PHONE.screenW * rawH) / rawW + 2 * PHONE.bezel };
+}
+
+/**
+ * 9:16 phone scale: the largest (≤ 1) at which every slide's phone ends BOTTOM_MARGIN above the frame bottom.
+ * One value for the whole set, so the phone is the same size on every screenshot.
+ */
+export function phoneScale(slides: Slide[], rawW: number, rawH: number): number {
+  const { h } = phoneSize(rawW, rawH);
+  return Math.min(1, ...slides.map((s) => (STORE_H - BOTTOM_MARGIN - layout(s).phoneTop) / h));
+}
+
+/** 16:9 (1920×1080) landscape version: the whole phone centred in the left half, caption ranged left on the right. */
 export const WIDE_STORE = {
   w: 1920,
   h: 1080,
-  phone: { x: 300, y: 70, k: 0.72 },
+  /** Clear space above and below the phone; its scale and x follow from it (widePhone). */
+  phone: { margin: 60 },
   text: { x: 960, w: 860, captionSize: 100, subSize: 44, gap: 28 },
 } as const;
+
+/** 16:9 phone placement: fits the height with `margin` above and below, centred in the left half. */
+export function widePhone(rawW: number, rawH: number): { x: number; y: number; k: number } {
+  const { w, h } = phoneSize(rawW, rawH);
+  const m = WIDE_STORE.phone.margin;
+  const k = Math.min(1, (WIDE_STORE.h - 2 * m) / h);
+  return { x: (WIDE_STORE.text.x - w * k) / 2, y: m, k };
+}
 
 /** Text block height in the landscape layout (caption + sub), used to centre it vertically. */
 export function wideTextHeight(slide: Slide): number {

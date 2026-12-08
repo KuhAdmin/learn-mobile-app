@@ -1,6 +1,6 @@
 // Explainer video: types, the timeline and the geometry for both aspect ratios (pure, unit-tested).
 import type { Social } from '../brand/social.ts';
-import { CAPTION, PHONE, SUB, type Accent } from '../store/slides.ts';
+import { BOTTOM_MARGIN, CAPTION, PHONE, SUB, phoneSize, type Accent } from '../store/slides.ts';
 
 export const FPS = 30;
 
@@ -66,11 +66,14 @@ export type Stage = {
   text: { x: number; y: number; w: number; align: 'center' | 'left'; captionSize: number; subSize: number };
 };
 
+/** 9:16 phone scale: the whole phone (1080×2400 screens) ends BOTTOM_MARGIN above the frame bottom. */
+const TALL_K = Math.min(1, (1920 - BOTTOM_MARGIN - 440) / phoneSize(1080, 2400).h);
+
 /** 9:16: caption on top, phone below (the store-screenshot composition, phone fixed so it never jumps). */
 export const TALL: Stage = {
   w: 1080,
   h: 1920,
-  phone: { x: (1080 - PHONE_W) / 2, y: 440, k: 1 },
+  phone: { x: (1080 - PHONE_W * TALL_K) / 2, y: 440, k: TALL_K },
   text: { x: 60, y: 110, w: 960, align: 'center', captionSize: CAPTION.size, subSize: SUB.size },
 };
 

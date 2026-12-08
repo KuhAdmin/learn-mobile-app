@@ -33,8 +33,8 @@ Every reel is tied to **one lesson the app ships today**. Its fix uses that less
 5. **Write the script** from the template below. Pick a context and comic device that keeps the rotation rules.
 6. **Run `npm run reels:check`** and fix every problem.
 7. **Run `npm run reels:check -- --write-registry`** to refresh the index.
-8. **Write the scene file and render** (see Producing a reel). Watch the whole video before setting `status: approved`.
-9. **After posting:** set `status: posted` and `posted_on`, fill in the Metrics table, and refresh the registry.
+8. **Write the scene file and render** (see Producing a reel). Watch the whole video, then approve it with `npm run reels:approve -- R###` (sets `status: approved` and refreshes the registry).
+9. **Post it:** upload with `npm run reels:upload -- R###` (see Posting to YouTube), publish it in YouTube Studio, then run `npm run reels:upload -- sync`. That sets `status: posted` and `posted_on` and refreshes the registry. Fill in the Metrics table later.
 
 ## Producing a reel
 
@@ -104,6 +104,31 @@ npm run reels:render -- --all            # every reel that has a scene file
 | Noto Emoji | Apache-2.0 |
 | Nunito font | OFL |
 | Sound effects | Synthesised with ffmpeg, so they're our own |
+
+## Posting to YouTube
+
+Reels go to YouTube Shorts through **yt-upload**. It's a separate, reusable repo, `../youtube-uploader` (a sibling of this app's folder), linked into the studio.
+
+- **Adapter:** [yt-upload.config.mjs](yt-upload.config.mjs). It builds each upload from the reel's script:
+  - **Title:** the Caption hook plus `#Shorts`.
+  - **Description:** the Caption body, then the Play link with `utm_source=youtube&utm_medium=shorts&utm_campaign=<utm_campaign>`, the Follow-us links from `studio/.env.social`, the ElevenLabs credit (the free plan requires it) and the hashtags.
+  - **Files:** the video `out/R###.mp4` and the cover `out/covers/R###.png` as the thumbnail.
+  - **Playlist:** "Slip Happens".
+
+```sh
+npm run reels:upload -- R004 --dry-run   # exactly what would be posted; no network
+npm run reels:upload -- R004             # upload (asks first)
+npm run reels:upload -- sync             # after publishing in YouTube Studio: status → posted, posted_on, registry
+npm run reels:upload -- finish R004      # retry the thumbnail or playlist
+npm run reels:upload -- auth             # one-time Google sign-in (opens a browser)
+```
+
+- **Approved reels only.** A `draft` reel is refused; the dry run only warns. Approve it with `npm run reels:approve -- R###` once you've watched it.
+- **Private until the audit.** Until YouTube audits our API project (`audited: false` in the config), uploads land **private**. Publish or schedule them in YouTube Studio, then run `sync`.
+- **What an upload records.** It adds `youtube_url` to the script's frontmatter. `sync` sets `status: posted` and `posted_on` once the video is public.
+- **Ledger.** `youtube-uploads.json` records what was uploaded, so a re-run never double-posts. It's committed and holds no secrets.
+- **Credentials** live only in `~/.config/yt-upload/kuhedulearn/`, never in this repo. Setup is in `../youtube-uploader/README.md` → "One-time setup".
+- **Claude.** The `youtube-upload` skill (`.claude/skills/youtube-upload/`) runs the same flow and always confirms before uploading.
 
 ## Characters (model sheet)
 
