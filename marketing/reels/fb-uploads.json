@@ -1,0 +1,21 @@
+{
+  "posts": {
+    "kuhedulearn:R004": {
+      "id": "R004",
+      "profile": "kuhedulearn",
+      "sha256": "1193df1e4f8c412f2a4c77d65b4e9d7d65ce32b5dc2978dda015b9fabb22b960",
+      "createdAt": "2026-12-10T12:01:42.811Z",
+      "facebook": {
+        "state": "published",
+        "videoId": "1161439656533090",
+        "url": "https://www.facebook.com/reel/1161439656533090/",
+        "publishedAt": "2026-12-10T12:01:43.000Z",
+        "thumbnail": "done"
+      },
+      "instagram": {
+        "state": "uploading",
+        "containerId": "17922929700283683"
+      }
+    }
+  }
+}

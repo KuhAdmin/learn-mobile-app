@@ -13,7 +13,8 @@
     "store": "node pipeline/store.ts",
     "explainer": "node pipeline/explainer.ts",
     "announce": "node pipeline/announce.ts",
-    "upload": "yt-upload --config ../yt-upload.config.mjs"
+    "upload": "yt-upload --config ../yt-upload.config.mjs",
+    "fb-upload": "fb-upload --config ../fb-upload.config.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.543",
@@ -27,6 +28,7 @@
     "@fortawesome/free-brands-svg-icons": "7.3.1",
     "@types/node": "22.18.0",
     "@types/react": "19.1.8",
+    "fb-uploader": "file:../../../../fb-uploader",
     "typescript": "5.8.3",
     "youtube-uploader": "file:../../../../youtube-uploader"
   }

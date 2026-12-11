@@ -58,7 +58,8 @@
     "creatives:store": "npm --prefix marketing/reels/studio run store --",
     "creatives:explainer": "npm --prefix marketing/reels/studio run explainer --",
     "creatives:announce": "npm --prefix marketing/reels/studio run announce --",
-    "reels:upload": "npm --prefix marketing/reels/studio run upload --"
+    "reels:upload": "npm --prefix marketing/reels/studio run upload --",
+    "reels:fb": "npm --prefix marketing/reels/studio run fb-upload --"
   },
   "private": true,
   "jest": {

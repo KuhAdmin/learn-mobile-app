@@ -34,7 +34,11 @@ Every reel is tied to **one lesson the app ships today**. Its fix uses that less
 6. **Run `npm run reels:check`** and fix every problem.
 7. **Run `npm run reels:check -- --write-registry`** to refresh the index.
 8. **Write the scene file and render** (see Producing a reel). Watch the whole video, then approve it with `npm run reels:approve -- R###` (sets `status: approved` and refreshes the registry).
-9. **Post it:** upload with `npm run reels:upload -- R###` (see Posting to YouTube), publish it in YouTube Studio, then run `npm run reels:upload -- sync`. That sets `status: posted` and `posted_on` and refreshes the registry. Fill in the Metrics table later.
+9. **Post it:**
+   - **YouTube:** upload with `npm run reels:upload -- R###` (see Posting to YouTube), publish it in YouTube Studio, then run `npm run reels:upload -- sync`.
+   - **Facebook and Instagram:** run `npm run reels:fb -- R###` (see Posting to Facebook and Instagram). It goes live straight away.
+
+   The first platform to go live sets `status: posted` and `posted_on` and refreshes the registry. Fill in the Metrics table later.
 
 ## Producing a reel
 
@@ -129,6 +133,27 @@ npm run reels:upload -- auth             # one-time Google sign-in (opens a brow
 - **Ledger.** `youtube-uploads.json` records what was uploaded, so a re-run never double-posts. It's committed and holds no secrets.
 - **Credentials** live only in `~/.config/yt-upload/kuhedulearn/`, never in this repo. Setup is in `../youtube-uploader/README.md` → "One-time setup".
 - **Claude.** The `youtube-upload` skill (`.claude/skills/youtube-upload/`) runs the same flow and always confirms before uploading.
+
+## Posting to Facebook and Instagram
+
+Reels go to the Facebook Page and the linked Instagram account through **fb-upload**. It's a separate, reusable repo, `../fb-uploader` (a sibling of this app's folder), linked into the studio. One command posts to both, **publicly and straight away**. There's no Studio step, so nothing like YouTube's `sync` is needed.
+
+- **Adapter:** [fb-upload.config.mjs](fb-upload.config.mjs). It builds each post from the reel's script:
+  - **Facebook description:** the Caption, with "Link in bio" replaced by the clickable Play link (`utm_source=facebook&utm_medium=reels&utm_campaign=<utm_campaign>`). Then the Follow-us links (all but Facebook), the ElevenLabs credit and the hashtags.
+  - **Instagram caption:** the Caption as written, "Link in bio" included, because caption links aren't clickable there. Then the episode line, the ElevenLabs credit and the hashtags. The Play link must be in the Instagram bio.
+  - **Files:** the video `out/R###.mp4`. On Facebook the cover `out/covers/R###.png` becomes the thumbnail. On Instagram the cover is frame 0, which is the same "EPISODE n" cover.
+
+```sh
+npm run reels:fb -- R004 --dry-run   # exactly what would be posted; no network
+npm run reels:fb -- R004             # post to both (asks first); run it again to finish anything still processing
+npm run reels:fb -- auth             # one-time Meta sign-in (paste a token from the Graph API Explorer)
+```
+
+- **Approved reels only**, as for YouTube.
+- **What a post records.** It adds `facebook_url` and `instagram_url` to the script's frontmatter. The first platform to go live (YouTube or Facebook/Instagram) sets `status: posted` and `posted_on`, and the registry is refreshed.
+- **Ledger.** `fb-uploads.json` records each step, so a re-run never double-posts. It's committed and holds no secrets.
+- **Credentials** live only in `~/.config/fb-upload/kuhedulearn/`, never in this repo. Setup is in `../fb-uploader/README.md` → "One-time setup".
+- **Claude.** The `facebook-upload` skill (`.claude/skills/facebook-upload/`) runs the same flow and always confirms before posting.
 
 ## Characters (model sheet)
 
