@@ -1,0 +1,649 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-1-9",
+    "title": "Gerunds",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Gerunds",
+    "lesson_summary": "A gerund is an -ing form doing a noun job (4.3.8). On signs, No + gerund says an activity is not allowed (No skateboarding). Being + past participle is a passive gerund: the action is done to the subject (hates being teased). Some -ing words are ordinary nouns that name things (a building, two paintings); a gerund names an activity.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Read No + -ing on signs.",
+        "success_criteria": [
+          "The activity is not allowed."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use being + past participle.",
+        "success_criteria": [
+          "A passive gerund."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Tell a gerund from an -ing noun.",
+        "success_criteria": [
+          "An activity, or a thing."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "No + -ing",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Being + Past Participle",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Gerund or -ing Noun",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Gerunds Beyond the Basics",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know a gerund is an -ing form doing a noun job (4.3.8). Here are three more things to know about gerunds."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The sign by the pool said No diving.",
+              "highlight": [
+                "No diving"
+              ],
+              "explanation": "A gerund on a sign."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Gerunds name activities.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 42,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "No + -ing on Signs",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "No + gerund is a short way to say an activity is not allowed.",
+          "scope": "Signs and notices",
+          "examples": [
+            {
+              "sentence": "No skateboarding in the car park.",
+              "highlight": [
+                "No skateboarding"
+              ],
+              "explanation": "Skateboarding is not allowed."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "No + -ing forbids.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 36,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "No Talking During the Test",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The board read: No talking during the test.",
+              "highlight": [
+                "No talking"
+              ],
+              "explanation": "Talking is not allowed."
+            },
+            {
+              "sentence": "No fishing beyond this point.",
+              "highlight": [
+                "No fishing"
+              ],
+              "explanation": "Fishing is not allowed."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Short and clear notices.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Being + Past Participle",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Being + past participle is a passive gerund: the subject has the action done to it.",
+          "scope": "Passive gerund",
+          "examples": [
+            {
+              "sentence": "My little brother hates being teased.",
+              "highlight": [
+                "being teased"
+              ],
+              "explanation": "Someone teases him."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Being + past participle: done to you.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 38,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Tired of Being Asked",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Kriti is tired of being asked the same question.",
+              "highlight": [
+                "being asked"
+              ],
+              "explanation": "People ask her."
+            },
+            {
+              "sentence": "Nobody likes being kept waiting.",
+              "highlight": [
+                "being kept waiting"
+              ],
+              "explanation": "Someone keeps them waiting."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Someone does it to them.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "comparison",
+      "pedagogical_role": "comparison",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Activity or Thing?",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "comparison",
+          "items": [
+            {
+              "label": "A gerund",
+              "description": "An activity.",
+              "example": "Painting calms Leo down."
+            },
+            {
+              "label": "An -ing noun",
+              "description": "A thing you can count.",
+              "example": "Leo hung two paintings in the hall."
+            }
+          ],
+          "comparison_points": [
+            "In the first sentence, painting is an activity.",
+            "In the second, paintings are things you can hang and count."
+          ],
+          "conclusion": "Count it: an -ing noun can be plural; a gerund cannot."
+        }
+      ],
+      "key_takeaway": "Can you count it?",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 60,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Gerund Shapes: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "No + -ing: not allowed.",
+            "Being + past participle: done to the subject.",
+            "A gerund is an activity; an -ing noun is a thing."
+          ]
+        }
+      ],
+      "key_takeaway": "Signs, passives and -ing nouns.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "What does 'No cycling on the footpath' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Cycling is not allowed there."
+        },
+        {
+          "option_id": "B",
+          "text": "There are no bikes there."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No + gerund forbids an activity."
+    },
+    {
+      "question_id": "Q002",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the gerund in: 'No smoking near the petrol pumps.'",
+      "target": "The gerund.",
+      "accepted_answers": [
+        "smoking"
+      ],
+      "explanation": "Smoking."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "No + -ing is common on signs.",
+      "correct_answer": true,
+      "explanation": "No parking."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Our cat hates ___.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "being bathed"
+        },
+        {
+          "option_id": "B",
+          "text": "be bathed"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Being + past participle."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "In 'Dad enjoys being thanked', who does the thanking?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "other people"
+        },
+        {
+          "option_id": "B",
+          "text": "Dad"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Being thanked: someone thanks Dad."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In 'We visited a tall building', building is …",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "an -ing noun"
+        },
+        {
+          "option_id": "B",
+          "text": "a gerund"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It names a thing."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In 'Two meetings were cancelled', meetings is a gerund.",
+      "correct_answer": false,
+      "explanation": "It names things and can be plural."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sign forbids an activity?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "No swimming after dark."
+        },
+        {
+          "option_id": "B",
+          "text": "Swim after dark."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No + gerund."
+    },
+    {
+      "question_id": "Q009",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the passive gerund in: 'Sana loves being told stories.'",
+      "target": "The passive gerund.",
+      "accepted_answers": [
+        "being told",
+        "being told stories"
+      ],
+      "explanation": "Being told."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In 'Sketching helps me relax', sketching is …",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a gerund"
+        },
+        {
+          "option_id": "B",
+          "text": "an -ing noun"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It names an activity."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Being + past participle means the subject does the action.",
+      "correct_answer": false,
+      "explanation": "The action is done to the subject."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: I hate ___ in front of everyone.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "being corrected"
+        },
+        {
+          "option_id": "B",
+          "text": "be corrected"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Being + past participle."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check No + -ing",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Being + Past Participle",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Gerund or -ing Noun",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Gerunds: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Gerund phrases",
+        "reason": "Taught in 4.3.8.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Gerund or participle",
+        "reason": "Taught in 5-1-24.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "The passive",
+        "reason": "Taught in 3.4.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

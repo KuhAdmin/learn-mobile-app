@@ -1,0 +1,668 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-3-14",
+    "title": "Ambiguous Modifiers",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Ambiguous Modifiers",
+    "lesson_summary": "Some modifiers can be read two ways. An adjective before two nouns joined by and may describe one or both (old men and women): repeat it or reorder. All + not can mean none or not all (All the students didn't pass): say Not all or None of. More + adjective + noun can mean a larger number or a stronger quality (more modern buses): rewrite to show which.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Fix adjective scope.",
+        "success_criteria": [
+          "Repeat the adjective or reorder."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Fix not with all.",
+        "success_criteria": [
+          "Not all, or none."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Fix more + adjective + noun.",
+        "success_criteria": [
+          "Rewrite to show which."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Old Men and Women",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "All … Not",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "More Modern Buses",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Two Meanings, One Sentence",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "A squinting modifier looks both ways (5-3-13). Some other modifiers can be read two ways too."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The shop sells old coins and stamps.",
+              "highlight": [
+                "old coins and stamps"
+              ],
+              "explanation": "Are the stamps old too?"
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Clear writing has one meaning.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "How Far Does the Adjective Reach?",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "An adjective before two nouns joined by and may describe one or both. Repeat it, or reorder, to be clear.",
+          "scope": "Adjective scope",
+          "examples": [
+            {
+              "sentence": "The bus has seats for old men and women.",
+              "highlight": [
+                "old men and women"
+              ],
+              "explanation": "Are the women old too?"
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Does it describe one noun or both?",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 49,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Old Men and Old Women",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The bus has seats for old men and old women.",
+              "highlight": [
+                "old men and old women"
+              ],
+              "explanation": "Both are old."
+            },
+            {
+              "sentence": "The bus has seats for women and old men.",
+              "highlight": [
+                "women and old men"
+              ],
+              "explanation": "Only the men are old."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Repeat or reorder to be clear.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 38,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "All … Didn't",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "All + not can mean none or not all. Say Not all … or None of … instead.",
+          "scope": "Not and all",
+          "examples": [
+            {
+              "sentence": "All the students didn't pass.",
+              "highlight": [
+                "All the students didn't pass"
+              ],
+              "explanation": "None passed, or only some?"
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "All with not can mean two things.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 41,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Not All, or None",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Not all the students passed.",
+              "highlight": [
+                "Not all the students"
+              ],
+              "explanation": "Some passed."
+            },
+            {
+              "sentence": "None of the students passed.",
+              "highlight": [
+                "None of the students"
+              ],
+              "explanation": "Nobody passed."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Say exactly what you mean.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 23,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "More Modern Buses",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "More modern buses can mean a larger number of modern buses, or buses that are more modern. Rewrite to show which.",
+          "scope": "More",
+          "examples": [
+            {
+              "sentence": "The town needs more modern buses.",
+              "highlight": [
+                "more modern buses"
+              ],
+              "explanation": "More buses, or buses that are more modern?"
+            },
+            {
+              "sentence": "The town needs more buses that are modern.",
+              "highlight": [
+                "more buses that are modern"
+              ],
+              "explanation": "A larger number."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "More + adjective + noun can mean two things.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 59,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Ambiguous Modifiers: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Old men and women: repeat old, or reorder.",
+            "All … not: say not all, or none.",
+            "More modern buses: rewrite to show which."
+          ]
+        }
+      ],
+      "key_takeaway": "One sentence, one meaning.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which clearly means only the boys are tall?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The team has girls and tall boys."
+        },
+        {
+          "option_id": "B",
+          "text": "The team has tall boys and girls."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Tall sits only with boys."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "In 'young cats and dogs', it is unclear whether the dogs are young.",
+      "correct_answer": true,
+      "explanation": "The adjective may reach both."
+    },
+    {
+      "question_id": "Q003",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which clearly means both are fresh?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "fresh bread and fresh cakes"
+        },
+        {
+          "option_id": "B",
+          "text": "fresh bread and cakes"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Repeat the adjective."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which clearly means some birds can't fly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Not all birds can fly."
+        },
+        {
+          "option_id": "B",
+          "text": "All birds can't fly."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Not all."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which clearly means nobody came?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "None of the guests came."
+        },
+        {
+          "option_id": "B",
+          "text": "All the guests didn't come."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "None of."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which clearly means a larger number of phones?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "We need more phones that are cheap."
+        },
+        {
+          "option_id": "B",
+          "text": "We need more cheap phones."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "More goes with phones."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "'More comfortable chairs' can have two meanings.",
+      "correct_answer": true,
+      "explanation": "More chairs, or chairs that are more comfortable."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which clearly means only the cups are new?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "We bought plates and new cups."
+        },
+        {
+          "option_id": "B",
+          "text": "We bought new cups and plates."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "New sits only with cups."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which clearly means only some answers were right?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Not all the answers were right."
+        },
+        {
+          "option_id": "B",
+          "text": "All the answers weren't right."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Not all."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "'All the lights didn't work' clearly means none worked.",
+      "correct_answer": false,
+      "explanation": "It could also mean not all."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which clearly means the houses cost more?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "We need houses that are more expensive."
+        },
+        {
+          "option_id": "B",
+          "text": "We need more expensive houses."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "More goes with expensive."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "What is the best way to fix an ambiguous modifier?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Rewrite so the sentence has one meaning."
+        },
+        {
+          "option_id": "B",
+          "text": "Add more adjectives."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "One sentence, one meaning."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Old Men and Women",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check All … Not",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check More Modern Buses",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Ambiguous Modifiers: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Squinting modifiers",
+        "reason": "Taught in 5-3-13.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Comparative degree",
+        "reason": "Taught in 5-2-3.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Negative sentences",
+        "reason": "Taught in 2.5.6.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

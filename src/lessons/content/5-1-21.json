@@ -1,0 +1,635 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-1-21",
+    "title": "Verbs Followed by Gerunds",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Verbs Followed by Gerunds",
+    "lesson_summary": "Enjoy, finish and avoid take -ing (2.1.11), and suggested + -ing is known from reported speech (3.5.13). Consider, imagine, admit, deny, risk and miss take -ing too. Phrasal verbs such as give up, put off, keep on and carry on take -ing. Can't help, can't stand and don't mind are followed by -ing.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use consider / imagine / admit / deny / risk / miss + -ing.",
+        "success_criteria": [
+          "Not to."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use give up / put off / keep on / carry on + -ing.",
+        "success_criteria": [
+          "Phrasal verbs take -ing."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use can't help / can't stand / don't mind + -ing.",
+        "success_criteria": [
+          "Feelings that take -ing."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Consider, Deny, Risk",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Phrasal Verbs + -ing",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Can't Help, Don't Mind",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "More Verbs That Take -ing",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know enjoy, finish and avoid take -ing (2.1.11), and suggested + -ing (3.5.13). Here are more verbs that do."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Rohit is considering taking a shortcut.",
+              "highlight": [
+                "considering taking"
+              ],
+              "explanation": "Consider + -ing."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Learn more -ing verbs.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 38,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Consider, Imagine, Risk",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Consider, imagine, admit, deny, risk and miss are followed by -ing, not to.",
+          "scope": "Verb + -ing",
+          "examples": [
+            {
+              "sentence": "Don't risk losing your ticket; keep it safe.",
+              "highlight": [
+                "risk losing"
+              ],
+              "explanation": "Risk + -ing."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "These verbs take -ing, not to.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 36,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Denied Breaking It",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The boy denied breaking the window.",
+              "highlight": [
+                "denied breaking"
+              ],
+              "explanation": "Deny + -ing."
+            },
+            {
+              "sentence": "Can you imagine living on a boat?",
+              "highlight": [
+                "imagine living"
+              ],
+              "explanation": "Imagine + -ing."
+            },
+            {
+              "sentence": "I miss swimming in the river.",
+              "highlight": [
+                "miss swimming"
+              ],
+              "explanation": "Miss + -ing."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Deny doing it; miss doing it.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Give Up, Put Off, Keep On",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Phrasal verbs like give up, put off, keep on and carry on take -ing.",
+          "scope": "Phrasal verbs",
+          "examples": [
+            {
+              "sentence": "Uncle Raj gave up smoking last year.",
+              "highlight": [
+                "gave up smoking"
+              ],
+              "explanation": "Give up + -ing."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Phrasal verbs take -ing.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Stop Putting It Off",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Stop putting off tidying your room!",
+              "highlight": [
+                "putting off tidying"
+              ],
+              "explanation": "Put off + -ing."
+            },
+            {
+              "sentence": "The choir carried on singing in the rain.",
+              "highlight": [
+                "carried on singing"
+              ],
+              "explanation": "Carry on + -ing."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Put it off, carry on with it.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 33,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Can't Help Laughing",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Can't help, can't stand and don't mind are followed by -ing.",
+          "scope": "Feelings",
+          "examples": [
+            {
+              "sentence": "I couldn't help laughing at his joke.",
+              "highlight": [
+                "couldn't help laughing"
+              ],
+              "explanation": "Can't help + -ing."
+            },
+            {
+              "sentence": "My dad can't stand queuing.",
+              "highlight": [
+                "can't stand queuing"
+              ],
+              "explanation": "Can't stand + -ing."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Feelings that take -ing.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Verbs + -ing: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Consider / imagine / admit / deny / risk / miss + -ing.",
+            "Give up / put off / keep on / carry on + -ing.",
+            "Can't help / can't stand / don't mind + -ing."
+          ]
+        }
+      ],
+      "key_takeaway": "Three families of -ing verbs.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 45,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Fix the sentence: Arjun risked to lose his place.",
+      "original_sentence": "Arjun risked to lose his place.",
+      "corrected_sentence": "Arjun risked losing his place.",
+      "explanation": "Risk + -ing."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: He admitted ___ the last biscuit.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "eating"
+        },
+        {
+          "option_id": "B",
+          "text": "to eat"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Admit + -ing."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Consider is followed by to + base.",
+      "correct_answer": false,
+      "explanation": "It takes -ing."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Please keep on ___ until the bell rings.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "writing"
+        },
+        {
+          "option_id": "B",
+          "text": "to write"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Keep on + -ing."
+    },
+    {
+      "question_id": "Q005",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the -ing word in: 'Neel finally gave up waiting for the bus.'",
+      "target": "The -ing word.",
+      "accepted_answers": [
+        "waiting"
+      ],
+      "explanation": "Gave up + waiting."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: I don't mind ___ the bill.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "sharing"
+        },
+        {
+          "option_id": "B",
+          "text": "to share"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Don't mind + -ing."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Can't stand is followed by -ing.",
+      "correct_answer": true,
+      "explanation": "Can't stand queuing."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: Would you consider ___ the team?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "joining"
+        },
+        {
+          "option_id": "B",
+          "text": "to join"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Consider + -ing."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Don't put off ___ the doctor.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "seeing"
+        },
+        {
+          "option_id": "B",
+          "text": "to see"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Put off + -ing."
+    },
+    {
+      "question_id": "Q010",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Fix the sentence: Leela can't help to worry about exams.",
+      "original_sentence": "Leela can't help to worry about exams.",
+      "corrected_sentence": "Leela can't help worrying about exams.",
+      "explanation": "Can't help + -ing."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Imagine, deny and miss take -ing.",
+      "correct_answer": true,
+      "explanation": "Imagine living; denied breaking; miss swimming."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the -ing word in: 'The thief denied taking the purse.'",
+      "target": "The -ing word.",
+      "accepted_answers": [
+        "taking"
+      ],
+      "explanation": "Denied + taking."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Consider, Deny, Risk",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Phrasal Verbs + -ing",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Can't Help, Don't Mind",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Verbs Followed by Gerunds: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Enjoy, finish, avoid + -ing",
+        "reason": "Taught in 2.1.11.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Suggested + -ing",
+        "reason": "Taught in 3.5.13.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Verbs followed by both forms",
+        "reason": "Taught in 5-1-22.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

@@ -1,0 +1,660 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-3-5",
+    "title": "Intensifiers",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Intensifiers",
+    "lesson_summary": "You know very, extremely and really (2.2.6). Strong adjectives such as freezing, starving and enormous take absolutely or totally, not very. Some intensifiers go with particular words (wide awake, bitterly cold, highly unlikely, deeply grateful). Adjectives such as complete, total and real can intensify a noun (a complete stranger, a total disaster).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use absolutely / totally with strong adjectives.",
+        "success_criteria": [
+          "Not very freezing."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use fixed intensifier pairs.",
+        "success_criteria": [
+          "Wide awake, bitterly cold."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use adjectives that intensify nouns.",
+        "success_criteria": [
+          "A complete stranger."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Absolutely Freezing",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Fixed Pairs",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "A Complete Stranger",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Turning Up the Volume",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know very, extremely and really (2.2.6). Some words need their own special intensifiers."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The lake was absolutely freezing.",
+              "highlight": [
+                "absolutely freezing"
+              ],
+              "explanation": "A strong adjective made stronger."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Intensifiers make words stronger.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Absolutely + a Strong Adjective",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Strong adjectives (freezing, starving, enormous, delicious) take absolutely or totally, not very.",
+          "scope": "Strong adjectives",
+          "examples": [
+            {
+              "sentence": "After the hike we were absolutely starving.",
+              "highlight": [
+                "absolutely starving"
+              ],
+              "explanation": "Not very starving."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Strong adjectives take absolutely.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 33,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Totally Exhausted",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Arjun was totally exhausted after the trek.",
+              "highlight": [
+                "totally exhausted"
+              ],
+              "explanation": "Totally + a strong adjective."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK005",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "The palace was very enormous.",
+            "correct": "The palace was absolutely enormous.",
+            "reason": "Enormous already means very big; use absolutely."
+          },
+          "related_learning_objective_ids": [
+            "OBJ001"
+          ]
+        }
+      ],
+      "key_takeaway": "Not very exhausted.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 34,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Wide Awake, Bitterly Cold",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "rule",
+          "rule_id": "RULE006",
+          "rule_text": "Some intensifiers go with particular words: wide awake, bitterly cold, highly unlikely, deeply grateful.",
+          "scope": "Fixed pairs",
+          "examples": [
+            {
+              "sentence": "At midnight the baby was still wide awake.",
+              "highlight": [
+                "wide awake"
+              ],
+              "explanation": "Completely awake."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Some pairs just belong together.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 35,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Highly Unlikely",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Rain in March is highly unlikely here.",
+              "highlight": [
+                "highly unlikely"
+              ],
+              "explanation": "Very unlikely."
+            },
+            {
+              "sentence": "We are deeply grateful for your kindness.",
+              "highlight": [
+                "deeply grateful"
+              ],
+              "explanation": "Very grateful."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Learn the pairs together.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 24,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "A Complete Stranger",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "rule",
+          "rule_id": "RULE008",
+          "rule_text": "Complete, total and real before a noun can make it stronger: a complete stranger, a total disaster.",
+          "scope": "Nouns",
+          "examples": [
+            {
+              "sentence": "The man at the door was a complete stranger.",
+              "highlight": [
+                "a complete stranger"
+              ],
+              "explanation": "Not known at all."
+            },
+            {
+              "sentence": "Our picnic was a total disaster.",
+              "highlight": [
+                "a total disaster"
+              ],
+              "explanation": "Everything went wrong."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Adjectives can intensify nouns.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 47,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Intensifiers: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Absolutely / totally + strong adjectives.",
+            "Fixed pairs: wide awake, bitterly cold, highly unlikely.",
+            "Complete / total / real + noun: a complete stranger."
+          ]
+        }
+      ],
+      "key_takeaway": "Strong words, fixed pairs, strong nouns.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: The film was ___ brilliant.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "absolutely"
+        },
+        {
+          "option_id": "B",
+          "text": "very"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Brilliant is a strong adjective."
+    },
+    {
+      "question_id": "Q002",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Fix the sentence: The stadium is very huge.",
+      "original_sentence": "The stadium is very huge.",
+      "corrected_sentence": "The stadium is absolutely huge.",
+      "accepted_corrections": [
+        "The stadium is totally huge."
+      ],
+      "explanation": "Huge is a strong adjective."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Strong adjectives like starving usually take absolutely, not very.",
+      "correct_answer": true,
+      "explanation": "Absolutely starving."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: It was ___ cold in the hills.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "bitterly"
+        },
+        {
+          "option_id": "B",
+          "text": "bitter"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A fixed pair."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: I'm ___ awake now.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "wide"
+        },
+        {
+          "option_id": "B",
+          "text": "widely"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A fixed pair."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "What does 'a total mess' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a very big mess"
+        },
+        {
+          "option_id": "B",
+          "text": "a small mess"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Total makes the noun stronger."
+    },
+    {
+      "question_id": "Q007",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Identify the intensifier in: 'The match was a real thriller.'",
+      "target": "The intensifier.",
+      "accepted_answers": [
+        "real"
+      ],
+      "explanation": "Real."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: We were ___ soaked by the rain.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "totally"
+        },
+        {
+          "option_id": "B",
+          "text": "very"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Soaked is a strong adjective."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: A storm tonight is ___ unlikely.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "highly"
+        },
+        {
+          "option_id": "B",
+          "text": "high"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A fixed pair."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "'Very enormous' is a natural phrase.",
+      "correct_answer": false,
+      "explanation": "Use absolutely enormous."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: Ravi is a ___ beginner at chess.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "complete"
+        },
+        {
+          "option_id": "B",
+          "text": "completely"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "An adjective before the noun."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the fixed pair in: 'Mum was deeply moved by the letter.'",
+      "target": "The fixed pair.",
+      "accepted_answers": [
+        "deeply moved"
+      ],
+      "explanation": "Deeply moved."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Absolutely Freezing",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Fixed Pairs",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check A Complete Stranger",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Intensifiers: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Very, extremely, really, so",
+        "reason": "Taught in 2.2.6.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Strong adjectives",
+        "reason": "Taught in 1.5.2.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Such a",
+        "reason": "Taught in 1.4.15.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

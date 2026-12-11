@@ -1,0 +1,644 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-3-4",
+    "title": "Premodifiers and Postmodifiers",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Premodifiers and Postmodifiers",
+    "lesson_summary": "You know the head noun and the words before and after it (4.3.2, 4.3.14). A short postmodifier can often move in front of the noun (a bag made of leather → a leather bag). Too many words in front of a noun are hard to follow, so move some after it. After the noun, a phrase usually comes before a clause (the house on the hill that has a red roof).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Turn a postmodifier into a premodifier.",
+        "success_criteria": [
+          "A bag made of leather → a leather bag."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Move some premodifiers after the noun.",
+        "success_criteria": [
+          "Too many in front is hard to read."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Order postmodifiers.",
+        "success_criteria": [
+          "Phrase, then clause."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Post to Pre",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Too Many in Front",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Phrase, Then Clause",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Front or Back of the Noun?",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know the head noun and the words before and after it (4.3.2, 4.3.14). Choosing which side to put them on makes writing clearer."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Mum bought a leather bag, not a bag made of plastic.",
+              "highlight": [
+                "a leather bag",
+                "a bag made of plastic"
+              ],
+              "explanation": "Before and after the noun."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Modifiers can move around the noun.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 52,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Made of Leather, a Leather Bag",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "A short postmodifier can often move in front of the noun: a bag made of leather → a leather bag; a cup for tea → a teacup.",
+          "scope": "Post to pre",
+          "examples": [
+            {
+              "sentence": "We need a new bag for school.",
+              "highlight": [
+                "bag for school"
+              ],
+              "explanation": "It could be: a new school bag."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Shorter in front.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 53,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "An Evening Walk",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "An evening walk helps me sleep.",
+              "highlight": [
+                "An evening walk"
+              ],
+              "explanation": "From: a walk in the evening."
+            },
+            {
+              "sentence": "The village temple is very old.",
+              "highlight": [
+                "The village temple"
+              ],
+              "explanation": "From: the temple in the village."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Same meaning, fewer words.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 31,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Too Many in Front",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Too many words in front of a noun are hard to follow. Move some after it as a phrase or a clause.",
+          "scope": "Readability",
+          "examples": [
+            {
+              "sentence": "We met the manager of the ticket office at the city bus depot.",
+              "highlight": [
+                "the manager of the ticket office"
+              ],
+              "explanation": "Easier than the city bus depot ticket office manager."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Move some modifiers after the noun.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 55,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Six Words in Front",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "The new school sports day prize list is ready.",
+            "correct": "The list of prizes for the new school sports day is ready.",
+            "reason": "Too many words in front of list; move some after it."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "Unpack a crowded noun.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 40,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Phrase First, Then Clause",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "When a noun has a phrase and a clause after it, the phrase usually comes first.",
+          "scope": "Order after the noun",
+          "examples": [
+            {
+              "sentence": "We rented the house on the hill that has a red roof.",
+              "highlight": [
+                "on the hill",
+                "that has a red roof"
+              ],
+              "explanation": "Phrase, then clause."
+            },
+            {
+              "sentence": "I met a girl from Shillong who plays the drums.",
+              "highlight": [
+                "from Shillong",
+                "who plays the drums"
+              ],
+              "explanation": "Phrase, then clause."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Short phrase, then the clause.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 57,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Pre and Post: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "A short postmodifier can move in front: a leather bag.",
+            "Too many premodifiers? Move some after the noun.",
+            "After the noun: phrase first, then clause."
+          ]
+        }
+      ],
+      "key_takeaway": "Shorten, unpack, order.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which means the same as 'a cup for tea'?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a teacup"
+        },
+        {
+          "option_id": "B",
+          "text": "a cup tea for"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The postmodifier moves in front."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose the shorter form of 'a ride in the morning'.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a morning ride"
+        },
+        {
+          "option_id": "B",
+          "text": "a ride morning"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Morning moves in front."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "A short postmodifier can sometimes move in front of the noun.",
+      "correct_answer": true,
+      "explanation": "A bag made of leather → a leather bag."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is easier to read?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "the head of the science club at our school"
+        },
+        {
+          "option_id": "B",
+          "text": "our school science club head"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Some modifiers move after the noun."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Putting many nouns in front of one noun always makes writing clearer.",
+      "correct_answer": false,
+      "explanation": "Too many in front is hard to follow."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which order sounds natural?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "the man in the blue shirt who waved"
+        },
+        {
+          "option_id": "B",
+          "text": "the man who waved in the blue shirt"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Phrase, then clause."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "After a noun, a clause usually comes before a phrase.",
+      "correct_answer": false,
+      "explanation": "The phrase comes first."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is the shorter form of 'a box for lunch'?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a lunch box"
+        },
+        {
+          "option_id": "B",
+          "text": "a box lunch"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Lunch moves in front."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which order sounds natural?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a café near the beach that serves dosas"
+        },
+        {
+          "option_id": "B",
+          "text": "a café that serves dosas near the beach"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Phrase, then clause."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "After a noun, the phrase usually comes before the clause.",
+      "correct_answer": true,
+      "explanation": "On the hill, then that has a red roof."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which version is clearer?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The list of winners of the art contest is on the board."
+        },
+        {
+          "option_id": "B",
+          "text": "The art contest winners name list is on the board."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Fewer words in front of the noun."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the premodifier in: 'They sold us a cotton shirt.'",
+      "target": "The premodifier.",
+      "accepted_answers": [
+        "cotton",
+        "a cotton"
+      ],
+      "explanation": "Cotton."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Post to Pre",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Too Many in Front",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Phrase, Then Clause",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Premodifiers and Postmodifiers: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Noun phrases and the head noun",
+        "reason": "Taught in 4.3.2.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Before and after the noun",
+        "reason": "Taught in 4.3.14.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Noun modifiers",
+        "reason": "Taught in 5-3-2.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

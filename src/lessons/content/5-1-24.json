@@ -1,0 +1,672 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-1-24",
+    "title": "Participles vs Gerunds",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Participles vs Gerunds",
+    "lesson_summary": "The -ing form does a noun job (gerund) or a describing job (participle) (5-1-1). Before a noun, a gerund says what the thing is for (a swimming pool) and a participle says what the noun is doing (swimming children). After be, a gerund names something (My hobby is painting) and a participle forms a continuous tense (my sister is painting). At the start, a gerund is the subject; a participle opener describes the subject and is followed by a comma.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Tell noun + -ing apart.",
+        "success_criteria": [
+          "For it, or doing it."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Tell -ing after be apart.",
+        "success_criteria": [
+          "Names something, or shows an action now."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Tell an -ing subject from an -ing opener.",
+        "success_criteria": [
+          "Subject, or opener with a comma."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Before a Noun",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "After Be",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "At the Start",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Gerund or Participle?",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know the -ing form does a noun job or a describing job (5-1-1). Three places make the two easy to mix up."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Put the sleeping bag over the sleeping puppy.",
+              "highlight": [
+                "sleeping bag",
+                "sleeping puppy"
+              ],
+              "explanation": "A bag for sleeping; a puppy that is sleeping."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Same -ing, two jobs.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 47,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "A Pool for Swimming",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Before a noun, a gerund tells what the thing is for; a participle tells what the noun is doing.",
+          "scope": "Before a noun",
+          "examples": [
+            {
+              "sentence": "The children splashed in the swimming pool.",
+              "highlight": [
+                "swimming pool"
+              ],
+              "explanation": "A pool for swimming: a gerund."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "For it, or doing it?",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 44,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "comparison",
+      "pedagogical_role": "comparison",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Goggles or Children?",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "comparison",
+          "items": [
+            {
+              "label": "A gerund",
+              "description": "What the thing is for.",
+              "example": "Ravi bought new swimming goggles."
+            },
+            {
+              "label": "A participle",
+              "description": "What the noun is doing.",
+              "example": "The lifeguard watched the swimming children."
+            }
+          ],
+          "comparison_points": [
+            "In the first sentence, the goggles are for swimming.",
+            "In the second, the children are doing the swimming."
+          ],
+          "conclusion": "Ask: is it for that, or doing that?"
+        }
+      ],
+      "key_takeaway": "Goggles for swimming; children swimming.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 59,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "After Be: Hobby or Action?",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "After be, a gerund names what something is. A participle forms a continuous tense.",
+          "scope": "After be",
+          "examples": [
+            {
+              "sentence": "Leela's favourite job is baking.",
+              "highlight": [
+                "baking"
+              ],
+              "explanation": "A gerund: what her job is."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Be + gerund names; be + participle acts.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 40,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "comparison",
+      "pedagogical_role": "comparison",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Is Painting or Is Painting?",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "comparison",
+          "items": [
+            {
+              "label": "A gerund",
+              "description": "It names the hobby.",
+              "example": "My hobby is painting."
+            },
+            {
+              "label": "A participle",
+              "description": "It shows an action now.",
+              "example": "Right now, my sister is painting."
+            }
+          ],
+          "comparison_points": [
+            "In the first sentence, painting names the hobby.",
+            "In the second, painting is what she is doing now."
+          ],
+          "conclusion": "Try a noun in its place: only the gerund slot takes one."
+        }
+      ],
+      "key_takeaway": "A hobby, or an action now.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 64,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "comparison",
+      "pedagogical_role": "comparison",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Subject or Opener?",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "comparison",
+          "items": [
+            {
+              "label": "A gerund subject",
+              "description": "It is what the sentence is about.",
+              "example": "Walking is good for your heart."
+            },
+            {
+              "label": "A participle opener",
+              "description": "It describes the subject; a comma follows.",
+              "example": "Walking home, I spotted a peacock."
+            }
+          ],
+          "comparison_points": [
+            "In the first sentence, walking is the subject of is.",
+            "In the second, the comma shows walking home describes I."
+          ],
+          "conclusion": "Look for the comma and the real subject."
+        }
+      ],
+      "key_takeaway": "A subject, or an opener with a comma.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 71,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Gerund or Participle: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Swimming pool: a gerund. Swimming children: a participle.",
+            "My hobby is painting: a gerund. She is painting now: a participle.",
+            "Walking is healthy: a gerund. Walking home, I …: a participle."
+          ]
+        }
+      ],
+      "key_takeaway": "Name it, or describe it?",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 40,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "In 'a washing machine', washing is …",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a gerund"
+        },
+        {
+          "option_id": "B",
+          "text": "a participle"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A machine for washing."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "In 'the barking dog', barking is …",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a participle"
+        },
+        {
+          "option_id": "B",
+          "text": "a gerund"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A dog that is barking."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "In 'a dining table', dining tells what the table is for.",
+      "correct_answer": true,
+      "explanation": "A table for dining: a gerund."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "In 'Her job is teaching', teaching is …",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a gerund"
+        },
+        {
+          "option_id": "B",
+          "text": "a participle"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It names her job."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "In 'Mr Das is teaching right now', teaching is …",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a participle"
+        },
+        {
+          "option_id": "B",
+          "text": "a gerund"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A continuous tense."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In 'Knitting relaxes me', knitting is …",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a gerund"
+        },
+        {
+          "option_id": "B",
+          "text": "a participle"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It is the subject."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In 'Waiting for the bus, Anu read her book', waiting is …",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a participle"
+        },
+        {
+          "option_id": "B",
+          "text": "a gerund"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It describes Anu."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "In 'a frying pan', frying is …",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a gerund"
+        },
+        {
+          "option_id": "B",
+          "text": "a participle"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A pan for frying."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "In 'the crying baby', crying is …",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a participle"
+        },
+        {
+          "option_id": "B",
+          "text": "a gerund"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A baby that is crying."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "In 'Their plan is camping', camping is a participle.",
+      "correct_answer": false,
+      "explanation": "It names the plan: a gerund."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In 'Laughing loudly, the twins ran out', laughing is …",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a participle"
+        },
+        {
+          "option_id": "B",
+          "text": "a gerund"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It describes the twins."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Identify the gerund in: 'Skating is harder than it looks.'",
+      "target": "The gerund.",
+      "accepted_answers": [
+        "skating"
+      ],
+      "explanation": "Skating is the subject."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Before a Noun",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check After Be",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check At the Start",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Participles vs Gerunds: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Two -ing jobs",
+        "reason": "Taught in 5-1-1.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Continuous tenses",
+        "reason": "Taught in 3.1.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Participial phrases",
+        "reason": "Taught in 5-1-17.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

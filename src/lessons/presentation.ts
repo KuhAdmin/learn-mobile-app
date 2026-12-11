@@ -3858,6 +3858,802 @@ const ART_4520 = {
 } satisfies Record<string, ImageSource>;
 type Art4520 = keyof typeof ART_4520;
 
+const ART_4521 = {
+  helmet: require('../../assets/lessons/4-5-21/helmet.webp'),
+  bus: require('../../assets/lessons/4-5-21/bus.webp'),
+  reminder: require('../../assets/lessons/4-5-21/reminder.webp'),
+  laptop: require('../../assets/lessons/4-5-21/laptop.webp'),
+  rain: require('../../assets/lessons/4-5-21/rain.webp'),
+} satisfies Record<string, ImageSource>;
+type Art4521 = keyof typeof ART_4521;
+
+const ART_4522 = {
+  stars: require('../../assets/lessons/4-5-22/stars.webp'),
+  guard: require('../../assets/lessons/4-5-22/guard.webp'),
+  cinema: require('../../assets/lessons/4-5-22/cinema.webp'),
+  ladder: require('../../assets/lessons/4-5-22/ladder.webp'),
+  help: require('../../assets/lessons/4-5-22/help.webp'),
+} satisfies Record<string, ImageSource>;
+type Art4522 = keyof typeof ART_4522;
+
+const ART_4523 = {
+  slips: require('../../assets/lessons/4-5-23/slips.webp'),
+  help: require('../../assets/lessons/4-5-23/help.webp'),
+  bike: require('../../assets/lessons/4-5-23/bike.webp'),
+  salt: require('../../assets/lessons/4-5-23/salt.webp'),
+  train: require('../../assets/lessons/4-5-23/train.webp'),
+  beach: require('../../assets/lessons/4-5-23/beach.webp'),
+  jacket: require('../../assets/lessons/4-5-23/jacket.webp'),
+} satisfies Record<string, ImageSource>;
+type Art4523 = keyof typeof ART_4523;
+
+const ART_511 = {
+  kite: require('../../assets/lessons/5-1-1/kite.webp'),
+  grandma: require('../../assets/lessons/5-1-1/grandma.webp'),
+  baker: require('../../assets/lessons/5-1-1/baker.webp'),
+  ananya: require('../../assets/lessons/5-1-1/ananya.webp'),
+  boy: require('../../assets/lessons/5-1-1/boy.webp'),
+} satisfies Record<string, ImageSource>;
+type Art511 = keyof typeof ART_511;
+
+const ART_512 = {
+  leela: require('../../assets/lessons/5-1-2/leela.webp'),
+  guests: require('../../assets/lessons/5-1-2/guests.webp'),
+  builders: require('../../assets/lessons/5-1-2/builders.webp'),
+  omar: require('../../assets/lessons/5-1-2/omar.webp'),
+  grandpa: require('../../assets/lessons/5-1-2/grandpa.webp'),
+  gate: require('../../assets/lessons/5-1-2/gate.webp'),
+} satisfies Record<string, ImageSource>;
+type Art512 = keyof typeof ART_512;
+
+const ART_513 = {
+  fishermen: require('../../assets/lessons/5-1-3/fishermen.webp'),
+  gate: require('../../assets/lessons/5-1-3/gate.webp'),
+  thief: require('../../assets/lessons/5-1-3/thief.webp'),
+  bridge: require('../../assets/lessons/5-1-3/bridge.webp'),
+  library: require('../../assets/lessons/5-1-3/library.webp'),
+  ferry: require('../../assets/lessons/5-1-3/ferry.webp'),
+  shopping: require('../../assets/lessons/5-1-3/shopping.webp'),
+} satisfies Record<string, ImageSource>;
+type Art513 = keyof typeof ART_513;
+
+const ART_514 = {
+  nadia: require('../../assets/lessons/5-1-4/nadia.webp'),
+  fair: require('../../assets/lessons/5-1-4/fair.webp'),
+  grandma: require('../../assets/lessons/5-1-4/grandma.webp'),
+  bike: require('../../assets/lessons/5-1-4/bike.webp'),
+  detective: require('../../assets/lessons/5-1-4/detective.webp'),
+  team: require('../../assets/lessons/5-1-4/team.webp'),
+  arun: require('../../assets/lessons/5-1-4/arun.webp'),
+  grandpa: require('../../assets/lessons/5-1-4/grandpa.webp'),
+  kids: require('../../assets/lessons/5-1-4/kids.webp'),
+} satisfies Record<string, ImageSource>;
+type Art514 = keyof typeof ART_514;
+
+const ART_515 = {
+  school: require('../../assets/lessons/5-1-5/school.webp'),
+  baby: require('../../assets/lessons/5-1-5/baby.webp'),
+  clocktower: require('../../assets/lessons/5-1-5/clocktower.webp'),
+  crane: require('../../assets/lessons/5-1-5/crane.webp'),
+  storm: require('../../assets/lessons/5-1-5/storm.webp'),
+  drilling: require('../../assets/lessons/5-1-5/drilling.webp'),
+  trunk: require('../../assets/lessons/5-1-5/trunk.webp'),
+  staygo: require('../../assets/lessons/5-1-5/staygo.webp'),
+} satisfies Record<string, ImageSource>;
+type Art515 = keyof typeof ART_515;
+
+const ART_516 = {
+  essay: require('../../assets/lessons/5-1-6/essay.webp'),
+  summit: require('../../assets/lessons/5-1-6/summit.webp'),
+  caretaker: require('../../assets/lessons/5-1-6/caretaker.webp'),
+  speaker: require('../../assets/lessons/5-1-6/speaker.webp'),
+  headphones: require('../../assets/lessons/5-1-6/headphones.webp'),
+  timetable: require('../../assets/lessons/5-1-6/timetable.webp'),
+  cafe: require('../../assets/lessons/5-1-6/cafe.webp'),
+  forms: require('../../assets/lessons/5-1-6/forms.webp'),
+  room: require('../../assets/lessons/5-1-6/room.webp'),
+} satisfies Record<string, ImageSource>;
+type Art516 = keyof typeof ART_516;
+
+const ART_517 = {
+  stage: require('../../assets/lessons/5-1-7/stage.webp'),
+  news: require('../../assets/lessons/5-1-7/news.webp'),
+  snow: require('../../assets/lessons/5-1-7/snow.webp'),
+  welcome: require('../../assets/lessons/5-1-7/welcome.webp'),
+  pickle: require('../../assets/lessons/5-1-7/pickle.webp'),
+  handwriting: require('../../assets/lessons/5-1-7/handwriting.webp'),
+  train: require('../../assets/lessons/5-1-7/train.webp'),
+} satisfies Record<string, ImageSource>;
+type Art517 = keyof typeof ART_517;
+
+const ART_518 = {
+  chores: require('../../assets/lessons/5-1-8/chores.webp'),
+  dishes: require('../../assets/lessons/5-1-8/dishes.webp'),
+  film: require('../../assets/lessons/5-1-8/film.webp'),
+  donations: require('../../assets/lessons/5-1-8/donations.webp'),
+  honest: require('../../assets/lessons/5-1-8/honest.webp'),
+  table: require('../../assets/lessons/5-1-8/table.webp'),
+  birthday: require('../../assets/lessons/5-1-8/birthday.webp'),
+} satisfies Record<string, ImageSource>;
+type Art518 = keyof typeof ART_518;
+
+const ART_519 = {
+  diving: require('../../assets/lessons/5-1-9/diving.webp'),
+  skateboarding: require('../../assets/lessons/5-1-9/skateboarding.webp'),
+  exam: require('../../assets/lessons/5-1-9/exam.webp'),
+  fishing: require('../../assets/lessons/5-1-9/fishing.webp'),
+  teased: require('../../assets/lessons/5-1-9/teased.webp'),
+  kriti: require('../../assets/lessons/5-1-9/kriti.webp'),
+  waiting: require('../../assets/lessons/5-1-9/waiting.webp'),
+} satisfies Record<string, ImageSource>;
+type Art519 = keyof typeof ART_519;
+
+const ART_5111 = {
+  gardening: require('../../assets/lessons/5-1-11/gardening.webp'),
+  jogging: require('../../assets/lessons/5-1-11/jogging.webp'),
+  kites: require('../../assets/lessons/5-1-11/kites.webp'),
+  glasses: require('../../assets/lessons/5-1-11/glasses.webp'),
+  newspaper: require('../../assets/lessons/5-1-11/newspaper.webp'),
+  fence: require('../../assets/lessons/5-1-11/fence.webp'),
+  lawn: require('../../assets/lessons/5-1-11/lawn.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5111 = keyof typeof ART_5111;
+
+const ART_5112 = {
+  riddle: require('../../assets/lessons/5-1-12/riddle.webp'),
+  fans: require('../../assets/lessons/5-1-12/fans.webp'),
+  cycling: require('../../assets/lessons/5-1-12/cycling.webp'),
+  goats: require('../../assets/lessons/5-1-12/goats.webp'),
+  thunder: require('../../assets/lessons/5-1-12/thunder.webp'),
+  stove: require('../../assets/lessons/5-1-12/stove.webp'),
+  cat: require('../../assets/lessons/5-1-12/cat.webp'),
+  sky: require('../../assets/lessons/5-1-12/sky.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5112 = keyof typeof ART_5112;
+
+const ART_5114 = {
+  walking: require('../../assets/lessons/5-1-14/walking.webp'),
+  laughing: require('../../assets/lessons/5-1-14/laughing.webp'),
+  cross: require('../../assets/lessons/5-1-14/cross.webp'),
+  crossing: require('../../assets/lessons/5-1-14/crossing.webp'),
+  skiing: require('../../assets/lessons/5-1-14/skiing.webp'),
+  whistle: require('../../assets/lessons/5-1-14/whistle.webp'),
+  camping: require('../../assets/lessons/5-1-14/camping.webp'),
+  veranda: require('../../assets/lessons/5-1-14/veranda.webp'),
+  cheering: require('../../assets/lessons/5-1-14/cheering.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5114 = keyof typeof ART_5114;
+
+const ART_5115 = {
+  sofa: require('../../assets/lessons/5-1-15/sofa.webp'),
+  bike: require('../../assets/lessons/5-1-15/bike.webp'),
+  eyes: require('../../assets/lessons/5-1-15/eyes.webp'),
+  kitchen: require('../../assets/lessons/5-1-15/kitchen.webp'),
+  gate: require('../../assets/lessons/5-1-15/gate.webp'),
+  storm: require('../../assets/lessons/5-1-15/storm.webp'),
+  tap: require('../../assets/lessons/5-1-15/tap.webp'),
+  room: require('../../assets/lessons/5-1-15/room.webp'),
+  report: require('../../assets/lessons/5-1-15/report.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5115 = keyof typeof ART_5115;
+
+const ART_5116 = {
+  icecream: require('../../assets/lessons/5-1-16/icecream.webp'),
+  rocks: require('../../assets/lessons/5-1-16/rocks.webp'),
+  falling: require('../../assets/lessons/5-1-16/falling.webp'),
+  fallen: require('../../assets/lessons/5-1-16/fallen.webp'),
+  school: require('../../assets/lessons/5-1-16/school.webp'),
+  seats: require('../../assets/lessons/5-1-16/seats.webp'),
+  trip: require('../../assets/lessons/5-1-16/trip.webp'),
+  bakery: require('../../assets/lessons/5-1-16/bakery.webp'),
+  note: require('../../assets/lessons/5-1-16/note.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5116 = keyof typeof ART_5116;
+
+const ART_5117 = {
+  dhaba: require('../../assets/lessons/5-1-17/dhaba.webp'),
+  trail: require('../../assets/lessons/5-1-17/trail.webp'),
+  tired: require('../../assets/lessons/5-1-17/tired.webp'),
+  smiled: require('../../assets/lessons/5-1-17/smiled.webp'),
+  pipe: require('../../assets/lessons/5-1-17/pipe.webp'),
+  dinner: require('../../assets/lessons/5-1-17/dinner.webp'),
+  tower: require('../../assets/lessons/5-1-17/tower.webp'),
+  scarf: require('../../assets/lessons/5-1-17/scarf.webp'),
+  stage: require('../../assets/lessons/5-1-17/stage.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5117 = keyof typeof ART_5117;
+
+const ART_5118 = {
+  dizzy: require('../../assets/lessons/5-1-18/dizzy.webp'),
+  bell: require('../../assets/lessons/5-1-18/bell.webp'),
+  film: require('../../assets/lessons/5-1-18/film.webp'),
+  yawn: require('../../assets/lessons/5-1-18/yawn.webp'),
+  postman: require('../../assets/lessons/5-1-18/postman.webp'),
+  picked: require('../../assets/lessons/5-1-18/picked.webp'),
+  opening: require('../../assets/lessons/5-1-18/opening.webp'),
+  opened: require('../../assets/lessons/5-1-18/opened.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5118 = keyof typeof ART_5118;
+
+const ART_5119 = {
+  cake: require('../../assets/lessons/5-1-19/cake.webp'),
+  paint: require('../../assets/lessons/5-1-19/paint.webp'),
+  lunchbox: require('../../assets/lessons/5-1-19/lunchbox.webp'),
+  eating: require('../../assets/lessons/5-1-19/eating.webp'),
+  bell: require('../../assets/lessons/5-1-19/bell.webp'),
+  waiter: require('../../assets/lessons/5-1-19/waiter.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5119 = keyof typeof ART_5119;
+
+const ART_5120 = {
+  station: require('../../assets/lessons/5-1-20/station.webp'),
+  shop: require('../../assets/lessons/5-1-20/shop.webp'),
+  players: require('../../assets/lessons/5-1-20/players.webp'),
+  phone: require('../../assets/lessons/5-1-20/phone.webp'),
+  car: require('../../assets/lessons/5-1-20/car.webp'),
+  neighbours: require('../../assets/lessons/5-1-20/neighbours.webp'),
+  choir: require('../../assets/lessons/5-1-20/choir.webp'),
+  coach: require('../../assets/lessons/5-1-20/coach.webp'),
+  jazz: require('../../assets/lessons/5-1-20/jazz.webp'),
+  sleep: require('../../assets/lessons/5-1-20/sleep.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5120 = keyof typeof ART_5120;
+
+const ART_5121 = {
+  shortcut: require('../../assets/lessons/5-1-21/shortcut.webp'),
+  ticket: require('../../assets/lessons/5-1-21/ticket.webp'),
+  window: require('../../assets/lessons/5-1-21/window.webp'),
+  plan: require('../../assets/lessons/5-1-21/plan.webp'),
+  laughing: require('../../assets/lessons/5-1-21/laughing.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5121 = keyof typeof ART_5121;
+
+const ART_5122 = {
+  bakery: require('../../assets/lessons/5-1-22/bakery.webp'),
+  goldfish: require('../../assets/lessons/5-1-22/goldfish.webp'),
+  grandma: require('../../assets/lessons/5-1-22/grandma.webp'),
+  forgot: require('../../assets/lessons/5-1-22/forgot.webp'),
+  tajmahal: require('../../assets/lessons/5-1-22/tajmahal.webp'),
+  map: require('../../assets/lessons/5-1-22/map.webp'),
+  driving: require('../../assets/lessons/5-1-22/driving.webp'),
+  jar: require('../../assets/lessons/5-1-22/jar.webp'),
+  spoon: require('../../assets/lessons/5-1-22/spoon.webp'),
+  regret: require('../../assets/lessons/5-1-22/regret.webp'),
+  shouting: require('../../assets/lessons/5-1-22/shouting.webp'),
+  lawschool: require('../../assets/lessons/5-1-22/lawschool.webp'),
+  nexttrain: require('../../assets/lessons/5-1-22/nexttrain.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5122 = keyof typeof ART_5122;
+
+const ART_5123 = {
+  pool: require('../../assets/lessons/5-1-23/pool.webp'),
+  garden: require('../../assets/lessons/5-1-23/garden.webp'),
+  chess: require('../../assets/lessons/5-1-23/chess.webp'),
+  debate: require('../../assets/lessons/5-1-23/debate.webp'),
+  sea: require('../../assets/lessons/5-1-23/sea.webp'),
+  weather: require('../../assets/lessons/5-1-23/weather.webp'),
+  myweek: require('../../assets/lessons/5-1-23/myweek.webp'),
+  grandpa: require('../../assets/lessons/5-1-23/grandpa.webp'),
+  fort: require('../../assets/lessons/5-1-23/fort.webp'),
+  arguing: require('../../assets/lessons/5-1-23/arguing.webp'),
+  lights: require('../../assets/lessons/5-1-23/lights.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5123 = keyof typeof ART_5123;
+
+const ART_5124 = {
+  sleeping: require('../../assets/lessons/5-1-24/sleeping.webp'),
+  pool: require('../../assets/lessons/5-1-24/pool.webp'),
+  goggles: require('../../assets/lessons/5-1-24/goggles.webp'),
+  children: require('../../assets/lessons/5-1-24/children.webp'),
+  hobby: require('../../assets/lessons/5-1-24/hobby.webp'),
+  painting: require('../../assets/lessons/5-1-24/painting.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5124 = keyof typeof ART_5124;
+
+const ART_5125 = {
+  guests: require('../../assets/lessons/5-1-25/guests.webp'),
+  prices: require('../../assets/lessons/5-1-25/prices.webp'),
+  bills: require('../../assets/lessons/5-1-25/bills.webp'),
+  watching: require('../../assets/lessons/5-1-25/watching.webp'),
+  theatre: require('../../assets/lessons/5-1-25/theatre.webp'),
+  expressway: require('../../assets/lessons/5-1-25/expressway.webp'),
+  fruit: require('../../assets/lessons/5-1-25/fruit.webp'),
+  gladthat: require('../../assets/lessons/5-1-25/gladthat.webp'),
+  gladto: require('../../assets/lessons/5-1-25/gladto.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5125 = keyof typeof ART_5125;
+
+const ART_5126 = {
+  queue: require('../../assets/lessons/5-1-26/queue.webp'),
+  gate: require('../../assets/lessons/5-1-26/gate.webp'),
+  shop: require('../../assets/lessons/5-1-26/shop.webp'),
+  car: require('../../assets/lessons/5-1-26/car.webp'),
+  museum: require('../../assets/lessons/5-1-26/museum.webp'),
+  lock: require('../../assets/lessons/5-1-26/lock.webp'),
+  climb: require('../../assets/lessons/5-1-26/climb.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5126 = keyof typeof ART_5126;
+
+const ART_521 = {
+  trees: require('../../assets/lessons/5-2-1/trees.webp'),
+  calendars: require('../../assets/lessons/5-2-1/calendars.webp'),
+  kitten: require('../../assets/lessons/5-2-1/kitten.webp'),
+  twocats: require('../../assets/lessons/5-2-1/twocats.webp'),
+  threecats: require('../../assets/lessons/5-2-1/threecats.webp'),
+  siblings: require('../../assets/lessons/5-2-1/siblings.webp'),
+  four: require('../../assets/lessons/5-2-1/four.webp'),
+} satisfies Record<string, ImageSource>;
+type Art521 = keyof typeof ART_521;
+
+const ART_522 = {
+  bridge: require('../../assets/lessons/5-2-2/bridge.webp'),
+  garden: require('../../assets/lessons/5-2-2/garden.webp'),
+  goat: require('../../assets/lessons/5-2-2/goat.webp'),
+  priya: require('../../assets/lessons/5-2-2/priya.webp'),
+  december: require('../../assets/lessons/5-2-2/december.webp'),
+  tea: require('../../assets/lessons/5-2-2/tea.webp'),
+  table: require('../../assets/lessons/5-2-2/table.webp'),
+} satisfies Record<string, ImageSource>;
+type Art522 = keyof typeof ART_522;
+
+const ART_523 = {
+  scooters: require('../../assets/lessons/5-2-3/scooters.webp'),
+  river: require('../../assets/lessons/5-2-3/river.webp'),
+  fruit: require('../../assets/lessons/5-2-3/fruit.webp'),
+  essays: require('../../assets/lessons/5-2-3/essays.webp'),
+  taller: require('../../assets/lessons/5-2-3/taller.webp'),
+  swimbubble: require('../../assets/lessons/5-2-3/swimbubble.webp'),
+  swimmer: require('../../assets/lessons/5-2-3/swimmer.webp'),
+  shirts: require('../../assets/lessons/5-2-3/shirts.webp'),
+} satisfies Record<string, ImageSource>;
+type Art523 = keyof typeof ART_523;
+
+const ART_524 = {
+  squad: require('../../assets/lessons/5-2-4/squad.webp'),
+  waterfall: require('../../assets/lessons/5-2-4/waterfall.webp'),
+  temple: require('../../assets/lessons/5-2-4/temple.webp'),
+  choir: require('../../assets/lessons/5-2-4/choir.webp'),
+  cold: require('../../assets/lessons/5-2-4/cold.webp'),
+  puppies: require('../../assets/lessons/5-2-4/puppies.webp'),
+  cinema: require('../../assets/lessons/5-2-4/cinema.webp'),
+} satisfies Record<string, ImageSource>;
+type Art524 = keyof typeof ART_524;
+
+const ART_525 = {
+  puppies: require('../../assets/lessons/5-2-5/puppies.webp'),
+  night: require('../../assets/lessons/5-2-5/night.webp'),
+  road: require('../../assets/lessons/5-2-5/road.webp'),
+  puddles: require('../../assets/lessons/5-2-5/puddles.webp'),
+  cucumber: require('../../assets/lessons/5-2-5/cucumber.webp'),
+  rain: require('../../assets/lessons/5-2-5/rain.webp'),
+  kitten: require('../../assets/lessons/5-2-5/kitten.webp'),
+} satisfies Record<string, ImageSource>;
+type Art525 = keyof typeof ART_525;
+
+const ART_526 = {
+  sick: require('../../assets/lessons/5-2-6/sick.webp'),
+  drawings: require('../../assets/lessons/5-2-6/drawings.webp'),
+  traffic: require('../../assets/lessons/5-2-6/traffic.webp'),
+  plan: require('../../assets/lessons/5-2-6/plan.webp'),
+  brothers: require('../../assets/lessons/5-2-6/brothers.webp'),
+} satisfies Record<string, ImageSource>;
+type Art526 = keyof typeof ART_526;
+
+const ART_527 = {
+  cave: require('../../assets/lessons/5-2-7/cave.webp'),
+  village: require('../../assets/lessons/5-2-7/village.webp'),
+  well: require('../../assets/lessons/5-2-7/well.webp'),
+  hike: require('../../assets/lessons/5-2-7/hike.webp'),
+  cubs: require('../../assets/lessons/5-2-7/cubs.webp'),
+  game: require('../../assets/lessons/5-2-7/game.webp'),
+} satisfies Record<string, ImageSource>;
+type Art527 = keyof typeof ART_527;
+
+const ART_528 = {
+  chair: require('../../assets/lessons/5-2-8/chair.webp'),
+  puzzle: require('../../assets/lessons/5-2-8/puzzle.webp'),
+  dosas: require('../../assets/lessons/5-2-8/dosas.webp'),
+  quiz: require('../../assets/lessons/5-2-8/quiz.webp'),
+  room: require('../../assets/lessons/5-2-8/room.webp'),
+  lane: require('../../assets/lessons/5-2-8/lane.webp'),
+} satisfies Record<string, ImageSource>;
+type Art528 = keyof typeof ART_528;
+
+const ART_529 = {
+  sisters: require('../../assets/lessons/5-2-9/sisters.webp'),
+  teacher: require('../../assets/lessons/5-2-9/teacher.webp'),
+  kiran: require('../../assets/lessons/5-2-9/kiran.webp'),
+  busstop: require('../../assets/lessons/5-2-9/busstop.webp'),
+  photo: require('../../assets/lessons/5-2-9/photo.webp'),
+  singer: require('../../assets/lessons/5-2-9/singer.webp'),
+  goalie: require('../../assets/lessons/5-2-9/goalie.webp'),
+} satisfies Record<string, ImageSource>;
+type Art529 = keyof typeof ART_529;
+
+const ART_5210 = {
+  father: require('../../assets/lessons/5-2-10/father.webp'),
+  brick: require('../../assets/lessons/5-2-10/brick.webp'),
+  cars: require('../../assets/lessons/5-2-10/cars.webp'),
+  flats: require('../../assets/lessons/5-2-10/flats.webp'),
+  route: require('../../assets/lessons/5-2-10/route.webp'),
+  tiger: require('../../assets/lessons/5-2-10/tiger.webp'),
+  stamps: require('../../assets/lessons/5-2-10/stamps.webp'),
+  lamp: require('../../assets/lessons/5-2-10/lamp.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5210 = keyof typeof ART_5210;
+
+const ART_5211 = {
+  films: require('../../assets/lessons/5-2-11/films.webp'),
+  phones: require('../../assets/lessons/5-2-11/phones.webp'),
+  market: require('../../assets/lessons/5-2-11/market.webp'),
+  meena: require('../../assets/lessons/5-2-11/meena.webp'),
+  shimla: require('../../assets/lessons/5-2-11/shimla.webp'),
+  notwarm: require('../../assets/lessons/5-2-11/notwarm.webp'),
+  colder: require('../../assets/lessons/5-2-11/colder.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5211 = keyof typeof ART_5211;
+
+const ART_5212 = {
+  exam: require('../../assets/lessons/5-2-12/exam.webp'),
+  castle: require('../../assets/lessons/5-2-12/castle.webp'),
+  winter: require('../../assets/lessons/5-2-12/winter.webp'),
+  sister: require('../../assets/lessons/5-2-12/sister.webp'),
+  museum: require('../../assets/lessons/5-2-12/museum.webp'),
+  priya: require('../../assets/lessons/5-2-12/priya.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5212 = keyof typeof ART_5212;
+
+const ART_5213 = {
+  final: require('../../assets/lessons/5-2-13/final.webp'),
+  books: require('../../assets/lessons/5-2-13/books.webp'),
+  rohit: require('../../assets/lessons/5-2-13/rohit.webp'),
+  wedding: require('../../assets/lessons/5-2-13/wedding.webp'),
+  talk: require('../../assets/lessons/5-2-13/talk.webp'),
+  trek: require('../../assets/lessons/5-2-13/trek.webp'),
+  puppy: require('../../assets/lessons/5-2-13/puppy.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5213 = keyof typeof ART_5213;
+
+const ART_5214 = {
+  sofas: require('../../assets/lessons/5-2-14/sofas.webp'),
+  route: require('../../assets/lessons/5-2-14/route.webp'),
+  eatout: require('../../assets/lessons/5-2-14/eatout.webp'),
+  phones: require('../../assets/lessons/5-2-14/phones.webp'),
+  votes: require('../../assets/lessons/5-2-14/votes.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5214 = keyof typeof ART_5214;
+
+const ART_5215 = {
+  practise: require('../../assets/lessons/5-2-15/practise.webp'),
+  sooner: require('../../assets/lessons/5-2-15/sooner.webp'),
+  cake: require('../../assets/lessons/5-2-15/cake.webp'),
+  hurry: require('../../assets/lessons/5-2-15/hurry.webp'),
+  funday: require('../../assets/lessons/5-2-15/funday.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5215 = keyof typeof ART_5215;
+
+const ART_5216 = {
+  trainbus: require('../../assets/lessons/5-2-16/trainbus.webp'),
+  hill: require('../../assets/lessons/5-2-16/hill.webp'),
+  puzzles: require('../../assets/lessons/5-2-16/puzzles.webp'),
+  batches: require('../../assets/lessons/5-2-16/batches.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5216 = keyof typeof ART_5216;
+
+const ART_5217 = {
+  sunset: require('../../assets/lessons/5-2-17/sunset.webp'),
+  winter: require('../../assets/lessons/5-2-17/winter.webp'),
+  puppy: require('../../assets/lessons/5-2-17/puppy.webp'),
+  queue: require('../../assets/lessons/5-2-17/queue.webp'),
+  tickets: require('../../assets/lessons/5-2-17/tickets.webp'),
+  cafe: require('../../assets/lessons/5-2-17/cafe.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5217 = keyof typeof ART_5217;
+
+const ART_5218 = {
+  biryani: require('../../assets/lessons/5-2-18/biryani.webp'),
+  kabir: require('../../assets/lessons/5-2-18/kabir.webp'),
+  mango: require('../../assets/lessons/5-2-18/mango.webp'),
+  mumbai: require('../../assets/lessons/5-2-18/mumbai.webp'),
+  mountains: require('../../assets/lessons/5-2-18/mountains.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5218 = keyof typeof ART_5218;
+
+const ART_5219 = {
+  shirts: require('../../assets/lessons/5-2-19/shirts.webp'),
+  tea: require('../../assets/lessons/5-2-19/tea.webp'),
+  door: require('../../assets/lessons/5-2-19/door.webp'),
+  nap: require('../../assets/lessons/5-2-19/nap.webp'),
+  houses: require('../../assets/lessons/5-2-19/houses.webp'),
+  spider: require('../../assets/lessons/5-2-19/spider.webp'),
+  knee: require('../../assets/lessons/5-2-19/knee.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5219 = keyof typeof ART_5219;
+
+const ART_5220 = {
+  twins: require('../../assets/lessons/5-2-20/twins.webp'),
+  tickets: require('../../assets/lessons/5-2-20/tickets.webp'),
+  anu: require('../../assets/lessons/5-2-20/anu.webp'),
+  cousins: require('../../assets/lessons/5-2-20/cousins.webp'),
+  gardens: require('../../assets/lessons/5-2-20/gardens.webp'),
+  jacket: require('../../assets/lessons/5-2-20/jacket.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5220 = keyof typeof ART_5220;
+
+const ART_5221 = {
+  tickets: require('../../assets/lessons/5-2-21/tickets.webp'),
+  chairs: require('../../assets/lessons/5-2-21/chairs.webp'),
+  rice: require('../../assets/lessons/5-2-21/rice.webp'),
+  thinking: require('../../assets/lessons/5-2-21/thinking.webp'),
+  people: require('../../assets/lessons/5-2-21/people.webp'),
+  paper: require('../../assets/lessons/5-2-21/paper.webp'),
+  road: require('../../assets/lessons/5-2-21/road.webp'),
+  goals: require('../../assets/lessons/5-2-21/goals.webp'),
+  test: require('../../assets/lessons/5-2-21/test.webp'),
+  bulb: require('../../assets/lessons/5-2-21/bulb.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5221 = keyof typeof ART_5221;
+
+const ART_5222 = {
+  brothers: require('../../assets/lessons/5-2-22/brothers.webp'),
+  degrees: require('../../assets/lessons/5-2-22/degrees.webp'),
+  lemon: require('../../assets/lessons/5-2-22/lemon.webp'),
+  houses: require('../../assets/lessons/5-2-22/houses.webp'),
+  sisters: require('../../assets/lessons/5-2-22/sisters.webp'),
+  speech: require('../../assets/lessons/5-2-22/speech.webp'),
+  writing: require('../../assets/lessons/5-2-22/writing.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5222 = keyof typeof ART_5222;
+
+const ART_5223 = {
+  readers: require('../../assets/lessons/5-2-23/readers.webp'),
+  dog: require('../../assets/lessons/5-2-23/dog.webp'),
+  travel: require('../../assets/lessons/5-2-23/travel.webp'),
+  singer: require('../../assets/lessons/5-2-23/singer.webp'),
+  bags: require('../../assets/lessons/5-2-23/bags.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5223 = keyof typeof ART_5223;
+
+const ART_5224 = {
+  slips: require('../../assets/lessons/5-2-24/slips.webp'),
+  heights: require('../../assets/lessons/5-2-24/heights.webp'),
+  halls: require('../../assets/lessons/5-2-24/halls.webp'),
+  students: require('../../assets/lessons/5-2-24/students.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5224 = keyof typeof ART_5224;
+
+const ART_531 = {
+  kitten: require('../../assets/lessons/5-3-1/kitten.webp'),
+  parrot: require('../../assets/lessons/5-3-1/parrot.webp'),
+  woke: require('../../assets/lessons/5-3-1/woke.webp'),
+  pen: require('../../assets/lessons/5-3-1/pen.webp'),
+  shiny: require('../../assets/lessons/5-3-1/shiny.webp'),
+  gears: require('../../assets/lessons/5-3-1/gears.webp'),
+  folds: require('../../assets/lessons/5-3-1/folds.webp'),
+  tap: require('../../assets/lessons/5-3-1/tap.webp'),
+} satisfies Record<string, ImageSource>;
+type Art531 = keyof typeof ART_531;
+
+const ART_532 = {
+  market: require('../../assets/lessons/5-3-2/market.webp'),
+  toyshop: require('../../assets/lessons/5-3-2/toyshop.webp'),
+  shoerack: require('../../assets/lessons/5-3-2/shoerack.webp'),
+  bangle: require('../../assets/lessons/5-3-2/bangle.webp'),
+  sunlight: require('../../assets/lessons/5-3-2/sunlight.webp'),
+  spoon: require('../../assets/lessons/5-3-2/spoon.webp'),
+  cups: require('../../assets/lessons/5-3-2/cups.webp'),
+  bucket: require('../../assets/lessons/5-3-2/bucket.webp'),
+  bench: require('../../assets/lessons/5-3-2/bench.webp'),
+} satisfies Record<string, ImageSource>;
+type Art532 = keyof typeof ART_532;
+
+const ART_533 = {
+  crowd: require('../../assets/lessons/5-3-3/crowd.webp'),
+  journey: require('../../assets/lessons/5-3-3/journey.webp'),
+  stadium: require('../../assets/lessons/5-3-3/stadium.webp'),
+  party: require('../../assets/lessons/5-3-3/party.webp'),
+  baker: require('../../assets/lessons/5-3-3/baker.webp'),
+  midnight: require('../../assets/lessons/5-3-3/midnight.webp'),
+} satisfies Record<string, ImageSource>;
+type Art533 = keyof typeof ART_533;
+
+const ART_534 = {
+  bags: require('../../assets/lessons/5-3-4/bags.webp'),
+  schoolbag: require('../../assets/lessons/5-3-4/schoolbag.webp'),
+  walk: require('../../assets/lessons/5-3-4/walk.webp'),
+  temple: require('../../assets/lessons/5-3-4/temple.webp'),
+  depot: require('../../assets/lessons/5-3-4/depot.webp'),
+  house: require('../../assets/lessons/5-3-4/house.webp'),
+  drums: require('../../assets/lessons/5-3-4/drums.webp'),
+} satisfies Record<string, ImageSource>;
+type Art534 = keyof typeof ART_534;
+
+const ART_535 = {
+  lake: require('../../assets/lessons/5-3-5/lake.webp'),
+  starving: require('../../assets/lessons/5-3-5/starving.webp'),
+  trek: require('../../assets/lessons/5-3-5/trek.webp'),
+  awake: require('../../assets/lessons/5-3-5/awake.webp'),
+  forecast: require('../../assets/lessons/5-3-5/forecast.webp'),
+  gift: require('../../assets/lessons/5-3-5/gift.webp'),
+  stranger: require('../../assets/lessons/5-3-5/stranger.webp'),
+  picnic: require('../../assets/lessons/5-3-5/picnic.webp'),
+} satisfies Record<string, ImageSource>;
+type Art535 = keyof typeof ART_535;
+
+const ART_536 = {
+  cinema: require('../../assets/lessons/5-3-6/cinema.webp'),
+  deadline: require('../../assets/lessons/5-3-6/deadline.webp'),
+  quiz: require('../../assets/lessons/5-3-6/quiz.webp'),
+  swim: require('../../assets/lessons/5-3-6/swim.webp'),
+  cafe: require('../../assets/lessons/5-3-6/cafe.webp'),
+  speech: require('../../assets/lessons/5-3-6/speech.webp'),
+  writing: require('../../assets/lessons/5-3-6/writing.webp'),
+} satisfies Record<string, ImageSource>;
+type Art536 = keyof typeof ART_536;
+
+const ART_537 = {
+  birthday: require('../../assets/lessons/5-3-7/birthday.webp'),
+  teacoffee: require('../../assets/lessons/5-3-7/teacoffee.webp'),
+  train: require('../../assets/lessons/5-3-7/train.webp'),
+  agree: require('../../assets/lessons/5-3-7/agree.webp'),
+  temple: require('../../assets/lessons/5-3-7/temple.webp'),
+  clinic: require('../../assets/lessons/5-3-7/clinic.webp'),
+  fair: require('../../assets/lessons/5-3-7/fair.webp'),
+  travel: require('../../assets/lessons/5-3-7/travel.webp'),
+} satisfies Record<string, ImageSource>;
+type Art537 = keyof typeof ART_537;
+
+const ART_538 = {
+  scratch: require('../../assets/lessons/5-3-8/scratch.webp'),
+  bus: require('../../assets/lessons/5-3-8/bus.webp'),
+  knee: require('../../assets/lessons/5-3-8/knee.webp'),
+  mistake: require('../../assets/lessons/5-3-8/mistake.webp'),
+  photos: require('../../assets/lessons/5-3-8/photos.webp'),
+  lift: require('../../assets/lessons/5-3-8/lift.webp'),
+} satisfies Record<string, ImageSource>;
+type Art538 = keyof typeof ART_538;
+
+const ART_5310 = {
+  choice: require('../../assets/lessons/5-3-10/choice.webp'),
+  taj: require('../../assets/lessons/5-3-10/taj.webp'),
+  hockey: require('../../assets/lessons/5-3-10/hockey.webp'),
+  girl: require('../../assets/lessons/5-3-10/girl.webp'),
+  grandpa: require('../../assets/lessons/5-3-10/grandpa.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5310 = keyof typeof ART_5310;
+
+const ART_5311 = {
+  laddoos: require('../../assets/lessons/5-3-11/laddoos.webp'),
+  driving: require('../../assets/lessons/5-3-11/driving.webp'),
+  elephant: require('../../assets/lessons/5-3-11/elephant.webp'),
+  wedding: require('../../assets/lessons/5-3-11/wedding.webp'),
+  cake: require('../../assets/lessons/5-3-11/cake.webp'),
+  door: require('../../assets/lessons/5-3-11/door.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5311 = keyof typeof ART_5311;
+
+const ART_5312 = {
+  alarms: require('../../assets/lessons/5-3-12/alarms.webp'),
+  race: require('../../assets/lessons/5-3-12/race.webp'),
+  training: require('../../assets/lessons/5-3-12/training.webp'),
+  business: require('../../assets/lessons/5-3-12/business.webp'),
+  swim: require('../../assets/lessons/5-3-12/swim.webp'),
+  plates: require('../../assets/lessons/5-3-12/plates.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5312 = keyof typeof ART_5312;
+
+const ART_5313 = {
+  exercise: require('../../assets/lessons/5-3-13/exercise.webp'),
+  sweets: require('../../assets/lessons/5-3-13/sweets.webp'),
+  revise: require('../../assets/lessons/5-3-13/revise.webp'),
+  jogging: require('../../assets/lessons/5-3-13/jogging.webp'),
+  sick: require('../../assets/lessons/5-3-13/sick.webp'),
+  monday: require('../../assets/lessons/5-3-13/monday.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5313 = keyof typeof ART_5313;
+
+const ART_5314 = {
+  shop: require('../../assets/lessons/5-3-14/shop.webp'),
+  bus: require('../../assets/lessons/5-3-14/bus.webp'),
+  bothold: require('../../assets/lessons/5-3-14/bothold.webp'),
+  menold: require('../../assets/lessons/5-3-14/menold.webp'),
+  students: require('../../assets/lessons/5-3-14/students.webp'),
+  notall: require('../../assets/lessons/5-3-14/notall.webp'),
+  none: require('../../assets/lessons/5-3-14/none.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5314 = keyof typeof ART_5314;
+
+const ART_5315 = {
+  agreed: require('../../assets/lessons/5-3-15/agreed.webp'),
+  owner: require('../../assets/lessons/5-3-15/owner.webp'),
+  plan: require('../../assets/lessons/5-3-15/plan.webp'),
+  studious: require('../../assets/lessons/5-3-15/studious.webp'),
+  culprit: require('../../assets/lessons/5-3-15/culprit.webp'),
+  tabla: require('../../assets/lessons/5-3-15/tabla.webp'),
+  movers: require('../../assets/lessons/5-3-15/movers.webp'),
+  ready: require('../../assets/lessons/5-3-15/ready.webp'),
+  mangoes: require('../../assets/lessons/5-3-15/mangoes.webp'),
+  balloon: require('../../assets/lessons/5-3-15/balloon.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5315 = keyof typeof ART_5315;
+
+const ART_5316 = {
+  painting: require('../../assets/lessons/5-3-16/painting.webp'),
+  quiz: require('../../assets/lessons/5-3-16/quiz.webp'),
+  puppy: require('../../assets/lessons/5-3-16/puppy.webp'),
+  photos: require('../../assets/lessons/5-3-16/photos.webp'),
+  closing: require('../../assets/lessons/5-3-16/closing.webp'),
+  bridge: require('../../assets/lessons/5-3-16/bridge.webp'),
+  guitar: require('../../assets/lessons/5-3-16/guitar.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5316 = keyof typeof ART_5316;
+
+const ART_5317 = {
+  visit: require('../../assets/lessons/5-3-17/visit.webp'),
+  wedding: require('../../assets/lessons/5-3-17/wedding.webp'),
+  goodbye: require('../../assets/lessons/5-3-17/goodbye.webp'),
+  desert: require('../../assets/lessons/5-3-17/desert.webp'),
+  cat: require('../../assets/lessons/5-3-17/cat.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5317 = keyof typeof ART_5317;
+
+const ART_5318 = {
+  chat: require('../../assets/lessons/5-3-18/chat.webp'),
+  singing: require('../../assets/lessons/5-3-18/singing.webp'),
+  milk: require('../../assets/lessons/5-3-18/milk.webp'),
+  moving: require('../../assets/lessons/5-3-18/moving.webp'),
+  station: require('../../assets/lessons/5-3-18/station.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5318 = keyof typeof ART_5318;
+
+const ART_5319 = {
+  sleep: require('../../assets/lessons/5-3-19/sleep.webp'),
+  price: require('../../assets/lessons/5-3-19/price.webp'),
+  goalkeeper: require('../../assets/lessons/5-3-19/goalkeeper.webp'),
+  openers: require('../../assets/lessons/5-3-19/openers.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5319 = keyof typeof ART_5319;
+
+const ART_5320 = {
+  apples: require('../../assets/lessons/5-3-20/apples.webp'),
+  mangoes: require('../../assets/lessons/5-3-20/mangoes.webp'),
+  tea: require('../../assets/lessons/5-3-20/tea.webp'),
+  mountain: require('../../assets/lessons/5-3-20/mountain.webp'),
+  suitcase: require('../../assets/lessons/5-3-20/suitcase.webp'),
+  finish: require('../../assets/lessons/5-3-20/finish.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5320 = keyof typeof ART_5320;
+
+const ART_5321 = {
+  temple: require('../../assets/lessons/5-3-21/temple.webp'),
+  cat: require('../../assets/lessons/5-3-21/cat.webp'),
+  otters: require('../../assets/lessons/5-3-21/otters.webp'),
+  frog: require('../../assets/lessons/5-3-21/frog.webp'),
+  kite: require('../../assets/lessons/5-3-21/kite.webp'),
+  concert: require('../../assets/lessons/5-3-21/concert.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5321 = keyof typeof ART_5321;
+
+const ART_5322 = {
+  dawn: require('../../assets/lessons/5-3-22/dawn.webp'),
+  rain: require('../../assets/lessons/5-3-22/rain.webp'),
+  letter: require('../../assets/lessons/5-3-22/letter.webp'),
+  door: require('../../assets/lessons/5-3-22/door.webp'),
+  swim: require('../../assets/lessons/5-3-22/swim.webp'),
+  gift: require('../../assets/lessons/5-3-22/gift.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5322 = keyof typeof ART_5322;
+
+const ART_5323 = {
+  bench: require('../../assets/lessons/5-3-23/bench.webp'),
+  phrases: require('../../assets/lessons/5-3-23/phrases.webp'),
+  proud: require('../../assets/lessons/5-3-23/proud.webp'),
+  notever: require('../../assets/lessons/5-3-23/notever.webp'),
+  practice: require('../../assets/lessons/5-3-23/practice.webp'),
+  trophy: require('../../assets/lessons/5-3-23/trophy.webp'),
+} satisfies Record<string, ImageSource>;
+type Art5323 = keyof typeof ART_5323;
+
 export const LESSON_VISUALS: Record<string, LessonVisuals> = {
   '1.1.1.EP001': {
     pages: {
@@ -9244,6 +10040,1857 @@ export const LESSON_VISUALS: Record<string, LessonVisuals> = {
   // the Station / Market signs. Pages 2 to 7 are each one Common mistake card with no intro text, so their picture
   // joins the Key Takeaway on a closing screen. The recap is text-only. The Lesson Complete screen reuses 1.2.8's
   // clipboard.
+  // Cut from the 5.3.23 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Every picture is cut as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // and girl by a bubble of an empty park bench (the bubble's crown stands above the scene's frame, so the top edge
+  // is cut by the fill instead), page 2's children by a board listing again and again / on and on / very, very,
+  // page 3's boy praising a girl holding a trophy, page 4's children by a Not this year / Not next year / Not ever
+  // flip chart, page 5's girl writing by an Every day / Every week / Every month calendar, and page 6's two children
+  // cheering a trophy. The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen
+  // reuses 1.2.8's clipboard.
+  '5-3-23': {
+    pages: {
+      PAGE001: { art: art5323('bench', 340 / 167, 'A boy and a girl, with a bubble of an empty park bench') },
+      PAGE002: { art: art5323('phrases', 344 / 178, 'Two children by a board listing again and again, on and on, very, very') },
+      PAGE003: { art: art5323('proud', 342 / 180, 'A boy praising a girl who is holding a trophy') },
+      PAGE004: { art: art5323('notever', 340 / 180, 'Two children by a chart reading Not this year, Not next year, Not ever') },
+      PAGE005: { art: art5323('practice', 428 / 187, 'A girl writing beside a calendar reading Every day, Every week, Every month') },
+      PAGE006: { art: art5323('trophy', 428 / 107, 'Two children cheering beside a gold trophy') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.22 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Every picture is cut as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // and girl by a bubble of fishermen rowing home at sunrise (the bubble's crown stands above the scene's frame, so
+  // the top edge is cut by the fill instead), page 2's children under a rain cloud, page 3's boy and a girl holding
+  // a letter, page 4's children by a Do Not Open door, page 5's top scene (a crossed-out swimmer in a bubble) and
+  // page 6's top scene (a gift with a red bow). Page 5's guard is pressed against its cards and page 6's river is a
+  // sliver behind them, so each of those pages keeps only its top scene. The recap's boy overlaps its cards, so the
+  // recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-22': {
+    pages: {
+      PAGE001: { art: art5322('dawn', 340 / 160, 'A boy and a girl by a bubble of fishermen rowing home at sunrise') },
+      PAGE002: { art: art5322('rain', 344 / 179, 'A boy and a girl under a rain cloud') },
+      PAGE003: { art: art5322('letter', 342 / 239, 'A boy explaining as a girl holds a letter') },
+      PAGE004: { art: art5322('door', 340 / 160, 'Two children by a door with a Do Not Open sign') },
+      PAGE005: { art: art5322('swim', 428 / 135, 'A boy warning about swimming alone, with a crossed-out swimmer in a bubble') },
+      PAGE006: { art: art5322('gift', 428 / 110, 'Two children surprised by a gift with a red bow') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.21 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Every picture is cut as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // and girl below a temple on a hill, page 2's boy pointing at a grey cat asleep on a rug in the corner, page 3's
+  // children watching a family of otters under a stone bridge, page 4's frog leaping out of a bucket, page 5's boy
+  // pointing at a kite flying away, and page 6's two children cheering at a loud concert. The recap's boy overlaps
+  // its cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-21': {
+    pages: {
+      PAGE001: { art: art5321('temple', 340 / 153, 'A boy and a girl below an old temple on a hill') },
+      PAGE002: { art: art5321('cat', 344 / 160, 'A boy pointing at a big grey cat asleep in the corner') },
+      PAGE003: { art: art5321('otters', 342 / 263, 'Two children watching a family of otters under an old bridge') },
+      PAGE004: { art: art5321('frog', 340 / 180, 'A frog jumping out of a bucket between two children') },
+      PAGE005: { art: art5321('kite', 424 / 110, 'A boy pointing at a kite flying away') },
+      PAGE006: { art: art5321('concert', 426 / 140, 'Two children cheering at a loud concert') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.20 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Every picture is cut as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // and girl under bubbles of a red and a green apple, page 2's boy eating mangoes (a heart bubble) beside a girl
+  // refusing papaya (a cross bubble), page 3's girl sipping tea and waving away a cup of coffee, page 4's boy
+  // listening to a man whose bubble shows a climber on a mountain top, page 5's three people wondering why a girl
+  // walked off with a suitcase, and page 6's girl breaking the tape at a Finish banner. On pages 1 and 4 the
+  // bubbles' crowns stand above the scene's frame, so the top edge is cut by the fill instead and they are kept
+  // whole. The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's
+  // clipboard.
+  '5-3-20': {
+    pages: {
+      PAGE001: { art: art5320('apples', 340 / 182, 'A boy pointing, under bubbles of a red apple and a green apple, beside a girl') },
+      PAGE002: { art: art5320('mangoes', 344 / 178, 'A boy happily eating mangoes, and a girl refusing papaya') },
+      PAGE003: { art: art5320('tea', 342 / 213, 'A girl sipping tea and waving away a cup of coffee') },
+      PAGE004: { art: art5320('mountain', 340 / 178, 'A boy listening to a man talk about climbing a mountain') },
+      PAGE005: { art: art5320('suitcase', 428 / 195, 'Three people wondering why a girl walked away with a suitcase') },
+      PAGE006: { art: art5320('finish', 428 / 128, 'A girl winning a race at the finish line') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.19 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Some of its
+  // sentences differ from the lesson's (page 4 wants a little more time, page 5 is about rain, page 6 has a girl
+  // calling her mum), so only scenes that fit the lesson's own examples are used. Each is cut whole as a clean
+  // rounded rectangle with every edge kept (`--keep-edge top,bottom,left,right --round 10`), stopping above the card
+  // that overlaps its foot: page 1's boy dreaming of bed beside a girl, page 2's boy thinking of a ₹999 price tag,
+  // page 3's boy and girl cheering a diving goalkeeper, and page 4's girl by a board listing All I want is … / The
+  // thing that … is … / The reason why … is …, the openers its rule names. Page 5's rain scene and page 6's girl on
+  // the phone don't match their examples, so those pages are text-only, as is the recap (its boy overlaps its
+  // cards). The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-19': {
+    pages: {
+      PAGE001: { art: art5319('sleep', 340 / 140, 'A boy dreaming of a long sleep in bed, beside a girl') },
+      PAGE002: { art: art5319('price', 344 / 151, 'A surprised boy thinking of a ₹999 price tag') },
+      PAGE003: { art: art5319('goalkeeper', 342 / 218, 'A boy and a girl cheering a goalkeeper diving for the ball') },
+      PAGE004: { art: art5319('openers', 340 / 200, 'A girl by a board listing All I want is, The thing that is, and The reason why is') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.18 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Every picture is cut as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // and girl chatting, page 2's grandmother singing with a girl over a book, page 3's cat by a spilt glass of milk
+  // beside a dog saying Not the dog. (its top edge is cut by the fill instead, so the bubble's crown, which stands
+  // above the scene's frame, is kept), page 4's family carrying boxes by a 2010 calendar, and page 5's boy at a
+  // railway station thinking of his wallet. Page 6's scene is built round speech bubbles that hold its example
+  // sentence, so it is text-only, as is the recap (its boy overlaps its cards). The Lesson Complete screen reuses
+  // 1.2.8's clipboard.
+  '5-3-18': {
+    pages: {
+      PAGE001: { art: art5318('chat', 340 / 135, 'A boy and a girl chatting in a park') },
+      PAGE002: { art: art5318('singing', 344 / 177, 'A grandmother singing with a girl over a book') },
+      PAGE003: { art: art5318('milk', 342 / 254, 'A cat by a spilt glass of milk, and a dog saying it was not him') },
+      PAGE004: { art: art5318('moving', 340 / 191, 'A family carrying boxes beside a calendar showing 2010') },
+      PAGE005: { art: art5318('station', 426 / 185, 'A boy at a railway station, remembering his lost wallet') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.17 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Every picture is cut as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // and girl chatting (stopping above the I do hope you'll visit us again. bubble on the scene's bottom edge, which
+  // is the example itself), page 2's girl hoping for sun over a wedding canopy (thought bubble kept), page 3's boy
+  // with a backpack and suitcase waving goodbye to a girl at her door, page 4's boy asking Really? about a flower in
+  // the sand (bubble kept), and page 5's boy calling Milo! to a cat beside a girl (bubble kept). Page 6's two scenes
+  // are built round speech bubbles that hold its example sentences, so it is text-only, as is the recap (its boy
+  // overlaps its cards). The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-17': {
+    pages: {
+      PAGE001: { art: art5317('visit', 340 / 106, 'A boy and a girl chatting happily') },
+      PAGE002: { art: art5317('wedding', 344 / 171, 'A girl hoping for sun over a wedding canopy, with rain clouds nearby') },
+      PAGE003: { art: art5317('goodbye', 342 / 232, 'A boy with a suitcase waving goodbye to a girl at her door') },
+      PAGE004: { art: art5317('desert', 340 / 165, 'A boy surprised to see a flower growing in sand') },
+      PAGE005: { art: art5317('cat', 428 / 157, 'A boy calling Milo to a cat, beside a girl') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.16 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Every picture is cut as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping short of the cards around it: page 1's boy asking
+  // Who painted it? (the bubble, inside the scene, is kept) beside a girl with a brush and easel, page 2's Anjali
+  // holding a trophy by a Quiz Winner board, page 3's boy asking What did you get? (bubble kept) as a girl hugs a
+  // puppy, page 4's two children looking at wedding photos on a laptop, page 5's two children by a shop with a
+  // Closed Soon sign (cut left of the pink bubble, which repeats the reason), and page 6's bridge and boy with a
+  // guitar, one beside each example. The recap's boy overlaps its cards, so the recap is text-only. The Lesson
+  // Complete screen reuses 1.2.8's clipboard.
+  '5-3-16': {
+    pages: {
+      PAGE001: { art: art5316('painting', 340 / 190, 'A boy asking who painted it, and a girl with a brush by an easel') },
+      PAGE002: { art: art5316('quiz', 344 / 178, 'Anjali holding a trophy by a Quiz Winner board') },
+      PAGE003: { art: art5316('puppy', 342 / 255, 'A boy asking what she got, and a girl hugging a puppy') },
+      PAGE004: { art: art5316('photos', 340 / 181, 'Two children looking at wedding photos on a laptop') },
+      PAGE005: { art: art5316('closing', 290 / 126, 'Two children by a shop with a Closed Soon sign') },
+    },
+    exampleArt: {
+      BLOCK007: [
+        art5316('bridge', 196 / 84, 'An arched bridge over a river'),
+        art5316('guitar', 196 / 108, 'A boy playing the guitar'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.15 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Every picture is cut as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping short of the cards and bubbles around it: page 1's
+  // two children beside three adults at a table (the people present), page 2's shop owner by his shop and children
+  // with an old man by a PLAN board (one per comparison card), page 3's boy at his desk by a Studious / Punctual /
+  // Helpful board and the same boy wondering who did it (both cut left of the pink Meaning bubbles, which repeat
+  // the explanations; the boy's curls run up under the card above, so their tips are left out), page 4's twins at
+  // their tablas, page 5's cousins carrying boxes to a Movers van and two children ready (left of their We are both
+  // ready. bubble), and page 6's basket of mangoes by a ₹20 each sign and two children with a balloon. The recap's
+  // boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-15': {
+    pages: {
+      PAGE001: { art: art5315('agreed', 340 / 158, 'Two children beside three adults sitting at a table') },
+      PAGE004: { art: art5315('tabla', 342 / 142, 'Twin boys playing the tabla') },
+    },
+    comparisonArt: {
+      BLOCK003: [
+        art5315('owner', 340 / 84, 'A shop owner outside his shop'),
+        art5315('plan', 340 / 86, 'Children and an old man beside a plan board'),
+      ],
+    },
+    exampleArt: {
+      BLOCK004: [
+        art5315('studious', 240 / 138, 'A boy studying by a board reading Studious, Punctual, Helpful'),
+        art5315('culprit', 240 / 116, 'A boy wondering who did it'),
+      ],
+      BLOCK006: [
+        art5315('movers', 436 / 92, 'Cousins carrying boxes to a removals van'),
+        art5315('ready', 200 / 80, 'A girl and a boy, smiling and ready'),
+      ],
+      BLOCK007: [
+        art5315('mangoes', 232 / 100, 'A basket of mangoes by a sign reading ₹20 each'),
+        art5315('balloon', 226 / 92, 'A boy giving a girl a red balloon'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.14 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Page 1's boy and girl by a Collectibles stall of coins and stamps, page 2's boy
+  // waving at a City Bus, and page 4's boy under two thought bubbles (None passed? / Some passed?) are cut whole as
+  // clean rounded rectangles with every edge kept (`--keep-edge top,bottom,left,right --round 10`), stopping above
+  // the card that overlaps their foot. Pages 3 and 5 picture each example, cut left of the pink meaning bubble beside
+  // it (which repeats the example's explanation): page 3's old man and old woman, and a young woman beside an old
+  // man, drawn on open white sky, so only their bottom edge is kept (`--keep-edge bottom`) and they stand as figures;
+  // page 5's three cheering students and the same three holding failed papers, as rounded strips. Page 6's two bus
+  // panels picture the two meanings rather than its two examples, so it is text-only, as is the recap (its boy
+  // overlaps its cards). The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-14': {
+    pages: {
+      PAGE001: { art: art5314('shop', 340 / 148, 'A boy and a girl at a stall selling coins and stamps') },
+      PAGE002: { art: art5314('bus', 344 / 147, 'A boy pointing at a city bus') },
+      PAGE004: { art: art5314('students', 342 / 200, 'A boy wondering whether none or some of the students passed') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art5314('bothold', 192 / 111, 'An old man and an old woman'),
+        art5314('menold', 192 / 110, 'A young woman beside an old man'),
+      ],
+      BLOCK006: [
+        art5314('notall', 304 / 66, 'Three students cheering'),
+        art5314('none', 300 / 70, 'Three students holding failed papers'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.13 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle
+  // with every edge kept (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its
+  // foot: page 1's boy and girl under a thought bubble with a question mark and two arrows (its top edge is cut by
+  // the fill instead, so the bubble's crown, which stands above the scene's frame, is kept), page 2's boy eating
+  // sweets with his two thought bubbles (Eating quickly? / Quickly feel sick?), page 3's girl with her two bubbles
+  // (Regularly revise? / Regularly get good marks?), page 4's two children jogging, page 5's boy feeling sick by
+  // the plate of sweets (quickly → feel sick), and page 6's strip between its two rows of cards: the girl, a Monday
+  // calendar and Mum on the phone. The recap's boy overlaps its cards, so the recap is text-only. The Lesson
+  // Complete screen reuses 1.2.8's clipboard.
+  '5-3-13': {
+    pages: {
+      PAGE001: { art: art5313('exercise', 340 / 155, 'A boy and a girl wondering, under a thought bubble with a question mark') },
+      PAGE002: { art: art5313('sweets', 336 / 190, 'A boy eating sweets, wondering if he eats quickly or quickly feels sick') },
+      PAGE003: { art: art5313('revise', 346 / 214, 'A girl wondering whether a boy revises regularly or regularly gets good marks') },
+      PAGE004: { art: art5313('jogging', 342 / 150, 'A boy and a girl jogging in a park') },
+      PAGE005: { art: art5313('sick', 426 / 140, 'A boy feeling sick beside a plate of sweets') },
+      PAGE006: { art: art5313('monday', 442 / 80, 'A girl, a calendar showing Monday, and Mum on the phone') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.12 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's Neha
+  // by an alarm clock at 6:00, dreaming of a bus, page 2's Kavya running towards a Finish banner, page 3's boy
+  // thinking of a dumbbell beside a crossed-out runner (between its cards), page 4's Priya with a laptop near her
+  // school, page 5's boy swimming with his father (left of its speech bubble; the tip of the father's hair, above the
+  // scene's frame, is left out), and page 6's two children washing plates. The recap's boy overlaps its cards, so
+  // the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-12': {
+    pages: {
+      PAGE001: { art: art5312('alarms', 347 / 147, 'Neha by an alarm clock at 6:00, thinking of a bus') },
+      PAGE002: { art: art5312('race', 343 / 162, 'Kavya running towards a finish line, dreaming of a trophy') },
+      PAGE003: { art: art5312('training', 336 / 130, 'A boy thinking of a dumbbell and a crossed-out runner') },
+      PAGE004: { art: art5312('business', 341 / 169, 'Priya at a laptop near her school, thinking of a growing shop') },
+      PAGE005: { art: art5312('swim', 284 / 122, 'A child learning to swim with his father') },
+      PAGE006: { art: art5312('plates', 426 / 112, 'Two children washing plates after lunch') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.11 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // eating Grandma's laddoos, page 2's boy driving through a park past elephants, page 3's elephant leaning over a
+  // car, page 4's Dad holding a framed wedding photo, page 5's dog by Grandma's cake, and page 6's Asha painting a
+  // door bright red. The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses
+  // 1.2.8's clipboard.
+  '5-3-11': {
+    pages: {
+      PAGE001: { art: art5311('laddoos', 347 / 170, 'A boy eating a laddoo beside Grandma and her plate of laddoos') },
+      PAGE002: { art: art5311('driving', 343 / 157, 'A boy and a girl driving through a park past two elephants') },
+      PAGE003: { art: art5311('elephant', 339 / 153, 'A boy laughing at an elephant leaning over a car') },
+      PAGE004: { art: art5311('wedding', 341 / 158, 'Dad holding a framed photo of a wedding') },
+      PAGE005: { art: art5311('cake', 432 / 119, 'A dog beside a cake and Grandma') },
+      PAGE006: { art: art5311('door', 419 / 115, 'Asha painting a door bright red') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.10 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Some of its
+  // sentences differ from the lesson's, so only scenes that fit the lesson's own examples are used. Each picture is
+  // cut whole as a clean rounded rectangle with every edge kept (`--keep-edge top,bottom,left,right --round 10`),
+  // stopping above the card that overlaps its foot: page 1's girl and boy under a thought bubble asking Which one?
+  // (No comma) / Extra detail? (Comma) (labels inside the scene, so kept), page 2's boy before the Taj Mahal, and
+  // page 5's boy with a hockey stick (cut left of the text cards). Page 6 pictures each example, left of its row's
+  // text card: a girl in a red dress in a crowd, and Grandpa in a kurta. Page 3's sign reads Darjeeling (the lesson's
+  // hill station is Mount Abu), and page 4's fruit sits inside the text cards, so pages 3 and 4 are text-only, as is
+  // the recap (its boy overlaps the cards). The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-10': {
+    pages: {
+      PAGE001: { art: art5310('choice', 348 / 197, 'A girl and a boy wondering: which one, or an extra detail?') },
+      PAGE002: { art: art5310('taj', 343 / 151, 'A boy pointing to the Taj Mahal') },
+      PAGE005: { art: art5310('hockey', 208 / 252, 'A boy in a sports shirt holding a hockey stick') },
+    },
+    exampleArt: {
+      BLOCK008: [
+        art5310('girl', 155 / 88, 'A girl in a red dress in a crowd'),
+        art5310('grandpa', 153 / 99, 'Grandpa in his best kurta'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // 5.3.9's own mockup hasn't been supplied (the sheet sent with it was 5.3.10's), so 5.3.9 is text-only for now;
+  // the Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-9': {
+    pages: {},
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.8 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // thinking of a scratched knee beside a girl (thought bubble inside the scene, so kept), page 3's two children on a
+  // crowded bus, page 4's girl reassuring a boy with a scratched knee, and page 5's boy explaining himself to his
+  // mother. Page 6 pictures each example, left of its row's speech bubble: a girl holding a form with two photos,
+  // and a boy pointing to a MAX 6 lift sign. Page 2's PASS and FAIL papers run under its speech bubbles, so page 2
+  // is text-only, as is the recap (its boy overlaps the cards). The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-8': {
+    pages: {
+      PAGE001: { art: art538('scratch', 360 / 170, 'A boy thinking of a small scratch on his knee, beside a girl') },
+      PAGE003: { art: art538('bus', 341 / 202, 'Two children on a bus full of passengers') },
+      PAGE004: { art: art538('knee', 328 / 165, 'A girl reassuring a boy with a small scratch on his knee') },
+      PAGE005: { art: art538('mistake', 425 / 145, 'A boy explaining himself to his mother') },
+    },
+    exampleArt: {
+      BLOCK007: [
+        art538('photos', 167 / 96, 'A girl holding a form with two photos'),
+        art538('lift', 210 / 97, 'A boy pointing to a lift sign: MAX 6'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.7 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // who forgot a birthday (cake bubble and 15 May calendar inside the scene, so kept), page 2's Neha and a boy with
+  // Tea and Coffee speech bubbles (kept), page 4's boy by a crowd at a temple, and page 5's bored boy in a Doctor's
+  // Clinic waiting room (sign kept). Page 3 pictures each example: a boy relaxing on a train (above its card), and two
+  // children giving a thumbs up around a We totally agree with you. bubble (the bubble sits inside the scene, so the
+  // row is cut whole). Page 6 pictures each example, stopping short of the card or bubble at the row's right edge: a
+  // crowd at a fair, and a boy by a Travel Time ≈ 3 Hours sign. The recap's boy overlaps its cards, so the recap is
+  // text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-7': {
+    pages: {
+      PAGE001: { art: art537('birthday', 347 / 167, 'A boy clutching his head, thinking of a birthday cake, by a calendar showing 15 May') },
+      PAGE002: { art: art537('teacoffee', 343 / 172, 'Neha picking tea over coffee, beside a boy') },
+      PAGE004: { art: art537('temple', 341 / 200, 'A boy pointing to a big crowd at a temple gate') },
+      PAGE005: { art: art537('clinic', 425 / 152, 'A bored boy waiting with others at a doctor’s clinic') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art537('train', 343 / 120, 'A boy relaxing by a train window'),
+        art537('agree', 341 / 133, 'Two children giving a thumbs up: We totally agree with you.'),
+      ],
+      BLOCK007: [
+        art537('fair', 238 / 95, 'A big crowd at a fair with a Ferris wheel'),
+        art537('travel', 240 / 90, 'A boy giving a thumbs up by a sign: Travel Time ≈ 3 Hours'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.6 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's two
+  // children at the cinema, page 4's swimmer by a cold thermometer, and page 5's boy reading a café menu (prices and
+  // the Café sign inside the scene, so kept). Page 3 pictures each example: a worried boy by a Deadline by Noon
+  // calendar (above its card), and a girl writing in a notebook (left of the card that hides her quiz sheet). Page
+  // 6 pictures each example with its row's child and speech bubble, right of the In speech / In writing labels
+  // (bubbles inside the scene, so kept). Page 2's bowl and boy are squeezed between a label pill and a text card, so
+  // page 2 is text-only, as is the recap (its boy overlaps the cards). The Lesson Complete screen reuses 1.2.8's
+  // clipboard.
+  '5-3-6': {
+    pages: {
+      PAGE001: { art: art536('cinema', 346 / 184, 'A boy with popcorn and a smiling girl at the cinema') },
+      PAGE004: { art: art536('swim', 341 / 180, 'A shivering boy in the water beside a cold thermometer') },
+      PAGE005: { art: art536('cafe', 432 / 192, 'A surprised boy reading a café menu: coffee ₹180, tea ₹160, cake ₹250') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art536('deadline', 341 / 100, 'A worried boy by a calendar reading Deadline by Noon'),
+        art536('quiz', 155 / 148, 'A girl writing answers in a notebook'),
+      ],
+      BLOCK007: [
+        art536('speech', 326 / 98, 'A boy saying I’m sort of tired, but I’ll come.'),
+        art536('writing', 326 / 94, 'A girl typing The plan was somewhat risky.'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.5 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's (page 4's wide-awake baby is drawn as a young child). Each picture is cut whole as a
+  // clean rounded rectangle with every edge kept (`--keep-edge top,bottom,left,right --round 10`), stopping above the
+  // card that overlaps its foot: page 1's shivering boy by a frozen lake, page 2's two hikers with a plate of food,
+  // page 3's tired boy resting on a rock after a trek, and page 4's child awake in bed by a 12:00 AM clock. Pages 5
+  // and 6 picture each example, cut left of its row's text card: a boy pointing at a Weather Forecast with the rain
+  // crossed out (sign inside the scene, so kept), a girl thanking someone for a gift, a boy facing a stranger at the
+  // door, and a boy clutching his head by an upturned picnic basket. The recap's boy overlaps its cards, so the
+  // recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-5': {
+    pages: {
+      PAGE001: { art: art535('lake', 345 / 182, 'A shivering boy beside a frozen lake') },
+      PAGE002: { art: art535('starving', 343 / 129, 'Two hungry hikers smiling at a hot plate of food') },
+      PAGE003: { art: art535('trek', 341 / 183, 'A worn-out boy resting on a rock beside a mountain path') },
+      PAGE004: { art: art535('awake', 341 / 179, 'A child wide awake in bed, with a clock showing 12:00 AM') },
+    },
+    exampleArt: {
+      BLOCK007: [
+        art535('forecast', 277 / 128, 'A boy pointing at a weather forecast with the rain crossed out'),
+        art535('gift', 277 / 134, 'A girl thankful for a wrapped gift'),
+      ],
+      BLOCK008: [
+        art535('stranger', 259 / 107, 'A boy looking at a man he doesn’t know at the door'),
+        art535('picnic', 271 / 99, 'A boy holding his head beside a spilled picnic basket'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.4 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Scenes are cut whole as clean rounded rectangles with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the cards that overlap their foot: page 1's boy
+  // holding a leather bag beside a plastic bag, page 3's boy and girl on an evening walk and its small village
+  // temple (left of its text box), page 4's boy by a City Bus Depot (sign inside the scene, so kept), and page 6's
+  // house on a hill. Page 6's drummer's head rises above her scene's frame, so the white page above the frame is cut
+  // out (`--keep-edge bottom,left,right --page white`). Page 2's blue school bag is an outlined figure on the page,
+  // cut out on transparency (`--page white`); its left side, where it meets a text box, is trimmed flat. Page 5's
+  // boy holds a prize list that runs under the mistake cards, so page 5 is text-only, as is the recap (its boy
+  // overlaps the cards). The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-4': {
+    pages: {
+      PAGE001: { art: art534('bags', 345 / 155, 'A boy holding a leather bag, beside a plastic bag') },
+      PAGE004: { art: art534('depot', 339 / 122, 'A boy pointing to the City Bus Depot, with a bus outside') },
+    },
+    exampleArt: {
+      BLOCK003: [art534('schoolbag', 70 / 108, 'A blue school bag')],
+      BLOCK004: [
+        art534('walk', 340 / 110, 'A boy and a girl walking at sunset'),
+        art534('temple', 84 / 65, 'A small temple in a village'),
+      ],
+      BLOCK007: [
+        art534('house', 183 / 118, 'A house with a red roof on a hill'),
+        art534('drums', 179 / 94, 'A girl playing the drums'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.3 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // in front of a crowd, page 2's boy with a map by a bus and a ≈ 6 Hours sign, page 4's baker kneading dough under
+  // a Before Dawn sign, and page 5's friends cheering by a clock at midnight (signs inside the scenes, so kept).
+  // Page 3's two panels picture its two examples: a full stadium beside an Approximately = formal label, and a party
+  // beside a Nearly a hundred = just under a hundred label (labels inside the scenes, so kept). Page 6's caption
+  // cards sit in the middle of each row's scene, so its rows can't be cut without them and page 6 is text-only, as is
+  // the recap (its boy overlaps the cards). The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-3': {
+    pages: {
+      PAGE001: { art: art533('crowd', 360 / 157, 'A boy pointing to a big crowd of people') },
+      PAGE002: { art: art533('journey', 346 / 193, 'A boy with a map by a bus, beside a sign reading about 6 hours') },
+      PAGE004: { art: art533('baker', 330 / 211, 'A baker kneading dough under the stars, before dawn') },
+      PAGE005: { art: art533('midnight', 425 / 170, 'Friends cheering at a party as a clock shows midnight') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art533('stadium', 326 / 113, 'Fans filling a stadium, with a label: Approximately = formal'),
+        art533('party', 326 / 113, 'Guests at a party, with a label: Nearly a hundred = just under a hundred'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.2 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's two
+  // children at a Vegetable Market stall, page 2's Kabir by a Toy Shop (signs inside the scenes, so kept), and page
+  // 3's boy by a shoe rack. Page 4's comparison pictures a gold bangle (cut from its panel, right of the example card)
+  // and a field in golden sunlight (right of the card that overlaps it). Page 5's rows picture Ayaan with a wooden
+  // spoon and a girl with paper cups (speech bubbles inside the scene, so kept), and page 6's rows a child with a
+  // steel bucket and a girl by a garden bench, each cut left of its row's text card. Page 3's Grandpa at a vegetable
+  // stall belongs to its warning card, which has no picture slot; the recap's boy overlaps its cards, so the recap
+  // is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-3-2': {
+    pages: {
+      PAGE001: { art: art532('market', 345 / 180, 'Two children at a stall under a Vegetable Market sign') },
+      PAGE002: { art: art532('toyshop', 343 / 140, 'Kabir giving a thumbs up outside a Toy Shop') },
+      PAGE003: { art: art532('shoerack', 343 / 128, 'A boy pointing at slippers on a shoe rack') },
+    },
+    comparisonArt: {
+      BLOCK006: [
+        art532('bangle', 140 / 132, 'A gold bangle'),
+        art532('sunlight', 139 / 171, 'A green field in golden sunlight'),
+      ],
+    },
+    exampleArt: {
+      BLOCK007: [
+        art532('spoon', 248 / 86, 'Ayaan carving a wooden spoon'),
+        art532('cups', 260 / 100, 'A girl thinking of two paper cups'),
+      ],
+      BLOCK008: [
+        art532('bucket', 255 / 75, 'A child holding a large steel bucket'),
+        art532('bench', 261 / 72, 'A girl pointing at an old wooden garden bench'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.3.1 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's two
+  // children with a grey kitten, page 2's red parrot on a balcony rail, page 3's boy in bed woken by a parrot at the
+  // window, page 4's girl lending a boy a blue pen, and page 6's boy fixing a tap by a wall (the tip of his hair,
+  // above the scene's frame, is left out). Page 5's three rows each picture one example: Rohan with a shiny
+  // motorbike, a bike with gears, and a folding bike (each cut from inside its row, left of the row's text card).
+  // The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's
+  // clipboard.
+  '5-3-1': {
+    pages: {
+      PAGE001: { art: art531('kitten', 345 / 186, 'A boy and a girl smiling at a grey kitten') },
+      PAGE002: { art: art531('parrot', 339 / 188, 'A red parrot squawking on a balcony rail') },
+      PAGE003: { art: art531('woke', 340 / 170, 'A boy in bed woken by a parrot outside the window') },
+      PAGE004: { art: art531('pen', 339 / 187, 'A girl lending a boy a blue pen') },
+      PAGE006: { art: art531('tap', 435 / 113, 'A smiling neighbour fixing a tap with a spanner') },
+    },
+    exampleArt: {
+      BLOCK006: [
+        art531('shiny', 234 / 85, 'Rohan with a shiny red bike'),
+        art531('gears', 234 / 84, 'Rohan with a bike with gears'),
+        art531('folds', 234 / 87, 'Rohan with a bike folded in half'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.24 mockup (a 1536×1024 sheet: four screens on top, four below; a plain white page). Some of its
+  // sentences differ from the lesson's, so only scenes that fit the lesson's own examples are used. Each picture is
+  // cut whole as a clean rounded rectangle with every edge kept (`--keep-edge top,bottom,left,right --round 10`),
+  // stopping above the card that overlaps its foot: page 2's Me (150 cm) beside a taller Aman (170 cm), page 3's
+  // Old Hall and a much bigger New Hall, and page 7's Last Year (30 Students) and This Year (24 Students) (labels
+  // inside the scenes, so kept). Page 1's two children by a clipboard listing the six slips: the clipboard runs past
+  // the scene's right edge onto the page, so that edge is cut out (`--keep-edge top,bottom,left --page white`).
+  // Page 4's bubbles (Ravi is taller than me. / Then we went home.), page 5's two bags (the lesson's is a box) and
+  // page 6's Arjun and Kunal (the lesson's are Ravi and Sunil) don't match the lesson, so those pages are text-only,
+  // as is the recap. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-2-24': {
+    pages: {
+      PAGE001: { art: art5224('slips', 365 / 188, 'Two children by a clipboard listing six comparison slips') },
+      PAGE002: { art: art5224('heights', 363 / 170, 'A boy, 150 cm, beside taller Aman, 170 cm, by a height chart') },
+      PAGE003: { art: art5224('halls', 355 / 172, 'A small old hall beside a much bigger new hall') },
+      PAGE007: { art: art5224('students', 358 / 129, 'Thirty students last year, and fewer, twenty-four, this year') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.23 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Some of
+  // its sentences differ from the lesson's, so only scenes that fit the lesson's own examples are used. Each picture
+  // is cut whole as a clean rounded rectangle with every edge kept (`--keep-edge top,bottom,left,right --round 10`),
+  // stopping above the card that overlaps its foot: page 1's two children reading by a bookshelf, page 3's boy
+  // dreaming of a plane, a train and the Eiffel Tower (Kunal travels the most), and page 4's girl singing into a
+  // microphone while thinking of a ballerina (more of a singer than a dancer). Page 2's rule pictures its example with
+  // the mockup's sleeping dog (its other half, a girl with books, repeats page 1). Page 6's rule pictures its first
+  // example with My Bag (5 kg) beside Ravi's Bag (4 kg) (labels inside the scene, so kept). Page 5's mockup shows
+  // photography and painting, not the lesson's gardening example, so page 5 is text-only, as is the recap. The
+  // Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-2-23': {
+    pages: {
+      PAGE001: { art: art5223('readers', 344 / 158, 'A girl and a boy reading books by a bookshelf') },
+      PAGE003: { art: art5223('travel', 343 / 215, 'A boy dreaming of a plane, a train and the Eiffel Tower') },
+      PAGE004: { art: art5223('singer', 344 / 162, 'A girl singing into a microphone, thinking of a ballerina') },
+    },
+    exampleArt: {
+      BLOCK003: [art5223('dog', 159 / 142, 'A dog asleep on a cushion')],
+      BLOCK007: [art5223('bags', 288 / 135, 'A blue bag labelled My Bag, 5 kg, beside a red one labelled Ravi’s Bag, 4 kg'), null],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.22 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's two
+  // brothers, page 2's framed strip of three degree panels (Just like: two kittens; A bit like: an apple and a lemon;
+  // Nothing like: a football and a book; labels inside the scene, so kept), page 3's boy tasting a green fruit and
+  // thinking of a lemon, page 4's two matching houses (the top trimmed below the pill's pointer), and page 5's two
+  // sisters with the same idea. Page 6's comparison pictures each item with its panel's child and speech bubble
+  // (bubbles inside the scene, so kept; the panel labels above them are left out, as the comparison shows them).
+  // The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's
+  // clipboard.
+  '5-2-22': {
+    pages: {
+      PAGE001: { art: art5222('brothers', 344 / 186, 'Rohan and his brother, arm in arm, one in a blue hoodie and one in a yellow one') },
+      PAGE002: { art: art5222('degrees', 349 / 172, 'Three panels: two matching kittens, an apple beside a lemon, and a football beside a book') },
+      PAGE003: { art: art5222('lemon', 338 / 242, 'A boy tasting a green fruit and thinking of a lemon') },
+      PAGE004: { art: art5222('houses', 335 / 184, 'Two matching houses side by side') },
+      PAGE005: { art: art5222('sisters', 429 / 162, 'Two sisters having the same idea') },
+    },
+    comparisonArt: {
+      BLOCK008: [
+        art5222('speech', 215 / 144, 'A boy saying Like I said, the shop shuts at six.'),
+        art5222('writing', 209 / 144, 'A girl writing As I said, the shop shuts at six.'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.21 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's two
+  // children by a Last Year / This Year tickets-and-money board (labels inside the scene, so kept), page 3's boy
+  // thinking of a clock and a pile of coins, and page 5's boy by a road with two cars. Page 2's rule pictures its two
+  // examples (chairs, a bowl of rice); page 4's comparison pictures a group of people for Fewer and a stack of paper
+  // for Less (the stack rises above its scene's frame into the pink panel, so the crop starts at the frame and the
+  // stack runs off the top); page 6's three panels picture its three examples (Priya by a goals board, a boy with a
+  // marked test, a 5W bulb). The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete
+  // screen reuses 1.2.8's clipboard.
+  '5-2-21': {
+    pages: {
+      PAGE001: { art: art5221('tickets', 346 / 193, 'Two children by a board comparing tickets and money last year and this year') },
+      PAGE003: { art: art5221('thinking', 340 / 295, 'A boy thinking of a clock and a pile of coins') },
+      PAGE005: { art: art5221('road', 433 / 115, 'A boy by a road with only two cars on it') },
+    },
+    exampleArt: {
+      BLOCK003: [
+        art5221('chairs', 339 / 101, 'A boy pointing to a row of red chairs'),
+        art5221('rice', 339 / 80, 'A girl with a spoon beside a bowl of rice'),
+      ],
+      BLOCK008: [
+        art5221('goals', 174 / 140, 'A girl by a goals board, where Priya has 5'),
+        art5221('test', 127 / 135, 'A boy holding a test with ticks on it'),
+        art5221('bulb', 120 / 135, 'A glowing 5W light bulb'),
+      ],
+    },
+    comparisonArt: {
+      BLOCK005: [
+        art5221('people', 333 / 88, 'Four children standing together'),
+        art5221('paper', 324 / 42, 'A stack of paper'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.20 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's twins
+  // in the same shirt, page 2's two ADMIT ONE tickets, page 4's Anu beside her mother by a height chart, and page 5's
+  // two cousins by an easel (it shows the first example). Page 6's two framed pictures are example art: Our Garden
+  // beside the bigger Their Garden (labels inside the scene, so kept), and a pink jacket with a HALF PRICE tag. Page
+  // 3's boy overlaps its mistake cards, so page 3 is text-only, as is the recap. The Lesson Complete screen reuses
+  // 1.2.8's clipboard.
+  '5-2-20': {
+    pages: {
+      PAGE001: { art: art5220('twins', 355 / 171, 'Twin boys in the same blue shirt') },
+      PAGE002: { art: art5220('tickets', 354 / 176, 'Two identical admit-one tickets') },
+      PAGE004: { art: art5220('anu', 355 / 184, 'A girl as tall as her mother beside a height chart') },
+      PAGE005: { art: art5220('cousins', 414 / 168, 'Two cousins of the same age beside a painting on an easel') },
+    },
+    exampleArt: {
+      BLOCK008: [
+        art5220('gardens', 326 / 150, 'Our small garden beside their garden, twice the size'),
+        art5220('jacket', 206 / 147, 'A pink jacket with a half price tag'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.19 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's two
+  // children by a ₹599 shirt and a ₹549 one, page 2's two children drinking tea, page 3's cold boy at the door of a
+  // warm house, page 4's boy waking from a nap by a Before (Tired) / After (A lot better) battery panel, and page 5's
+  // two children by Theirs (Bigger) and Ours (Smaller) houses (labels inside the scene, so kept; it shows the first
+  // example). Page 6's two framed panels are example art: a spider beside a ₹10 coin, and a boy with a bandaged knee
+  // beside his mother. The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen
+  // reuses 1.2.8's clipboard.
+  '5-2-19': {
+    pages: {
+      PAGE001: { art: art5219('shirts', 346 / 191, 'Two children comparing a ₹599 shirt with a ₹549 one') },
+      PAGE002: { art: art5219('tea', 344 / 191, 'Two children drinking cups of tea') },
+      PAGE003: { art: art5219('door', 342 / 278, 'A cold boy in the snow being welcomed into a warm house') },
+      PAGE004: { art: art5219('nap', 342 / 190, 'A boy stretching happily after a nap, his battery now full') },
+      PAGE005: { art: art5219('houses', 439 / 186, 'Two children comparing a big new house with a smaller one') },
+    },
+    exampleArt: {
+      BLOCK007: [
+        art5219('spider', 202 / 112, 'A spider no bigger than a ₹10 coin'),
+        art5219('knee', 219 / 112, 'A boy with a bandaged knee beside his mother'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.18 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's two
+  // children by a Biryani (Our Best) sign, page 2's Kabir, the tallest in his team, page 4's Mum handing over the
+  // best mango, page 5's two children pointing at Mumbai, and page 6's Everest (Highest) and K2 (Second Highest)
+  // (labels inside the scene, so kept; the tip of Everest's label above the scene is trimmed flat; it shows the
+  // first example). Page 3's boy overlaps its mistake cards, so page 3 is text-only, as is the recap. The Lesson
+  // Complete screen reuses 1.2.8's clipboard.
+  '5-2-18': {
+    pages: {
+      PAGE001: { art: art5218('biryani', 346 / 192, 'Two children by a bowl of biryani under an Our Best sign') },
+      PAGE002: { art: art5218('kabir', 342 / 192, 'A tall boy standing between two shorter teammates') },
+      PAGE004: { art: art5218('mango', 342 / 192, 'Mum giving a boy a big ripe mango') },
+      PAGE005: { art: art5218('mumbai', 429 / 192, 'Two children pointing at the Mumbai skyline') },
+      PAGE006: { art: art5218('mountains', 439 / 136, 'Two children pointing at Everest, the highest, and K2, the second highest') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.17 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's two
+  // children watching the sunset turn to night, page 2's two children wrapped up on a snowy night, page 4's two
+  // children by a TRAIN TICKET board (Jan ₹500, Apr ₹650, Jul ₹800), and page 5's two friends by a queue at The New
+  // Café (signs inside the scene, so kept). Page 3's two framed panels are example art: a boy with his growing puppy,
+  // and a queue at a TICKET booth. Page 6's Rahul and game controller overlap its cards, so page 6 is text-only, as
+  // is the recap. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-2-17': {
+    pages: {
+      PAGE001: { art: art5217('sunset', 346 / 177, 'Two children watching the sky grow darker after sunset') },
+      PAGE002: { art: art5217('winter', 342 / 180, 'Two children in woolly hats and scarves on a cold winter night') },
+      PAGE004: { art: art5217('tickets', 342 / 197, 'Two children by a board of train ticket prices going up') },
+      PAGE005: { art: art5217('cafe', 437 / 138, 'Two friends beside a growing queue at a new café') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art5217('puppy', 342 / 115, 'A boy with his growing puppy'),
+        art5217('queue', 342 / 92, 'A long queue at a ticket booth'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.16 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 2's Train
+  // (More Comfortable) beside a Bus (Less Comfortable), page 3's two children on a hill by a Top 5°C / Base 24°C sign
+  // (it shows the first example), page 4's Puzzle 1 (Tricky) beside Puzzle 2 (Even Trickier), and page 5's Amma
+  // serving a First Batch (Delicious) and a Second Batch (Even More Delicious) (labels inside the scene, so kept).
+  // Page 1's phones are labelled "New (Tninner)", a misspelling of thinner inside the scene, so page 1 is text-only.
+  // Page 6's river and boxes are small icons inside its cards, so page 6 is text-only, as is the recap. The Lesson
+  // Complete screen reuses 1.2.8's clipboard.
+  '5-2-16': {
+    pages: {
+      PAGE002: { art: art5216('trainbus', 343 / 186, 'A comfortable train beside a less comfortable bus') },
+      PAGE003: { art: art5216('hill', 342 / 192, 'Two children on a hill by a sign: 5°C at the top, 24°C at the base') },
+      PAGE004: { art: art5216('puzzles', 342 / 186, 'Two children with a tricky puzzle and an even trickier one') },
+      PAGE005: { art: art5216('batches', 427 / 194, 'Amma serving two delicious batches of rice, the second even more delicious') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.15 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Each
+  // picture is cut whole as a clean rounded rectangle with every edge kept (`--keep-edge top,bottom,left,right
+  // --round 10`), stopping above the card that overlaps its foot: page 1's boy with a PRACTISE checklist by a
+  // BETTER! chart (it shows the intro's practise sentence; the bubble's tip above the scene is trimmed flat), page
+  // 2's boy asking "When can you come?" and the girl answering "The sooner, the better." (bubbles inside the scene,
+  // so kept), page 3's birthday cake, page 4's More hurry → Less attention, and page 6's four friends at a FUN DAY
+  // (it shows the first example). Page 5's mockup labels Grandpa Older → Wiser, a same-direction change, but the
+  // lesson's sentence is "the older Grandpa gets, the less he worries" (opposite directions, the page's point), so
+  // page 5 is text-only, as is the recap. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-2-15': {
+    pages: {
+      PAGE001: { art: art5215('practise', 346 / 185, 'A boy with a practice checklist beside a chart going up') },
+      PAGE002: { art: art5215('sooner', 343 / 179, 'A boy asking when a girl can come, and the girl answering the sooner, the better') },
+      PAGE003: { art: art5215('cake', 343 / 266, 'Two children delighted by a big birthday cake') },
+      PAGE004: { art: art5215('hurry', 342 / 194, 'A boy rushing past, then a girl puzzled over a book: more hurry, less attention') },
+      PAGE006: { art: art5215('funday', 436 / 151, 'Four friends cheering together at a fun day') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.14 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // by an Old Sofa (More Comfortable) and a New Sofa (Less Comfortable), page 2's girl by This Route (Less Scenic)
+  // and the Coast Road (More Scenic), page 3's boy by calendars of eating out Before (4 times a month) and Now (2),
+  // page 4's boy pointing at the ₹9,000 phone beside ₹14,000 and ₹18,000 ones, and page 5's two children with ice
+  // creams by a Party Votes board (Coconut 3) (labels inside the scene, so kept). Page 6's two comparison panels
+  // contradict the lesson (they show a busy beach and an almost empty park, but both sentences say the beach is
+  // less crowded), and a red = badge overlaps both, so page 6 is text-only, as is the recap. The Lesson Complete
+  // screen reuses 1.2.8's clipboard.
+  '5-2-14': {
+    pages: {
+      PAGE001: { art: art5214('sofas', 346 / 184, 'A boy comparing a comfortable old sofa with a less comfortable new one') },
+      PAGE002: { art: art5214('route', 343 / 184, 'A girl comparing a plain route with a scenic coast road') },
+      PAGE003: { art: art5214('eatout', 342 / 272, 'A boy by calendars showing eating out four times a month before and twice now') },
+      PAGE004: { art: art5214('phones', 343 / 184, 'A boy pointing at the cheapest of three phones') },
+      PAGE005: { art: art5214('votes', 430 / 203, 'Two children with ice creams by a vote board where coconut got the fewest votes') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.13 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's two
+  // footballers cheering by a FINAL trophy, page 2's girl pointing at a Hindi book beside a Tamil one, page 3's Rohit
+  // answering his teacher while his friend looks on, page 4's wedding crowd under a >50 sign, and page 5's speaker by
+  // a 10 minutes timer (signs inside the scene, so kept). Page 6's two framed panels are example art: two tired
+  // trekkers, and a curious puppy. The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete
+  // screen reuses 1.2.8's clipboard.
+  '5-2-13': {
+    pages: {
+      PAGE001: { art: art5213('final', 344 / 175, 'Two footballers cheering beside the trophy at the final') },
+      PAGE002: { art: art5213('books', 343 / 177, 'A girl pointing at a Hindi book beside a Tamil one') },
+      PAGE003: { art: art5213('rohit', 342 / 205, 'A boy answering his teacher politely while his friend looks on') },
+      PAGE004: { art: art5213('wedding', 342 / 177, 'A big crowd of more than fifty guests at a wedding') },
+      PAGE005: { art: art5213('talk', 421 / 185, 'A speaker at a podium beside a ten-minute timer') },
+    },
+    exampleArt: {
+      BLOCK007: [
+        art5213('trek', 271 / 122, 'A tired, sweaty boy with a big backpack beside a girl after a trek'),
+        art5213('puppy', 156 / 122, 'A curious puppy with its tongue out'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.12 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's two
+  // children with an A- exam paper outside the EXAM hall, page 2's boy pointing from a castle to a taller temple,
+  // page 3's Last Winter (Harsh) beside This Winter (Milder) (labels inside the scene, so kept), page 4's girl
+  // talking with a puzzled boy, page 5's SHOP → MUSEUM (two halves with the arrow between them, kept as one
+  // picture), and page 6's Priya in tears beside a worried boy. The recap's boy overlaps its cards, so the recap is
+  // text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-2-12': {
+    pages: {
+      PAGE001: { art: art5212('exam', 344 / 178, 'Two children happy with an exam paper outside the exam hall') },
+      PAGE002: { art: art5212('castle', 343 / 181, 'A boy pointing from an old castle to an older temple') },
+      PAGE003: { art: art5212('winter', 343 / 262, 'A harsh, snowy last winter beside a milder, sunny winter this year') },
+      PAGE004: { art: art5212('sister', 342 / 133, 'A girl explaining something to a puzzled boy') },
+      PAGE005: { art: art5212('museum', 436 / 165, 'A boy at a shop full of old things that is more like a museum') },
+      PAGE006: { art: art5212('priya', 425 / 198, 'A girl looking hurt as a boy tries to comfort her') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.11 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's two
+  // children by Film 1 (four stars) and Film 2 (three), page 2's boy and girl comparing phones, page 4's Meena
+  // beside her taller mother, and page 5's Shimla (Cool, 18°C) beside Chennai (Hot, 36°C) (labels inside the scene,
+  // so kept). Page 3's Last Week (Busy) → Today (Less Busy) market is example art for its first example; its second
+  // (Arjun and Dev running) overlaps the card, so it isn't used. Page 6's two Today 24°C panels are comparison art,
+  // each stopping short of the red = badge that overlaps their inner edges (the left panel's label loses its right
+  // border, not its text). The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen
+  // reuses 1.2.8's clipboard.
+  '5-2-11': {
+    pages: {
+      PAGE001: { art: art5211('films', 344 / 192, 'Two children comparing a four-star film with a three-star one') },
+      PAGE002: { art: art5211('phones', 343 / 189, 'A boy and a girl comparing their phones') },
+      PAGE004: { art: art5211('meena', 343 / 189, 'A girl standing just a little shorter than her mother') },
+      PAGE005: { art: art5211('shimla', 423 / 190, 'Cool Shimla at 18°C beside hot Chennai at 36°C') },
+    },
+    exampleArt: {
+      BLOCK004: [art5211('market', 341 / 168, 'A busy market last week beside the same market, less busy, today'), null],
+    },
+    comparisonArt: {
+      BLOCK007: [
+        art5211('notwarm', 180 / 130, 'A boy in a scarf looking unsure at 24°C today'),
+        art5211('colder', 190 / 130, 'A boy in a scarf smiling at 24°C today'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.10 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's Kavi
+  // beside his father, page 2's boy pointing at a backpack = a brick, page 3's old blue car beside a new red one,
+  // and page 4's Old Flat beside the New Flat (2× bigger) (labels inside the scene, so kept). Pages 5 and 6 are
+  // example art, two framed strips each: page 5's boy by a map of the Old Route (12 km) and New Route (6 km, half),
+  // and a Tiger (3× heavier) beside a Leopard; page 6's two boys with their stamp albums, and a girl pointing at a
+  // lamp = a fan. Page 3's Leela overlaps its mistake cards, so she isn't used. The recap's boy overlaps its cards,
+  // so the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-2-10': {
+    pages: {
+      PAGE001: { art: art5210('father', 344 / 192, 'A boy standing as tall as his father') },
+      PAGE002: { art: art5210('brick', 342 / 166, 'A boy pointing at a backpack that equals a brick') },
+      PAGE003: { art: art5210('cars', 342 / 115, 'An old blue car beside a new red one') },
+      PAGE004: { art: art5210('flats', 342 / 168, 'A small old flat beside a new flat twice as big') },
+    },
+    exampleArt: {
+      BLOCK007: [
+        art5210('route', 426 / 120, 'A boy pointing at a map of the old 12 km route and the new 6 km route'),
+        art5210('tiger', 426 / 89, 'A tiger, three times heavier, beside a leopard'),
+      ],
+      BLOCK008: [
+        art5210('stamps', 423 / 80, 'Two boys showing their stamp albums'),
+        art5210('lamp', 423 / 82, 'A girl pointing at a lamp that equals a fan'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.9 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's Nina
+  // talking with her sister, page 2's teacher at a whiteboard of clearly → more clearly, neatly → the most neatly
+  // (text inside the scene, so kept), page 3's Kiran writing at his desk, page 4's two friends checking a watch by a
+  // bus stop, and page 5's three friends posing for a camera on a tripod (one picture for the page; it shows the
+  // first example). Page 6's two framed panels are example art: Tina singing with the choir, and a goalkeeper diving
+  // for the ball. The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses
+  // 1.2.8's clipboard.
+  '5-2-9': {
+    pages: {
+      PAGE001: { art: art529('sisters', 343 / 168, 'Two sisters talking, one speaking softly') },
+      PAGE002: { art: art529('teacher', 341 / 195, 'A teacher pointing at more clearly and the most neatly on a whiteboard') },
+      PAGE003: { art: art529('kiran', 340 / 156, 'A boy writing neatly at his desk') },
+      PAGE004: { art: art529('busstop', 343 / 190, 'Two friends checking a watch by a bus stop') },
+      PAGE005: { art: art529('photo', 428 / 168, 'Three friends standing close together for a photo') },
+    },
+    exampleArt: {
+      BLOCK008: [
+        art529('singer', 234 / 150, 'A girl singing into a microphone in front of the choir'),
+        art529('goalie', 196 / 150, 'A goalkeeper diving for the ball'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.8 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // showing off an armchair beside a stool, page 2's two children doing a jigsaw puzzle, page 3's Amma serving dosas
+  // to a boy, page 4's two children holding up their quiz papers, page 5's Asha in her tidy room, and page 6's two
+  // boys by a narrow lane. The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen
+  // reuses 1.2.8's clipboard.
+  '5-2-8': {
+    pages: {
+      PAGE001: { art: art528('chair', 347 / 178, 'A boy pointing at a comfortable armchair beside a wooden stool') },
+      PAGE002: { art: art528('puzzle', 343 / 155, 'Two children doing a jigsaw puzzle') },
+      PAGE003: { art: art528('dosas', 341 / 171, 'Amma serving crispy dosas to a happy boy') },
+      PAGE004: { art: art528('quiz', 343 / 183, 'Two children holding up their marked quiz papers') },
+      PAGE005: { art: art528('room', 429 / 161, 'A girl showing off her tidy bedroom') },
+      PAGE006: { art: art528('lane', 412 / 116, 'A boy pointing down a narrow lane while his friend thinks') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.7 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // shining a torch into a cave tunnel, page 2's girl showing off her green village, page 3's boy peering into a
+  // well, page 4's Dev wiping his brow after a hike, page 5's three bear cubs (the littlest one scared), and page 6's
+  // three friends cheering over a board game. The recap's boy overlaps its cards, so the recap is text-only. The
+  // Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-2-7': {
+    pages: {
+      PAGE001: { art: art527('cave', 344 / 163, 'A boy shining a torch into a dark cave tunnel') },
+      PAGE002: { art: art527('village', 343 / 166, 'A girl pointing out her green village') },
+      PAGE003: { art: art527('well', 336 / 191, 'A boy peering into a deep village well') },
+      PAGE004: { art: art527('hike', 343 / 168, 'A tired boy wiping his brow on a hiking trail') },
+      PAGE005: { art: art527('cubs', 430 / 162, 'Three bear cubs, the littlest one looking scared') },
+      PAGE006: { art: art527('game', 427 / 152, 'Three friends cheering over a board game') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.6 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Each
+  // picture is cut whole as a clean rounded rectangle with every edge kept (`--keep-edge top,bottom,left,right
+  // --round 10`), stopping above the card that overlaps its foot: page 1's boy sick in bed by a Mon Good / Tue Worse /
+  // Wed Worst chart, page 2's girl holding three drawings labelled Good, Better and Best, page 3's boy at the wheel in
+  // a traffic jam, page 5's boy and girl beside a Project Plan with Further details unticked (its clip, which pokes
+  // above the scene, is trimmed flat at the scene's top), and page 6's Younger brother and Elder brother (the ✗/✓
+  // cards beside the scene are left out). Page 4's mockup panels show a School (1 km) / Town (5 km) signpost and a
+  // project report, which don't fit the lesson's examples (the lake and the fort; further help), so page 4 is
+  // text-only, as is the recap. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-2-6': {
+    pages: {
+      PAGE001: { art: art526('sick', 342 / 175, 'A boy sick in bed beside a chart: Monday good, Tuesday worse, Wednesday worst') },
+      PAGE002: { art: art526('drawings', 341 / 203, 'A girl holding three drawings labelled good, better and best') },
+      PAGE003: { art: art526('traffic', 342 / 179, 'A worried boy at the wheel in a long traffic jam') },
+      PAGE005: { art: art526('plan', 418 / 150, 'A boy and a girl beside a project plan with further details still to do') },
+      PAGE006: { art: art526('brothers', 236 / 130, 'A younger brother beside his elder brother') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.5 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's two
+  // children with the winning puppy under a PUPPY CONTEST banner, page 2's boy pointing at the moon and stars, page
+  // 3's road by a WIDE ROAD sign, page 4's boy pointing at Puddle 1 (small) and Puddle 2 (bigger) (labels inside the
+  // scene, so kept), and page 6's girl hugging her kitten beside a FUNNY SHOW on TV (one scene for both of its
+  // examples). Page 5's two framed panels are example art: a girl slicing a cucumber, and heavy rain over the trees.
+  // The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's
+  // clipboard.
+  '5-2-5': {
+    pages: {
+      PAGE001: { art: art525('puppies', 341 / 176, 'Two children cheering beside the winning puppy at a puppy contest') },
+      PAGE002: { art: art525('night', 338 / 175, 'A boy in a scarf pointing at the moon and stars on a cold night') },
+      PAGE003: { art: art525('road', 341 / 148, 'A wide road beside a Wide Road sign') },
+      PAGE004: { art: art525('puddles', 342 / 188, 'A boy pointing at a small puddle and a bigger one') },
+      PAGE006: { art: art525('kitten', 430 / 142, 'A girl hugging her kitten beside a funny show on TV') },
+    },
+    exampleArt: {
+      BLOCK006: [
+        art525('cucumber', 271 / 138, 'A girl slicing a cucumber'),
+        art525('rain', 150 / 138, 'Heavy rain falling over the trees'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.4 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card or short of the text box that overlaps
+  // it: page 1's Leela holding a trophy among her team, page 2's waterfall, page 3's boy by a towering temple, page
+  // 4's Asha singing with the choir, and page 6's two friends laughing in a cinema by a FUNNY MOVIE sign. Page 5's two
+  // framed panels are example art, each stopping short of the text box against its right edge: a boy in a woolly hat
+  // in the snow, and three puppies. The recap's boy overlaps its cards, so the recap is text-only. The Lesson
+  // Complete screen reuses 1.2.8's clipboard.
+  '5-2-4': {
+    pages: {
+      PAGE001: { art: art524('squad', 345 / 169, 'A girl holding a trophy among her teammates') },
+      PAGE002: { art: art524('waterfall', 337 / 178, 'A high waterfall pouring over rocks') },
+      PAGE003: { art: art524('temple', 345 / 148, 'A boy pointing at a famous temple') },
+      PAGE004: { art: art524('choir', 339 / 177, 'A girl singing happily with the choir') },
+      PAGE006: { art: art524('cinema', 438 / 109, 'Two friends laughing at a funny movie in the cinema') },
+    },
+    exampleArt: {
+      BLOCK007: [
+        art524('cold', 218 / 136, 'A boy in a woolly hat and scarf in the snow'),
+        art524('puppies', 252 / 105, 'Three puppies sitting together'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.3 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's, except page 6's second picture (see below). Each framed picture is cut whole as a
+  // clean rounded rectangle with every edge kept (`--keep-edge top,bottom,left,right --round 10`), stopping above the
+  // card that overlaps its foot: page 1's two boys with their scooters, page 2's RIVER (wider) and CANAL (narrower)
+  // (labels inside the scene, so kept), and page 4's Kunal by a height chart. The rest are example art: page 3's
+  // MANGOES and GUAVAS baskets and Rina's essay beside My Essay; page 5's Kunal with a boy thinking of a swimmer, and
+  // the swimmer herself (a cloud-shaped vignette on the page, cut out with `--page white`, stopping short of the
+  // sentence card over its right edge); and page 6's boy pointing at a ₹499 blue shirt beside a ₹799 pink one. Page
+  // 6's other picture (a boy calling to a girl in headphones) has a garbled speech bubble ("Leave out roededer?")
+  // inside the scene, so it isn't used. The recap's boy overlaps its cards, so the recap is text-only. The Lesson
+  // Complete screen reuses 1.2.8's clipboard.
+  '5-2-3': {
+    pages: {
+      PAGE001: { art: art523('scooters', 345 / 191, 'Two boys with their red and blue scooters') },
+      PAGE002: { art: art523('river', 342 / 198, 'A wide river beside a narrow canal') },
+      PAGE004: { art: art523('taller', 342 / 185, 'A tall boy named Kunal beside a shorter boy and a height chart') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art523('fruit', 342 / 101, 'Baskets of mangoes and guavas'),
+        art523('essays', 342 / 89, 'A girl holding a short essay beside a boy with a longer one'),
+      ],
+      BLOCK006: [
+        art523('swimbubble', 431 / 106, 'Kunal beside a boy thinking about a girl swimming'),
+        art523('swimmer', 146 / 67, 'A girl swimming in goggles'),
+      ],
+      BLOCK007: [art523('shirts', 406 / 91, 'A boy pointing at a cheaper blue shirt beside a pink one'), null],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.2 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each framed picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's boy
+  // pointing at a long, narrow bridge, page 2's Grandpa watering his flowers, page 3's goat climbing rocks, page 4's
+  // Priya standing taller than two classmates, and page 5's boy and husky by a DECEMBER MILD sign (one picture for
+  // both of its examples). Page 6's teacup and table are drawn straight onto their tinted comparison panels, each on a
+  // yellow floor, so they are outlined figures: the panel tint and floor connected to the crop's edge are removed by
+  // growing from the edge through similar colours, stopping at the black outlines; under the table, the leftover pink
+  // and floor yellow are cleared too (the table has neither colour). The recap's boy overlaps its cards, so the recap
+  // is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-2-2': {
+    pages: {
+      PAGE001: { art: art522('bridge', 345 / 161, 'A boy pointing at a long, narrow bridge over a river') },
+      PAGE002: { art: art522('garden', 340 / 183, 'Grandpa watering the flowers in his peaceful garden') },
+      PAGE003: { art: art522('goat', 342 / 170, 'A little goat climbing a rocky slope') },
+      PAGE004: { art: art522('priya', 342 / 161, 'A girl standing taller than two classmates') },
+      PAGE005: { art: art522('december', 434 / 124, 'A boy in a woolly hat and a calm husky beside a December mild sign') },
+    },
+    comparisonArt: {
+      BLOCK007: [
+        art522('tea', 155 / 84, 'A steaming cup of tea on a saucer'),
+        art522('table', 197 / 89, 'A wooden table'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.2.1 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card or short of the text box that overlaps
+  // it: page 1's NEEM, PALM and COCONUT trees, page 2's Tuesday / Wednesday / Thursday calendars (warm, warmer, the
+  // warmest), page 4's Ravi and his sister (stopping short of the two Comparative / Superlative callouts laid against
+  // the scene's right edge), and page 5's four children with their name-and-age tags (inside the scene, so kept).
+  // Page 3's three panels are example art: Meera holding a kitten, two kittens, and three kittens. Page 6's girl is
+  // drawn against its table rows, so that page is text-only, and so is the recap (its boy overlaps its cards). The
+  // Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-2-1': {
+    pages: {
+      PAGE001: { art: art521('trees', 345 / 163, 'A neem tree, a taller palm and the tallest coconut tree') },
+      PAGE002: { art: art521('calendars', 335 / 164, 'Calendars for Tuesday, Wednesday and Thursday: warm, warmer, the warmest') },
+      PAGE004: { art: art521('siblings', 193 / 176, 'A boy and his younger sister smiling together') },
+      PAGE005: { art: art521('four', 420 / 167, 'Four children with name tags: Ravi 15, Nisha 13, Aman 10 and Riya 8') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art521('kitten', 190 / 88, 'A girl holding a small kitten'),
+        art521('twocats', 190 / 86, 'A small grey kitten beside a bigger orange kitten'),
+        art521('threecats', 190 / 94, 'Three kittens side by side'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.26 mockup (a 1536×1024 sheet: four screens on top, four below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example or Common mistake card that overlaps
+  // its foot: page 1's Grandpa smiling in a TICKET COUNTER queue, page 2's girl asking a guard by a gate, page 3's boy
+  // watching a man leave a SHOP, page 4's boy giving a thumbs-up by a red car, page 5's two friends outside a MUSEUM,
+  // page 6's boy remembering locking a door (its thought bubble is inside the scene, so kept), and page 7's hiker
+  // below a snowy mountain. The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen
+  // reuses 1.2.8's clipboard.
+  '5-1-26': {
+    pages: {
+      PAGE001: { art: art5126('queue', 357 / 156, 'A smiling grandpa waiting in a queue at a ticket counter') },
+      PAGE002: { art: art5126('gate', 358 / 148, 'A girl talking to a guard beside a gate') },
+      PAGE003: { art: art5126('shop', 357 / 151, 'A boy watching a man walk out of a shop') },
+      PAGE004: { art: art5126('car', 357 / 127, 'A boy giving a thumbs-up beside a red car') },
+      PAGE005: { art: art5126('museum', 359 / 151, 'Two friends outside a museum') },
+      PAGE006: { art: art5126('lock', 358 / 122, 'A boy remembering locking a door with a key') },
+      PAGE007: { art: art5126('climb', 358 / 124, 'A hiker with a walking stick below a snowy mountain') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.25 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Framed pictures are cut whole as clean rounded rectangles with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card or short of the text box that overlaps
+  // them: page 1's Mum and a boy finishing a cake as guests arrive, page 2's family by a GROCERY PRICES board, and
+  // page 4's family outside a THEATRE. The rest are example art: page 3's dad relaxing by a BILLS Paid list and Arjun
+  // nervous at a podium, and page 5's boy in a car by an EXPRESSWAY sign and a mesh cover over a bowl of fruit. Page
+  // 6's comparison items are soft scenes on tinted panels, so each is cut out by flood-filling away the tint connected
+  // to the crop's edge (as 5.1.18's figures): the boy and girl chatting, and the boy raising a finger. The recap's boy
+  // overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-25': {
+    pages: {
+      PAGE001: { art: art5125('guests', 359 / 167, 'Mum and a boy finishing a cake as guests arrive at the door') },
+      PAGE002: { art: art5125('prices', 354 / 205, 'A family looking at a board of rising grocery prices') },
+      PAGE004: { art: art5125('theatre', 359 / 193, 'A family arriving outside a theatre') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art5125('bills', 236 / 129, 'A dad relaxing on the sofa beside a list of paid bills'),
+        art5125('watching', 236 / 128, 'A nervous boy speaking at a podium in front of an audience'),
+      ],
+      BLOCK006: [
+        art5125('expressway', 235 / 160, 'A boy driving a red car by an expressway sign'),
+        art5125('fruit', 206 / 159, 'A mesh cover placed over a bowl of fruit'),
+      ],
+    },
+    comparisonArt: {
+      BLOCK007: [
+        art5125('gladthat', 201 / 94, 'A boy and a girl smiling as they meet'),
+        art5125('gladto', 194 / 94, 'A boy raising a finger beside a smiling girl'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.24 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Framed
+  // pictures are cut whole as clean rounded rectangles with every edge kept (`--keep-edge top,bottom,left,right
+  // --round 10`), stopping above the card that overlaps their foot: page 1's boy pointing at a puppy asleep in a
+  // sleeping bag, page 2's girl waving in a SWIMMING POOL, and page 3's two children swimming (its participle item).
+  // Page 3's goggles and page 5's two girls (one dreaming of a painting, one painting at an easel) are drawn straight
+  // onto their tinted panels, so they are outlined figures: the tint connected to the crop's edge is flood-filled
+  // away (as 5.1.18's figures). The mockup's sentences only partly match the lesson's: page 4's two painting scenes
+  // (the lesson's page 4 is about baking) and page 6's runner and tired boy (the lesson's examples are about walking)
+  // aren't used, so those pages are text-only. The recap's boy overlaps its cards, so the recap is text-only too. The
+  // Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-24': {
+    pages: {
+      PAGE001: { art: art5124('sleeping', 358 / 136, 'A boy pointing at a puppy asleep in a sleeping bag') },
+      PAGE002: { art: art5124('pool', 360 / 149, 'A girl waving in a swimming pool') },
+    },
+    comparisonArt: {
+      BLOCK004: [
+        art5124('goggles', 166 / 93, 'A pair of swimming goggles'),
+        art5124('children', 173 / 111, 'Two children swimming and splashing'),
+      ],
+      BLOCK006: [
+        art5124('hobby', 213 / 129, 'A girl dreaming of a landscape painting'),
+        art5124('painting', 211 / 129, 'A girl painting a landscape at an easel'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.23 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card or short of the text box that overlaps
+  // it: page 1's Ravi swimming in a pool, and page 2's aunt gardening with her AIM thought bubble (inside the scene,
+  // so kept). The rest are example art: page 3's chess club and DEBATE CLUB; page 5's boy with a My Week list and
+  // Grandpa telling stories of a fort; page 6's old fort, two boys arguing, and a girl at a light switch. Page 4's
+  // comparison items have one each: Ravi swimming in the sea, and Ravi checking the weather on his phone. The recap's
+  // boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-23': {
+    pages: {
+      PAGE001: { art: art5123('pool', 362 / 151, 'A boy swimming happily in a pool') },
+      PAGE002: { art: art5123('garden', 356 / 180, 'An aunt potting flowers, dreaming of her aim to grow more') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art5123('chess', 357 / 134, 'A girl and a boy playing chess in a library'),
+        art5123('debate', 357 / 103, 'A girl speaking at a debate club'),
+      ],
+      BLOCK006: [
+        art5123('myweek', 291 / 127, 'A boy holding a My Week plan with ticked tasks'),
+        art5123('grandpa', 294 / 118, 'A grandpa telling two children about a fort'),
+      ],
+      BLOCK007: [
+        art5123('fort', 233 / 59, 'An old stone fort'),
+        art5123('arguing', 233 / 62, 'Two boys arguing'),
+        art5123('lights', 233 / 64, 'A girl reaching for a light switch'),
+      ],
+    },
+    comparisonArt: {
+      BLOCK005: [
+        art5123('sea', 168 / 138, 'A boy swimming in the sea'),
+        art5123('weather', 178 / 138, 'A boy checking the weather on his phone'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.22 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Framed pictures are cut whole as clean rounded rectangles with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps their foot: page 1's boy
+  // with bread outside a BAKERY, dreaming of a pot of dinner, and one per comparison item on pages 2 to 5 (feeding
+  // the goldfish / remembering Grandma feeding it; the Taj Mahal at dawn; the driver reading a map / driving on; the
+  // boy straining at a jar / tapping it with a spoon). Page 3's Arun with an unlocked car is drawn straight onto its
+  // white panel, so it is an outlined figure: the panel colour connected to the crop's edge is flood-filled away (as
+  // 5.1.18's figures). Page 6's four small scenes fade into their tinted cells, so each is cut as a rounded rectangle
+  // (`--round 8`) between the cell's heading and its sentence (the waiter's hair is trimmed by the heading above it):
+  // SHOW CANCELLED, Nisha and her brother, LAW SCHOOL, and NEXT TRAIN: 1 HOUR. The recap's boy overlaps its cards, so
+  // the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-22': {
+    pages: {
+      PAGE001: { art: art5122('bakery', 360 / 131, 'A boy with bread outside a bakery, thinking of a pot of dinner') },
+    },
+    comparisonArt: {
+      BLOCK003: [
+        art5122('goldfish', 165 / 114, 'A boy feeding a goldfish in a bowl'),
+        art5122('grandma', 176 / 109, 'A boy remembering his grandma feeding the fish'),
+      ],
+      BLOCK004: [
+        art5122('forgot', 167 / 152, 'A worried boy beside a car with an unlocked padlock sign'),
+        art5122('tajmahal', 170 / 149, 'A delighted girl in front of the Taj Mahal'),
+      ],
+      BLOCK005: [
+        art5122('map', 170 / 125, 'A driver reading a map in his car'),
+        art5122('driving', 172 / 126, 'A driver with both hands on the wheel'),
+      ],
+      BLOCK006: [
+        art5122('jar', 201 / 118, 'A boy straining to open a jar'),
+        art5122('spoon', 196 / 118, 'A boy tapping a jar lid with a spoon'),
+      ],
+    },
+    exampleArt: {
+      BLOCK007: [
+        art5122('regret', 214 / 56, 'A man beside a show cancelled sign'),
+        art5122('shouting', 212 / 56, 'A girl looking sorry beside her upset brother'),
+        art5122('lawschool', 214 / 70, 'A smiling boy outside a law school'),
+        art5122('nexttrain', 212 / 70, 'A boy beside a train and a next train in one hour sign'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.21 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Each
+  // picture is cut whole as a clean rounded rectangle with every edge kept (`--keep-edge top,bottom,left,right
+  // --round 10`), stopping above the card or short of the text box that overlaps it. The mockup's sentences only
+  // partly match the lesson's, so only the pictures of the lesson's own sentences are used: page 1's Rohit by the
+  // SHORTCUT / MAIN ROAD signs, page 2's girl holding a TICKET by a train, page 3's boy by a broken window (its first
+  // example), page 6's two friends laughing (its first example), and page 4's boy with a MY PLAN list of the
+  // phrasal verbs, which pictures the page's rule. Not used: page 3's island daydream (the lesson imagines a boat),
+  // page 5's girl with a PROJECT due Friday (the lesson tidies a room) and page 6's girl with headphones (the lesson's
+  // dad can't stand queuing). The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete
+  // screen reuses 1.2.8's clipboard.
+  '5-1-21': {
+    pages: {
+      PAGE001: { art: art5121('shortcut', 344 / 170, 'A boy thinking beside shortcut and main road signs') },
+      PAGE002: { art: art5121('ticket', 338 / 184, 'A girl holding up a ticket beside a train') },
+      PAGE004: { art: art5121('plan', 339 / 184, 'A boy beside a plan listing keep on, give up, put off and carry on') },
+    },
+    exampleArt: {
+      BLOCK004: [art5121('window', 341 / 148, 'A boy and a man beside a broken window'), null, null],
+      BLOCK007: [art5121('laughing', 268 / 105, 'Two friends laughing together'), null],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.20 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping short of the example card or text box that overlaps
+  // it: page 1's Ajay offering to carry a girl's bags at a STATION, page 2's shopkeeper with folded arms by a cut
+  // PRICE sign, and page 4's neighbours inviting a family in. The rest are example art. Page 3's three panels (the
+  // angry player, a girl on the phone, a boy eyeing a blue car) and page 6's two (the manager by a JAZZ poster, a
+  // teenager asleep) each stop short of the text box laid against their right edge. Page 5's two scenes (Shreya and
+  // her brother by a SCHOOL CHOIR sign, the coach pointing up) stop above the sentence card across their foot, so the
+  // coach's is a low strip. The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen
+  // reuses 1.2.8's clipboard.
+  '5-1-20': {
+    pages: {
+      PAGE001: { art: art5120('station', 342 / 170, 'A boy offering to carry a girl’s bags outside a station') },
+      PAGE002: { art: art5120('shop', 337 / 175, 'A shopkeeper with folded arms beside a price sign') },
+      PAGE004: { art: art5120('neighbours', 342 / 177, 'Neighbours welcoming a family at their door') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art5120('players', 200 / 116, 'An angry football player in front of his teammates'),
+        art5120('phone', 172 / 97, 'A girl talking on the phone'),
+        art5120('car', 192 / 106, 'A boy looking thoughtfully at a blue car'),
+      ],
+      BLOCK006: [
+        art5120('choir', 428 / 119, 'A girl talking to her brother beside a school choir'),
+        art5120('coach', 428 / 72, 'A coach raising a finger to two pupils'),
+      ],
+      BLOCK007: [
+        art5120('jazz', 270 / 106, 'A smiling manager in front of a jazz poster'),
+        art5120('sleep', 269 / 106, 'A teenager asleep in bed beside a clock'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.19 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the card that overlaps its foot: page 1's girl
+  // showing a strawberry cake, page 2's boy with a paintbrush by a yellow house, page 3's boy giving an OK sign by a
+  // lunch box of sandwiches, page 4's girl eating lunch and then at her laptop, and page 5's startled bell beside two
+  // pupils eating lunch. Page 6's rule example is pictured by its waiter carrying mints (example art). The mockup's
+  // other page-6 panel (a girl, "Make the subject the person…") has no sentence in the lesson, so it isn't used. The
+  // recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-19': {
+    pages: {
+      PAGE001: { art: art5119('cake', 342 / 144, 'A girl pointing proudly at a strawberry cake') },
+      PAGE002: { art: art5119('paint', 338 / 144, 'A boy holding a paintbrush in front of a yellow house') },
+      PAGE003: { art: art5119('lunchbox', 337 / 102, 'A boy making an OK sign beside a lunch box of sandwiches') },
+      PAGE004: { art: art5119('eating', 337 / 151, 'A girl eating lunch, then working at her laptop') },
+      PAGE005: { art: art5119('bell', 416 / 142, 'A surprised bell beside two pupils eating their lunch') },
+    },
+    exampleArt: {
+      BLOCK008: [art5119('waiter', 156 / 113, 'A waiter carrying a plate of mints')],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.18 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's (the mockup's page 5 reads "phoned the mum"; the lesson's "her mum" is kept). Each
+  // framed picture is cut whole as a clean rounded rectangle with every edge kept (`--keep-edge
+  // top,bottom,left,right --round 10`), stopping above the card or pink pill that overlaps its foot: page 1's dizzy
+  // Kabir by an empty lunch box, page 2's class writing as the bell rings, page 4's postman at a BEWARE OF DOG gate,
+  // and page 5's Sara on the phone by a SCHOOL TEAM SELECTED board. Page 3's framed panels beside the examples are
+  // example art: three friends by a NEW FILM poster, and Anu yawning by a lamp. Page 6's comparison items draw Nikhil
+  // straight onto their yellow and lavender tints, so each is cut out as an outlined figure: the tint connected to the
+  // crop's edge is flood-filled away (`art:cutout` only removes ivory or white). The recap's boy overlaps its cards,
+  // so the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-18': {
+    pages: {
+      PAGE001: { art: art5118('dizzy', 342 / 163, 'A dizzy boy holding his head beside an empty lunch box') },
+      PAGE002: { art: art5118('bell', 333 / 164, 'Three students writing at a table as a bell rings') },
+      PAGE004: { art: art5118('postman', 339 / 154, 'A postman outside a gate with a beware of dog sign') },
+      PAGE005: { art: art5118('picked', 426 / 167, 'A girl on the phone beside a school team selected board') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art5118('film', 208 / 144, 'Three friends chatting by a new film poster'),
+        art5118('yawn', 208 / 115, 'A girl yawning beside a lamp'),
+      ],
+    },
+    comparisonArt: {
+      BLOCK007: [
+        art5118('opening', 202 / 97, 'A boy gasping as he opens a gift box'),
+        art5118('opened', 214 / 97, 'A boy reading a card beside an open box'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.17 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page
+  // 1's two friends with a plate of food at a DHABA, page 2's Mohan pointing the way past a HILL TRAIL sign, and page
+  // 4's burst pipe flooding a kitchen. The framed panels beside the examples are example art: page 3's tired Roshni by
+  // a goal and the boy smiling and scratching his head, and page 5's Dad humming over a pot and the fallen tower with
+  // a no-signal sign. Page 6's comparison items each have a framed picture over their pink note: the girl in the red
+  // scarf pointed out beside a friend, and the cousin waving from a stage. The recap's boy overlaps its cards, so the
+  // recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-17': {
+    pages: {
+      PAGE001: { art: art5117('dhaba', 368 / 153, 'Two friends with a plate of food outside a dhaba') },
+      PAGE002: { art: art5117('trail', 344 / 177, 'A boy leading two friends, pointing past a hill trail sign') },
+      PAGE004: { art: art5117('pipe', 351 / 181, 'A burst pipe under a sink flooding the kitchen floor') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art5117('tired', 177 / 118, 'A tired girl with a towel on her shoulders beside a goal'),
+        art5117('smiled', 183 / 128, 'A boy smiling and scratching his head'),
+      ],
+      BLOCK006: [
+        art5117('dinner', 243 / 129, 'Dad cooking at the stove, humming a song'),
+        art5117('tower', 244 / 112, 'A fallen tower after a storm, with a no-signal sign'),
+      ],
+    },
+    comparisonArt: {
+      BLOCK007: [
+        art5117('scarf', 209 / 98, 'An arrow pointing at a girl in a red scarf beside a friend'),
+        art5117('stage', 218 / 100, 'A girl in a red scarf waving from a stage'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.16 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page
+  // 1's Aman with a melting ice cream, page 2's boy pointing at falling rocks by a warning sign, and page 4's three
+  // students outside a SCHOOL. Page 3's comparison items each have a framed picture over their example card: leaves
+  // blowing past a window and leaves covering a path (comparison art). The framed panels beside the examples are
+  // example art: page 5's TONIGHT'S SHOW with a 2 SEATS LEFT sign and a packed rucksack by a TRIP LIST (each stopping
+  // above the pink pill laid across the panel's foot), and page 6's baker with a tray of bread at a BAKERY and a
+  // scrawled note. The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses
+  // 1.2.8's clipboard.
+  '5-1-16': {
+    pages: {
+      PAGE001: { art: art5116('icecream', 353 / 142, 'A boy holding a melting ice cream beside a girl') },
+      PAGE002: { art: art5116('rocks', 358 / 163, 'A boy pointing at rocks falling beside a warning sign') },
+      PAGE004: { art: art5116('school', 353 / 184, 'Three students talking outside a school') },
+    },
+    comparisonArt: {
+      BLOCK004: [
+        art5116('falling', 164 / 120, 'Autumn leaves blowing past a window'),
+        art5116('fallen', 165 / 118, 'A path covered in fallen leaves'),
+      ],
+    },
+    exampleArt: {
+      BLOCK006: [
+        art5116('seats', 267 / 99, 'Cinema seats with a 2 SEATS LEFT sign for tonight’s show'),
+        art5116('trip', 267 / 83, 'A packed rucksack beside a trip list'),
+      ],
+      BLOCK007: [
+        art5116('bakery', 225 / 116, 'A baker holding a tray of fresh bread at a bakery'),
+        art5116('note', 198 / 116, 'A scrawled note saying Meet me at 5pm'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.15 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page
+  // 1's Dad giving a thumbs-up as two movers carry the sofa out, page 2's Nisha at a BICYCLE REPAIR shop, and page 4's
+  // family at a padlocked gate. The framed panels beside the examples are example art: page 3's eye test and the
+  // painter rolling the kitchen wall, page 5's girl pointing at a storm through the window and the boy by a dripping
+  // tap, and page 6's boy showing a bedroom and the manager with a REPORT by the printer. The recap's boy overlaps its
+  // cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-15': {
+    pages: {
+      PAGE001: { art: art5115('sofa', 353 / 138, 'Two movers carrying an old sofa away as Dad gives a thumbs-up') },
+      PAGE002: { art: art5115('bike', 353 / 163, 'A girl at a bicycle repair shop, with a mechanic fixing her bike') },
+      PAGE004: { art: art5115('gate', 351 / 158, 'A family coming home to a padlocked gate') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art5115('eyes', 215 / 126, 'An optician testing a girl’s eyes'),
+        art5115('kitchen', 213 / 139, 'A painter rolling paint onto a kitchen wall'),
+      ],
+      BLOCK006: [
+        art5115('storm', 276 / 108, 'A girl pointing at a storm outside the window'),
+        art5115('tap', 276 / 103, 'A worried boy by a dripping tap'),
+      ],
+      BLOCK007: [
+        art5115('room', 286 / 85, 'A boy showing a bedroom'),
+        art5115('report', 286 / 88, 'A manager holding a report beside a printer'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.14 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page
+  // 1's girl pointing at Mr Iyer walking his dog, page 2's boy hearing three children laughing at a window, and page
+  // 4's two children skiing. Page 3's comparison items each have a framed picture over their example card: the deer
+  // walking past a finish flag and the deer mid-stride across the road (comparison art). The framed panels beside the
+  // examples are example art: page 5's boy whistling to a running dog and two children by a tent, and page 6's
+  // Grandpa reading in his armchair and a cheering crowd. The recap's boy overlaps its cards, so the recap is
+  // text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-14': {
+    pages: {
+      PAGE001: { art: art5114('walking', 343 / 147, 'A girl pointing at a man walking his dog') },
+      PAGE002: { art: art5114('laughing', 343 / 152, 'A boy listening to three children laughing at a window') },
+      PAGE004: { art: art5114('skiing', 343 / 177, 'Two children skiing in the snowy mountains') },
+    },
+    comparisonArt: {
+      BLOCK004: [
+        art5114('cross', 226 / 75, 'A deer walking across a road past a finish flag'),
+        art5114('crossing', 226 / 65, 'A deer partway across a road'),
+      ],
+    },
+    exampleArt: {
+      BLOCK006: [
+        art5114('whistle', 263 / 118, 'A boy whistling as his dog comes running'),
+        art5114('camping', 259 / 124, 'Two children beside a tent'),
+      ],
+      BLOCK007: [
+        art5114('veranda', 211 / 103, 'A grandfather reading in an armchair on a veranda'),
+        art5114('cheering', 211 / 100, 'Fans in caps cheering'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // 5.1.13 has no mockup yet, so its pages are text-only for now; cut its pictures in when the mockup arrives. The
+  // Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-13': {
+    pages: {},
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.12 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page
+  // 1's Tara by a Riddle pad listing Step 3, 2, 1, page 2's boy switching OFF the fans by a SAVE POWER sign, page 3's
+  // Leela cycling past a SAVINGS jar, and page 4's goats behind a fence by a KEEP GOATS INSIDE sign. The framed panels
+  // beside the examples are example art: page 5's two children awake in a thunderstorm and Mum holding the baby back
+  // from the stove (its right side stops short of the pink pill laid over the panel's lower right), and page 6's cat
+  // creeping past a sleeping boy and two children setting off under grey skies. The recap's boy overlaps its cards,
+  // so the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-12': {
+    pages: {
+      PAGE001: { art: art5112('riddle', 343 / 161, 'A girl working through a riddle from Step 3 back to Step 1') },
+      PAGE002: { art: art5112('fans', 343 / 183, 'A boy switching off the fans beside a SAVE POWER sign') },
+      PAGE003: { art: art5112('cycling', 341 / 252, 'A girl cycling past a jar of savings') },
+      PAGE004: { art: art5112('goats', 341 / 166, 'Goats behind a fence with a KEEP GOATS INSIDE sign') },
+    },
+    exampleArt: {
+      BLOCK006: [
+        art5112('thunder', 251 / 126, 'Two children kept awake in bed by a thunderstorm'),
+        art5112('stove', 238 / 132, 'A mother holding her baby back from a hot stove'),
+      ],
+      BLOCK007: [
+        art5112('cat', 243 / 108, 'A cat creeping past a sleeping boy'),
+        art5112('sky', 243 / 109, 'Two children setting off under grey, rainy skies'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.11 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page
+  // 1's Priya with a trowel and flowerpots, page 2's Arjun jogging with a What? thought bubble (kept in the crop), and
+  // page 4's two children flying a kite. The framed panels beside the examples are example art: page 5's boy
+  // thinking of his lost glasses and Grandma reading the NEWS, and page 6's boy painting a fence and the boy pushing a
+  // lawnmower. Page 3's Tanya figures sit straight on the comparison columns, overlapping their cards, and the recap's
+  // children overlap its cards, so both are text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-11': {
+    pages: {
+      PAGE001: { art: art5111('gardening', 367 / 148, 'A girl with a trowel beside pots of flowers') },
+      PAGE002: { art: art5111('jogging', 343 / 154, 'A boy jogging, with a What? thought bubble') },
+      PAGE004: { art: art5111('kites', 348 / 175, 'Two children flying a kite in a park') },
+    },
+    exampleArt: {
+      BLOCK006: [
+        art5111('glasses', 215 / 130, 'A puzzled boy thinking of his lost glasses'),
+        art5111('newspaper', 215 / 138, 'A grandmother reading the newspaper'),
+      ],
+      BLOCK007: [
+        art5111('fence', 223 / 100, 'A boy painting a wooden fence'),
+        art5111('lawn', 223 / 111, 'A boy pushing a lawnmower'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.9 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's (page 2's pill reads "ot allowed", a slip in the mockup; the lesson says "not
+  // allowed"). Each picture is cut whole as a clean rounded rectangle with every edge kept (`--keep-edge
+  // top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page 1's girl pointing
+  // at a NO DIVING sign by a pool, page 2's boy pointing at a NO SKATEBOARDING sign in a car park, and page 4's boy
+  // sulking while another points and laughs. The framed panels beside the examples are example art: page 3's class
+  // under an EXAM / No Talking board and the boy fishing by a NO FISHING sign, and page 5's Kriti with two question
+  // bubbles and the boy in a WAITING AREA. Page 6's figures sit straight on the comparison columns' yellow and lilac
+  // backgrounds with no frame, and the recap's boy overlaps its cards, so both are text-only. The Lesson Complete
+  // screen reuses 1.2.8's clipboard.
+  '5-1-9': {
+    pages: {
+      PAGE001: { art: art519('diving', 340 / 154, 'A girl pointing at a NO DIVING sign by a pool') },
+      PAGE002: { art: art519('skateboarding', 345 / 169, 'A boy pointing at a NO SKATEBOARDING sign in a car park') },
+      PAGE004: { art: art519('teased', 351 / 147, 'A sad boy being laughed at by another boy') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art519('exam', 197 / 147, 'Pupils writing under an EXAM, No Talking board'),
+        art519('fishing', 225 / 165, 'A boy fishing beside a NO FISHING sign'),
+      ],
+      BLOCK006: [
+        art519('kriti', 231 / 122, 'A tired girl with two question marks'),
+        art519('waiting', 231 / 122, 'A bored boy in a waiting area'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.8 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page
+  // 1's Kunal offering to clean (his thought bubble of a broom and bucket kept in the crop), page 2's boy washing
+  // plates beside a Wash / Dry / Stack checklist, and page 4's girl with a to be honest / to begin with / to tell the
+  // truth speech bubble (the MOVIE popcorn tub beside the example card is cut at the scene's foot). The framed panels
+  // beside the examples are example art: page 3's girl reading by a film on screen and the boy packing a DONATIONS box
+  // (its right side stops short of the pink pill laid over the panel's lower right), and page 5's boy by a bigger
+  // table and the girl by a BIRTHDAY calendar. Page 6's desk figures sit straight on the comparison columns' yellow
+  // and lilac backgrounds with no frame, and the recap's children overlap its cards, so both are text-only. The
+  // Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-8': {
+    pages: {
+      PAGE001: { art: art518('chores', 361 / 133, 'A boy offering to clean, thinking of a broom and bucket') },
+      PAGE002: { art: art518('dishes', 342 / 158, 'A boy washing plates beside a Wash, Dry, Stack checklist') },
+      PAGE004: { art: art518('honest', 343 / 133, 'A girl listing to be honest, to begin with, to tell the truth') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art518('film', 198 / 127, 'A girl reading a book beside a film on screen'),
+        art518('donations', 171 / 143, 'A boy packing clothes into a DONATIONS box'),
+      ],
+      BLOCK006: [
+        art518('table', 249 / 114, 'A boy pointing beside a small table'),
+        art518('birthday', 245 / 121, 'A girl beside a BIRTHDAY calendar and a cake'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.7 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page
+  // 1's Meena cheering with her LEAD ROLE script on a stage, page 2's two children upset by a NEWS report of a car
+  // crash, page 4's boy straining to open a pickle jar (the panel's left side: the example card sits inside the
+  // scene's top right), and page 6's Raj running onto the platform under a TRAIN GONE sign. Page 3's framed panels
+  // are example art, each stopping short of the example card and pink pill laid over its right side: Vikram in a red
+  // scarf in the snow and the girl at a WELCOME ALL lectern. Page 5's Mr Rao holding up his Neat Handwriting is example
+  // art too; the phone beside its Common mistake card overlaps the card, so it is left out. The recap's children
+  // overlap its cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-7': {
+    pages: {
+      PAGE001: { art: art517('stage', 341 / 153, 'A girl cheering with her lead role script on a stage') },
+      PAGE002: { art: art517('news', 343 / 159, 'Two children upset by a news report of a car crash') },
+      PAGE004: { art: art517('pickle', 182 / 178, 'A boy straining to open a pickle jar') },
+      PAGE006: { art: art517('train', 401 / 167, 'A boy running onto a platform under a TRAIN GONE sign') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art517('snow', 156 / 160, 'A boy in a red scarf delighted by falling snow'),
+        art517('welcome', 196 / 152, 'A girl welcoming an audience from a lectern'),
+      ],
+      BLOCK006: [art517('handwriting', 252 / 138, 'A teacher pointing to a card of neat handwriting')],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.6 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page
+  // 1's Ria pointing at "recieve" circled in an essay, page 2's Mohan first at the SUMMIT, and page 4's girl learning
+  // with headphones and a laptop (her Practice / Speak / Listen speech bubble kept in the crop). The panels beside or
+  // above the examples are example art: page 3's caretaker in the HALL (stopping above the pink pill laid over the
+  // panel's lower right, so he is cut at the waist) and the boy waving to speak next, page 5's boy asking Mrs Bose by
+  // the TIMETABLE sign and the boy at a CAFÉ, and page 6's pile of FORMS with a pen and a half-painted room with a
+  // ladder. The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's
+  // clipboard.
+  '5-1-6': {
+    pages: {
+      PAGE001: { art: art516('essay', 363 / 168, 'A girl pointing out a spelling mistake in an essay') },
+      PAGE002: { art: art516('summit', 341 / 174, 'A boy cheering first at a mountain summit, with friends behind') },
+      PAGE004: { art: art516('headphones', 350 / 186, 'A girl in headphones learning a language at her laptop') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art516('caretaker', 216 / 123, 'A caretaker with a broom in an empty hall'),
+        art516('speaker', 236 / 125, 'A boy raising his hand beside two friends'),
+      ],
+      BLOCK006: [
+        art516('timetable', 228 / 146, 'A boy asking a teacher holding a timetable'),
+        art516('cafe', 204 / 146, 'A boy giving a thumbs-up outside a café'),
+      ],
+      BLOCK007: [
+        art516('forms', 197 / 102, 'A pile of forms with a pen'),
+        art516('room', 210 / 102, 'A half-painted room with a ladder and a paint tin'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.5 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page
+  // 1's boy pointing to Leela running late into SCHOOL, page 2's mother by her sleeping baby, page 3's friends planning
+  // under a clock tower, and page 4's boy puzzling over a paper crane (its thought bubble kept in the crop). The
+  // panels above or beside the examples are example art: page 5's family watching a storm come in by their car and a
+  // girl in headphones beside a road drill, and page 6's children opening an old trunk and the boy torn between STAY
+  // and GO (both bubbles kept in the crop). The recap's boy overlaps its cards, so the recap is text-only. The Lesson
+  // Complete screen reuses 1.2.8's clipboard.
+  '5-1-5': {
+    pages: {
+      PAGE001: { art: art515('school', 341 / 145, 'A boy pointing to a girl running late into school') },
+      PAGE002: { art: art515('baby', 339 / 156, 'A mother beside her sleeping baby') },
+      PAGE003: { art: art515('clocktower', 340 / 229, 'Four friends making a plan under a clock tower') },
+      PAGE004: { art: art515('crane', 338 / 158, 'A boy puzzling over how to fold a paper crane') },
+    },
+    exampleArt: {
+      BLOCK006: [
+        art515('storm', 413 / 83, 'A family by their car as a storm comes in'),
+        art515('drilling', 413 / 87, 'A girl in headphones trying to study beside a road drill'),
+      ],
+      BLOCK007: [
+        art515('trunk', 250 / 110, 'Two children looking at an old trunk'),
+        art515('staygo', 248 / 109, 'A boy deciding between STAY and GO'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.4 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's (page 1's reads "lost the phone" where the lesson has "lost her phone"; the picture
+  // fits both). Each picture is cut whole as a clean rounded rectangle with every edge kept (`--keep-edge
+  // top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page 1's Nadia
+  // searching a park with a thought bubble of her phone, page 2's two children at a FAIR with both speech bubbles
+  // kept in the crop, and page 4's detective with a magnifying glass by an open window and footprints. The framed
+  // panels beside the examples are example art: page 3's Grandma on the phone and the red bike, page 5's team lifting
+  // a trophy and Arun watching a tiger through binoculars (each stopping short of the pink explanation pill laid over
+  // its lower-right corner), and page 6's Grandpa snoring in his chair and the two children behind their books. The
+  // recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-4': {
+    pages: {
+      PAGE001: { art: art514('nadia', 341 / 158, 'A girl searching a park, thinking of her phone') },
+      PAGE002: { art: art514('fair', 338 / 200, 'Two children at a fair, one asking the other to come along') },
+      PAGE004: { art: art514('detective', 337 / 170, 'A detective with a magnifying glass by an open window and footprints') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art514('grandma', 139 / 70, 'A grandmother on the phone'),
+        art514('bike', 139 / 65, 'A red bike'),
+      ],
+      BLOCK007: [
+        art514('team', 227 / 134, 'A football team lifting a trophy'),
+        art514('arun', 227 / 123, 'A boy watching a tiger through binoculars'),
+      ],
+      BLOCK008: [
+        art514('grandpa', 213 / 99, 'A grandfather snoring in his armchair'),
+        art514('kids', 213 / 106, 'Two children holding up their books'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.3 mockup (a 1448×1086 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page
+  // 1's children watching fishermen pull in a net, page 2's boy hearing a gate SLAM shut, page 4's boy and the
+  // librarian under a LIBRARY sign, page 5's family turning from a full BUS to a FERRY sign, and page 6's Kavi and his
+  // dad carrying shopping bags (under the comparison card, as in the mockup; the dad's hair, which rises above the
+  // scene, trimmed flat). Page 3's two framed panels each have their example card laid over them, so each rectangle
+  // stops short of it: the thief climbing over the wall (the panel's right side) and Rohan gripping the swaying bridge
+  // (its top part). The recap's boy overlaps its cards, so the recap is text-only. The Lesson Complete screen reuses
+  // 1.2.8's clipboard.
+  '5-1-3': {
+    pages: {
+      PAGE001: { art: art513('fishermen', 343 / 168, 'Two children watching fishermen pull in a net') },
+      PAGE002: { art: art513('gate', 334 / 163, 'A boy hearing a gate slam shut') },
+      PAGE004: { art: art513('library', 337 / 172, 'A boy talking to a librarian under a LIBRARY sign') },
+      PAGE005: { art: art513('ferry', 424 / 127, 'A family turning from a full bus to a FERRY sign') },
+      PAGE006: { art: art513('shopping', 420 / 97, 'A boy and his dad carrying bags of shopping') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art513('thief', 107 / 124, 'A thief climbing over a brick wall'),
+        art513('bridge', 340 / 101, 'A boy gripping the ropes of a swaying bridge'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.2 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), stopping above the example card that overlaps its foot: page
+  // 1's Leela painting a fence beside a clock (the clock's top, which rises above the scene, trimmed flat), page 2's
+  // guests queuing at a GUESTS door beside a clock, page 4's Grandpa painting a gate beside a LAST WEEK calendar, and
+  // page 5's two children at a green gate. Page 3's framed panels sit beside its two examples, each partly covered by
+  // its pink explanation card, so each rectangle stops short of that card: the builder hammering on the roof (the
+  // panel's left side, without the second builder behind the example card) and Omar asleep (its top part). Page 6's
+  // figures overlap its cards and its pool scene carries the Present / Past pills, so it and the recap are
+  // text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '5-1-2': {
+    pages: {
+      PAGE001: { art: art512('leela', 356 / 118, 'A girl painting a fence beside a clock') },
+      PAGE002: { art: art512('guests', 339 / 130, 'Guests waiting at a door marked GUESTS, beside a clock') },
+      PAGE004: { art: art512('grandpa', 345 / 119, 'A grandfather painting a gate beside a LAST WEEK calendar') },
+      PAGE005: { art: art512('gate', 393 / 179, 'Two children stopped at a bright green gate') },
+    },
+    exampleArt: {
+      BLOCK004: [
+        art512('builders', 103 / 134, 'A builder hammering tiles on a roof'),
+        art512('omar', 174 / 86, 'A boy asleep in bed'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 5.1.1 mockup (a 1536×1024 sheet: four screens on top, three below; a plain white page). Its
+  // sentences match the lesson's. Each picture is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`): page 1's Zara flying a kite (stopping above the example card
+  // that overlaps its foot), and the framed panels beside the -ing examples: Grandma whisking in her kitchen and the
+  // baker kneading dough (page 4), Ananya cycling and the boy cycling past a gate, waving (page 5). Page 2's sofa and
+  // puppy have no frame and its example card covers their lower half, page 3 has no picture, and page 6's figures
+  // sit on an uneven pale-blue haze, so those pages and the recap are text-only. The Lesson Complete screen reuses
+  // 1.2.8's clipboard.
+  '5-1-1': {
+    pages: {
+      PAGE001: { art: art511('kite', 355 / 119, 'A girl watching her kite rise in the sky') },
+    },
+    exampleArt: {
+      BLOCK005: [
+        art511('grandma', 139 / 107, 'A grandmother whisking batter in her kitchen'),
+        art511('baker', 139 / 130, 'A baker kneading bread dough'),
+      ],
+      BLOCK006: [
+        art511('ananya', 189 / 118, 'A girl in a pink helmet cycling'),
+        art511('boy', 193 / 127, 'A boy cycling past a gate, waving'),
+      ],
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 4.5.23 mockup (a 1536×1024 sheet: eight 384×512 screens in two rows; a plain white page). Its
+  // sentences match the lesson's. Page 1's scene runs between the pink intro box and the first card; on the six
+  // mistake pages it sits under the cards. Each is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), its thought bubble kept in the crop: page 1's bubble listing
+  // unless … not, supposing if and + 6 more slips (its worry rays trimmed at the scene's top edge), page 2's dream of
+  // one boy helping another up a rock in the rain, page 3's dream of a red bike, page 4's boy salting ice cubes, page
+  // 5's train at a platform clock, page 6's beach with a red flag, and page 7's padded jacket under a thought bubble
+  // of a thermometer and snowflake. The recap is text-only. The Lesson Complete screen reuses 1.2.8's clipboard.
+  '4-5-23': {
+    pages: {
+      PAGE001: { art: art4523('slips', 371 / 145, 'A thought bubble listing unless … not, supposing if and six more slips') },
+      PAGE002: { art: art4523('help', 370 / 128, 'A boy imagining one boy helping another up a rock') },
+      PAGE003: { art: art4523('bike', 370 / 128, 'A boy dreaming of a red bike') },
+      PAGE004: { art: art4523('salt', 369 / 135, 'A boy shaking salt onto a plate of ice cubes') },
+      PAGE005: { art: art4523('train', 371 / 142, 'A train at a platform under a big clock') },
+      PAGE006: { art: art4523('beach', 370 / 141, 'A sandy beach with a red flag by the sea') },
+      PAGE007: { art: art4523('jacket', 370 / 137, 'A padded jacket under a thought of a thermometer and snowflake') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 4.5.22 mockup (a 1536×1024 sheet: four 384×512 screens on top, three wider ones below; a plain white
+  // page). Its sentences match the lesson's. Each scene runs between the pink intro box and the first card and is
+  // cut whole as a clean rounded rectangle with every edge kept (`--keep-edge top,bottom,left,right --round 10`), its
+  // thought bubble kept in the crop: page 1's dream of a telescope under the stars, page 2's guard at an ENTRY gate,
+  // page 3's CINEMA with people going in, page 4's dream of a boy on a ladder picking mangoes, and page 5's dream of
+  // a friend giving a thumbs-up (its bubble rises a little above the scene, so its top is trimmed flat at the scene's
+  // edge). Page 6 has only small pictures inside its two example cards, so it and the recap are text-only. The
+  // Lesson Complete screen reuses 1.2.8's clipboard.
+  '4-5-22': {
+    pages: {
+      PAGE001: { art: art4522('stars', 371 / 141, 'A boy dreaming of a telescope under the stars') },
+      PAGE002: { art: art4522('guard', 370 / 134, 'A smiling guard beside an ENTRY gate') },
+      PAGE003: { art: art4522('cinema', 370 / 147, 'People going into a CINEMA') },
+      PAGE004: { art: art4522('ladder', 369 / 150, 'A boy imagining himself on a ladder, picking mangoes') },
+      PAGE005: { art: art4522('help', 438 / 126, 'A boy imagining a friend giving a thumbs-up') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
+  // Cut from the 4.5.21 mockup (a 1536×1024 sheet: four 384×512 screens on top, three wider ones below; a plain white
+  // page). Pages 1 to 3 match the lesson's sentences; pages 4 and 5 word them a little differently (couldn't have
+  // finished the project; would have taken place), and their pictures fit the lesson's sentences too. Each scene runs
+  // between the pink intro box and the first card and is cut whole as a clean rounded rectangle with every edge kept
+  // (`--keep-edge top,bottom,left,right --round 10`), its thought bubble kept in the crop: page 1's dream of a
+  // helmet, page 2's BUS pulling up at a BUS STOP, page 3's dream of a REMINDER calendar with a tick, page 4's boy
+  // with books and a laptop, and page 5's MATCH CANCELLED sign in the rain. The mockup's page 6 pictures another
+  // sentence than the lesson's (sandwiches and Are you hungry?, not spicy soup), so it is text-only, as is the recap.
+  // The Lesson Complete screen reuses 1.2.8's clipboard.
+  '4-5-21': {
+    pages: {
+      PAGE001: { art: art4521('helmet', 370 / 145, 'A boy thinking of a yellow helmet') },
+      PAGE002: { art: art4521('bus', 370 / 148, 'A yellow BUS pulling up at a BUS STOP') },
+      PAGE003: { art: art4521('reminder', 370 / 145, 'A boy thinking of a REMINDER calendar with a tick') },
+      PAGE004: { art: art4521('laptop', 369 / 148, 'A boy with a pile of books and a laptop') },
+      PAGE005: { art: art4521('rain', 442 / 137, 'A MATCH CANCELLED sign under rain clouds') },
+    },
+    resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
+  },
   // Cut from the 4.5.20 mockup (a 1536×1024 sheet: four 384×512 screens on top, three wider ones below; a plain white
   // page). Its sentences match the lesson's. Each scene runs between the pink intro box (or the title, on pages 3 and
   // 5) and the first card and is cut whole as a clean rounded rectangle with every edge kept (`--keep-edge
@@ -12030,6 +14677,371 @@ export const LESSON_VISUALS: Record<string, LessonVisuals> = {
     resultArt: art128('clipboard', 67 / 64, 'A checklist on a clipboard, with a pencil'),
   },
 };
+
+/** Lesson 5.3.23 artwork, cut from its mockup (`assets/lessons/5-3-23`). */
+function art5323(name: Art5323, aspect: number, label: string): LessonArt {
+  return { source: ART_5323[name], aspect, label };
+}
+
+/** Lesson 5.3.22 artwork, cut from its mockup (`assets/lessons/5-3-22`). */
+function art5322(name: Art5322, aspect: number, label: string): LessonArt {
+  return { source: ART_5322[name], aspect, label };
+}
+
+/** Lesson 5.3.21 artwork, cut from its mockup (`assets/lessons/5-3-21`). */
+function art5321(name: Art5321, aspect: number, label: string): LessonArt {
+  return { source: ART_5321[name], aspect, label };
+}
+
+/** Lesson 5.3.20 artwork, cut from its mockup (`assets/lessons/5-3-20`). */
+function art5320(name: Art5320, aspect: number, label: string): LessonArt {
+  return { source: ART_5320[name], aspect, label };
+}
+
+/** Lesson 5.3.19 artwork, cut from its mockup (`assets/lessons/5-3-19`). */
+function art5319(name: Art5319, aspect: number, label: string): LessonArt {
+  return { source: ART_5319[name], aspect, label };
+}
+
+/** Lesson 5.3.18 artwork, cut from its mockup (`assets/lessons/5-3-18`). */
+function art5318(name: Art5318, aspect: number, label: string): LessonArt {
+  return { source: ART_5318[name], aspect, label };
+}
+
+/** Lesson 5.3.17 artwork, cut from its mockup (`assets/lessons/5-3-17`). */
+function art5317(name: Art5317, aspect: number, label: string): LessonArt {
+  return { source: ART_5317[name], aspect, label };
+}
+
+/** Lesson 5.3.16 artwork, cut from its mockup (`assets/lessons/5-3-16`). */
+function art5316(name: Art5316, aspect: number, label: string): LessonArt {
+  return { source: ART_5316[name], aspect, label };
+}
+
+/** Lesson 5.3.15 artwork, cut from its mockup (`assets/lessons/5-3-15`). */
+function art5315(name: Art5315, aspect: number, label: string): LessonArt {
+  return { source: ART_5315[name], aspect, label };
+}
+
+/** Lesson 5.3.14 artwork, cut from its mockup (`assets/lessons/5-3-14`). */
+function art5314(name: Art5314, aspect: number, label: string): LessonArt {
+  return { source: ART_5314[name], aspect, label };
+}
+
+/** Lesson 5.3.13 artwork, cut from its mockup (`assets/lessons/5-3-13`). */
+function art5313(name: Art5313, aspect: number, label: string): LessonArt {
+  return { source: ART_5313[name], aspect, label };
+}
+
+/** Lesson 5.3.12 artwork, cut from its mockup (`assets/lessons/5-3-12`). */
+function art5312(name: Art5312, aspect: number, label: string): LessonArt {
+  return { source: ART_5312[name], aspect, label };
+}
+
+/** Lesson 5.3.11 artwork, cut from its mockup (`assets/lessons/5-3-11`). */
+function art5311(name: Art5311, aspect: number, label: string): LessonArt {
+  return { source: ART_5311[name], aspect, label };
+}
+
+/** Lesson 5.3.10 artwork, cut from its mockup (`assets/lessons/5-3-10`). */
+function art5310(name: Art5310, aspect: number, label: string): LessonArt {
+  return { source: ART_5310[name], aspect, label };
+}
+
+/** Lesson 5.3.8 artwork, cut from its mockup (`assets/lessons/5-3-8`). */
+function art538(name: Art538, aspect: number, label: string): LessonArt {
+  return { source: ART_538[name], aspect, label };
+}
+
+/** Lesson 5.3.7 artwork, cut from its mockup (`assets/lessons/5-3-7`). */
+function art537(name: Art537, aspect: number, label: string): LessonArt {
+  return { source: ART_537[name], aspect, label };
+}
+
+/** Lesson 5.3.6 artwork, cut from its mockup (`assets/lessons/5-3-6`). */
+function art536(name: Art536, aspect: number, label: string): LessonArt {
+  return { source: ART_536[name], aspect, label };
+}
+
+/** Lesson 5.3.5 artwork, cut from its mockup (`assets/lessons/5-3-5`). */
+function art535(name: Art535, aspect: number, label: string): LessonArt {
+  return { source: ART_535[name], aspect, label };
+}
+
+/** Lesson 5.3.4 artwork, cut from its mockup (`assets/lessons/5-3-4`). */
+function art534(name: Art534, aspect: number, label: string): LessonArt {
+  return { source: ART_534[name], aspect, label };
+}
+
+/** Lesson 5.3.3 artwork, cut from its mockup (`assets/lessons/5-3-3`). */
+function art533(name: Art533, aspect: number, label: string): LessonArt {
+  return { source: ART_533[name], aspect, label };
+}
+
+/** Lesson 5.3.2 artwork, cut from its mockup (`assets/lessons/5-3-2`). */
+function art532(name: Art532, aspect: number, label: string): LessonArt {
+  return { source: ART_532[name], aspect, label };
+}
+
+/** Lesson 5.3.1 artwork, cut from its mockup (`assets/lessons/5-3-1`). */
+function art531(name: Art531, aspect: number, label: string): LessonArt {
+  return { source: ART_531[name], aspect, label };
+}
+
+/** Lesson 5.2.24 artwork, cut from its mockup (`assets/lessons/5-2-24`). */
+function art5224(name: Art5224, aspect: number, label: string): LessonArt {
+  return { source: ART_5224[name], aspect, label };
+}
+
+/** Lesson 5.2.23 artwork, cut from its mockup (`assets/lessons/5-2-23`). */
+function art5223(name: Art5223, aspect: number, label: string): LessonArt {
+  return { source: ART_5223[name], aspect, label };
+}
+
+/** Lesson 5.2.22 artwork, cut from its mockup (`assets/lessons/5-2-22`). */
+function art5222(name: Art5222, aspect: number, label: string): LessonArt {
+  return { source: ART_5222[name], aspect, label };
+}
+
+/** Lesson 5.2.21 artwork, cut from its mockup (`assets/lessons/5-2-21`). */
+function art5221(name: Art5221, aspect: number, label: string): LessonArt {
+  return { source: ART_5221[name], aspect, label };
+}
+
+/** Lesson 5.2.20 artwork, cut from its mockup (`assets/lessons/5-2-20`). */
+function art5220(name: Art5220, aspect: number, label: string): LessonArt {
+  return { source: ART_5220[name], aspect, label };
+}
+
+/** Lesson 5.2.19 artwork, cut from its mockup (`assets/lessons/5-2-19`). */
+function art5219(name: Art5219, aspect: number, label: string): LessonArt {
+  return { source: ART_5219[name], aspect, label };
+}
+
+/** Lesson 5.2.18 artwork, cut from its mockup (`assets/lessons/5-2-18`). */
+function art5218(name: Art5218, aspect: number, label: string): LessonArt {
+  return { source: ART_5218[name], aspect, label };
+}
+
+/** Lesson 5.2.17 artwork, cut from its mockup (`assets/lessons/5-2-17`). */
+function art5217(name: Art5217, aspect: number, label: string): LessonArt {
+  return { source: ART_5217[name], aspect, label };
+}
+
+/** Lesson 5.2.16 artwork, cut from its mockup (`assets/lessons/5-2-16`). */
+function art5216(name: Art5216, aspect: number, label: string): LessonArt {
+  return { source: ART_5216[name], aspect, label };
+}
+
+/** Lesson 5.2.15 artwork, cut from its mockup (`assets/lessons/5-2-15`). */
+function art5215(name: Art5215, aspect: number, label: string): LessonArt {
+  return { source: ART_5215[name], aspect, label };
+}
+
+/** Lesson 5.2.14 artwork, cut from its mockup (`assets/lessons/5-2-14`). */
+function art5214(name: Art5214, aspect: number, label: string): LessonArt {
+  return { source: ART_5214[name], aspect, label };
+}
+
+/** Lesson 5.2.13 artwork, cut from its mockup (`assets/lessons/5-2-13`). */
+function art5213(name: Art5213, aspect: number, label: string): LessonArt {
+  return { source: ART_5213[name], aspect, label };
+}
+
+/** Lesson 5.2.12 artwork, cut from its mockup (`assets/lessons/5-2-12`). */
+function art5212(name: Art5212, aspect: number, label: string): LessonArt {
+  return { source: ART_5212[name], aspect, label };
+}
+
+/** Lesson 5.2.11 artwork, cut from its mockup (`assets/lessons/5-2-11`). */
+function art5211(name: Art5211, aspect: number, label: string): LessonArt {
+  return { source: ART_5211[name], aspect, label };
+}
+
+/** Lesson 5.2.10 artwork, cut from its mockup (`assets/lessons/5-2-10`). */
+function art5210(name: Art5210, aspect: number, label: string): LessonArt {
+  return { source: ART_5210[name], aspect, label };
+}
+
+/** Lesson 5.2.9 artwork, cut from its mockup (`assets/lessons/5-2-9`). */
+function art529(name: Art529, aspect: number, label: string): LessonArt {
+  return { source: ART_529[name], aspect, label };
+}
+
+/** Lesson 5.2.8 artwork, cut from its mockup (`assets/lessons/5-2-8`). */
+function art528(name: Art528, aspect: number, label: string): LessonArt {
+  return { source: ART_528[name], aspect, label };
+}
+
+/** Lesson 5.2.7 artwork, cut from its mockup (`assets/lessons/5-2-7`). */
+function art527(name: Art527, aspect: number, label: string): LessonArt {
+  return { source: ART_527[name], aspect, label };
+}
+
+/** Lesson 5.2.6 artwork, cut from its mockup (`assets/lessons/5-2-6`). */
+function art526(name: Art526, aspect: number, label: string): LessonArt {
+  return { source: ART_526[name], aspect, label };
+}
+
+/** Lesson 5.2.5 artwork, cut from its mockup (`assets/lessons/5-2-5`). */
+function art525(name: Art525, aspect: number, label: string): LessonArt {
+  return { source: ART_525[name], aspect, label };
+}
+
+/** Lesson 5.2.4 artwork, cut from its mockup (`assets/lessons/5-2-4`). */
+function art524(name: Art524, aspect: number, label: string): LessonArt {
+  return { source: ART_524[name], aspect, label };
+}
+
+/** Lesson 5.2.3 artwork, cut from its mockup (`assets/lessons/5-2-3`). */
+function art523(name: Art523, aspect: number, label: string): LessonArt {
+  return { source: ART_523[name], aspect, label };
+}
+
+/** Lesson 5.2.2 artwork, cut from its mockup (`assets/lessons/5-2-2`). */
+function art522(name: Art522, aspect: number, label: string): LessonArt {
+  return { source: ART_522[name], aspect, label };
+}
+
+/** Lesson 5.2.1 artwork, cut from its mockup (`assets/lessons/5-2-1`). */
+function art521(name: Art521, aspect: number, label: string): LessonArt {
+  return { source: ART_521[name], aspect, label };
+}
+
+/** Lesson 5.1.26 artwork, cut from its mockup (`assets/lessons/5-1-26`). */
+function art5126(name: Art5126, aspect: number, label: string): LessonArt {
+  return { source: ART_5126[name], aspect, label };
+}
+
+/** Lesson 5.1.25 artwork, cut from its mockup (`assets/lessons/5-1-25`). */
+function art5125(name: Art5125, aspect: number, label: string): LessonArt {
+  return { source: ART_5125[name], aspect, label };
+}
+
+/** Lesson 5.1.24 artwork, cut from its mockup (`assets/lessons/5-1-24`). */
+function art5124(name: Art5124, aspect: number, label: string): LessonArt {
+  return { source: ART_5124[name], aspect, label };
+}
+
+/** Lesson 5.1.23 artwork, cut from its mockup (`assets/lessons/5-1-23`). */
+function art5123(name: Art5123, aspect: number, label: string): LessonArt {
+  return { source: ART_5123[name], aspect, label };
+}
+
+/** Lesson 5.1.22 artwork, cut from its mockup (`assets/lessons/5-1-22`). */
+function art5122(name: Art5122, aspect: number, label: string): LessonArt {
+  return { source: ART_5122[name], aspect, label };
+}
+
+/** Lesson 5.1.21 artwork, cut from its mockup (`assets/lessons/5-1-21`). */
+function art5121(name: Art5121, aspect: number, label: string): LessonArt {
+  return { source: ART_5121[name], aspect, label };
+}
+
+/** Lesson 5.1.20 artwork, cut from its mockup (`assets/lessons/5-1-20`). */
+function art5120(name: Art5120, aspect: number, label: string): LessonArt {
+  return { source: ART_5120[name], aspect, label };
+}
+
+/** Lesson 5.1.19 artwork, cut from its mockup (`assets/lessons/5-1-19`). */
+function art5119(name: Art5119, aspect: number, label: string): LessonArt {
+  return { source: ART_5119[name], aspect, label };
+}
+
+/** Lesson 5.1.18 artwork, cut from its mockup (`assets/lessons/5-1-18`). */
+function art5118(name: Art5118, aspect: number, label: string): LessonArt {
+  return { source: ART_5118[name], aspect, label };
+}
+
+/** Lesson 5.1.17 artwork, cut from its mockup (`assets/lessons/5-1-17`). */
+function art5117(name: Art5117, aspect: number, label: string): LessonArt {
+  return { source: ART_5117[name], aspect, label };
+}
+
+/** Lesson 5.1.16 artwork, cut from its mockup (`assets/lessons/5-1-16`). */
+function art5116(name: Art5116, aspect: number, label: string): LessonArt {
+  return { source: ART_5116[name], aspect, label };
+}
+
+/** Lesson 5.1.15 artwork, cut from its mockup (`assets/lessons/5-1-15`). */
+function art5115(name: Art5115, aspect: number, label: string): LessonArt {
+  return { source: ART_5115[name], aspect, label };
+}
+
+/** Lesson 5.1.14 artwork, cut from its mockup (`assets/lessons/5-1-14`). */
+function art5114(name: Art5114, aspect: number, label: string): LessonArt {
+  return { source: ART_5114[name], aspect, label };
+}
+
+/** Lesson 5.1.12 artwork, cut from its mockup (`assets/lessons/5-1-12`). */
+function art5112(name: Art5112, aspect: number, label: string): LessonArt {
+  return { source: ART_5112[name], aspect, label };
+}
+
+/** Lesson 5.1.11 artwork, cut from its mockup (`assets/lessons/5-1-11`). */
+function art5111(name: Art5111, aspect: number, label: string): LessonArt {
+  return { source: ART_5111[name], aspect, label };
+}
+
+/** Lesson 5.1.9 artwork, cut from its mockup (`assets/lessons/5-1-9`). */
+function art519(name: Art519, aspect: number, label: string): LessonArt {
+  return { source: ART_519[name], aspect, label };
+}
+
+/** Lesson 5.1.8 artwork, cut from its mockup (`assets/lessons/5-1-8`). */
+function art518(name: Art518, aspect: number, label: string): LessonArt {
+  return { source: ART_518[name], aspect, label };
+}
+
+/** Lesson 5.1.7 artwork, cut from its mockup (`assets/lessons/5-1-7`). */
+function art517(name: Art517, aspect: number, label: string): LessonArt {
+  return { source: ART_517[name], aspect, label };
+}
+
+/** Lesson 5.1.6 artwork, cut from its mockup (`assets/lessons/5-1-6`). */
+function art516(name: Art516, aspect: number, label: string): LessonArt {
+  return { source: ART_516[name], aspect, label };
+}
+
+/** Lesson 5.1.5 artwork, cut from its mockup (`assets/lessons/5-1-5`). */
+function art515(name: Art515, aspect: number, label: string): LessonArt {
+  return { source: ART_515[name], aspect, label };
+}
+
+/** Lesson 5.1.4 artwork, cut from its mockup (`assets/lessons/5-1-4`). */
+function art514(name: Art514, aspect: number, label: string): LessonArt {
+  return { source: ART_514[name], aspect, label };
+}
+
+/** Lesson 5.1.3 artwork, cut from its mockup (`assets/lessons/5-1-3`). */
+function art513(name: Art513, aspect: number, label: string): LessonArt {
+  return { source: ART_513[name], aspect, label };
+}
+
+/** Lesson 5.1.2 artwork, cut from its mockup (`assets/lessons/5-1-2`). */
+function art512(name: Art512, aspect: number, label: string): LessonArt {
+  return { source: ART_512[name], aspect, label };
+}
+
+/** Lesson 5.1.1 artwork, cut from its mockup (`assets/lessons/5-1-1`). */
+function art511(name: Art511, aspect: number, label: string): LessonArt {
+  return { source: ART_511[name], aspect, label };
+}
+
+/** Lesson 4.5.23 artwork, cut from its mockup (`assets/lessons/4-5-23`). */
+function art4523(name: Art4523, aspect: number, label: string): LessonArt {
+  return { source: ART_4523[name], aspect, label };
+}
+
+/** Lesson 4.5.22 artwork, cut from its mockup (`assets/lessons/4-5-22`). */
+function art4522(name: Art4522, aspect: number, label: string): LessonArt {
+  return { source: ART_4522[name], aspect, label };
+}
+
+/** Lesson 4.5.21 artwork, cut from its mockup (`assets/lessons/4-5-21`). */
+function art4521(name: Art4521, aspect: number, label: string): LessonArt {
+  return { source: ART_4521[name], aspect, label };
+}
 
 /** Lesson 4.5.20 artwork, cut from its mockup (`assets/lessons/4-5-20`). */
 function art4520(name: Art4520, aspect: number, label: string): LessonArt {

@@ -1,0 +1,668 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-2-23",
+    "title": "Comparison of Nouns and Verbs",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Comparison of Nouns and Verbs",
+    "lesson_summary": "Adjectives and adverbs can be compared (5-2-3, 5-2-9); so can actions and things. Verb + more / less / the most compares how much someone does something (reads more than her brother). More of a + noun + than a + noun says which description fits better. Compare like with like: my bag with Ravi's bag, using a possessive or that of.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Compare actions with verb + more / less / the most.",
+        "success_criteria": [
+          "Reads more, worries less."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use more of a + noun.",
+        "success_criteria": [
+          "More of a singer than a dancer."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Compare like with like.",
+        "success_criteria": [
+          "Heavier than Ravi's."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Verb + More",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "More of a …",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Like With Like",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Comparing Actions and Things",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You can compare adjectives and adverbs (5-2-3, 5-2-9). Actions and things can be compared too."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Riya reads more than her brother.",
+              "highlight": [
+                "reads more than her brother"
+              ],
+              "explanation": "An action compared."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Verbs and nouns compare too.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 33,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Reads More, Sleeps Less",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Verb + more / less / the most compares how much someone does something.",
+          "scope": "Verbs",
+          "examples": [
+            {
+              "sentence": "Our dog sleeps more than our cat.",
+              "highlight": [
+                "sleeps more than our cat"
+              ],
+              "explanation": "More sleeping."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "More or less after the verb.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 34,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Who Travels the Most?",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Of all my friends, Kunal travels the most.",
+              "highlight": [
+                "travels the most"
+              ],
+              "explanation": "The biggest amount of travel."
+            },
+            {
+              "sentence": "I worry less these days.",
+              "highlight": [
+                "worry less"
+              ],
+              "explanation": "Less worrying."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The most after the verb.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 29,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "More of a Singer",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "More of a + noun + than a + noun says which description fits better.",
+          "scope": "Nouns",
+          "examples": [
+            {
+              "sentence": "Tara is more of a singer than a dancer.",
+              "highlight": [
+                "more of a singer than a dancer"
+              ],
+              "explanation": "Singer fits better."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Which noun fits better?",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 36,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "More of a Hobby",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "For Dad, gardening is more of a hobby than a chore.",
+              "highlight": [
+                "more of a hobby than a chore"
+              ],
+              "explanation": "Hobby fits better."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A better label.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 21,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Heavier Than Ravi's",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Compare the same kind of thing: my bag with Ravi's bag, not with Ravi. Use a possessive or that of.",
+          "scope": "Like with like",
+          "examples": [
+            {
+              "sentence": "My bag is heavier than Ravi's.",
+              "highlight": [
+                "heavier than Ravi's"
+              ],
+              "explanation": "Bag with bag."
+            },
+            {
+              "sentence": "The climate of Ooty is cooler than that of Chennai.",
+              "highlight": [
+                "than that of Chennai"
+              ],
+              "explanation": "Climate with climate."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK008",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "My handwriting is neater than Asha.",
+            "correct": "My handwriting is neater than Asha's.",
+            "reason": "Compare handwriting with handwriting, not with Asha."
+          },
+          "related_learning_objective_ids": [
+            "OBJ003"
+          ]
+        }
+      ],
+      "key_takeaway": "Compare like with like.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 71,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Nouns and Verbs: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Verb + more / less / the most.",
+            "More of a + noun than a + noun.",
+            "Compare like with like: Ravi's, that of."
+          ]
+        }
+      ],
+      "key_takeaway": "Actions, labels, and matching things.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 33,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: Leela practises ___ than anyone.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "more"
+        },
+        {
+          "option_id": "B",
+          "text": "most"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Verb + more + than."
+    },
+    {
+      "question_id": "Q002",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the comparison in: 'Arun eats less than his sister.'",
+      "target": "The comparison.",
+      "accepted_answers": [
+        "eats less than his sister",
+        "less than his sister",
+        "eats less"
+      ],
+      "explanation": "Eats less than his sister."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "The most can follow a verb: Who laughed the most?",
+      "correct_answer": true,
+      "explanation": "Travels the most."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "What does 'It's more of a lake than a pond' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Lake describes it better."
+        },
+        {
+          "option_id": "B",
+          "text": "It is a small pond."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The first noun fits better."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Raj is more of a listener ___ a talker.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "than"
+        },
+        {
+          "option_id": "B",
+          "text": "as"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "More of a … than a …."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which sentence compares like with like?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Your phone is newer than Sam's."
+        },
+        {
+          "option_id": "B",
+          "text": "Your phone is newer than Sam."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Phone with phone."
+    },
+    {
+      "question_id": "Q007",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Fix the sentence: Our house is bigger than Mr Rao.",
+      "original_sentence": "Our house is bigger than Mr Rao.",
+      "corrected_sentence": "Our house is bigger than Mr Rao's.",
+      "explanation": "House with house."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: Babies sleep ___ than adults.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "more"
+        },
+        {
+          "option_id": "B",
+          "text": "most"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Verb + more + than."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: The film was more of a comedy ___ a thriller.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "than"
+        },
+        {
+          "option_id": "B",
+          "text": "then"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "More of a … than a …."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "'My bike is newer than Ravi' compares a bike with a person.",
+      "correct_answer": true,
+      "explanation": "Say than Ravi's."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which sentence is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The food in Goa is spicier than that in Shimla."
+        },
+        {
+          "option_id": "B",
+          "text": "The food in Goa is spicier than Shimla."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Food with food: that in Shimla."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: Who talks the ___ in your family?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "most"
+        },
+        {
+          "option_id": "B",
+          "text": "more"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Verb + the most."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Verb + More",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check More of a …",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Like With Like",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Comparing Nouns and Verbs: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Comparing adverbs",
+        "reason": "Taught in 5-2-9.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "More + noun",
+        "reason": "Taught in 5-2-21.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Possessive nouns",
+        "reason": "Taught in 1.2.11.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

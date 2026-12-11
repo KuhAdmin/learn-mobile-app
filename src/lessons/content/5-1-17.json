@@ -1,0 +1,648 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-1-17",
+    "title": "Participial Phrases",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Participial Phrases",
+    "lesson_summary": "A participial phrase can follow a noun (4.3.9). At the start of a sentence it often gives a reason (Knowing the way, Mohan led the group). At the end it shows a result or something happening at the same time (The pipe burst, flooding the kitchen). A phrase that picks out which person takes no commas; a phrase that adds a detail about someone already known takes commas.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Open with a participial phrase that gives a reason.",
+        "success_criteria": [
+          "Knowing the way = because he knew the way."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "End with a participial phrase.",
+        "success_criteria": [
+          "A result, or at the same time."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Punctuate participial phrases.",
+        "success_criteria": [
+          "No commas to pick out; commas to add a detail."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "A Reason at the Start",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "A Phrase at the End",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Commas or No Commas",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Participial Phrases, Placed With Purpose",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know a participial phrase can follow a noun (4.3.9). It can also open or close a sentence, and commas matter."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Feeling hungry, we stopped at a dhaba.",
+              "highlight": [
+                "Feeling hungry"
+              ],
+              "explanation": "A reason."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Where the phrase goes changes its job.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 42,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Openers That Give a Reason",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "A participial phrase at the start can give the reason for the main action.",
+          "scope": "Reason",
+          "examples": [
+            {
+              "sentence": "Knowing the way, Mohan led the group.",
+              "highlight": [
+                "Knowing the way"
+              ],
+              "explanation": "Because he knew the way."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "An opener can give the reason.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 38,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Feeling Tired, She Left",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Feeling tired after the match, Roshni went to bed early.",
+              "highlight": [
+                "Feeling tired after the match"
+              ],
+              "explanation": "Because she felt tired."
+            },
+            {
+              "sentence": "Not knowing what to say, I just smiled.",
+              "highlight": [
+                "Not knowing what to say"
+              ],
+              "explanation": "Because I didn't know."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Because she felt tired.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 34,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Phrases at the End",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "A participial phrase at the end can show a result, or something happening at the same time.",
+          "scope": "End position",
+          "examples": [
+            {
+              "sentence": "The pipe burst, flooding the kitchen.",
+              "highlight": [
+                "flooding the kitchen"
+              ],
+              "explanation": "The result."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A closing phrase shows a result.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Humming an Old Song",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Dad made dinner, humming an old song.",
+              "highlight": [
+                "humming an old song"
+              ],
+              "explanation": "At the same time."
+            },
+            {
+              "sentence": "The storm knocked down the tower, leaving the town without signal.",
+              "highlight": [
+                "leaving the town without signal"
+              ],
+              "explanation": "The result."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A result or a second action.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 34,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "comparison",
+      "pedagogical_role": "comparison",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "With or Without Commas",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "comparison",
+          "items": [
+            {
+              "label": "No commas",
+              "description": "The phrase tells which one.",
+              "example": "The girl wearing the red scarf is my cousin."
+            },
+            {
+              "label": "With commas",
+              "description": "An extra detail about someone already known.",
+              "example": "My cousin, wearing a red scarf, waved from the stage."
+            }
+          ],
+          "comparison_points": [
+            "In the first sentence, the phrase picks out which girl.",
+            "In the second, we already know who; the phrase adds a detail."
+          ],
+          "conclusion": "Leave out the commas when the phrase picks out the noun."
+        }
+      ],
+      "key_takeaway": "Commas mark an extra detail.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 77,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Placing Participial Phrases: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "At the start: often a reason.",
+            "At the end: a result, or at the same time.",
+            "No commas to pick out; commas to add a detail."
+          ]
+        }
+      ],
+      "key_takeaway": "Start, end and commas.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 34,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "What does 'Running late, Rahul skipped breakfast' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Rahul skipped breakfast because he was late."
+        },
+        {
+          "option_id": "B",
+          "text": "Rahul was late because he skipped breakfast."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The opener gives the reason."
+    },
+    {
+      "question_id": "Q002",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the participial phrase in: 'Hearing a noise, the guard switched on the torch.'",
+      "target": "The participial phrase.",
+      "accepted_answers": [
+        "hearing a noise"
+      ],
+      "explanation": "Hearing a noise."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "A participial phrase at the start can give a reason.",
+      "correct_answer": true,
+      "explanation": "Knowing the way …"
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "In 'The river rose, cutting off the village', what does cutting off the village show?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "the result"
+        },
+        {
+          "option_id": "B",
+          "text": "the reason"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A phrase at the end can show the result."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Mum waited by the window, ___ a letter.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "reading"
+        },
+        {
+          "option_id": "B",
+          "text": "read"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "At the same time."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which sentence uses commas correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "My grandmother, smiling broadly, opened the door."
+        },
+        {
+          "option_id": "B",
+          "text": "The man, selling tickets, is my uncle."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "We know who Grandmother is, so the phrase adds a detail."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "A participial phrase that picks out which person needs commas.",
+      "correct_answer": false,
+      "explanation": "It takes no commas."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: ___ the answer, Kavya raised her hand.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Knowing"
+        },
+        {
+          "option_id": "B",
+          "text": "Known"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Because she knew it."
+    },
+    {
+      "question_id": "Q009",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the phrase at the end in: 'The bus skidded, hitting a lamppost.'",
+      "target": "The participial phrase.",
+      "accepted_answers": [
+        "hitting a lamppost"
+      ],
+      "explanation": "Hitting a lamppost: the result."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which sentence shows two things at the same time?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Leena walked home, singing to herself."
+        },
+        {
+          "option_id": "B",
+          "text": "Leena walked home and then sang."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Singing at the same time."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In 'The boy holding the trophy is Amit', the phrase needs commas.",
+      "correct_answer": false,
+      "explanation": "It tells which boy."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "What does 'Feeling cold, Isha closed the window' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Isha closed the window because she felt cold."
+        },
+        {
+          "option_id": "B",
+          "text": "Isha felt cold because the window was closed."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The opener gives the reason."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check A Reason at the Start",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check A Phrase at the End",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Commas or No Commas",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Participial Phrases: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Participial phrase after a noun, -ing or -ed, Having + past participle",
+        "reason": "Taught in 4.3.9.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Defining and non-defining relative clauses",
+        "reason": "Taught in 4.4.8 and 4.4.9.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Dangling participles",
+        "reason": "Taught in 5-1-19.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

@@ -1,0 +1,667 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-2-10",
+    "title": "As...As",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "As...As",
+    "lesson_summary": "Comparatives show a difference; as + adjective or adverb + as shows the same degree (as heavy as a brick, as smoothly as a new one). Twice, three times or half + as … as says how many times bigger or smaller. As many + plural noun + as and as much + uncountable noun + as compare amounts.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use as + adjective or adverb + as.",
+        "success_criteria": [
+          "The same degree."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use twice / three times / half as … as.",
+        "success_criteria": [
+          "Multiples."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use as many / as much + noun + as.",
+        "success_criteria": [
+          "Countable or uncountable."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Same Degree",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Twice As",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "As Many, As Much",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Just as Big",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "Comparatives show a difference (5-2-3). As … as shows the same degree."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Kavi is as tall as his father now.",
+              "highlight": [
+                "as tall as his father"
+              ],
+              "explanation": "The same height."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "As … as shows the same degree.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 33,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "As + Adjective + As",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "As + adjective or adverb + as says two things are equal in some way.",
+          "scope": "Equal",
+          "examples": [
+            {
+              "sentence": "This bag is as heavy as a brick.",
+              "highlight": [
+                "as heavy as a brick"
+              ],
+              "explanation": "Equally heavy."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Same degree, two things.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 35,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Runs as Smoothly as Ever",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The old car runs as smoothly as a new one.",
+              "highlight": [
+                "as smoothly as a new one"
+              ],
+              "explanation": "As + adverb + as."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK005",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Leela is as clever than her brother.",
+            "correct": "Leela is as clever as her brother.",
+            "reason": "As … as, never as … than."
+          },
+          "related_learning_objective_ids": [
+            "OBJ001"
+          ]
+        }
+      ],
+      "key_takeaway": "Adverbs fit too.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 44,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Twice as Big",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "rule",
+          "rule_id": "RULE006",
+          "rule_text": "Twice, three times or half + as … as says how many times bigger or smaller.",
+          "scope": "Multiples",
+          "examples": [
+            {
+              "sentence": "Our new flat is twice as big as the old one.",
+              "highlight": [
+                "twice as big as the old one"
+              ],
+              "explanation": "Two times the size."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Multiply with as … as.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 40,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Half as Long",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The new route is half as long as the old one.",
+              "highlight": [
+                "half as long as the old one"
+              ],
+              "explanation": "Half the length."
+            },
+            {
+              "sentence": "A tiger is three times as heavy as a leopard.",
+              "highlight": [
+                "three times as heavy as a leopard"
+              ],
+              "explanation": "Three times the weight."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Half or three times as much.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "As Many, As Much",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "rule",
+          "rule_id": "RULE008",
+          "rule_text": "As many + plural noun + as; as much + uncountable noun + as.",
+          "scope": "Nouns",
+          "examples": [
+            {
+              "sentence": "Ravi has as many stamps as I do.",
+              "highlight": [
+                "as many stamps as"
+              ],
+              "explanation": "Countable."
+            },
+            {
+              "sentence": "This lamp uses as much power as a fan.",
+              "highlight": [
+                "as much power as"
+              ],
+              "explanation": "Uncountable."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "As many for counting; as much for amounts.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 46,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "As … As: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "As + adjective or adverb + as: equal.",
+            "Twice / half as … as: multiples.",
+            "As many + plural; as much + uncountable."
+          ]
+        }
+      ],
+      "key_takeaway": "Equal, multiplied, counted.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: My phone is as old ___ yours.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "as"
+        },
+        {
+          "option_id": "B",
+          "text": "than"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "As … as."
+    },
+    {
+      "question_id": "Q002",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the as … as phrase in: 'The sand was as hot as a stove.'",
+      "target": "The as … as phrase.",
+      "accepted_answers": [
+        "as hot as a stove",
+        "as hot as"
+      ],
+      "explanation": "As hot as a stove."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "As … as says two things are equal in some way.",
+      "correct_answer": true,
+      "explanation": "As heavy as a brick."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "What does 'Her garden is twice as large as ours' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Her garden is two times the size of ours."
+        },
+        {
+          "option_id": "B",
+          "text": "Her garden is half the size of ours."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Twice as … as."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: The bus takes ___ as long as the train.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "twice"
+        },
+        {
+          "option_id": "B",
+          "text": "two"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Twice as … as."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: I don't have as ___ time as you.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "much"
+        },
+        {
+          "option_id": "B",
+          "text": "many"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Time is uncountable."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: We picked as ___ mangoes as last year.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "many"
+        },
+        {
+          "option_id": "B",
+          "text": "much"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Mangoes are countable."
+    },
+    {
+      "question_id": "Q008",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Fix the sentence: Your bike is as new than mine.",
+      "original_sentence": "Your bike is as new than mine.",
+      "corrected_sentence": "Your bike is as new as mine.",
+      "explanation": "As … as, never as … than."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: The puppy eats ___ as much as the cat.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "three times"
+        },
+        {
+          "option_id": "B",
+          "text": "three time"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Three times as … as."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: There were as ___ people as at the last match.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "many"
+        },
+        {
+          "option_id": "B",
+          "text": "much"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "People are countable."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Half as long as means twice as long.",
+      "correct_answer": false,
+      "explanation": "Half as long is half the length."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sentence says two things are equal?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The pool is as deep as the well."
+        },
+        {
+          "option_id": "B",
+          "text": "The pool is deeper than the well."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "As … as."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Same Degree",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Twice As",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check As Many, As Much",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "As … As: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Not as … as",
+        "reason": "Taught in 5-2-11.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "So … as",
+        "reason": "Taught in 5-2-12.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "Many and much",
+        "reason": "Taught in 1.4.11.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

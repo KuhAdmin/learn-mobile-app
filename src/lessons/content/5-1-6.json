@@ -1,0 +1,642 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-1-6",
+    "title": "Infinitives as Adjectives",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Infinitives as Adjectives",
+    "lesson_summary": "You know something to read (4.3.7) and a pen to write with (4.1.25). After the first, the last, the only or the next, a to-infinitive describes the person or thing (the first to reach the summit). The way, the place, the person or the time + to says which one suits an action (the best way to learn). Noun + to be + past participle says something must be done to the noun (the forms to be signed).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use the first / last / only / next + to.",
+        "success_criteria": [
+          "The infinitive describes the person or thing."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use the way / the place / the person + to.",
+        "success_criteria": [
+          "The best way to learn."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use a passive infinitive after a noun.",
+        "success_criteria": [
+          "To be + past participle."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "The First To",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "The Way To",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "To Be + Past Participle",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Infinitives That Describe Nouns",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know something to read (4.3.7) and a pen to write with (4.1.25). Three more patterns build on them."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Ria was the only one to spot the spelling mistake.",
+              "highlight": [
+                "the only one to spot the spelling mistake"
+              ],
+              "explanation": "Which one? The one who spotted it."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Infinitives can describe nouns.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 44,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "The First, the Last, the Only",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "After the first, the last, the only or the next, a to-infinitive describes the person or thing.",
+          "scope": "Order words",
+          "examples": [
+            {
+              "sentence": "Mohan was the first to reach the summit.",
+              "highlight": [
+                "the first to reach the summit"
+              ],
+              "explanation": "The first who reached it."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Order word + to describes a person.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 45,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "The Last to Leave",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The caretaker is always the last to leave the hall.",
+              "highlight": [
+                "the last to leave the hall"
+              ],
+              "explanation": "The last who leaves."
+            },
+            {
+              "sentence": "Who wants to be the next to speak?",
+              "highlight": [
+                "the next to speak"
+              ],
+              "explanation": "The next who speaks."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The last who does it.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 35,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "The Best Way to Learn",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "The way, the place, the person or the time + to-infinitive says which one suits the action.",
+          "scope": "Noun + to",
+          "examples": [
+            {
+              "sentence": "The best way to learn a language is to use it every day.",
+              "highlight": [
+                "The best way to learn a language"
+              ],
+              "explanation": "Which way?"
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Way, place, person + to.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 45,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "The Person to Ask",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Mrs Bose is the person to ask about the timetable.",
+              "highlight": [
+                "the person to ask"
+              ],
+              "explanation": "Which person?"
+            },
+            {
+              "sentence": "This café is the place to try masala dosa.",
+              "highlight": [
+                "the place to try masala dosa"
+              ],
+              "explanation": "Which place?"
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Which person, which place?",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 31,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Things Still to Be Done",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Noun + to be + past participle: something that must be done to the noun.",
+          "scope": "Passive infinitive",
+          "examples": [
+            {
+              "sentence": "Here are the forms to be signed.",
+              "highlight": [
+                "the forms to be signed"
+              ],
+              "explanation": "Someone must sign them."
+            },
+            {
+              "sentence": "There are three rooms to be painted before Friday.",
+              "highlight": [
+                "rooms to be painted"
+              ],
+              "explanation": "Someone must paint them."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Something must be done to it.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 52,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Describing Infinitives: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "The first / last / only / next + to.",
+            "The way / place / person + to: the best way to learn.",
+            "Noun + to be + past participle: forms to be signed."
+          ]
+        }
+      ],
+      "key_takeaway": "Order words, way words, passive infinitives.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: Leela was the only student ___ the answer.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to know"
+        },
+        {
+          "option_id": "B",
+          "text": "knowing to"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The only + to."
+    },
+    {
+      "question_id": "Q002",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the infinitive that describes 'the first' in: 'Jay was the first to finish the puzzle.'",
+      "target": "The infinitive.",
+      "accepted_answers": [
+        "to finish",
+        "to finish the puzzle"
+      ],
+      "explanation": "To finish the puzzle."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "In 'the last to arrive', to arrive describes the last person.",
+      "correct_answer": true,
+      "explanation": "Which person? The last who arrived."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: What's the quickest way ___ the station?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to reach"
+        },
+        {
+          "option_id": "B",
+          "text": "reaching"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The way + to."
+    },
+    {
+      "question_id": "Q005",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the infinitive in: 'Goa is the place to relax.'",
+      "target": "The infinitive.",
+      "accepted_answers": [
+        "to relax"
+      ],
+      "explanation": "To relax."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: There are two letters ___ today.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to be posted"
+        },
+        {
+          "option_id": "B",
+          "text": "to be post"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "To be + past participle."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In 'the dishes to be washed', someone must wash the dishes.",
+      "correct_answer": true,
+      "explanation": "To be washed is passive."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: She was the last ___ the room.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to leave"
+        },
+        {
+          "option_id": "B",
+          "text": "leave"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The last + to."
+    },
+    {
+      "question_id": "Q009",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Identify the passive infinitive in: 'The bills to be paid are on the desk.'",
+      "target": "The passive infinitive.",
+      "accepted_answers": [
+        "to be paid"
+      ],
+      "explanation": "To be paid."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Who is the right person ___?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to call"
+        },
+        {
+          "option_id": "B",
+          "text": "calling"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The person + to."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "In 'the best way to save money', to save money tells which way.",
+      "correct_answer": true,
+      "explanation": "The way + to."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which sentence has a passive infinitive?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The parcels to be delivered are in the van."
+        },
+        {
+          "option_id": "B",
+          "text": "The parcels are in the van."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "To be delivered."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check The First To",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check The Way To",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check To Be + Past Participle",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Infinitives as Adjectives: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Something to read",
+        "reason": "Taught in 4.3.7.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "A pen to write with",
+        "reason": "Taught in 4.1.25.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "To-infinitive shapes",
+        "reason": "Taught in 5-1-4.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

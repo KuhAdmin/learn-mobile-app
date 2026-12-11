@@ -1,0 +1,666 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-1-4",
+    "title": "To-Infinitives",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "To-Infinitives",
+    "lesson_summary": "You know to + base after verbs like decide and hope (2.1.11), and told … not to (3.5.11). To can also stand on its own for a verb phrase already said (I'd love to). To have + past participle points to something earlier (seems to have escaped), and to be + -ing to something in progress (appears to be snoring).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use to on its own for a repeated verb.",
+        "success_criteria": [
+          "I'd love to."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use the perfect infinitive.",
+        "success_criteria": [
+          "To have + past participle for something earlier."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use the continuous infinitive.",
+        "success_criteria": [
+          "To be + -ing for something in progress."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "To on Its Own",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "To Have + Past Participle",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "To Be + -ing",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "More Than To + Base",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know to + base after verbs like decide and hope (2.1.11), and told … not to (3.5.11). The to-infinitive has a few more shapes."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Nadia seems to have lost her phone, and she appears to be searching for it.",
+              "highlight": [
+                "to have lost",
+                "to be searching"
+              ],
+              "explanation": "Two new shapes."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The to-infinitive has several shapes.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 53,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "To on Its Own",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "To can stand alone at the end for a verb phrase already said, so you don't repeat it.",
+          "scope": "Saving words",
+          "examples": [
+            {
+              "sentence": "\"Do you want to come to the fair?\" \"I'd love to.\"",
+              "highlight": [
+                "I'd love to"
+              ],
+              "explanation": "To stands for to come to the fair."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "To can stand for the whole verb.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 50,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "I Meant To",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "I didn't call Grandma, but I meant to.",
+              "highlight": [
+                "but I meant to"
+              ],
+              "explanation": "Meant to call her."
+            },
+            {
+              "sentence": "You can borrow my bike whenever you want to.",
+              "highlight": [
+                "whenever you want to"
+              ],
+              "explanation": "Want to borrow it."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK005",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "\"Will you join us?\" \"I'd love.\"",
+            "correct": "\"Will you join us?\" \"I'd love to.\"",
+            "reason": "Keep to when the verb is left out."
+          },
+          "related_learning_objective_ids": [
+            "OBJ001"
+          ]
+        }
+      ],
+      "key_takeaway": "Keep to; drop the repeated verb.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 55,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "To Have + Past Participle",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "rule",
+          "rule_id": "RULE006",
+          "rule_text": "To have + past participle points to something that happened before the main verb.",
+          "scope": "Perfect infinitive",
+          "examples": [
+            {
+              "sentence": "The burglar seems to have escaped through the window.",
+              "highlight": [
+                "to have escaped"
+              ],
+              "explanation": "The escape came first."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Something earlier: to have + past participle.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 41,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Lucky to Have Won",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The team was lucky to have won on penalties.",
+              "highlight": [
+                "to have won"
+              ],
+              "explanation": "The win came first."
+            },
+            {
+              "sentence": "Arun claims to have seen a tiger near the lake.",
+              "highlight": [
+                "to have seen"
+              ],
+              "explanation": "He saw it earlier."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The action came first.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 35,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "To Be + -ing",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "rule",
+          "rule_id": "RULE008",
+          "rule_text": "To be + -ing shows something in progress at that moment.",
+          "scope": "Continuous infinitive",
+          "examples": [
+            {
+              "sentence": "Grandpa appears to be snoring in his chair.",
+              "highlight": [
+                "to be snoring"
+              ],
+              "explanation": "In progress now."
+            },
+            {
+              "sentence": "The kids pretended to be reading when Mum walked in.",
+              "highlight": [
+                "to be reading"
+              ],
+              "explanation": "In progress then."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "In progress: to be + -ing.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 47,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "To-Infinitive Shapes: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "To on its own: I'd love to.",
+            "To have + past participle: something earlier.",
+            "To be + -ing: in progress."
+          ]
+        }
+      ],
+      "key_takeaway": "Short to, to have done, to be doing.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 31,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "'Shall we cycle to the beach later?' Choose: 'I'd like ___.'",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to"
+        },
+        {
+          "option_id": "B",
+          "text": "to it"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "To stands for the verb phrase."
+    },
+    {
+      "question_id": "Q002",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the word that stands for the repeated verb in: 'Sit down if you want to.'",
+      "target": "The word.",
+      "accepted_answers": [
+        "to",
+        "want to"
+      ],
+      "explanation": "To: sit down."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "In 'I'd love to', to stands for a verb phrase already mentioned.",
+      "correct_answer": true,
+      "explanation": "To come to the fair."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: The letter seems ___ last week.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to have arrived"
+        },
+        {
+          "option_id": "B",
+          "text": "to arrive"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It arrived earlier."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "What does 'Ali claims to have met the mayor' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "He says he met the mayor earlier."
+        },
+        {
+          "option_id": "B",
+          "text": "He says he will meet the mayor."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "To have met: earlier."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: The baby seems ___ right now.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to be dreaming"
+        },
+        {
+          "option_id": "B",
+          "text": "to dreaming"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "To be + -ing: in progress."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "To be + -ing shows an action in progress.",
+      "correct_answer": true,
+      "explanation": "Appears to be snoring."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: 'Did you post the letter?' 'No, I forgot ___.'",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to"
+        },
+        {
+          "option_id": "B",
+          "text": "it to"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "To stands for to post it."
+    },
+    {
+      "question_id": "Q009",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the perfect infinitive in: 'Our neighbours seem to have moved away.'",
+      "target": "The perfect infinitive.",
+      "accepted_answers": [
+        "to have moved",
+        "to have moved away"
+      ],
+      "explanation": "To have moved."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: Ravi happened ___ outside when the parcel came.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to be waiting"
+        },
+        {
+          "option_id": "B",
+          "text": "to waiting"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "To be + -ing."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "To have + past participle shows something that happens later.",
+      "correct_answer": false,
+      "explanation": "It shows something earlier."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which sentence shows something that happened earlier?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Tina is proud to have run the marathon."
+        },
+        {
+          "option_id": "B",
+          "text": "Tina is proud to run the marathon."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "To have run: earlier."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check To on Its Own",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check To Have + Past Participle",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check To Be + -ing",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "To-Infinitives: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Verb + to + base",
+        "reason": "Taught in 2.1.11.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Told or asked … not to",
+        "reason": "Taught in 3.5.11 and 3.5.12.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Passive infinitive",
+        "reason": "Taught in 5-1-6.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

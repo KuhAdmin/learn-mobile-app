@@ -376,6 +376,81 @@ import v4517raw from '../content/4-5-17.json';
 import v4518raw from '../content/4-5-18.json';
 import v4519raw from '../content/4-5-19.json';
 import v4520raw from '../content/4-5-20.json';
+import v4521raw from '../content/4-5-21.json';
+import v4522raw from '../content/4-5-22.json';
+import v4523raw from '../content/4-5-23.json';
+import v511raw from '../content/5-1-1.json';
+import v512raw from '../content/5-1-2.json';
+import v513raw from '../content/5-1-3.json';
+import v514raw from '../content/5-1-4.json';
+import v515raw from '../content/5-1-5.json';
+import v516raw from '../content/5-1-6.json';
+import v517raw from '../content/5-1-7.json';
+import v518raw from '../content/5-1-8.json';
+import v519raw from '../content/5-1-9.json';
+import v5111raw from '../content/5-1-11.json';
+import v5112raw from '../content/5-1-12.json';
+import v5113raw from '../content/5-1-13.json';
+import v5114raw from '../content/5-1-14.json';
+import v5115raw from '../content/5-1-15.json';
+import v5116raw from '../content/5-1-16.json';
+import v5117raw from '../content/5-1-17.json';
+import v5118raw from '../content/5-1-18.json';
+import v5119raw from '../content/5-1-19.json';
+import v5120raw from '../content/5-1-20.json';
+import v5121raw from '../content/5-1-21.json';
+import v5122raw from '../content/5-1-22.json';
+import v5123raw from '../content/5-1-23.json';
+import v5124raw from '../content/5-1-24.json';
+import v5125raw from '../content/5-1-25.json';
+import v5126raw from '../content/5-1-26.json';
+import v521raw from '../content/5-2-1.json';
+import v522raw from '../content/5-2-2.json';
+import v523raw from '../content/5-2-3.json';
+import v524raw from '../content/5-2-4.json';
+import v525raw from '../content/5-2-5.json';
+import v526raw from '../content/5-2-6.json';
+import v527raw from '../content/5-2-7.json';
+import v528raw from '../content/5-2-8.json';
+import v529raw from '../content/5-2-9.json';
+import v5210raw from '../content/5-2-10.json';
+import v5211raw from '../content/5-2-11.json';
+import v5212raw from '../content/5-2-12.json';
+import v5213raw from '../content/5-2-13.json';
+import v5214raw from '../content/5-2-14.json';
+import v5215raw from '../content/5-2-15.json';
+import v5216raw from '../content/5-2-16.json';
+import v5217raw from '../content/5-2-17.json';
+import v5218raw from '../content/5-2-18.json';
+import v5219raw from '../content/5-2-19.json';
+import v5220raw from '../content/5-2-20.json';
+import v5221raw from '../content/5-2-21.json';
+import v5222raw from '../content/5-2-22.json';
+import v5223raw from '../content/5-2-23.json';
+import v5224raw from '../content/5-2-24.json';
+import v531raw from '../content/5-3-1.json';
+import v532raw from '../content/5-3-2.json';
+import v533raw from '../content/5-3-3.json';
+import v534raw from '../content/5-3-4.json';
+import v535raw from '../content/5-3-5.json';
+import v536raw from '../content/5-3-6.json';
+import v537raw from '../content/5-3-7.json';
+import v538raw from '../content/5-3-8.json';
+import v539raw from '../content/5-3-9.json';
+import v5310raw from '../content/5-3-10.json';
+import v5311raw from '../content/5-3-11.json';
+import v5312raw from '../content/5-3-12.json';
+import v5313raw from '../content/5-3-13.json';
+import v5314raw from '../content/5-3-14.json';
+import v5315raw from '../content/5-3-15.json';
+import v5316raw from '../content/5-3-16.json';
+import v5317raw from '../content/5-3-17.json';
+import v5318raw from '../content/5-3-18.json';
+import v5319raw from '../content/5-3-19.json';
+import v5320raw from '../content/5-3-20.json';
+import v5321raw from '../content/5-3-21.json';
+import v5322raw from '../content/5-3-22.json';
+import v5323raw from '../content/5-3-23.json';
 import {
   buildSteps,
   initialLessonFlow,
@@ -776,6 +851,81 @@ const v4517 = loadLesson(v4517raw);
 const v4518 = loadLesson(v4518raw);
 const v4519 = loadLesson(v4519raw);
 const v4520 = loadLesson(v4520raw);
+const v4521 = loadLesson(v4521raw);
+const v4522 = loadLesson(v4522raw);
+const v4523 = loadLesson(v4523raw);
+const v511 = loadLesson(v511raw);
+const v512 = loadLesson(v512raw);
+const v513 = loadLesson(v513raw);
+const v514 = loadLesson(v514raw);
+const v515 = loadLesson(v515raw);
+const v516 = loadLesson(v516raw);
+const v517 = loadLesson(v517raw);
+const v518 = loadLesson(v518raw);
+const v519 = loadLesson(v519raw);
+const v5111 = loadLesson(v5111raw);
+const v5112 = loadLesson(v5112raw);
+const v5113 = loadLesson(v5113raw);
+const v5114 = loadLesson(v5114raw);
+const v5115 = loadLesson(v5115raw);
+const v5116 = loadLesson(v5116raw);
+const v5117 = loadLesson(v5117raw);
+const v5118 = loadLesson(v5118raw);
+const v5119 = loadLesson(v5119raw);
+const v5120 = loadLesson(v5120raw);
+const v5121 = loadLesson(v5121raw);
+const v5122 = loadLesson(v5122raw);
+const v5123 = loadLesson(v5123raw);
+const v5124 = loadLesson(v5124raw);
+const v5125 = loadLesson(v5125raw);
+const v5126 = loadLesson(v5126raw);
+const v521 = loadLesson(v521raw);
+const v522 = loadLesson(v522raw);
+const v523 = loadLesson(v523raw);
+const v524 = loadLesson(v524raw);
+const v525 = loadLesson(v525raw);
+const v526 = loadLesson(v526raw);
+const v527 = loadLesson(v527raw);
+const v528 = loadLesson(v528raw);
+const v529 = loadLesson(v529raw);
+const v5210 = loadLesson(v5210raw);
+const v5211 = loadLesson(v5211raw);
+const v5212 = loadLesson(v5212raw);
+const v5213 = loadLesson(v5213raw);
+const v5214 = loadLesson(v5214raw);
+const v5215 = loadLesson(v5215raw);
+const v5216 = loadLesson(v5216raw);
+const v5217 = loadLesson(v5217raw);
+const v5218 = loadLesson(v5218raw);
+const v5219 = loadLesson(v5219raw);
+const v5220 = loadLesson(v5220raw);
+const v5221 = loadLesson(v5221raw);
+const v5222 = loadLesson(v5222raw);
+const v5223 = loadLesson(v5223raw);
+const v5224 = loadLesson(v5224raw);
+const v531 = loadLesson(v531raw);
+const v532 = loadLesson(v532raw);
+const v533 = loadLesson(v533raw);
+const v534 = loadLesson(v534raw);
+const v535 = loadLesson(v535raw);
+const v536 = loadLesson(v536raw);
+const v537 = loadLesson(v537raw);
+const v538 = loadLesson(v538raw);
+const v539 = loadLesson(v539raw);
+const v5310 = loadLesson(v5310raw);
+const v5311 = loadLesson(v5311raw);
+const v5312 = loadLesson(v5312raw);
+const v5313 = loadLesson(v5313raw);
+const v5314 = loadLesson(v5314raw);
+const v5315 = loadLesson(v5315raw);
+const v5316 = loadLesson(v5316raw);
+const v5317 = loadLesson(v5317raw);
+const v5318 = loadLesson(v5318raw);
+const v5319 = loadLesson(v5319raw);
+const v5320 = loadLesson(v5320raw);
+const v5321 = loadLesson(v5321raw);
+const v5322 = loadLesson(v5322raw);
+const v5323 = loadLesson(v5323raw);
 // Untyped deep copy, so tests can break the JSON on purpose.
 const clone = (x: unknown) => JSON.parse(JSON.stringify(x));
 
@@ -7338,6 +7488,1218 @@ describe('lessonScreens', () => {
     expect(visuals?.comparisonArt).toBeUndefined();
     const pages = visuals?.pages ?? {};
     expect(v4423.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6]);
+  });
+
+  it('fits lesson 5.3.23 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5323.id)).toBe('s5.3.23');
+    expect(lessonForTopic('s5.3.23')?.id).toBe('5-3-23');
+    const visuals = visualsFor(v5323.id);
+    const screens = lessonScreens(v5323, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5323, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5323.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5323.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 6 have a picture; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5323.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.22 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5322.id)).toBe('s5.3.22');
+    expect(lessonForTopic('s5.3.22')?.id).toBe('5-3-22');
+    const visuals = visualsFor(v5322.id);
+    const screens = lessonScreens(v5322, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5322, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5322.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5322.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 6 have a picture; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5322.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.21 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5321.id)).toBe('s5.3.21');
+    expect(lessonForTopic('s5.3.21')?.id).toBe('5-3-21');
+    const visuals = visualsFor(v5321.id);
+    const screens = lessonScreens(v5321, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5321, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5321.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5321.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 6 have a picture; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5321.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.20 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5320.id)).toBe('s5.3.20');
+    expect(lessonForTopic('s5.3.20')?.id).toBe('5-3-20');
+    const visuals = visualsFor(v5320.id);
+    const screens = lessonScreens(v5320, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5320, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5320.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5320.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 6 have a picture; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5320.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.19 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5319.id)).toBe('s5.3.19');
+    expect(lessonForTopic('s5.3.19')?.id).toBe('5-3-19');
+    const visuals = visualsFor(v5319.id);
+    const screens = lessonScreens(v5319, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5319, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5319.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5319.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 4 have a picture; pages 5, 6 and the recap are text-only (the mockup's scenes there don't match).
+    const pages = visuals?.pages ?? {};
+    expect(v5319.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.18 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5318.id)).toBe('s5.3.18');
+    expect(lessonForTopic('s5.3.18')?.id).toBe('5-3-18');
+    const visuals = visualsFor(v5318.id);
+    const screens = lessonScreens(v5318, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5318, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5318.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5318.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 5 have a picture; the correcting page and the recap are text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5318.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.17 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5317.id)).toBe('s5.3.17');
+    expect(lessonForTopic('s5.3.17')?.id).toBe('5-3-17');
+    const visuals = visualsFor(v5317.id);
+    const screens = lessonScreens(v5317, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5317, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5317.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5317.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 5 have a picture; the full-negative page and the recap are text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5317.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.16 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5316.id)).toBe('s5.3.16');
+    expect(lessonForTopic('s5.3.16')?.id).toBe('5-3-16');
+    const visuals = visualsFor(v5316.id);
+    const screens = lessonScreens(v5316, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5316, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5316.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5316.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 5 have a picture and page 6 pictures each example; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5316.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK007']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.15 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5315.id)).toBe('s5.3.15');
+    expect(lessonForTopic('s5.3.15')?.id).toBe('5-3-15');
+    const visuals = visualsFor(v5315.id);
+    const screens = lessonScreens(v5315, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5315, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5315.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5315.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 and 4 have a picture, page 2's comparison cards have one each, and pages 3, 5 and 6 picture each
+    // example; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5315.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 4]);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK003']);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK006', 'BLOCK007']);
+  });
+
+  it('fits lesson 5.3.14 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5314.id)).toBe('s5.3.14');
+    expect(lessonForTopic('s5.3.14')?.id).toBe('5-3-14');
+    const visuals = visualsFor(v5314.id);
+    const screens = lessonScreens(v5314, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5314, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5314.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5314.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture, and pages 3 and 5 picture each example; page 6 and the recap are text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5314.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK006']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.13 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5313.id)).toBe('s5.3.13');
+    expect(lessonForTopic('s5.3.13')?.id).toBe('5-3-13');
+    const visuals = visualsFor(v5313.id);
+    const screens = lessonScreens(v5313, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5313, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5313.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5313.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 6 have a picture; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5313.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.12 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5312.id)).toBe('s5.3.12');
+    expect(lessonForTopic('s5.3.12')?.id).toBe('5-3-12');
+    const visuals = visualsFor(v5312.id);
+    const screens = lessonScreens(v5312, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5312, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5312.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5312.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 6 have a picture; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5312.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.11 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5311.id)).toBe('s5.3.11');
+    expect(lessonForTopic('s5.3.11')?.id).toBe('5-3-11');
+    const visuals = visualsFor(v5311.id);
+    const screens = lessonScreens(v5311, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5311, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5311.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5311.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 6 have a picture; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5311.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.10 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5310.id)).toBe('s5.3.10');
+    expect(lessonForTopic('s5.3.10')?.id).toBe('5-3-10');
+    const visuals = visualsFor(v5310.id);
+    const screens = lessonScreens(v5310, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5310, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5310.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5310.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 5 have a picture, and page 6's two examples have one each; pages 3, 4 and the recap are
+    // text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5310.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK008']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.9 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v539.id)).toBe('s5.3.09');
+    expect(lessonForTopic('s5.3.09')?.id).toBe('5-3-9');
+    const visuals = visualsFor(v539.id);
+    const screens = lessonScreens(v539, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v539, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v539.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v539.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Text-only until its own mockup is cut.
+    expect(visuals?.pages).toEqual({});
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.8 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v538.id)).toBe('s5.3.08');
+    expect(lessonForTopic('s5.3.08')?.id).toBe('5-3-8');
+    const visuals = visualsFor(v538.id);
+    const screens = lessonScreens(v538, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v538, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v538.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v538.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 3, 4 and 5 have a picture, and page 6's two examples have one each; page 2 and the recap are text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v538.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 3, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK007']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.7 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v537.id)).toBe('s5.3.07');
+    expect(lessonForTopic('s5.3.07')?.id).toBe('5-3-7');
+    const visuals = visualsFor(v537.id);
+    const screens = lessonScreens(v537, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v537, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v537.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v537.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 4 and 5 have a picture, and the examples on pages 3 and 6 have one each; the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v537.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK007']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.6 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v536.id)).toBe('s5.3.06');
+    expect(lessonForTopic('s5.3.06')?.id).toBe('5-3-6');
+    const visuals = visualsFor(v536.id);
+    const screens = lessonScreens(v536, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v536, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v536.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v536.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 4 and 5 have a picture, and the examples on pages 3 and 6 have one each; page 2 and the recap are
+    // text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v536.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK007']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.5 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v535.id)).toBe('s5.3.05');
+    expect(lessonForTopic('s5.3.05')?.id).toBe('5-3-5');
+    const visuals = visualsFor(v535.id);
+    const screens = lessonScreens(v535, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v535, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v535.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v535.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 4 have a picture, and the examples on pages 5 and 6 have one each; the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v535.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK007', 'BLOCK008']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.4 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v534.id)).toBe('s5.3.04');
+    expect(lessonForTopic('s5.3.04')?.id).toBe('5-3-4');
+    const visuals = visualsFor(v534.id);
+    const screens = lessonScreens(v534, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v534, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v534.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v534.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 and 4 have a picture, and the examples on pages 2, 3 and 6 have one each; page 5 and the recap are
+    // text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v534.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK003', 'BLOCK004', 'BLOCK007']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.3 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v533.id)).toBe('s5.3.03');
+    expect(lessonForTopic('s5.3.03')?.id).toBe('5-3-3');
+    const visuals = visualsFor(v533.id);
+    const screens = lessonScreens(v533, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v533, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v533.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v533.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 4 and 5 have a picture, and page 3's two examples have one each; page 6 and the recap are text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v533.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.3.2 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v532.id)).toBe('s5.3.02');
+    expect(lessonForTopic('s5.3.02')?.id).toBe('5-3-2');
+    const visuals = visualsFor(v532.id);
+    const screens = lessonScreens(v532, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v532, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v532.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v532.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 3 have a picture; page 4's comparison items and the examples on pages 5 and 6 have one each.
+    const pages = visuals?.pages ?? {};
+    expect(v532.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK007', 'BLOCK008']);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK006']);
+  });
+
+  it('fits lesson 5.3.1 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v531.id)).toBe('s5.3.01');
+    expect(lessonForTopic('s5.3.01')?.id).toBe('5-3-1');
+    const visuals = visualsFor(v531.id);
+    const screens = lessonScreens(v531, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v531, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v531.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v531.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 4 and 6 have a picture, and page 5's three examples have one each; the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v531.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 6]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK006']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.24 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5224.id)).toBe('s5.2.24');
+    expect(lessonForTopic('s5.2.24')?.id).toBe('5-2-24');
+    const visuals = visualsFor(v5224.id);
+    const screens = lessonScreens(v5224, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5224, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5224.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE007']);
+    expect(v5224.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012', 'Q013']);
+    // Pages 1, 2, 3 and 7 have a picture; pages 4 to 6 (their mockup scenes don't match) and the recap are text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5224.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 7]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.23 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5223.id)).toBe('s5.2.23');
+    expect(lessonForTopic('s5.2.23')?.id).toBe('5-2-23');
+    const visuals = visualsFor(v5223.id);
+    const screens = lessonScreens(v5223, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5223, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5223.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5223.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 3 and 4 have a picture; page 2's rule example and page 6's first rule example have one each.
+    const pages = visuals?.pages ?? {};
+    expect(v5223.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 3, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK003', 'BLOCK007']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.22 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5222.id)).toBe('s5.2.22');
+    expect(lessonForTopic('s5.2.22')?.id).toBe('5-2-22');
+    const visuals = visualsFor(v5222.id);
+    const screens = lessonScreens(v5222, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5222, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5222.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5222.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 5 have a picture, and page 6's two comparison items have one each; the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5222.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK008']);
+  });
+
+  it('fits lesson 5.2.21 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5221.id)).toBe('s5.2.21');
+    expect(lessonForTopic('s5.2.21')?.id).toBe('5-2-21');
+    const visuals = visualsFor(v5221.id);
+    const screens = lessonScreens(v5221, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5221, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5221.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5221.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 3 and 5 have a picture; page 2's and page 6's rule examples and page 4's two comparison items have one each.
+    const pages = visuals?.pages ?? {};
+    expect(v5221.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 3, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK003', 'BLOCK008']);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK005']);
+  });
+
+  it('fits lesson 5.2.20 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5220.id)).toBe('s5.2.20');
+    expect(lessonForTopic('s5.2.20')?.id).toBe('5-2-20');
+    const visuals = visualsFor(v5220.id);
+    const screens = lessonScreens(v5220, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5220, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5220.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5220.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 4 and 5 have a picture, and page 6's two examples have one each.
+    const pages = visuals?.pages ?? {};
+    expect(v5220.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK008']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.19 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5219.id)).toBe('s5.2.19');
+    expect(lessonForTopic('s5.2.19')?.id).toBe('5-2-19');
+    const visuals = visualsFor(v5219.id);
+    const screens = lessonScreens(v5219, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5219, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5219.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5219.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 5 have a picture, and page 6's two examples have one each.
+    const pages = visuals?.pages ?? {};
+    expect(v5219.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK007']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.18 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5218.id)).toBe('s5.2.18');
+    expect(lessonForTopic('s5.2.18')?.id).toBe('5-2-18');
+    const visuals = visualsFor(v5218.id);
+    const screens = lessonScreens(v5218, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5218, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5218.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5218.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 4, 5 and 6 have a picture; page 3 and the recap are text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5218.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4, 5, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.17 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5217.id)).toBe('s5.2.17');
+    expect(lessonForTopic('s5.2.17')?.id).toBe('5-2-17');
+    const visuals = visualsFor(v5217.id);
+    const screens = lessonScreens(v5217, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5217, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5217.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5217.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 4 and 5 have a picture, and page 3's two examples have one each.
+    const pages = visuals?.pages ?? {};
+    expect(v5217.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.16 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5216.id)).toBe('s5.2.16');
+    expect(lessonForTopic('s5.2.16')?.id).toBe('5-2-16');
+    const visuals = visualsFor(v5216.id);
+    const screens = lessonScreens(v5216, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5216, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5216.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5216.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 2 to 5 have a picture; page 1 (a misspelt label), page 6 and the recap are text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5216.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([2, 3, 4, 5]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.15 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5215.id)).toBe('s5.2.15');
+    expect(lessonForTopic('s5.2.15')?.id).toBe('5-2-15');
+    const visuals = visualsFor(v5215.id);
+    const screens = lessonScreens(v5215, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5215, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5215.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5215.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 3, 4 and 6 have a picture; page 5 and the recap are text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5215.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.14 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5214.id)).toBe('s5.2.14');
+    expect(lessonForTopic('s5.2.14')?.id).toBe('5-2-14');
+    const visuals = visualsFor(v5214.id);
+    const screens = lessonScreens(v5214, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5214, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5214.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5214.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 5 have a picture; page 6's comparison and the recap are text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5214.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.13 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5213.id)).toBe('s5.2.13');
+    expect(lessonForTopic('s5.2.13')?.id).toBe('5-2-13');
+    const visuals = visualsFor(v5213.id);
+    const screens = lessonScreens(v5213, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5213, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5213.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5213.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 5 have a picture, and page 6's two examples have one each.
+    const pages = visuals?.pages ?? {};
+    expect(v5213.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK007']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.12 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5212.id)).toBe('s5.2.12');
+    expect(lessonForTopic('s5.2.12')?.id).toBe('5-2-12');
+    const visuals = visualsFor(v5212.id);
+    const screens = lessonScreens(v5212, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5212, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5212.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE004', 'PAGE006']);
+    expect(v5212.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 6 have a picture; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v5212.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.11 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5211.id)).toBe('s5.2.11');
+    expect(lessonForTopic('s5.2.11')?.id).toBe('5-2-11');
+    const visuals = visualsFor(v5211.id);
+    const screens = lessonScreens(v5211, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5211, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5211.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5211.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 4 and 5 have a picture; page 3's first example and page 6's two comparison sides have one each.
+    const pages = visuals?.pages ?? {};
+    expect(v5211.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004']);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK007']);
+  });
+
+  it('fits lesson 5.2.10 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5210.id)).toBe('s5.2.10');
+    expect(lessonForTopic('s5.2.10')?.id).toBe('5-2-10');
+    const visuals = visualsFor(v5210.id);
+    const screens = lessonScreens(v5210, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5210, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5210.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5210.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 4 have a picture, and pages 5 and 6 have one per example.
+    const pages = visuals?.pages ?? {};
+    expect(v5210.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK007', 'BLOCK008']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.9 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v529.id)).toBe('s5.2.09');
+    expect(lessonForTopic('s5.2.09')?.id).toBe('5-2-9');
+    const visuals = visualsFor(v529.id);
+    const screens = lessonScreens(v529, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v529, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v529.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v529.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 5 have a picture, and page 6's two examples have one each.
+    const pages = visuals?.pages ?? {};
+    expect(v529.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK008']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.8 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v528.id)).toBe('s5.2.08');
+    expect(lessonForTopic('s5.2.08')?.id).toBe('5-2-8');
+    const visuals = visualsFor(v528.id);
+    const screens = lessonScreens(v528, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v528, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v528.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v528.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 6 have a picture; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v528.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.7 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v527.id)).toBe('s5.2.07');
+    expect(lessonForTopic('s5.2.07')?.id).toBe('5-2-7');
+    const visuals = visualsFor(v527.id);
+    const screens = lessonScreens(v527, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v527, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v527.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v527.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 6 have a picture; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v527.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.6 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v526.id)).toBe('s5.2.06');
+    expect(lessonForTopic('s5.2.06')?.id).toBe('5-2-6');
+    const visuals = visualsFor(v526.id);
+    const screens = lessonScreens(v526, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v526, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v526.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v526.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 3, 5 and 6 have a picture; page 4's comparison and the recap are text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v526.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 5, 6]);
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.5 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v525.id)).toBe('s5.2.05');
+    expect(lessonForTopic('s5.2.05')?.id).toBe('5-2-5');
+    const visuals = visualsFor(v525.id);
+    const screens = lessonScreens(v525, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v525, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v525.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v525.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 3, 4 and 6 have a picture, and page 5's two examples have one each.
+    const pages = visuals?.pages ?? {};
+    expect(v525.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 6]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK006']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.4 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v524.id)).toBe('s5.2.04');
+    expect(lessonForTopic('s5.2.04')?.id).toBe('5-2-4');
+    const visuals = visualsFor(v524.id);
+    const screens = lessonScreens(v524, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v524, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v524.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v524.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 3, 4 and 6 have a picture, and page 5's two examples have one each.
+    const pages = visuals?.pages ?? {};
+    expect(v524.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 6]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK007']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.3 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v523.id)).toBe('s5.2.03');
+    expect(lessonForTopic('s5.2.03')?.id).toBe('5-2-3');
+    const visuals = visualsFor(v523.id);
+    const screens = lessonScreens(v523, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v523, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v523.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v523.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture; the examples on pages 3 and 5 have one each, and page 6's first example has
+    // one (the mockup's second has a garbled speech bubble).
+    const pages = visuals?.pages ?? {};
+    expect(v523.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    const art = visuals?.exampleArt ?? {};
+    expect(Object.keys(art)).toEqual(['BLOCK004', 'BLOCK006', 'BLOCK007']);
+    expect(art.BLOCK007?.map(Boolean)).toEqual([true, false]);
+  });
+
+  it('fits lesson 5.2.2 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v522.id)).toBe('s5.2.02');
+    expect(lessonForTopic('s5.2.02')?.id).toBe('5-2-2');
+    const visuals = visualsFor(v522.id);
+    const screens = lessonScreens(v522, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v522, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v522.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v522.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 5 have a picture and page 6's two comparison items have one each; only the recap is text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v522.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5]);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK007']);
+    expect(visuals?.exampleArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.2.1 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v521.id)).toBe('s5.2.01');
+    expect(lessonForTopic('s5.2.01')?.id).toBe('5-2-1');
+    const visuals = visualsFor(v521.id);
+    const screens = lessonScreens(v521, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v521, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v521.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v521.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 4 and 5 have a picture and page 3's three examples have one each; page 6 and the recap are
+    // text-only.
+    const pages = visuals?.pages ?? {};
+    expect(v521.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.1.26 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5126.id)).toBe('s5.1.26');
+    expect(lessonForTopic('s5.1.26')?.id).toBe('5-1-26');
+    const visuals = visualsFor(v5126.id);
+    const screens = lessonScreens(v5126, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5126, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5126.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE007']);
+    expect(v5126.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012', 'Q013']);
+    // Pages 1 to 7 each have a picture; only the recap is text-only.
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v5126.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6, 7]);
+  });
+
+  it('fits lesson 5.1.25 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5125.id)).toBe('s5.1.25');
+    expect(lessonForTopic('s5.1.25')?.id).toBe('5-1-25');
+    const visuals = visualsFor(v5125.id);
+    const screens = lessonScreens(v5125, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5125, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5125.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5125.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture, the examples on pages 3 and 5 have one each, and so do page 6's two items.
+    const pages = visuals?.pages ?? {};
+    expect(v5125.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK006']);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK007']);
+  });
+
+  it('fits lesson 5.1.24 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5124.id)).toBe('s5.1.24');
+    expect(lessonForTopic('s5.1.24')?.id).toBe('5-1-24');
+    const visuals = visualsFor(v5124.id);
+    const screens = lessonScreens(v5124, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5124, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5124.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5124.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 and 2 have a picture and the comparisons on pages 3 and 5 have one per item; pages 4 and 6 are
+    // text-only (the mockup pictures other sentences there).
+    const pages = visuals?.pages ?? {};
+    expect(v5124.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2]);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK004', 'BLOCK006']);
+    expect(visuals?.exampleArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.1.23 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5123.id)).toBe('s5.1.23');
+    expect(lessonForTopic('s5.1.23')?.id).toBe('5-1-23');
+    const visuals = visualsFor(v5123.id);
+    const screens = lessonScreens(v5123, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5123, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5123.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5123.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 and 2 have a picture, every example on pages 3, 5 and 6 has one, and so do page 4's comparison items.
+    const pages = visuals?.pages ?? {};
+    expect(v5123.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK006', 'BLOCK007']);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK005']);
+  });
+
+  it('fits lesson 5.1.22 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5122.id)).toBe('s5.1.22');
+    expect(lessonForTopic('s5.1.22')?.id).toBe('5-1-22');
+    const visuals = visualsFor(v5122.id);
+    const screens = lessonScreens(v5122, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5122, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5122.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5122.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Page 1 has a picture, both items of the comparisons on pages 2 to 5 have one, and so do page 6's four examples.
+    const pages = visuals?.pages ?? {};
+    expect(v5122.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1]);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK003', 'BLOCK004', 'BLOCK005', 'BLOCK006']);
+    expect(visuals?.exampleArt?.BLOCK007).toHaveLength(4);
+  });
+
+  it('fits lesson 5.1.21 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5121.id)).toBe('s5.1.21');
+    expect(lessonForTopic('s5.1.21')?.id).toBe('5-1-21');
+    const visuals = visualsFor(v5121.id);
+    const screens = lessonScreens(v5121, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5121, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5121.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5121.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture; on pages 3 and 6 only the first example has one (the mockup pictures other
+    // sentences for the rest), and page 5 has none.
+    const pages = visuals?.pages ?? {};
+    expect(v5121.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    const art = visuals?.exampleArt ?? {};
+    expect(Object.keys(art)).toEqual(['BLOCK004', 'BLOCK007']);
+    expect(art.BLOCK004?.map(Boolean)).toEqual([true, false, false]);
+    expect(art.BLOCK007?.map(Boolean)).toEqual([true, false]);
+  });
+
+  it('fits lesson 5.1.20 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5120.id)).toBe('s5.1.20');
+    expect(lessonForTopic('s5.1.20')?.id).toBe('5-1-20');
+    const visuals = visualsFor(v5120.id);
+    const screens = lessonScreens(v5120, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5120, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5120.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5120.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture, and every example on pages 3, 5 and 6 has one.
+    const pages = visuals?.pages ?? {};
+    expect(v5120.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK006', 'BLOCK007']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.1.19 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5119.id)).toBe('s5.1.19');
+    expect(lessonForTopic('s5.1.19')?.id).toBe('5-1-19');
+    const visuals = visualsFor(v5119.id);
+    const screens = lessonScreens(v5119, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5119, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5119.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5119.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 5 have a picture, and page 6's rule example has one.
+    const pages = visuals?.pages ?? {};
+    expect(v5119.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK008']);
+    expect(visuals?.comparisonArt).toBeUndefined();
+  });
+
+  it('fits lesson 5.1.18 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5118.id)).toBe('s5.1.18');
+    expect(lessonForTopic('s5.1.18')?.id).toBe('5-1-18');
+    const visuals = visualsFor(v5118.id);
+    const screens = lessonScreens(v5118, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5118, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5118.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5118.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 4 and 5 have a picture, page 3's examples have one each, and so do page 6's two comparison items.
+    const pages = visuals?.pages ?? {};
+    expect(v5118.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004']);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK007']);
+  });
+
+  it('fits lesson 5.1.17 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5117.id)).toBe('s5.1.17');
+    expect(lessonForTopic('s5.1.17')?.id).toBe('5-1-17');
+    const visuals = visualsFor(v5117.id);
+    const screens = lessonScreens(v5117, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5117, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5117.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5117.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture, the examples on pages 3 and 5 have one each, and so do page 6's two
+    // comparison items.
+    const pages = visuals?.pages ?? {};
+    expect(v5117.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK006']);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK007']);
+  });
+
+  it('fits lesson 5.1.16 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5116.id)).toBe('s5.1.16');
+    expect(lessonForTopic('s5.1.16')?.id).toBe('5-1-16');
+    const visuals = visualsFor(v5116.id);
+    const screens = lessonScreens(v5116, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5116, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5116.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5116.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture, page 3's two comparison items have one each, and so do the examples on pages
+    // 5 and 6.
+    const pages = visuals?.pages ?? {};
+    expect(v5116.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK004']);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK006', 'BLOCK007']);
+  });
+
+  it('fits lesson 5.1.15 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5115.id)).toBe('s5.1.15');
+    expect(lessonForTopic('s5.1.15')?.id).toBe('5-1-15');
+    const visuals = visualsFor(v5115.id);
+    const screens = lessonScreens(v5115, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5115, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5115.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5115.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture, and the two examples on pages 3, 5 and 6 have one each.
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v5115.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK006', 'BLOCK007']);
+  });
+
+  it('fits lesson 5.1.14 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5114.id)).toBe('s5.1.14');
+    expect(lessonForTopic('s5.1.14')?.id).toBe('5-1-14');
+    const visuals = visualsFor(v5114.id);
+    const screens = lessonScreens(v5114, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5114, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5114.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5114.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture, page 3's two comparison items have one each, and so do the examples on pages
+    // 5 and 6.
+    const pages = visuals?.pages ?? {};
+    expect(v5114.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    expect(Object.keys(visuals?.comparisonArt ?? {})).toEqual(['BLOCK004']);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK006', 'BLOCK007']);
+  });
+
+  it('fits lesson 5.1.13 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5113.id)).toBe('s5.1.13');
+    expect(lessonForTopic('s5.1.13')?.id).toBe('5-1-13');
+    const visuals = visualsFor(v5113.id);
+    const screens = lessonScreens(v5113, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5113, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5113.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5113.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // No mockup yet: every page is text-only.
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+    expect(Object.keys(visuals?.pages ?? {})).toEqual([]);
+  });
+
+  it('fits lesson 5.1.12 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5112.id)).toBe('s5.1.12');
+    expect(lessonForTopic('s5.1.12')?.id).toBe('5-1-12');
+    const visuals = visualsFor(v5112.id);
+    const screens = lessonScreens(v5112, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5112, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5112.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5112.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 4 have a picture, and the two examples on pages 5 and 6 have one each.
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v5112.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK006', 'BLOCK007']);
+  });
+
+  it('fits lesson 5.1.11 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v5111.id)).toBe('s5.1.11');
+    expect(lessonForTopic('s5.1.11')?.id).toBe('5-1-11');
+    const visuals = visualsFor(v5111.id);
+    const screens = lessonScreens(v5111, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v5111, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v5111.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v5111.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture, and the two examples on pages 5 and 6 have one each.
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v5111.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK006', 'BLOCK007']);
+  });
+
+  it('fits lesson 5.1.9 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v519.id)).toBe('s5.1.09');
+    expect(lessonForTopic('s5.1.09')?.id).toBe('5-1-9');
+    const visuals = visualsFor(v519.id);
+    const screens = lessonScreens(v519, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v519, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v519.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v519.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture, and the two examples on pages 3 and 5 have one each.
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v519.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK006']);
+  });
+
+  it('fits lesson 5.1.8 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v518.id)).toBe('s5.1.08');
+    expect(lessonForTopic('s5.1.08')?.id).toBe('5-1-8');
+    const visuals = visualsFor(v518.id);
+    const screens = lessonScreens(v518, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v518, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v518.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v518.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture, and the two examples on pages 3 and 5 have one each.
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v518.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK006']);
+  });
+
+  it('fits lesson 5.1.7 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v517.id)).toBe('s5.1.07');
+    expect(lessonForTopic('s5.1.07')?.id).toBe('5-1-7');
+    const visuals = visualsFor(v517.id);
+    const screens = lessonScreens(v517, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v517, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v517.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v517.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 4 and 6 have a picture; page 3's two examples and page 5's example have one each.
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v517.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4, 6]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK006']);
+  });
+
+  it('fits lesson 5.1.6 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v516.id)).toBe('s5.1.06');
+    expect(lessonForTopic('s5.1.06')?.id).toBe('5-1-6');
+    const visuals = visualsFor(v516.id);
+    const screens = lessonScreens(v516, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v516, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v516.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v516.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture, and the two examples on pages 3, 5 and 6 have one each.
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v516.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK006', 'BLOCK007']);
+  });
+
+  it('fits lesson 5.1.5 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v515.id)).toBe('s5.1.05');
+    expect(lessonForTopic('s5.1.05')?.id).toBe('5-1-5');
+    const visuals = visualsFor(v515.id);
+    const screens = lessonScreens(v515, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v515, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v515.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v515.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 4 have a picture, and the two examples on pages 5 and 6 have one each.
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v515.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK006', 'BLOCK007']);
+  });
+
+  it('fits lesson 5.1.4 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v514.id)).toBe('s5.1.04');
+    expect(lessonForTopic('s5.1.04')?.id).toBe('5-1-4');
+    const visuals = visualsFor(v514.id);
+    const screens = lessonScreens(v514, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v514, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v514.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v514.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2 and 4 have a picture, and the two examples on pages 3, 5 and 6 have one each.
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v514.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004', 'BLOCK007', 'BLOCK008']);
+  });
+
+  it('fits lesson 5.1.3 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v513.id)).toBe('s5.1.03');
+    expect(lessonForTopic('s5.1.03')?.id).toBe('5-1-3');
+    const visuals = visualsFor(v513.id);
+    const screens = lessonScreens(v513, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v513, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v513.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v513.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 4, 5 and 6 have a picture, and page 3's two examples have one each.
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v513.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4, 5, 6]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004']);
+  });
+
+  it('fits lesson 5.1.2 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v512.id)).toBe('s5.1.02');
+    expect(lessonForTopic('s5.1.02')?.id).toBe('5-1-2');
+    const visuals = visualsFor(v512.id);
+    const screens = lessonScreens(v512, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v512, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v512.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v512.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1, 2, 4 and 5 have a picture, and page 3's two examples have one each.
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v512.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 4, 5]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK004']);
+  });
+
+  it('fits lesson 5.1.1 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v511.id)).toBe('s5.1.01');
+    expect(lessonForTopic('s5.1.01')?.id).toBe('5-1-1');
+    const visuals = visualsFor(v511.id);
+    const screens = lessonScreens(v511, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v511, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v511.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v511.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Page 1 has a picture, and the -ing examples on pages 4 and 5 have one each.
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v511.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1]);
+    expect(Object.keys(visuals?.exampleArt ?? {})).toEqual(['BLOCK005', 'BLOCK006']);
+  });
+
+  it('fits lesson 4.5.23 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v4523.id)).toBe('s4.5.23');
+    expect(lessonForTopic('s4.5.23')?.id).toBe('4-5-23');
+    const visuals = visualsFor(v4523.id);
+    const screens = lessonScreens(v4523, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v4523, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v4523.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE007']);
+    expect(v4523.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012', 'Q013']);
+    // Pages 1 to 7 have a picture; only the recap is text-only.
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v4523.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5, 6, 7]);
+  });
+
+  it('fits lesson 4.5.22 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v4522.id)).toBe('s4.5.22');
+    expect(lessonForTopic('s4.5.22')?.id).toBe('4-5-22');
+    const visuals = visualsFor(v4522.id);
+    const screens = lessonScreens(v4522, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v4522, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v4522.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v4522.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 5 have a picture; the could have / might have page and the recap are text-only.
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v4522.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5]);
+  });
+
+  it('fits lesson 4.5.21 on screens, with a check after each dimension and a longer final check', () => {
+    expect(curriculumTopicId(v4521.id)).toBe('s4.5.21');
+    expect(lessonForTopic('s4.5.21')?.id).toBe('4-5-21');
+    const visuals = visualsFor(v4521.id);
+    const screens = lessonScreens(v4521, visuals);
+    for (const s of screens.filter((x) => x.blockPart === 'all' && x.blocks.some((b) => b.type !== 'text')))
+      expect([s.page.page_number, packedHeight(v4521, s) <= DEFAULT_BUDGET - titleLines(s.page.title) * 37]).toEqual([s.page.page_number, true]);
+    expect(v4521.checkpoints.map((c) => c.afterPageId)).toEqual(['PAGE003', 'PAGE005', 'PAGE006']);
+    expect(v4521.finalCheck?.questionIds).toEqual(['Q008', 'Q009', 'Q010', 'Q011', 'Q012']);
+    // Pages 1 to 5 have a picture; the mockup's page 6 shows another sentence, so it and the recap are text-only.
+    expect(visuals?.exampleArt).toBeUndefined();
+    expect(visuals?.comparisonArt).toBeUndefined();
+    const pages = visuals?.pages ?? {};
+    expect(v4521.pages.filter((p) => pages[p.page_id]?.art).map((p) => p.page_number)).toEqual([1, 2, 3, 4, 5]);
   });
 
   it('fits lesson 4.5.20 on screens, with a check after each dimension and a longer final check', () => {

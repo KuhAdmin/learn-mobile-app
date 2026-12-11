@@ -1,0 +1,652 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-1-15",
+    "title": "Past Participles",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Past Participles",
+    "lesson_summary": "Past participles appear in the perfect tenses and the passive (3.1, 3.4). They also follow an object. Have / get + object + past participle means someone else does the job (had her bike repaired). Find / leave / keep + object + past participle gives the state something is in (found the gate locked). Want / need + object + past participle says what you want done.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use have / get + object + past participle.",
+        "success_criteria": [
+          "Someone else does the job."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use find / leave / keep + object + past participle.",
+        "success_criteria": [
+          "The state something is in."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use want / need + object + past participle.",
+        "success_criteria": [
+          "What you want done."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Have It Done",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Found It Locked",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Want It Done",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Past Participles After Objects",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know past participles in the perfect tenses and the passive (3.1, 3.4). They also follow an object after certain verbs."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Dad had the old sofa taken away.",
+              "highlight": [
+                "had the old sofa taken away"
+              ],
+              "explanation": "Someone else took it."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A past participle can follow an object.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Have or Get Something Done",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Have / get + object + past participle: you arrange for someone else to do the job.",
+          "scope": "Causative",
+          "examples": [
+            {
+              "sentence": "Nisha had her bike repaired at the corner shop.",
+              "highlight": [
+                "had her bike repaired"
+              ],
+              "explanation": "The mechanic repaired it."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Someone else does the job.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 41,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Getting Your Eyes Tested",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "You should get your eyes tested every year.",
+              "highlight": [
+                "get your eyes tested"
+              ],
+              "explanation": "An optician tests them."
+            },
+            {
+              "sentence": "We're having the kitchen painted next week.",
+              "highlight": [
+                "having the kitchen painted"
+              ],
+              "explanation": "Painters will do it."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Arrange it; others do it.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Found the Gate Locked",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Find / leave / keep + object + past participle: the state something is in.",
+          "scope": "State",
+          "examples": [
+            {
+              "sentence": "We found the gate locked when we got home.",
+              "highlight": [
+                "found the gate locked"
+              ],
+              "explanation": "The gate was locked."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The state you find it in.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Keep the Windows Closed",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Please keep the windows closed during the storm.",
+              "highlight": [
+                "keep the windows closed"
+              ],
+              "explanation": "They stay closed."
+            },
+            {
+              "sentence": "Someone left the tap turned on all night.",
+              "highlight": [
+                "left the tap turned on"
+              ],
+              "explanation": "The tap stayed on."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Kept or left that way.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "I Want It Done by Noon",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Want / need / would like + object + past participle: say what you want done.",
+          "scope": "Wishes",
+          "examples": [
+            {
+              "sentence": "I want this room tidied by noon.",
+              "highlight": [
+                "want this room tidied"
+              ],
+              "explanation": "Someone should tidy it."
+            },
+            {
+              "sentence": "The manager needs the report printed today.",
+              "highlight": [
+                "needs the report printed"
+              ],
+              "explanation": "Someone should print it."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Say what you want done.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 50,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Participles After Objects: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Have / get + object + past participle: someone else does it.",
+            "Find / leave / keep + object + past participle: a state.",
+            "Want / need + object + past participle: what you want done."
+          ]
+        }
+      ],
+      "key_takeaway": "Arrange it, find it, want it.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 46,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "What does 'Asha had her hair cut' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "A hairdresser cut Asha's hair."
+        },
+        {
+          "option_id": "B",
+          "text": "Asha cut her own hair."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Have + object + past participle: someone else did it."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: We need to get the car ___.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "serviced"
+        },
+        {
+          "option_id": "B",
+          "text": "service"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Get + object + past participle."
+    },
+    {
+      "question_id": "Q003",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Fix the sentence: I had my watch fix last week.",
+      "original_sentence": "I had my watch fix last week.",
+      "corrected_sentence": "I had my watch fixed last week.",
+      "explanation": "Use the past participle: fixed."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Leave the oven ___ until I come.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "switched off"
+        },
+        {
+          "option_id": "B",
+          "text": "switch off"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Leave + object + past participle."
+    },
+    {
+      "question_id": "Q005",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the past participle in: 'We found the window smashed.'",
+      "target": "The past participle.",
+      "accepted_answers": [
+        "smashed"
+      ],
+      "explanation": "Found + object + smashed."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: I want these boxes ___ by Friday.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "moved"
+        },
+        {
+          "option_id": "B",
+          "text": "move"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Want + object + past participle."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In 'She needs the dress shortened', she will shorten it herself.",
+      "correct_answer": false,
+      "explanation": "Someone else should shorten it."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: Where did you get your photo ___?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "taken"
+        },
+        {
+          "option_id": "B",
+          "text": "take"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Get + object + past participle."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sentence says someone else did the job?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Raj had his teeth checked."
+        },
+        {
+          "option_id": "B",
+          "text": "Raj checked his teeth."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Had + object + checked."
+    },
+    {
+      "question_id": "Q010",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the past participle in: 'Keep your phone switched off in class.'",
+      "target": "The past participle.",
+      "accepted_answers": [
+        "switched off",
+        "switched"
+      ],
+      "explanation": "Switched off."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Find + object + past participle describes the state something was in.",
+      "correct_answer": true,
+      "explanation": "Found the gate locked."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: The coach wants the kit ___ before the match.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "packed"
+        },
+        {
+          "option_id": "B",
+          "text": "pack"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Want + object + past participle."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Have It Done",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Found It Locked",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Want It Done",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Past Participles: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Perfect tenses and the passive",
+        "reason": "Taught in 3.1 and 3.4.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Get stuck, get lost",
+        "reason": "Taught in 3.4.13.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "Past participles as adjectives",
+        "reason": "Taught in 5-1-16.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}
