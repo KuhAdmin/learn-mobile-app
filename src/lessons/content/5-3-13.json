@@ -1,0 +1,645 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-3-13",
+    "title": "Squinting Modifiers",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Squinting Modifiers",
+    "lesson_summary": "A misplaced modifier describes the wrong word (5-3-11). A squinting modifier sits between two words and could describe either (People who exercise often live longer: often exercise, or often live longer?). Fix it by moving the adverb clearly next to one verb. A time phrase between two clauses can squint too: move it, or add that.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Spot a squinting modifier.",
+        "success_criteria": [
+          "It could describe two words."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Fix an adverb between two verbs.",
+        "success_criteria": [
+          "Move it next to one verb."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Fix a time phrase between two clauses.",
+        "success_criteria": [
+          "Move it, or add that."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Looking Both Ways",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Between Two Verbs",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Between Two Clauses",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "A Modifier Looking Two Ways",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "A misplaced modifier describes the wrong word (5-3-11). A squinting modifier sits between two words and could describe either."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "People who exercise often live longer.",
+              "highlight": [
+                "often"
+              ],
+              "explanation": "Often exercise, or often live longer?"
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A squinting modifier could describe two things.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Looking Both Ways",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "A squinting modifier sits between two words it could describe, so the meaning is unclear.",
+          "scope": "Squinting",
+          "examples": [
+            {
+              "sentence": "Eating sweets quickly makes me feel sick.",
+              "highlight": [
+                "quickly"
+              ],
+              "explanation": "Eating quickly, or quickly feel sick?"
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Between two words, unclear which.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Two Possible Meanings",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Students who revise regularly get good marks.",
+              "highlight": [
+                "regularly"
+              ],
+              "explanation": "Regularly revise, or regularly get good marks?"
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Ask which word it belongs to.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 23,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Fix It: Move the Adverb",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Move the adverb so it sits clearly with one verb.",
+          "scope": "Fix one",
+          "examples": [
+            {
+              "sentence": "People who often exercise live longer.",
+              "highlight": [
+                "often exercise"
+              ],
+              "explanation": "Now it clearly goes with exercise."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Put the adverb clearly with one verb.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 36,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Clearly With One Verb",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Eating sweets makes me feel sick quickly.",
+              "highlight": [
+                "feel sick quickly"
+              ],
+              "explanation": "Now it goes with feel sick."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Before or after, but clear.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 22,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Said on Monday She Would Call",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "A time phrase between two clauses can squint. Move it, or add that to show which clause it belongs to.",
+          "scope": "Time phrases",
+          "examples": [
+            {
+              "sentence": "On Monday, Mum said she would call.",
+              "highlight": [
+                "On Monday, Mum said"
+              ],
+              "explanation": "Monday is when she said it."
+            },
+            {
+              "sentence": "Mum said that she would call on Monday.",
+              "highlight": [
+                "call on Monday"
+              ],
+              "explanation": "Monday is when she will call."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Time phrases can squint too.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 60,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Squinting Modifiers: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "A squinting modifier could describe two words.",
+            "Move the adverb next to one verb.",
+            "Move a time phrase, or add that."
+          ]
+        }
+      ],
+      "key_takeaway": "Look both ways, then move it.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which word squints in 'Children who swim often sleep well'?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "often"
+        },
+        {
+          "option_id": "B",
+          "text": "sleep"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Often swim, or often sleep well?"
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "A squinting modifier sits between two words it could describe.",
+      "correct_answer": true,
+      "explanation": "People who exercise often live longer."
+    },
+    {
+      "question_id": "Q003",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sentence has a squinting modifier?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Workers who rest rarely make mistakes."
+        },
+        {
+          "option_id": "B",
+          "text": "Workers who rarely rest make mistakes."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Rarely sits between rest and make."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which sentence clearly means they exercise often?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "People who often exercise sleep better."
+        },
+        {
+          "option_id": "B",
+          "text": "People who exercise often sleep better."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Often sits with exercise."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Moving the adverb can fix a squinting modifier.",
+      "correct_answer": true,
+      "explanation": "People who often exercise."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which clearly means the call will be on Friday?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Raj said that he would call on Friday."
+        },
+        {
+          "option_id": "B",
+          "text": "Raj said on Friday he would call."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "On Friday sits with call."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which clearly means Raj spoke on Friday?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "On Friday, Raj said he would call."
+        },
+        {
+          "option_id": "B",
+          "text": "Raj said he would call on Friday."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "On Friday sits with said."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sentence has a squinting modifier?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Writing letters slowly improves your handwriting."
+        },
+        {
+          "option_id": "B",
+          "text": "Writing letters improves your handwriting slowly."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Slowly sits between writing and improves."
+    },
+    {
+      "question_id": "Q009",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the squinting word in: 'Students who study often do well.'",
+      "target": "The squinting word.",
+      "accepted_answers": [
+        "often"
+      ],
+      "explanation": "Often."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Adding that can help fix a squinting time phrase.",
+      "correct_answer": true,
+      "explanation": "Mum said that she would call on Monday."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which clearly means the teacher spoke yesterday?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Yesterday the teacher said the test was cancelled."
+        },
+        {
+          "option_id": "B",
+          "text": "The teacher said the test was cancelled yesterday."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Yesterday sits with said."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which clearly links rarely with complain?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Customers who rarely complain get good service."
+        },
+        {
+          "option_id": "B",
+          "text": "Customers who complain rarely get good service."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Rarely sits right before complain."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Looking Both Ways",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Between Two Verbs",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Between Two Clauses",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Squinting Modifiers: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Misplaced modifiers",
+        "reason": "Taught in 5-3-11.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Adverb position",
+        "reason": "Taught in 2.2.14.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Ambiguous modifiers",
+        "reason": "Taught in 5-3-14.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

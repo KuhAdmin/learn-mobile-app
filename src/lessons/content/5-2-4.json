@@ -1,0 +1,662 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-2-4",
+    "title": "Superlative Degree",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Superlative Degree",
+    "lesson_summary": "The superlative picks one from a group, with the before it (the highest waterfall). After a superlative, use in + a place or group (the best singer in the choir) and of + a number or a period (the coldest day of the year). One of the + superlative + plural noun puts something among the top few.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use the + superlative.",
+        "success_criteria": [
+          "The highest, the most famous."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use in or of after a superlative.",
+        "success_criteria": [
+          "In + place or group; of + number or period."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use one of the + superlative + plural noun.",
+        "success_criteria": [
+          "One of the funniest films."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "The + Superlative",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "In or Of",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "One of the",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "The Top of the Group",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "The comparative weighs two things (5-2-3). The superlative picks one out of a group."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Leela is the youngest player in the squad.",
+              "highlight": [
+                "the youngest player in the squad"
+              ],
+              "explanation": "One from the group."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The superlative picks one from many.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "The + Superlative",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Use the before a superlative: the highest, the most famous.",
+          "scope": "Article",
+          "examples": [
+            {
+              "sentence": "This is the highest waterfall in the state.",
+              "highlight": [
+                "the highest waterfall"
+              ],
+              "explanation": "The + superlative."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Superlatives take the.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 28,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "The Most Famous Temple",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Madurai has the most famous temple in the south.",
+              "highlight": [
+                "the most famous temple"
+              ],
+              "explanation": "The + most + adjective."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK005",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Rohan is tallest boy in our class.",
+            "correct": "Rohan is the tallest boy in our class.",
+            "reason": "A superlative needs the."
+          },
+          "related_learning_objective_ids": [
+            "OBJ001"
+          ]
+        }
+      ],
+      "key_takeaway": "Short or long, it takes the.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "In the Choir, Of the Three",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "rule",
+          "rule_id": "RULE006",
+          "rule_text": "After a superlative, use in + a place or group (in the class, in India) and of + a number or a period (of the three, of the year).",
+          "scope": "In or of",
+          "examples": [
+            {
+              "sentence": "Asha is the best singer in the choir.",
+              "highlight": [
+                "the best singer in the choir"
+              ],
+              "explanation": "In + a group."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "In for places and groups; of for numbers.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 58,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "The Coldest Day of the Year",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Yesterday was the coldest day of the year.",
+              "highlight": [
+                "the coldest day of the year"
+              ],
+              "explanation": "Of + a period."
+            },
+            {
+              "sentence": "Of the three puppies, Bruno is the calmest.",
+              "highlight": [
+                "Of the three puppies",
+                "the calmest"
+              ],
+              "explanation": "Of + a number."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Of for a period or a number.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "One of the Funniest Films",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "rule",
+          "rule_id": "RULE008",
+          "rule_text": "One of the + superlative + plural noun says something is among the top few.",
+          "scope": "One of",
+          "examples": [
+            {
+              "sentence": "It's one of the funniest films I've seen.",
+              "highlight": [
+                "one of the funniest films"
+              ],
+              "explanation": "Films is plural."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK009",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Goa is one of the most beautiful place in India.",
+            "correct": "Goa is one of the most beautiful places in India.",
+            "reason": "After one of the, use a plural noun."
+          },
+          "related_learning_objective_ids": [
+            "OBJ003"
+          ]
+        }
+      ],
+      "key_takeaway": "One of the + superlative + plural.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 68,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Superlative Degree: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK010",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "The + superlative picks one from a group.",
+            "In + a place or group; of + a number or a period.",
+            "One of the + superlative + plural noun."
+          ]
+        }
+      ],
+      "key_takeaway": "The, in or of, and one of.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: Mount Everest is ___ mountain in the world.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "the highest"
+        },
+        {
+          "option_id": "B",
+          "text": "highest"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The + superlative."
+    },
+    {
+      "question_id": "Q002",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Fix the sentence: This is most exciting game ever.",
+      "original_sentence": "This is most exciting game ever.",
+      "corrected_sentence": "This is the most exciting game ever.",
+      "explanation": "Add the."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "A superlative usually takes the.",
+      "correct_answer": true,
+      "explanation": "The highest waterfall."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: She is the cleverest student ___ the class.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "in"
+        },
+        {
+          "option_id": "B",
+          "text": "of"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "In + a group."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: It was the happiest day ___ my life.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "of"
+        },
+        {
+          "option_id": "B",
+          "text": "than"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Of + a period."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: Delhi is one of the biggest ___ in India.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "cities"
+        },
+        {
+          "option_id": "B",
+          "text": "city"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A plural noun after one of the."
+    },
+    {
+      "question_id": "Q007",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Identify the plural noun in: 'Mr Rao is one of the kindest teachers here.'",
+      "target": "The plural noun.",
+      "accepted_answers": [
+        "teachers"
+      ],
+      "explanation": "Teachers."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: That was ___ test of the term.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "the toughest"
+        },
+        {
+          "option_id": "B",
+          "text": "toughest"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The + superlative."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Ravi is the shortest ___ the four brothers.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "of"
+        },
+        {
+          "option_id": "B",
+          "text": "in"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Of + a number."
+    },
+    {
+      "question_id": "Q010",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Fix the sentence: Cricket is one of the most popular sport in India.",
+      "original_sentence": "Cricket is one of the most popular sport in India.",
+      "corrected_sentence": "Cricket is one of the most popular sports in India.",
+      "explanation": "A plural noun after one of the."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "We say 'the tallest of the class'.",
+      "correct_answer": false,
+      "explanation": "In the class."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sentence uses the superlative correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "This is the oldest house on our street."
+        },
+        {
+          "option_id": "B",
+          "text": "This is oldest house on our street."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The + superlative."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check The + Superlative",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check In or Of",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check One of the",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Superlative Degree: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Comparative degree",
+        "reason": "Taught in 5-2-3.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Forming superlatives",
+        "reason": "Taught in 5-2-5 to 5-2-8.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "Double superlatives",
+        "reason": "Taught in 5-2-18.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

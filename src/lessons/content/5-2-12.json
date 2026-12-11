@@ -1,0 +1,641 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-2-12",
+    "title": "So...As",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "So...As",
+    "lesson_summary": "Not so … as means the same as not as … as (5-2-11), in a more formal style (The castle is not so old as the temple). So … as is used only after not; positive sentences take as … as. Not so much X as Y says that Y describes something better than X (not so much a shop as a museum).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use not so … as.",
+        "success_criteria": [
+          "A formal not as … as."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use so … as only in negatives.",
+        "success_criteria": [
+          "Positive sentences take as … as."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use not so much X as Y.",
+        "success_criteria": [
+          "Y fits better."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Not So … As",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Only in Negatives",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Not So Much … As",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE005",
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "An Older Way to Compare",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know not as … as (5-2-11). Not so … as means the same, in a more formal style."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The exam was not so difficult as we feared.",
+              "highlight": [
+                "not so difficult as"
+              ],
+              "explanation": "Formal: not as difficult as."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "So … as is the formal cousin.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 45,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Not So + Adjective + As",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Not so … as means not as … as. It sounds formal or old-fashioned.",
+          "scope": "Formal style",
+          "examples": [
+            {
+              "sentence": "The castle is not so old as the temple.",
+              "highlight": [
+                "not so old as the temple"
+              ],
+              "explanation": "The temple is older."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Formal, the same meaning.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Not So Harsh as Last Winter",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "This winter is not so harsh as the last.",
+              "highlight": [
+                "not so harsh as the last"
+              ],
+              "explanation": "Last winter was harsher."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A formal not as.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 23,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Only After Not",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "So … as is used only in negative sentences. Positive sentences and questions take as … as.",
+          "scope": "Negatives only",
+          "examples": [
+            {
+              "sentence": "Is the new hall as large as the old one?",
+              "highlight": [
+                "as large as the old one"
+              ],
+              "explanation": "A question takes as … as."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK006",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "My sister is so tall as me.",
+            "correct": "My sister is as tall as me.",
+            "reason": "Positive sentences take as … as, not so … as."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "No so … as in positive sentences.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 69,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Not So Much a Shop as a Museum",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Not so much X as Y says that Y describes something better than X.",
+          "scope": "A better word",
+          "examples": [
+            {
+              "sentence": "It's not so much a shop as a museum.",
+              "highlight": [
+                "not so much a shop as a museum"
+              ],
+              "explanation": "Museum fits better."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The second word fits better.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 42,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Not So Much Angry as Hurt",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Priya wasn't so much angry as hurt.",
+              "highlight": [
+                "so much angry as hurt"
+              ],
+              "explanation": "Hurt is the better word."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Choose the truer word.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 22,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "So … As: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Not so … as: a formal not as … as.",
+            "So … as only after not; otherwise as … as.",
+            "Not so much X as Y: Y fits better."
+          ]
+        }
+      ],
+      "key_takeaway": "Formal, negative, and a better word.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "What does 'The flat is not so big as the house' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The house is bigger."
+        },
+        {
+          "option_id": "B",
+          "text": "The flat is bigger."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Not so … as = not as … as."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose the formal sentence.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The river is not so wide as the lake."
+        },
+        {
+          "option_id": "B",
+          "text": "The river is not wide like the lake."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Not so … as."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Not so … as means the same as not as … as.",
+      "correct_answer": true,
+      "explanation": "It is just more formal."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which sentence is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Raj is as strong as his uncle."
+        },
+        {
+          "option_id": "B",
+          "text": "Raj is so strong as his uncle."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Positive sentences take as … as."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "So … as can be used in positive sentences.",
+      "correct_answer": false,
+      "explanation": "Only after not."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "What does 'He's not so much a teacher as a friend' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Friend describes him better than teacher."
+        },
+        {
+          "option_id": "B",
+          "text": "He is not a friend."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Y fits better."
+    },
+    {
+      "question_id": "Q007",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Identify the better description in: 'It was not so much a meal as a feast.'",
+      "target": "The better description.",
+      "accepted_answers": [
+        "a feast",
+        "feast"
+      ],
+      "explanation": "A feast."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: The second talk was not ___ long as the first.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "so"
+        },
+        {
+          "option_id": "B",
+          "text": "such"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Not so … as."
+    },
+    {
+      "question_id": "Q009",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Fix the sentence: This bag is so heavy as that one.",
+      "original_sentence": "This bag is so heavy as that one.",
+      "corrected_sentence": "This bag is as heavy as that one.",
+      "explanation": "Positive sentences take as … as."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "What does 'The film was not so much scary as sad' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Sad describes it better than scary."
+        },
+        {
+          "option_id": "B",
+          "text": "It was very scary."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Y fits better."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "'Not so much X as Y' says Y fits better.",
+      "correct_answer": true,
+      "explanation": "Not so much a shop as a museum."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sounds more formal?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The town is not so busy as the city."
+        },
+        {
+          "option_id": "B",
+          "text": "The town isn't as busy as the city."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Not so … as is formal."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Not So … As",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Only in Negatives",
+        "after_page_id": "PAGE004",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Not So Much … As",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "So … As: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Not as … as",
+        "reason": "Taught in 5-2-11.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "So … that",
+        "reason": "Taught in 4.4.14.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "As … as",
+        "reason": "Taught in 5-2-10.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

@@ -1,0 +1,662 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-2-24",
+    "title": "Common Errors in Comparison",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Common Errors in Comparison",
+    "lesson_summary": "Six common slips in comparisons, each with a quick fix: one marker only (taller, not more taller); much or far, not very, before a comparative; than, not then; as … as, not as … than; older than, not elder than; and fewer with nouns you can count.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use one comparison marker.",
+        "success_criteria": [
+          "Not more taller or very taller."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use the right partner word.",
+        "success_criteria": [
+          "Than, not then; as … as, not as … than."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Choose the right word.",
+        "success_criteria": [
+          "Older than; fewer students."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 8
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Doubled Markers",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Wrong Partner Word",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Wrong Word Choice",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006",
+        "PAGE007"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Six Comparison Slips",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "These six slips are common in comparisons. Each has a quick fix."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Your idea is much better than mine.",
+              "highlight": [
+                "much better than mine"
+              ],
+              "explanation": "Correct: one marker, much, and than."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Check the marker, the partner and the word.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 36,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Not More Taller",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Aman is more taller than me.",
+            "correct": "Aman is taller than me.",
+            "reason": "Taller already compares; don't add more."
+          },
+          "related_learning_objective_ids": [
+            "OBJ001"
+          ]
+        }
+      ],
+      "key_takeaway": "-er or more, not both.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 25,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Not Very Bigger",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "The new hall is very bigger.",
+            "correct": "The new hall is much bigger.",
+            "reason": "Very doesn't go with a comparative; use much or far."
+          },
+          "related_learning_objective_ids": [
+            "OBJ001"
+          ]
+        }
+      ],
+      "key_takeaway": "Much or far, not very.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Than, Not Then",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "My sister is older then me.",
+            "correct": "My sister is older than me.",
+            "reason": "Then is about time; than compares."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "Compare with than.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 24,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "As … As, Not As … Than",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "This box is as heavy than that one.",
+            "correct": "This box is as heavy as that one.",
+            "reason": "As … as stays together."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "As pairs with as.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Older Than, Not Elder Than",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Ravi is elder than Sunil.",
+            "correct": "Ravi is older than Sunil.",
+            "reason": "Elder only goes before a family noun."
+          },
+          "related_learning_objective_ids": [
+            "OBJ003"
+          ]
+        }
+      ],
+      "key_takeaway": "Elder never takes than.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 26,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Fewer Students, Not Less Students",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Less students came today.",
+            "correct": "Fewer students came today.",
+            "reason": "Students can be counted, so use fewer."
+          },
+          "related_learning_objective_ids": [
+            "OBJ003"
+          ]
+        }
+      ],
+      "key_takeaway": "Count it: fewer.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 23,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE008",
+      "page_number": 8,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Comparison Errors: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "One marker: taller, not more taller; much bigger, not very bigger.",
+            "Than, not then; as … as, not as … than.",
+            "Older than, not elder than; fewer + countable nouns."
+          ]
+        }
+      ],
+      "key_takeaway": "Six slips, fixed.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 36,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Fix the sentence: This road is more wider than that one.",
+      "original_sentence": "This road is more wider than that one.",
+      "corrected_sentence": "This road is wider than that one.",
+      "explanation": "One marker only."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The test was much easier."
+        },
+        {
+          "option_id": "B",
+          "text": "The test was very easier."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Much, not very."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "'More happier' is correct.",
+      "correct_answer": false,
+      "explanation": "One marker only: happier."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: A lion is stronger ___ a dog.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "than"
+        },
+        {
+          "option_id": "B",
+          "text": "then"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Than compares."
+    },
+    {
+      "question_id": "Q005",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Fix the sentence: Your bag is as big than mine.",
+      "original_sentence": "Your bag is as big than mine.",
+      "corrected_sentence": "Your bag is as big as mine.",
+      "explanation": "As … as stays together."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: My cousin is two years ___ than me.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "older"
+        },
+        {
+          "option_id": "B",
+          "text": "elder"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Older + than."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: ___ trains run on Sundays.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Fewer"
+        },
+        {
+          "option_id": "B",
+          "text": "Less"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Trains can be counted."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Tea is cheaper than coffee."
+        },
+        {
+          "option_id": "B",
+          "text": "Tea is more cheaper than coffee."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "One marker only."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Today is far colder."
+        },
+        {
+          "option_id": "B",
+          "text": "Today is very colder."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Far, not very."
+    },
+    {
+      "question_id": "Q010",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Fix the sentence: Rahul runs quicker then his friends.",
+      "original_sentence": "Rahul runs quicker then his friends.",
+      "corrected_sentence": "Rahul runs quicker than his friends.",
+      "explanation": "Than compares."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Mira is as tall as Leela."
+        },
+        {
+          "option_id": "B",
+          "text": "Mira is as tall than Leela."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "As … as."
+    },
+    {
+      "question_id": "Q012",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Elder can go before a family noun such as sister or brother.",
+      "correct_answer": true,
+      "explanation": "Elder before a family noun."
+    },
+    {
+      "question_id": "Q013",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Fix the sentence: There were less buses today.",
+      "original_sentence": "There were less buses today.",
+      "corrected_sentence": "There were fewer buses today.",
+      "explanation": "Buses can be counted."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Doubled Markers",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Wrong Partner Word",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Wrong Word Choice",
+        "after_page_id": "PAGE007",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Comparison Errors: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012",
+        "Q013"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Double comparatives",
+        "reason": "Taught in 5-2-17.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Much, far and even",
+        "reason": "Taught in 5-2-16.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Fewer or less",
+        "reason": "Taught in 5-2-21.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

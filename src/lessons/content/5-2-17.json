@@ -1,0 +1,640 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-2-17",
+    "title": "Double Comparatives",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Double Comparatives",
+    "lesson_summary": "A comparative + and + the same comparative shows steady change (colder and colder). With long adjectives, repeat more: more and more expensive. A comparison takes only one marker: better, not more better; taller, not more taller.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use comparative + and + comparative.",
+        "success_criteria": [
+          "Steady change."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use more and more + long adjective.",
+        "success_criteria": [
+          "More and more expensive."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use only one comparison marker.",
+        "success_criteria": [
+          "Not more better."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Colder and Colder",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "More and More",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "One Marker Only",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Change That Keeps Going",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "Comparatives compare two things (5-2-3). Repeating a comparative shows something changing step by step."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "After sunset, the sky grew darker and darker.",
+              "highlight": [
+                "darker and darker"
+              ],
+              "explanation": "Steady change."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Repeat the comparative for steady change.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 34,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Colder and Colder",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Comparative + and + the same comparative shows something changing steadily.",
+          "scope": "Steady change",
+          "examples": [
+            {
+              "sentence": "In December the nights get colder and colder.",
+              "highlight": [
+                "colder and colder"
+              ],
+              "explanation": "Colder each week."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Comparative + and + comparative.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Bigger and Bigger",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Our puppy is getting bigger and bigger.",
+              "highlight": [
+                "bigger and bigger"
+              ],
+              "explanation": "Growing steadily."
+            },
+            {
+              "sentence": "The queue grew longer and longer.",
+              "highlight": [
+                "longer and longer"
+              ],
+              "explanation": "Growing steadily."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A gradual change, step by step.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 26,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "More and More Expensive",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "With long adjectives, repeat more: more and more + adjective.",
+          "scope": "Long adjectives",
+          "examples": [
+            {
+              "sentence": "Train tickets are getting more and more expensive.",
+              "highlight": [
+                "more and more expensive"
+              ],
+              "explanation": "Not expensiver and expensiver."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Long words repeat more.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "More and More Popular",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The new café is becoming more and more popular.",
+              "highlight": [
+                "more and more popular"
+              ],
+              "explanation": "Steadily more popular."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK007",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "The story got more exciting and more exciting.",
+            "correct": "The story got more and more exciting.",
+            "reason": "Repeat more, not the whole adjective."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "Repeat more, say the adjective once.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Not More Better",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "rule",
+          "rule_id": "RULE008",
+          "rule_text": "Use only one marker: -er or more, never both. Say better, not more better; simpler, not more simpler.",
+          "scope": "One marker",
+          "examples": [
+            {
+              "sentence": "This version of the game is simpler.",
+              "highlight": [
+                "simpler"
+              ],
+              "explanation": "Not more simpler."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK009",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Rahul feels more better today.",
+            "correct": "Rahul feels better today.",
+            "reason": "Better is already a comparative; don't add more."
+          },
+          "related_learning_objective_ids": [
+            "OBJ003"
+          ]
+        }
+      ],
+      "key_takeaway": "One comparison marker is enough.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 55,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Double Comparatives: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK010",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Comparative + and + comparative: steady change.",
+            "More and more + long adjective.",
+            "One marker only: not more better."
+          ]
+        }
+      ],
+      "key_takeaway": "Repeat for change, never double up.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 28,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: The sound got ___.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "louder and louder"
+        },
+        {
+          "option_id": "B",
+          "text": "loud and louder"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The same comparative, repeated."
+    },
+    {
+      "question_id": "Q002",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the double comparative in: 'The river grew wider and wider.'",
+      "target": "The double comparative.",
+      "accepted_answers": [
+        "wider and wider"
+      ],
+      "explanation": "Wider and wider."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Colder and colder shows steady change.",
+      "correct_answer": true,
+      "explanation": "Colder each week."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: The roads are getting ___.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "more and more crowded"
+        },
+        {
+          "option_id": "B",
+          "text": "crowdeder and crowdeder"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Repeat more."
+    },
+    {
+      "question_id": "Q005",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Fix the sentence: The film got more boring and more boring.",
+      "original_sentence": "The film got more boring and more boring.",
+      "corrected_sentence": "The film got more and more boring.",
+      "explanation": "Repeat more, not the adjective."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which sentence is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "My cough is worse today."
+        },
+        {
+          "option_id": "B",
+          "text": "My cough is more worse today."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Worse is already a comparative."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "'More taller' is correct English.",
+      "correct_answer": false,
+      "explanation": "One marker only: taller."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: The balloon got ___ until it burst.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "bigger and bigger"
+        },
+        {
+          "option_id": "B",
+          "text": "more bigger"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Steady change."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Online shopping is becoming ___.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "more and more common"
+        },
+        {
+          "option_id": "B",
+          "text": "commoner and more common"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "More and more + adjective."
+    },
+    {
+      "question_id": "Q010",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Fix the sentence: This mattress is more softer than the old one.",
+      "original_sentence": "This mattress is more softer than the old one.",
+      "corrected_sentence": "This mattress is softer than the old one.",
+      "explanation": "One marker only."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "With long adjectives, repeat more: more and more famous.",
+      "correct_answer": true,
+      "explanation": "Repeat more."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the phrase that shows steady change in: 'The questions got trickier and trickier.'",
+      "target": "The phrase.",
+      "accepted_answers": [
+        "trickier and trickier"
+      ],
+      "explanation": "Trickier and trickier."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Colder and Colder",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check More and More",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check One Marker Only",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Double Comparatives: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Comparative degree",
+        "reason": "Taught in 5-2-3.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Double superlatives",
+        "reason": "Taught in 5-2-18.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "The more … the more",
+        "reason": "Taught in 5-2-15.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

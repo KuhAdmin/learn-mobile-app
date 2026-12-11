@@ -1,0 +1,651 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-2-3",
+    "title": "Comparative Degree",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Comparative Degree",
+    "lesson_summary": "Than can start a full clause (4.4.17). The comparative + than compares two people or things (wider than the canal). After than, everyday speech uses an object pronoun (taller than me); careful English uses a subject pronoun + verb (taller than I am). When the other thing is clear, the comparative stands alone (It's cheaper).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Compare two things with the comparative + than.",
+        "success_criteria": [
+          "Wider than the canal."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Choose than me or than I am.",
+        "success_criteria": [
+          "Speech, or careful English."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Drop than when the other thing is clear.",
+        "success_criteria": [
+          "It is cheaper."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Comparative + Than",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Than Me or Than I Am",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "No Than Needed",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Comparing Two Things",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know than can start a full clause, and than I do (4.4.17, 3.2.12). Here is the comparative itself."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "My scooter is newer than my brother's.",
+              "highlight": [
+                "newer than my brother's"
+              ],
+              "explanation": "Two scooters."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The comparative weighs two things.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 36,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Comparative + Than",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Use the comparative + than to compare two people or things.",
+          "scope": "Two things",
+          "examples": [
+            {
+              "sentence": "The river is wider than the canal.",
+              "highlight": [
+                "wider than the canal"
+              ],
+              "explanation": "River and canal."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Than names the other thing.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 31,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Sweeter Than the Guavas",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "These mangoes are sweeter than the guavas.",
+              "highlight": [
+                "sweeter than the guavas"
+              ],
+              "explanation": "Mangoes and guavas."
+            },
+            {
+              "sentence": "Rina's essay was shorter than mine.",
+              "highlight": [
+                "shorter than mine"
+              ],
+              "explanation": "Two essays."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Mangoes against guavas.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 25,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Than Me or Than I Am?",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "After than, everyday speech uses an object pronoun (than me). Careful English uses a subject pronoun + verb (than I am).",
+          "scope": "Pronouns",
+          "examples": [
+            {
+              "sentence": "Kunal is taller than me.",
+              "highlight": [
+                "taller than me"
+              ],
+              "explanation": "Everyday speech."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Object pronoun in speech; full clause in writing.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Taller Than I Am",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Kunal is taller than I am.",
+              "highlight": [
+                "taller than I am"
+              ],
+              "explanation": "Careful English."
+            },
+            {
+              "sentence": "She swims better than he does.",
+              "highlight": [
+                "better than he does"
+              ],
+              "explanation": "Subject + verb."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Add the verb in careful English.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 27,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "No Than Needed",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "When the other thing is already clear, the comparative can stand alone.",
+          "scope": "Context",
+          "examples": [
+            {
+              "sentence": "Try the blue shirt. It's cheaper.",
+              "highlight": [
+                "cheaper"
+              ],
+              "explanation": "Cheaper than the other shirt."
+            },
+            {
+              "sentence": "Can you speak louder, please?",
+              "highlight": [
+                "louder"
+              ],
+              "explanation": "Louder than now."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Leave out than when it's clear.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 41,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Comparative Degree: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Comparative + than for two things.",
+            "Than me in speech; than I am in careful English.",
+            "Leave out than when the other thing is clear."
+          ]
+        }
+      ],
+      "key_takeaway": "Two things, pronouns, and a dropped than.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 35,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: A bus is ___ than a car.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "bigger"
+        },
+        {
+          "option_id": "B",
+          "text": "biggest"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Two things."
+    },
+    {
+      "question_id": "Q002",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the comparative phrase in: 'Delhi is hotter than Shimla in June.'",
+      "target": "The comparative phrase.",
+      "accepted_answers": [
+        "hotter than shimla",
+        "hotter"
+      ],
+      "explanation": "Hotter than Shimla."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "The comparative is used to compare two things.",
+      "correct_answer": true,
+      "explanation": "Wider than the canal."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is careful English?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Anu is quicker than I am."
+        },
+        {
+          "option_id": "B",
+          "text": "Anu is quicker than am I."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Subject + verb after than."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "'Raj is older than me' is fine in everyday speech.",
+      "correct_answer": true,
+      "explanation": "An object pronoun after than."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In 'This road is shorter', what is it compared with?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "another road that is clear from context"
+        },
+        {
+          "option_id": "B",
+          "text": "nothing at all"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The other thing is clear."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: Turn the music down; it needs to be ___.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "quieter"
+        },
+        {
+          "option_id": "B",
+          "text": "quietest"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Quieter than now."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: An elephant is ___ than a horse.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "heavier"
+        },
+        {
+          "option_id": "B",
+          "text": "heaviest"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Two animals."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose the careful form: My cousin earns more than ___.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "I do"
+        },
+        {
+          "option_id": "B",
+          "text": "me do"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Subject + verb."
+    },
+    {
+      "question_id": "Q010",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Identify the comparative in: 'Let's take the other path; it's safer.'",
+      "target": "The comparative.",
+      "accepted_answers": [
+        "safer"
+      ],
+      "explanation": "Safer than this path."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "After than, careful English can add a verb: than she is.",
+      "correct_answer": true,
+      "explanation": "Subject + verb."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sentence compares two things?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Your idea is smarter than mine."
+        },
+        {
+          "option_id": "B",
+          "text": "Your idea is smart."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Comparative + than."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Comparative + Than",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Than Me or Than I Am",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check No Than Needed",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Comparative Degree: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Than + a clause",
+        "reason": "Taught in 4.4.17.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Forming comparatives",
+        "reason": "Taught in 5-2-5, 5-2-7 and 5-2-8.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "Than I do",
+        "reason": "Taught in 3.2.12.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

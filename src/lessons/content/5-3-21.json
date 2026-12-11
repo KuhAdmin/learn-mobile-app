@@ -1,0 +1,643 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-3-21",
+    "title": "Inversion for Emphasis",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Inversion for Emphasis",
+    "lesson_summary": "Inversion after never and not only is already known (2.4.14). After a place phrase at the front, the verb can come before the subject (On the hill stood an old temple). After movement words such as down, out and away, the verb comes before a noun subject (Down came the rain), but not before a pronoun (Off they went). So + adjective + be + subject + that gives strong emphasis (So loud was the music that …).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use place phrase + verb + subject.",
+        "success_criteria": [
+          "On the hill stood a temple."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use movement word + verb + noun subject.",
+        "success_criteria": [
+          "Not with a pronoun."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use So + adjective + be + subject + that.",
+        "success_criteria": [
+          "Strong emphasis."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "On the Hill Stood",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Down Came the Rain",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "So Loud Was the Music",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Verb Before Subject for Effect",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know inversion after never and not only (2.4.14). Places, movement words and so can also bring the verb first."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "On the hill stood an old temple.",
+              "highlight": [
+                "On the hill stood an old temple"
+              ],
+              "explanation": "Place, verb, subject."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Inversion adds drama.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 38,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Place + Verb + Subject",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "After a place phrase at the front, the verb can come before the subject, especially with be, stand, sit and lie.",
+          "scope": "Place",
+          "examples": [
+            {
+              "sentence": "In the corner sat a huge grey cat.",
+              "highlight": [
+                "In the corner sat a huge grey cat"
+              ],
+              "explanation": "Place, verb, subject."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A place phrase can pull the verb forward.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 46,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Under the Old Bridge",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Under the old bridge lived a family of otters.",
+              "highlight": [
+                "Under the old bridge lived"
+              ],
+              "explanation": "Place, verb, subject."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Storybook drama.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 18,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Down Came the Rain",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "After down, up, in, out, off or away at the front, the verb can come before a noun subject: Down came the rain.",
+          "scope": "Movement",
+          "examples": [
+            {
+              "sentence": "Out jumped a frog from the bucket.",
+              "highlight": [
+                "Out jumped a frog"
+              ],
+              "explanation": "Movement, verb, subject."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Movement words bring the verb forward.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 44,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Away It Flew",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The kite rose higher, and away it flew.",
+              "highlight": [
+                "away it flew"
+              ],
+              "explanation": "A pronoun: no inversion."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK007",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Off went they to the fair.",
+            "correct": "Off they went to the fair.",
+            "reason": "With a pronoun subject, keep the normal order."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "A pronoun stays before the verb.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 41,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "So Loud Was the Music",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "rule",
+          "rule_id": "RULE008",
+          "rule_text": "So + adjective at the front, then be, then the subject, then that + the result.",
+          "scope": "So",
+          "examples": [
+            {
+              "sentence": "So loud was the music that we couldn't hear ourselves.",
+              "highlight": [
+                "So loud was the music that"
+              ],
+              "explanation": "Strong emphasis on loud."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "So + adjective + be + subject + that.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 45,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Inversion for Emphasis: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Place first: On the hill stood a temple.",
+            "Movement first: Down came the rain; but Off they went.",
+            "So + adjective + be + subject + that."
+          ]
+        }
+      ],
+      "key_takeaway": "Place, movement, so.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 34,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: Beside the door ___ a tall plant.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "stood"
+        },
+        {
+          "option_id": "B",
+          "text": "it stood"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Place, verb, subject."
+    },
+    {
+      "question_id": "Q002",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the subject in: 'At the top of the stairs sat a sleepy dog.'",
+      "target": "The subject.",
+      "accepted_answers": [
+        "a sleepy dog",
+        "sleepy dog"
+      ],
+      "explanation": "A sleepy dog."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "After a place phrase at the front, the verb can come before the subject.",
+      "correct_answer": true,
+      "explanation": "In the corner sat a huge grey cat."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Down ___ the old tree.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "fell"
+        },
+        {
+          "option_id": "B",
+          "text": "it fell"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Movement, verb, noun subject."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Away they ran."
+        },
+        {
+          "option_id": "B",
+          "text": "Away ran they."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A pronoun keeps the normal order."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: So tired ___ that he slept on the bus.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "was Raj"
+        },
+        {
+          "option_id": "B",
+          "text": "Raj was"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "So + adjective + be + subject."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "'So cold was the water that nobody swam' is correct.",
+      "correct_answer": true,
+      "explanation": "So + adjective + be + subject + that."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sentence uses inversion after a place phrase?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Near the gate stood a guard."
+        },
+        {
+          "option_id": "B",
+          "text": "A guard stood near the gate."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Place, verb, subject."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Out came the sun."
+        },
+        {
+          "option_id": "B",
+          "text": "Out came it."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A noun subject can follow the verb."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: So heavy ___ that two men lifted it.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "was the box"
+        },
+        {
+          "option_id": "B",
+          "text": "the box was"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "So + adjective + be + subject."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "With a pronoun subject, movement words still invert: 'Off went they'.",
+      "correct_answer": false,
+      "explanation": "Off they went."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the verb that comes before the subject in: 'Up went the balloon.'",
+      "target": "The verb.",
+      "accepted_answers": [
+        "went"
+      ],
+      "explanation": "Went."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check On the Hill Stood",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Down Came the Rain",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check So Loud Was the Music",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Inversion for Emphasis: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Never, rarely, not only, so do I",
+        "reason": "Taught in 2.4.14.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Negative inversion",
+        "reason": "Taught in 5-3-22.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "So … that",
+        "reason": "Taught in 4.4.14.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

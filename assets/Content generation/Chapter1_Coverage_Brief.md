@@ -5242,3 +5242,1082 @@ Do not reuse any sentence, focus word, page title or key takeaway listed below. 
   - Had I known about the party, I would have come. _(focus: Had I known about the party)_
   - Had we left earlier, we wouldn't have missed the ferry. _(focus: Had we left earlier)_
 
+### 4.5.21 Implied and Unstated Conditions
+
+- **Pages:** Conditions Without an If-Clause · Otherwise · Otherwise for the Past · Without + Noun · But For the Rain · If Not · Implied Conditions: Recap
+- **Key takeaways:** The condition is hidden. · If not. · With would have. · A noun instead of an if-clause. · Formal: if it had not been for. · A short negative condition. · Otherwise, without, if not.
+- **Example sentences:**
+  - Wear a helmet; otherwise you could get hurt. _(focus: otherwise you could get hurt)_
+  - Leave now; otherwise you'll miss the bus. _(focus: otherwise you'll miss the bus)_
+  - I'm glad you reminded me. Otherwise I would have forgotten. _(focus: Otherwise I would have forgotten)_
+  - Without your help, I would never have finished. _(focus: Without your help)_
+  - But for the rain, the match would have gone ahead. _(focus: But for the rain)_
+  - Is the soup too spicy? If not, I will add more chilli. _(focus: If not, I will add more chilli)_
+
+### 4.5.22 Conditional Modals
+
+- **Pages:** Less Certain Results · May, Might, Could Instead of Will · We Could Still Make It · Could and Might Instead of Would · She Might Help · Could Have and Might Have · Conditional Modals: Recap
+- **Key takeaways:** Other modals in the result. · Possible, not certain. · Could for a possibility. · Would be able to; would perhaps. · Would perhaps. · A possible past result. · Possible results.
+- **Example sentences:**
+  - If the weather clears, we might see the stars. _(focus: we might see the stars)_
+  - If you ask politely, the guard may let you in. _(focus: the guard may let you in)_
+  - If we hurry, we could still catch the start of the film. _(focus: we could still catch the start of the film)_
+  - If I had a ladder, I could reach the mangoes. _(focus: I could reach the mangoes)_
+  - If you asked her nicely, she might help you. _(focus: she might help you)_
+  - If we had set off earlier, we could have seen the sunrise. _(focus: we could have seen the sunrise)_
+  - If the gate had been open, the dog might have escaped. _(focus: the dog might have escaped)_
+
+### 4.5.23 Common Conditional Errors
+
+- **Pages:** Six Conditional Slips · Not If I Would Have · Not If I Would Have More · No Will in a Zero Conditional · Would Have for a Past Result · Will With a Real Future · In Case + Present · Conditional Errors: Recap
+- **Key takeaways:** Check each half. · Had + past participle. · The past in the if-clause. · Present in both halves. · Not would. · A real future takes will. · Not in case + will. · Match each half.
+- **Example sentences:**
+  - If I had known the way, I would have driven. _(focus: If I had known the way, I would have driven)_
+  - If I would have known, I would have helped.
+  - If I would have more money, I would buy a bike.
+  - If you will add salt to ice, it melts faster.
+  - If we had left earlier, we would catch the train.
+  - If the tide comes in early, we would leave the beach.
+  - Take a jacket in case it will be cold.
+
+### 5.1.1 Introduction to Finite and Non-Finite Verbs
+
+- **Pages:** Verbs Without a Time Stamp · Four Non-Finite Forms · Spot All Four · One -ing Form, Two Jobs · Noun Job or Describing Job? · Whose Action Is It? · Non-Finite Family: Recap
+- **Key takeaways:** Non-finite forms do many jobs. · Bare, to, -ing, past participle. · Each form has its own shape. · Gerund for nouns; participle for describing. · Ask: a thing, or a describer? · The doer is borrowed. · Four forms, two -ing jobs, a borrowed doer.
+- **Example sentences:**
+  - Zara watched the kite rise and decided to chase it. _(focus: rise, to chase it)_
+  - Let the puppy sleep on the sofa tonight. _(focus: sleep on the sofa)_
+  - The coach made Dev run another lap. _(focus: run another lap)_
+  - Dev hopes to lift the trophy this year. _(focus: to lift the trophy)_
+  - Grinning widely, Dev held up the trophy. _(focus: Grinning widely)_
+  - The trophy, polished until it shone, stood on a shelf. _(focus: polished until it shone)_
+  - Baking relaxes my grandmother. _(focus: Baking)_
+  - The man baking bread next door wakes at four. _(focus: baking bread next door)_
+  - Cycling keeps Ananya fit. _(focus: Cycling)_
+  - The boy cycling past our gate waved at us. _(focus: cycling past our gate)_
+  - Mira wants to sing at the concert. _(focus: to sing at the concert)_
+  - Mira wants Leo to sing at the concert. _(focus: Leo to sing at the concert)_
+
+### 5.1.2 Finite vs Non-Finite Verb Forms
+
+- **Pages:** Same Shape, Different Status · Only the First Verb Is Finite · Should Have Finished · Painted: Tense or Participle? · A Gate Painted Green · Swim or Swim? · Finite in Disguise: Recap
+- **Key takeaways:** Shape alone doesn't tell you. · The first verb carries the time. · One finite verb leads the phrase. · Subject and time, or a describer. · Painted describes the gate. · Only the finite verb changes. · Look past the shape to the job.
+- **Example sentences:**
+  - By noon, Leela had been painting for three hours. _(focus: had)_
+  - The guests have been waiting since six. _(focus: have)_
+  - The builders should have finished the roof by May. _(focus: should)_
+  - Is Omar still sleeping upstairs? _(focus: Is)_
+  - Grandpa painted the gate last week. _(focus: painted the gate)_
+  - We stopped at a gate painted bright green. _(focus: painted bright green)_
+  - The twins swim every morning.
+  - Mum lets the twins swim every morning.
+
+### 5.1.3 Bare Infinitives
+
+- **Pages:** Base Verbs With No To · See, Hear, Watch, Feel + Base · Felt the Bridge Sway · Why Not + Base? · Why Not Take the Ferry? · Help With or Without To · No-To Verbs: Recap
+- **Key takeaways:** Some verbs drop the to. · The base verb shows the whole action. · Start to finish, no to. · Why not + base suggests. · No to after why not. · Help works with or without to. · Sense verbs, why not and help.
+- **Example sentences:**
+  - We watched the fishermen pull in their nets. _(focus: pull in their nets)_
+  - I heard the gate slam shut. _(focus: the gate slam shut)_
+  - Nobody saw the thief climb over the wall. _(focus: the thief climb over the wall)_
+  - Rohan felt the bridge sway under his feet. _(focus: the bridge sway)_
+  - Why not ask the librarian? _(focus: Why not ask)_
+  - The bus is packed. Why not take the ferry instead? _(focus: Why not take)_
+  - Why not to try the new café?
+  - Kavi helped his dad carry the shopping.
+  - Kavi helped his dad to carry the shopping.
+
+### 5.1.4 To-Infinitives
+
+- **Pages:** More Than To + Base · To on Its Own · I Meant To · To Have + Past Participle · Lucky to Have Won · To Be + -ing · To-Infinitive Shapes: Recap
+- **Key takeaways:** The to-infinitive has several shapes. · To can stand for the whole verb. · Keep to; drop the repeated verb. · Something earlier: to have + past participle. · The action came first. · In progress: to be + -ing. · Short to, to have done, to be doing.
+- **Example sentences:**
+  - Nadia seems to have lost her phone, and she appears to be searching for it. _(focus: to have lost, to be searching)_
+  - "Do you want to come to the fair?" "I'd love to." _(focus: I'd love to)_
+  - I didn't call Grandma, but I meant to. _(focus: but I meant to)_
+  - You can borrow my bike whenever you want to. _(focus: whenever you want to)_
+  - "Will you join us?" "I'd love."
+  - The burglar seems to have escaped through the window. _(focus: to have escaped)_
+  - The team was lucky to have won on penalties. _(focus: to have won)_
+  - Arun claims to have seen a tiger near the lake. _(focus: to have seen)_
+  - Grandpa appears to be snoring in his chair. _(focus: to be snoring)_
+  - The kids pretended to be reading when Mum walked in. _(focus: to be reading)_
+
+### 5.1.5 Infinitives as Nouns
+
+- **Pages:** Infinitives Doing a Noun's Work · Naming the Doer With For · The Plan Is for Us to Meet · Find It + Adjective + To · Thought It Wise to Leave · How To, Where To, Whether To · Noun-Job Infinitives: Recap
+- **Key takeaways:** Three more noun patterns. · For names the doer. · A for-phrase can follow is. · It waits for the infinitive. · It stands for the action. · A question as an object. · For, it and wh-words with to.
+- **Example sentences:**
+  - It's unusual for Leela to arrive late. _(focus: for Leela to arrive late)_
+  - It's important for babies to sleep a lot. _(focus: for babies to sleep a lot)_
+  - The plan is for everyone to meet at the clock tower. _(focus: for everyone to meet at the clock tower)_
+  - Many people find it tricky to fold a paper crane. _(focus: find it tricky to fold a paper crane)_
+  - We thought it wise to leave before the storm. _(focus: thought it wise to leave)_
+  - The drilling made it impossible to concentrate. _(focus: made it impossible to concentrate)_
+  - Nobody knew how to open the old trunk. _(focus: how to open the old trunk)_
+  - Sunil can't decide whether to stay or go. _(focus: whether to stay or go)_
+
+### 5.1.6 Infinitives as Adjectives
+
+- **Pages:** Infinitives That Describe Nouns · The First, the Last, the Only · The Last to Leave · The Best Way to Learn · The Person to Ask · Things Still to Be Done · Describing Infinitives: Recap
+- **Key takeaways:** Infinitives can describe nouns. · Order word + to describes a person. · The last who does it. · Way, place, person + to. · Which person, which place? · Something must be done to it. · Order words, way words, passive infinitives.
+- **Example sentences:**
+  - Ria was the only one to spot the spelling mistake. _(focus: the only one to spot the spelling mistake)_
+  - Mohan was the first to reach the summit. _(focus: the first to reach the summit)_
+  - The caretaker is always the last to leave the hall. _(focus: the last to leave the hall)_
+  - Who wants to be the next to speak? _(focus: the next to speak)_
+  - The best way to learn a language is to use it every day. _(focus: The best way to learn a language)_
+  - Mrs Bose is the person to ask about the timetable. _(focus: the person to ask)_
+  - This café is the place to try masala dosa. _(focus: the place to try masala dosa)_
+  - Here are the forms to be signed. _(focus: the forms to be signed)_
+  - There are three rooms to be painted before Friday. _(focus: rooms to be painted)_
+
+### 5.1.7 Infinitives as Adverbs
+
+- **Pages:** Infinitives That Explain · Why the Feeling? · Surprised to See Snow · Easy to Read, Difficult to Open · Handwriting Easy to Read · Only To: A Surprising Result · Explaining Infinitives: Recap
+- **Key takeaways:** An infinitive can explain an adjective. · The infinitive gives the cause. · Seeing it caused the feeling. · The subject receives the action. · Don't add it at the end. · Only to: not what was hoped. · Cause, ease and surprise.
+- **Example sentences:**
+  - Meena was thrilled to get the lead role. _(focus: thrilled to get the lead role)_
+  - We were sad to hear about the accident. _(focus: sad to hear about the accident)_
+  - Vikram was surprised to see snow in April. _(focus: surprised to see snow)_
+  - I'm delighted to welcome you all. _(focus: delighted to welcome you all)_
+  - This pickle jar is difficult to open. _(focus: difficult to open)_
+  - Mr Rao's handwriting is easy to read. _(focus: easy to read)_
+  - This app is simple to use it.
+  - Raj raced to the platform, only to find the train gone. _(focus: only to find the train gone)_
+
+### 5.1.8 Infinitive Phrases
+
+- **Pages:** Infinitive Phrases, Taken Further · Write To Once · To Read or Watch · Comment Phrases at the Start · To Begin With · Where Does the Adverb Go? · Infinitive Phrase Tricks: Recap
+- **Key takeaways:** Three new tricks with infinitive phrases. · Write to once for the list. · The other verbs share the to. · A comment phrase opens the sentence. · Comment, comma, then the point. · Two places for the adverb. · Share to, comment, place the adverb.
+- **Example sentences:**
+  - To be fair, Kunal offered to sweep, mop and dust the whole flat. _(focus: To be fair, to sweep, mop and dust)_
+  - Our job is to wash, dry and stack the plates. _(focus: to wash, dry and stack)_
+  - Tonight I plan to read or watch a film. _(focus: to read or watch a film)_
+  - Volunteers came to sort, pack and label the donations. _(focus: to sort, pack and label)_
+  - To be honest, I didn't enjoy the film. _(focus: To be honest)_
+  - To begin with, we need a bigger table. _(focus: To begin with)_
+  - To tell the truth, I forgot your birthday. _(focus: To tell the truth)_
+  - Try to finish the test quickly.
+  - Try to quickly finish the test.
+
+### 5.1.9 Gerunds
+
+- **Pages:** Gerunds Beyond the Basics · No + -ing on Signs · No Talking During the Test · Being + Past Participle · Tired of Being Asked · Activity or Thing? · Gerund Shapes: Recap
+- **Key takeaways:** Gerunds name activities. · No + -ing forbids. · Short and clear notices. · Being + past participle: done to you. · Someone does it to them. · Can you count it? · Signs, passives and -ing nouns.
+- **Example sentences:**
+  - The sign by the pool said No diving. _(focus: No diving)_
+  - No skateboarding in the car park. _(focus: No skateboarding)_
+  - The board read: No talking during the test. _(focus: No talking)_
+  - No fishing beyond this point. _(focus: No fishing)_
+  - My little brother hates being teased. _(focus: being teased)_
+  - Kriti is tired of being asked the same question. _(focus: being asked)_
+  - Nobody likes being kept waiting. _(focus: being kept waiting)_
+  - Painting calms Leo down.
+  - Leo hung two paintings in the hall.
+
+### 5.1.11 Gerunds as Objects
+
+- **Pages:** Activities as Objects · Ask What? · Music or Singing? · Spend Time + -ing · Wasted an Hour Looking · Needs Mowing · Gerund Objects: Recap
+- **Key takeaways:** A gerund can follow the verb. · The gerund answers what? · A thing or an activity, same slot. · Say how the time went. · Time used well or badly. · Need + -ing: it should be done. · What, time and need.
+- **Example sentences:**
+  - Priya loves gardening. _(focus: gardening)_
+  - Arjun prefers jogging to swimming. _(focus: jogging)_
+  - Tanya loves music.
+  - Tanya loves singing.
+  - We spent the afternoon flying kites. _(focus: spent the afternoon flying kites)_
+  - I wasted an hour looking for my glasses. _(focus: wasted an hour looking for my glasses)_
+  - Grandma spends her mornings reading the paper. _(focus: spends her mornings reading the paper)_
+  - The fence needs painting. _(focus: needs painting)_
+  - The lawn needs mowing before the party. _(focus: needs mowing)_
+
+### 5.1.12 Gerunds after Prepositions
+
+- **Pages:** Prepositions + -ing, Further · By + -ing for How · By Cycling to Work · Stop Someone From -ing · Kept Us From Sleeping · Without Anyone Noticing · Preposition + -ing Patterns: Recap
+- **Key takeaways:** Three more uses of preposition + -ing. · By + -ing: the method. · The way it was done. · From + -ing: it didn't happen. · Something blocked the action. · A doer can come before the -ing. · How, blocked, own doer.
+- **Example sentences:**
+  - Tara solved the riddle by working backwards. _(focus: by working backwards)_
+  - You can save power by switching off the fans. _(focus: by switching off the fans)_
+  - Leela saved money by cycling to work. _(focus: by cycling to work)_
+  - The fence prevents the goats from wandering off. _(focus: prevents the goats from wandering off)_
+  - The thunder kept us from sleeping. _(focus: kept us from sleeping)_
+  - Mum stopped the baby from touching the stove. _(focus: stopped the baby from touching)_
+  - The cat crept in without anyone noticing. _(focus: without anyone noticing)_
+  - We set off despite the sky looking grey. _(focus: despite the sky looking grey)_
+
+### 5.1.13 Gerund Phrases
+
+- **Pages:** Gerund Phrases, Built Differently · Adverb After, Adjective Before · Slowly or Slow? · The + Gerund + Of · The Counting of the Votes · It Was Fun Meeting You · Gerund Phrase Builds: Recap
+- **Key takeaways:** A gerund phrase can be built three more ways. · Verb habits and noun habits. · An adverb follows; an adjective leads. · Add the and of for a formal phrase. · After the + gerund, add of. · It points to the -ing phrase. · Adverb or adjective, of, and it.
+- **Example sentences:**
+  - Speaking slowly helps the whole class follow. _(focus: Speaking slowly)_
+  - Reading quietly is allowed in the library. _(focus: Reading quietly)_
+  - Eating slowly helps digestion.
+  - Slow eating helps digestion.
+  - The rebuilding of the old bridge took two years. _(focus: The rebuilding of the old bridge)_
+  - The counting of the votes went on all night. _(focus: The counting of the votes)_
+  - The counting the votes went on late.
+  - It was fun meeting your parents. _(focus: meeting your parents)_
+  - It was lovely chatting with you yesterday. _(focus: chatting with you yesterday)_
+
+### 5.1.14 Present Participles
+
+- **Pages:** Participles in Action · Saw Him Crossing · Cross or Crossing? · Go Skiing, Come Running · The Dog Came Running · Sat Reading, Stood Waiting · -ing After Verbs: Recap
+- **Key takeaways:** The -ing form can show action in progress. · You saw part of it. · Whole action or the middle of it. · Go + -ing for activities. · Came running: how it arrived. · Doing two things together. · In progress, activities, two at once.
+- **Example sentences:**
+  - I saw Mr Iyer walking his dog this morning. _(focus: Mr Iyer walking his dog)_
+  - We heard the children laughing next door. _(focus: the children laughing)_
+  - I saw the deer cross the road.
+  - I saw the deer crossing the road.
+  - Every winter we go skiing in Gulmarg. _(focus: go skiing)_
+  - When I whistled, the dog came running. _(focus: came running)_
+  - Shall we go camping this weekend? _(focus: go camping)_
+  - Grandpa sat reading on the veranda. _(focus: sat reading)_
+  - The fans stood cheering for an hour. _(focus: stood cheering)_
+
+### 5.1.15 Past Participles
+
+- **Pages:** Past Participles After Objects · Have or Get Something Done · Getting Your Eyes Tested · Found the Gate Locked · Keep the Windows Closed · I Want It Done by Noon · Participles After Objects: Recap
+- **Key takeaways:** A past participle can follow an object. · Someone else does the job. · Arrange it; others do it. · The state you find it in. · Kept or left that way. · Say what you want done. · Arrange it, find it, want it.
+- **Example sentences:**
+  - Dad had the old sofa taken away. _(focus: had the old sofa taken away)_
+  - Nisha had her bike repaired at the corner shop. _(focus: had her bike repaired)_
+  - You should get your eyes tested every year. _(focus: get your eyes tested)_
+  - We're having the kitchen painted next week. _(focus: having the kitchen painted)_
+  - We found the gate locked when we got home. _(focus: found the gate locked)_
+  - Please keep the windows closed during the storm. _(focus: keep the windows closed)_
+  - Someone left the tap turned on all night. _(focus: left the tap turned on)_
+  - I want this room tidied by noon. _(focus: want this room tidied)_
+  - The manager needs the report printed today. _(focus: needs the report printed)_
+
+### 5.1.16 Participles as Adjectives
+
+- **Pages:** Participles Beyond Feelings · Happening or Finished · Falling or Fallen? · The Students Involved · Two Seats Left · Freshly Baked, Badly Written · Describing Participles: Recap
+- **Key takeaways:** Participles describe more than feelings. · -ing is happening; -ed is done. · Still falling, or already fallen. · Some participles follow the noun. · Which ones? The ones left. · An adverb can lead the participle. · Happening, after the noun, with an adverb.
+- **Example sentences:**
+  - A melting ice cream dripped onto Aman's shoe. _(focus: melting)_
+  - Watch out for the falling rocks. _(focus: the falling rocks)_
+  - Falling leaves drifted past the window.
+  - Fallen leaves covered the path.
+  - The students involved will meet the principal. _(focus: The students involved)_
+  - There are only two seats left for tonight's show. _(focus: two seats left)_
+  - Please list the items needed for the trip. _(focus: the items needed)_
+  - The bakery smells of freshly baked bread. _(focus: freshly baked)_
+  - Nobody could read the badly written note. _(focus: badly written)_
+
+### 5.1.17 Participial Phrases
+
+- **Pages:** Participial Phrases, Placed With Purpose · Openers That Give a Reason · Feeling Tired, She Left · Phrases at the End · Humming an Old Song · With or Without Commas · Placing Participial Phrases: Recap
+- **Key takeaways:** Where the phrase goes changes its job. · An opener can give the reason. · Because she felt tired. · A closing phrase shows a result. · A result or a second action. · Commas mark an extra detail. · Start, end and commas.
+- **Example sentences:**
+  - Feeling hungry, we stopped at a dhaba. _(focus: Feeling hungry)_
+  - Knowing the way, Mohan led the group. _(focus: Knowing the way)_
+  - Feeling tired after the match, Roshni went to bed early. _(focus: Feeling tired after the match)_
+  - Not knowing what to say, I just smiled. _(focus: Not knowing what to say)_
+  - The pipe burst, flooding the kitchen. _(focus: flooding the kitchen)_
+  - Dad made dinner, humming an old song. _(focus: humming an old song)_
+  - The storm knocked down the tower, leaving the town without signal. _(focus: leaving the town without signal)_
+  - The girl wearing the red scarf is my cousin.
+  - My cousin, wearing a red scarf, waved from the stage.
+
+### 5.1.18 Perfect Participles
+
+- **Pages:** Having Done, Taken Further · Not Having + Past Participle · Not Having Seen the Film · Having Been + Past Participle · Having Been Picked · Same Time or One After? · Perfect Participles: Recap
+- **Key takeaways:** The perfect participle has more forms. · Not having gives a reason. · Something that didn't happen first. · Having been: done to the subject first. · Picked first, then the call. · Same time, or one after the other. · Negative, passive, and the order of events.
+- **Example sentences:**
+  - Not having eaten all day, Kabir felt dizzy. _(focus: Not having eaten all day)_
+  - Not having heard the bell, the class kept working. _(focus: Not having heard the bell)_
+  - Not having seen the film, I couldn't join the chat. _(focus: Not having seen the film)_
+  - Not having slept well, Anu yawned all morning. _(focus: Not having slept well)_
+  - Having been warned about the dog, the postman stayed outside. _(focus: Having been warned about the dog)_
+  - Having been picked for the team, Sara phoned her mum. _(focus: Having been picked for the team)_
+  - Opening the box, Nikhil gasped.
+  - Having opened the box, Nikhil read the card inside.
+
+### 5.1.19 Dangling Participles
+
+- **Pages:** Openers With No Partner · A Dangling -ed Opener · Wrapped in Foil · A Dangling Having Opener · The Bell Didn't Eat Lunch · Two Ways to Fix It · Dangling Participles: Recap
+- **Key takeaways:** Every opener needs the right subject. · The subject must receive the action. · Wrapped things, not the person carrying them. · The subject did the first action. · Who really ate lunch? · Change the subject or write a clause. · Match the opener to its subject.
+- **Example sentences:**
+  - Baked for an hour, the cake rose beautifully. _(focus: Baked for an hour)_
+  - Painted bright yellow, the house stood out on the street. _(focus: Painted bright yellow)_
+  - Wrapped in foil, the sandwiches stayed fresh. _(focus: Wrapped in foil)_
+  - Wrapped in foil, I carried the sandwiches.
+  - Having finished lunch, we went back to work. _(focus: Having finished lunch)_
+  - Having eaten lunch, the bell rang.
+  - After we had paid the bill, the waiter brought mints. _(focus: After we had paid the bill)_
+
+### 5.1.20 Verbs Followed by Infinitives
+
+- **Pages:** More Verbs That Take To · Agree, Offer, Refuse, Promise · Threatened to Walk Off · Invited Us to Stay · Persuaded Her Brother to Join · Seem, Appear, Tend, Happen · Verbs + To: Recap
+- **Key takeaways:** Learn more to-verbs. · These verbs take to + base. · Threats and doubts take to too. · Object first, then to. · Persuade someone to do it. · How things look or usually are. · Three families of to-verbs.
+- **Example sentences:**
+  - Ajay offered to carry my bags. _(focus: offered to carry)_
+  - The shopkeeper refused to lower the price. _(focus: refused to lower)_
+  - The players threatened to walk off the pitch. _(focus: threatened to walk off)_
+  - Don't hesitate to call us. _(focus: hesitate to call)_
+  - We can't afford to buy a new car. _(focus: afford to buy)_
+  - Our neighbours invited us to stay for dinner. _(focus: invited us to stay)_
+  - Shreya persuaded her brother to join the choir. _(focus: persuaded her brother to join)_
+  - Our coach encourages us to ask questions. _(focus: encourages us to ask)_
+  - The new manager seems to like jazz. _(focus: seems to like)_
+  - Teenagers tend to sleep in at weekends. _(focus: tend to sleep)_
+
+### 5.1.21 Verbs Followed by Gerunds
+
+- **Pages:** More Verbs That Take -ing · Consider, Imagine, Risk · Denied Breaking It · Give Up, Put Off, Keep On · Stop Putting It Off · Can't Help Laughing · Verbs + -ing: Recap
+- **Key takeaways:** Learn more -ing verbs. · These verbs take -ing, not to. · Deny doing it; miss doing it. · Phrasal verbs take -ing. · Put it off, carry on with it. · Feelings that take -ing. · Three families of -ing verbs.
+- **Example sentences:**
+  - Rohit is considering taking a shortcut. _(focus: considering taking)_
+  - Don't risk losing your ticket; keep it safe. _(focus: risk losing)_
+  - The boy denied breaking the window. _(focus: denied breaking)_
+  - Can you imagine living on a boat? _(focus: imagine living)_
+  - I miss swimming in the river. _(focus: miss swimming)_
+  - Uncle Raj gave up smoking last year. _(focus: gave up smoking)_
+  - Stop putting off tidying your room! _(focus: putting off tidying)_
+  - The choir carried on singing in the rain. _(focus: carried on singing)_
+  - I couldn't help laughing at his joke. _(focus: couldn't help laughing)_
+  - My dad can't stand queuing. _(focus: can't stand queuing)_
+
+### 5.1.22 Verbs Followed by Both with Different Meanings
+
+- **Pages:** Same Verb, Different Meaning · Remember To or Remember -ing? · Forget To or Forget -ing? · Stop To or Stop -ing? · Try To or Try -ing? · Regret, Go On, Mean · To or -ing: Recap
+- **Key takeaways:** The form changes the meaning. · To points forward; -ing looks back. · A missed job, or a lost memory. · A new action, or an ending. · Effort, or an experiment. · Three more pairs to learn. · To looks ahead; -ing often looks back.
+- **Example sentences:**
+  - I stopped to buy bread, then stopped worrying about dinner. _(focus: stopped to buy, stopped worrying)_
+  - Remember to feed the goldfish before school.
+  - I remember feeding the goldfish at Grandma's house.
+  - Arun forgot to lock the car.
+  - I'll never forget seeing the Taj Mahal at dawn.
+  - The driver stopped to check the map.
+  - The driver stopped checking the map.
+  - I tried to open the jar, but it was stuck.
+  - Try tapping the lid with a spoon.
+  - We regret to tell you that the show is cancelled. _(focus: regret to tell)_
+  - Nisha regrets shouting at her brother. _(focus: regrets shouting)_
+  - After school, Tom went on to study law. _(focus: went on to study)_
+  - Missing the train means waiting another hour. _(focus: means waiting)_
+
+### 5.1.23 Infinitive vs Gerund
+
+- **Pages:** Choosing Between -ing and To · An Activity or an Aim · She Joined to Learn · Likes Swimming or Likes to Check? · I Like to Plan Ahead · It's Worth Visiting; It's Time to Go · -ing or To: Recap
+- **Key takeaways:** Ask what the verb is doing. · A thing to do, or a reason to do it. · Her aim takes to. · Fun, or a wise habit. · A sensible habit takes to. · Fixed phrases choose the form. · Activity, aim, habit and fixed phrases.
+- **Example sentences:**
+  - Swimming builds strength, so Ravi goes to the pool to swim every day. _(focus: Swimming, to swim)_
+  - Gardening keeps my aunt busy. _(focus: Gardening)_
+  - Ayesha joined the club to learn chess. _(focus: to learn chess)_
+  - Debating sharpens your thinking. _(focus: Debating)_
+  - Ravi likes swimming in the sea.
+  - Ravi likes to check the weather before a trip.
+  - I like to plan my week on Sunday. _(focus: like to plan)_
+  - Grandpa likes telling old stories. _(focus: likes telling old stories)_
+  - It's worth visiting the old fort. _(focus: worth visiting)_
+  - There's no point arguing with him. _(focus: no point arguing)_
+  - It's time to switch off the lights. _(focus: time to switch off)_
+
+### 5.1.24 Participles vs Gerunds
+
+- **Pages:** Gerund or Participle? · A Pool for Swimming · Goggles or Children? · After Be: Hobby or Action? · Is Painting or Is Painting? · Subject or Opener? · Gerund or Participle: Recap
+- **Key takeaways:** Same -ing, two jobs. · For it, or doing it? · Goggles for swimming; children swimming. · Be + gerund names; be + participle acts. · A hobby, or an action now. · A subject, or an opener with a comma. · Name it, or describe it?
+- **Example sentences:**
+  - Put the sleeping bag over the sleeping puppy. _(focus: sleeping bag, sleeping puppy)_
+  - The children splashed in the swimming pool. _(focus: swimming pool)_
+  - Ravi bought new swimming goggles.
+  - The lifeguard watched the swimming children.
+  - Leela's favourite job is baking. _(focus: baking)_
+  - My hobby is painting.
+  - Right now, my sister is painting.
+  - Walking is good for your heart.
+  - Walking home, I spotted a peacock.
+
+### 5.1.25 Non-Finite Clauses
+
+- **Pages:** Clauses Without a Finite Verb · With + Noun + -ing · With the Bills Paid · To Get a Seat, Arrive Early · To Save Time · That-Clause or To-Clause? · Non-Finite Clauses: Recap
+- **Key takeaways:** A non-finite clause has no finite verb. · With + noun + -ing sets the scene. · Done already, or still going on. · Purpose first, then a comma. · Say the purpose up front. · Same doer, shorter clause. · Background, purpose, and shorter clauses.
+- **Example sentences:**
+  - With the guests arriving soon, Mum rushed to finish the cake. _(focus: With the guests arriving soon)_
+  - With prices rising every week, families are spending less. _(focus: With prices rising every week)_
+  - With the bills paid, we finally relaxed. _(focus: With the bills paid)_
+  - With everyone watching, Arjun felt nervous. _(focus: With everyone watching)_
+  - To get a good seat, arrive before six. _(focus: To get a good seat)_
+  - To save time, we took the expressway. _(focus: To save time)_
+  - To keep the flies away, cover the fruit. _(focus: To keep the flies away)_
+  - I'm glad that I met you.
+  - I'm glad to have met you.
+
+### 5.1.26 Common Errors with Non-Finite Verbs
+
+- **Pages:** Six Non-Finite Slips · Mind Waiting, Not Mind to Wait · Saw Him Leave · Needs Washing, Not Needs to Wash · Worth Visiting · Remember Locking It · Gerund Subject, Singular Verb · Non-Finite Errors: Recap
+- **Key takeaways:** Check the form after each verb. · Mind + -ing. · Sense verb + object + base. · Need + -ing for a passive meaning. · Worth + -ing. · A memory takes -ing. · One activity, one verb form. · Six slips, six quick fixes.
+- **Example sentences:**
+  - Grandpa doesn't mind waiting in long queues. _(focus: doesn't mind waiting)_
+  - Do you mind to wait outside?
+  - I saw him to leave the shop.
+  - The car needs to wash.
+  - The museum is worth to visit.
+  - I remember to lock the door yesterday.
+  - Climbing mountains are dangerous.
+
+### 5.2.1 Introduction to Comparison
+
+- **Pages:** Measuring Things Against Each Other · Positive, Comparative, Superlative · Small, Smaller, Smallest · Two Things or a Whole Group · The Oldest of Four · More Than Adjectives · Degrees of Comparison: Recap
+- **Key takeaways:** Comparison shows more, less or the same. · Three degrees of one quality. · Each degree has its own job. · Two take -er; a group takes -est. · One out of the group. · Many word types can be compared. · Degree, number, word type.
+- **Example sentences:**
+  - The neem is tall, the palm is taller, and the coconut tree is the tallest. _(focus: tall, taller, the tallest)_
+  - Tuesday was warm, Wednesday was warmer, and Thursday was the warmest day of the week. _(focus: warm, warmer, the warmest day)_
+  - Meera has a small kitten. _(focus: small kitten)_
+  - Her kitten is smaller than mine. _(focus: smaller than mine)_
+  - It is the smallest kitten in the litter. _(focus: the smallest kitten in the litter)_
+  - Ravi is older than his sister. _(focus: older than his sister)_
+  - Ravi is the oldest of four children. _(focus: the oldest of four children)_
+  - Anu walks more quietly than her brother. _(focus: more quietly)_
+  - Our library has more books than the school's. _(focus: more books)_
+
+### 5.2.2 Positive Degree
+
+- **Pages:** Describing Without Comparing · The Base Form · A Brave Little Goat · Tall for Her Age · Mild for December · Can It Have Degrees? · The Positive Degree: Recap
+- **Key takeaways:** The positive degree just describes. · No -er, no -est. · Plain adjectives, plain description. · For sets the standard. · Normal for the group, or not. · Some adjectives can't be compared. · Describe, set a norm, or leave it.
+- **Example sentences:**
+  - The new bridge is long and narrow. _(focus: long and narrow)_
+  - Grandpa's garden is peaceful. _(focus: peaceful)_
+  - A brave little goat climbed the rocky slope. _(focus: brave, little, rocky)_
+  - Priya is tall for a ten-year-old. _(focus: tall for a ten-year-old)_
+  - It's mild for December. _(focus: mild for December)_
+  - The puppy is calm for a husky. _(focus: calm for a husky)_
+  - This tea is hotter than yours.
+  - The table is wooden.
+
+### 5.2.3 Comparative Degree
+
+- **Pages:** Comparing Two Things · Comparative + Than · Sweeter Than the Guavas · Than Me or Than I Am? · Taller Than I Am · No Than Needed · Comparative Degree: Recap
+- **Key takeaways:** The comparative weighs two things. · Than names the other thing. · Mangoes against guavas. · Object pronoun in speech; full clause in writing. · Add the verb in careful English. · Leave out than when it's clear. · Two things, pronouns, and a dropped than.
+- **Example sentences:**
+  - My scooter is newer than my brother's. _(focus: newer than my brother's)_
+  - The river is wider than the canal. _(focus: wider than the canal)_
+  - These mangoes are sweeter than the guavas. _(focus: sweeter than the guavas)_
+  - Rina's essay was shorter than mine. _(focus: shorter than mine)_
+  - Kunal is taller than me. _(focus: taller than me)_
+  - Kunal is taller than I am. _(focus: taller than I am)_
+  - She swims better than he does. _(focus: better than he does)_
+  - Try the blue shirt. It's cheaper. _(focus: cheaper)_
+  - Can you speak louder, please? _(focus: louder)_
+
+### 5.2.4 Superlative Degree
+
+- **Pages:** The Top of the Group · The + Superlative · The Most Famous Temple · In the Choir, Of the Three · The Coldest Day of the Year · One of the Funniest Films · Superlative Degree: Recap
+- **Key takeaways:** The superlative picks one from many. · Superlatives take the. · Short or long, it takes the. · In for places and groups; of for numbers. · Of for a period or a number. · One of the + superlative + plural. · The, in or of, and one of.
+- **Example sentences:**
+  - Leela is the youngest player in the squad. _(focus: the youngest player in the squad)_
+  - This is the highest waterfall in the state. _(focus: the highest waterfall)_
+  - Madurai has the most famous temple in the south. _(focus: the most famous temple)_
+  - Rohan is tallest boy in our class.
+  - Asha is the best singer in the choir. _(focus: the best singer in the choir)_
+  - Yesterday was the coldest day of the year. _(focus: the coldest day of the year)_
+  - Of the three puppies, Bruno is the calmest. _(focus: Of the three puppies, the calmest)_
+  - It's one of the funniest films I've seen. _(focus: one of the funniest films)_
+  - Goa is one of the most beautiful place in India.
+
+### 5.2.5 Regular Comparison
+
+- **Pages:** Spelling Comparatives · Just Add -er · Wide, Wider, Widest · Big, Bigger · Thin, Thinner, Thinnest · Funny, Funnier · Spelling -er and -est: Recap
+- **Key takeaways:** Spelling rules for -er and -est. · Add -er; after e, just -r. · Ends in e: add -r or -st. · One vowel, one consonant: double it. · Double before -er. · Y becomes i. · Add, double, or change y.
+- **Example sentences:**
+  - The nicest, biggest and happiest puppy won the show. _(focus: nicest, biggest, happiest)_
+  - The night grew colder and the stars grew brighter. _(focus: colder, brighter)_
+  - This is the widest road in town. _(focus: widest)_
+  - Your plan is safer than mine. _(focus: safer)_
+  - The second puddle was bigger. _(focus: bigger)_
+  - Slice the cucumber thinner, please. _(focus: thinner)_
+  - August is the wettest month here. _(focus: wettest)_
+  - Our new kitten is friendlier than the old one. _(focus: friendlier)_
+  - That was the funniest show on TV. _(focus: funniest)_
+
+### 5.2.6 Irregular Comparison
+
+- **Pages:** Comparatives That Change Shape · Good, Better, Best · The Worst Traffic Jam · Farther or Further? · Further Details · Older or Elder? · Irregular Forms: Recap
+- **Key takeaways:** Some comparatives are irregular. · Good and bad change completely. · Bad, worse, worst. · Distance, or extra. · Further also means more. · Elder before family nouns. · Learn the shape-changers.
+- **Example sentences:**
+  - My cold is worse today, but Monday was the worst. _(focus: worse today, the worst)_
+  - Your second drawing is better than the first. _(focus: better than the first)_
+  - That was the worst traffic jam of the year. _(focus: the worst traffic jam)_
+  - This mango is more good than that one.
+  - The lake is farther than the fort.
+  - Call us if you need further help.
+  - For further details, visit our website. _(focus: further details)_
+  - My elder brother lives in Mumbai. _(focus: My elder brother)_
+  - This temple is older than the fort. _(focus: older than the fort)_
+
+### 5.2.7 One-Syllable Adjective Comparisons
+
+- **Pages:** Short Words, Short Endings · One Syllable: -er and -est · The Deepest Well · More Tired, Not Tireder · The Most Scared of All · More Fun, Not Funner · Short Adjectives: Recap
+- **Key takeaways:** Length decides the pattern. · One beat, add -er. · Short word, short ending. · -ed adjectives take more. · Most + an -ed adjective. · Fun takes more. · -er for short words, with two exceptions.
+- **Example sentences:**
+  - The cave was darker and colder than the tunnel. _(focus: darker and colder)_
+  - Our village is greener than the town. _(focus: greener than the town)_
+  - This is the deepest well in the village. _(focus: the deepest well)_
+  - The sea is more calm today.
+  - After the hike, Dev was more tired than the others. _(focus: more tired than the others)_
+  - The littlest cub was the most scared of all. _(focus: the most scared)_
+  - The second game was more fun than the first. _(focus: more fun than the first)_
+
+### 5.2.8 Multi-Syllable Adjective Comparisons
+
+- **Pages:** Longer Words, Longer Comparisons · Three Syllables: More and Most · The Most Delicious Dosas · Two Syllables Ending in -y · The Tidiest Room · Narrower or More Narrow? · Long Adjectives: Recap
+- **Key takeaways:** Count the syllables. · Three beats, more and most. · Never -er on long words. · Easy, easier. · -y words take -ier. · Some words take either form. · Syllables decide.
+- **Example sentences:**
+  - This chair is more comfortable than that stool. _(focus: more comfortable than that stool)_
+  - The second puzzle was more difficult. _(focus: more difficult)_
+  - Amma makes the most delicious dosas. _(focus: the most delicious dosas)_
+  - Tokyo is expensiver than Delhi.
+  - The second quiz was easier than the first. _(focus: easier than the first)_
+  - Asha's room is the tidiest in the house. _(focus: the tidiest)_
+  - This lane is narrower than ours.
+  - This lane is more narrow than ours.
+
+### 5.2.9 Comparison of Adverbs
+
+- **Pages:** Comparing How Things Happen · More Clearly, Most Neatly · Writes the Most Neatly · Sooner, Longer, Closer · Stand Closer · Well, Better, Best · Comparing Adverbs: Recap
+- **Key takeaways:** Adverbs have degrees too. · -ly adverbs take more and most. · Most + an -ly adverb. · One-word adverbs take -er. · Short adverbs, short endings. · Well and badly change shape. · More for -ly, -er for short, and two shape-changers.
+- **Example sentences:**
+  - Nina spoke more softly than her sister. _(focus: more softly than her sister)_
+  - The new teacher explains things more clearly. _(focus: more clearly)_
+  - Of all the pupils, Kiran writes the most neatly. _(focus: the most neatly)_
+  - Please drive slowlier near the school.
+  - We stayed longer than we planned. _(focus: stayed longer)_
+  - Stand closer so you're in the photo. _(focus: Stand closer)_
+  - The parcel arrived sooner than we expected. _(focus: arrived sooner)_
+  - Tina sings better than anyone in the choir. _(focus: sings better than anyone)_
+  - Our team defended worst in the second half. _(focus: defended worst)_
+
+### 5.2.10 As...As
+
+- **Pages:** Just as Big · As + Adjective + As · Runs as Smoothly as Ever · Twice as Big · Half as Long · As Many, As Much · As … As: Recap
+- **Key takeaways:** As … as shows the same degree. · Same degree, two things. · Adverbs fit too. · Multiply with as … as. · Half or three times as much. · As many for counting; as much for amounts. · Equal, multiplied, counted.
+- **Example sentences:**
+  - Kavi is as tall as his father now. _(focus: as tall as his father)_
+  - This bag is as heavy as a brick. _(focus: as heavy as a brick)_
+  - The old car runs as smoothly as a new one. _(focus: as smoothly as a new one)_
+  - Leela is as clever than her brother.
+  - Our new flat is twice as big as the old one. _(focus: twice as big as the old one)_
+  - The new route is half as long as the old one. _(focus: half as long as the old one)_
+  - A tiger is three times as heavy as a leopard. _(focus: three times as heavy as a leopard)_
+  - Ravi has as many stamps as I do. _(focus: as many stamps as)_
+  - This lamp uses as much power as a fan. _(focus: as much power as)_
+
+### 5.2.11 Not As...As
+
+- **Pages:** Not Quite Equal · Not As + Adjective + As · Not as Busy as Before · Not Quite as Tall · Nowhere Near as Hot · Not as Warm, or Colder? · Not As … As: Recap
+- **Key takeaways:** Not as … as shows less. · The first one has less. · Less busy, less quickly. · A small gap. · A big gap. · Not as … as, or the opposite comparative. · Less, a little less, or much less.
+- **Example sentences:**
+  - The second film wasn't as good as the first. _(focus: wasn't as good as the first)_
+  - My phone isn't as new as yours. _(focus: isn't as new as yours)_
+  - The market isn't as busy as it was last week. _(focus: isn't as busy as it was)_
+  - Arjun doesn't run as quickly as Dev. _(focus: doesn't run as quickly as Dev)_
+  - Meena is not quite as tall as her mother. _(focus: not quite as tall as)_
+  - Shimla is nowhere near as hot as Chennai. _(focus: nowhere near as hot as Chennai)_
+  - Today isn't as warm as yesterday.
+  - Today is colder than yesterday.
+
+### 5.2.12 So...As
+
+- **Pages:** An Older Way to Compare · Not So + Adjective + As · Not So Harsh as Last Winter · Only After Not · Not So Much a Shop as a Museum · Not So Much Angry as Hurt · So … As: Recap
+- **Key takeaways:** So … as is the formal cousin. · Formal, the same meaning. · A formal not as. · No so … as in positive sentences. · The second word fits better. · Choose the truer word. · Formal, negative, and a better word.
+- **Example sentences:**
+  - The exam was not so difficult as we feared. _(focus: not so difficult as)_
+  - The castle is not so old as the temple. _(focus: not so old as the temple)_
+  - This winter is not so harsh as the last. _(focus: not so harsh as the last)_
+  - Is the new hall as large as the old one? _(focus: as large as the old one)_
+  - My sister is so tall as me.
+  - It's not so much a shop as a museum. _(focus: not so much a shop as a museum)_
+  - Priya wasn't so much angry as hurt. _(focus: so much angry as hurt)_
+
+### 5.2.13 More...Than
+
+- **Pages:** More … Than at Work · More + Adjective + Than · More Politely Than His Friend · More Than Fifty · No More Than Ten Minutes · More Tired Than Hungry · More … Than: Recap
+- **Key takeaways:** More … than shows a bigger amount. · More before, than after. · Adverbs fit the pattern too. · More than means over. · No more than sets a limit. · Which word fits better? · Bigger, over, or a better word.
+- **Example sentences:**
+  - The final was more exciting than the semi-final. _(focus: more exciting than the semi-final)_
+  - Hindi is more familiar to me than Tamil. _(focus: more familiar to me than Tamil)_
+  - Rohit answered more politely than his friend. _(focus: more politely than his friend)_
+  - More than fifty people came to the wedding. _(focus: More than fifty people)_
+  - The talk should last no more than ten minutes. _(focus: no more than ten minutes)_
+  - After the trek, we were more tired than hungry. _(focus: more tired than hungry)_
+  - The puppy was more curious than scared. _(focus: more curious than scared)_
+
+### 5.2.14 Less...Than
+
+- **Pages:** Comparing Downwards · Less + Adjective + Than · Less Often Than Before · The Least Expensive · The Least Popular Flavour · Less or Not As? · Less … Than: Recap
+- **Key takeaways:** Less is the opposite of more. · Less before, than after. · Less works with adverbs as well. · The least: the smallest amount. · The bottom of the group. · Speech prefers not as. · Less, least, or not as.
+- **Example sentences:**
+  - The new sofa is less comfortable than the old one. _(focus: less comfortable than the old one)_
+  - This route is less scenic than the coast road. _(focus: less scenic than the coast road)_
+  - We eat out less often than we used to. _(focus: less often than we used to)_
+  - This is the least expensive phone in the shop. _(focus: the least expensive phone)_
+  - Coconut was the least popular flavour at the party. _(focus: the least popular flavour)_
+  - The beach is less crowded than the park.
+  - The beach isn't as crowded as the park.
+
+### 5.2.15 The...The Comparative
+
+- **Pages:** Two Changes, One Sentence · The Sooner, the Better · The Bigger, the Better · The More …, the Less … · The Older He Gets · The More People, the More Fun · The … The: Recap
+- **Key takeaways:** The … the links two changes. · Drop the verbs in short forms. · Fixed and friendly. · One goes up, the other goes down. · More years, fewer worries. · A noun can follow the comparative. · Short, opposite, or with a noun.
+- **Example sentences:**
+  - The sooner we start, the sooner we'll finish. _(focus: The sooner we start, the sooner we'll finish)_
+  - When can you come? The sooner, the better. _(focus: The sooner, the better)_
+  - For a birthday cake, the bigger, the better. _(focus: the bigger, the better)_
+  - The more you rush, the less you notice. _(focus: The more you rush, the less you notice)_
+  - The older Grandpa gets, the less he worries. _(focus: The older Grandpa gets, the less he worries)_
+  - The more people come, the more fun it will be. _(focus: The more people come)_
+  - The less sugar you use, the healthier the tea. _(focus: The less sugar you use)_
+
+### 5.2.16 Comparative Structures with Much, Far and Even
+
+- **Pages:** How Big Is the Difference? · Much Bigger, Far Better · Much Colder Up the Hill · Even Trickier · Even More Delicious · Not Very Taller · Much, Far, Even: Recap
+- **Key takeaways:** Some words size the difference. · Much and far: a big gap. · Much or far, before the comparative. · Even adds surprise. · Even with more. · Very goes with the base form only. · Big, surprising, never very.
+- **Example sentences:**
+  - The new phone is much thinner than the old one. _(focus: much thinner)_
+  - Trains are far more comfortable than buses. _(focus: far more comfortable)_
+  - It's much colder at the top of the hill. _(focus: much colder)_
+  - Your plan is far better than mine. _(focus: far better)_
+  - The second puzzle was even trickier. _(focus: even trickier)_
+  - Amma's second batch was even more delicious. _(focus: even more delicious)_
+  - The river is much deeper here. _(focus: much deeper)_
+  - This box is very heavier than that one.
+
+### 5.2.17 Double Comparatives
+
+- **Pages:** Change That Keeps Going · Colder and Colder · Bigger and Bigger · More and More Expensive · More and More Popular · Not More Better · Double Comparatives: Recap
+- **Key takeaways:** Repeat the comparative for steady change. · Comparative + and + comparative. · A gradual change, step by step. · Long words repeat more. · Repeat more, say the adjective once. · One comparison marker is enough. · Repeat for change, never double up.
+- **Example sentences:**
+  - After sunset, the sky grew darker and darker. _(focus: darker and darker)_
+  - In December the nights get colder and colder. _(focus: colder and colder)_
+  - Our puppy is getting bigger and bigger. _(focus: bigger and bigger)_
+  - The queue grew longer and longer. _(focus: longer and longer)_
+  - Train tickets are getting more and more expensive. _(focus: more and more expensive)_
+  - The new café is becoming more and more popular. _(focus: more and more popular)_
+  - The story got more exciting and more exciting.
+  - This version of the game is simpler. _(focus: simpler)_
+  - Rahul feels more better today.
+
+### 5.2.18 Double Superlatives
+
+- **Pages:** Top of the Top · Not Most Tallest · Not Most Best · The Very Best · By Far the Biggest · The Second Highest · Double Superlatives: Recap
+- **Key takeaways:** One superlative marker is enough. · -est or most, never both. · Best is already the top. · Very goes between the and the superlative. · By far comes before the. · Ordinal + superlative. · One marker, stronger, or ranked.
+- **Example sentences:**
+  - This is by far the best biryani in town. _(focus: by far the best biryani)_
+  - Kabir is the tallest boy in the team. _(focus: the tallest boy)_
+  - That was the most best day of my life.
+  - Mum saved the very best mango for me. _(focus: the very best mango)_
+  - Mumbai is by far the biggest city in the state. _(focus: by far the biggest city)_
+  - K2 is the second highest mountain in the world. _(focus: the second highest mountain)_
+  - Hyderabad is the fourth largest city in India. _(focus: the fourth largest city)_
+
+### 5.2.19 Comparative Intensifiers
+
+- **Pages:** Sizing Up the Gap · A Little Stronger · A Bit Warmer Inside · A Lot Better, Way Bigger · Way Bigger Than Ours · No Bigger, Any Better? · Sizing the Gap: Recap
+- **Key takeaways:** Small, big, or none at all. · A little or a bit: a small gap. · A small, friendly difference. · Big differences in speech. · Way is very informal. · No for none; any in questions and negatives. · Small, big, or none.
+- **Example sentences:**
+  - The second shirt is a bit cheaper. _(focus: a bit cheaper)_
+  - The tea is a little stronger today. _(focus: a little stronger)_
+  - Come in; it's a bit warmer inside. _(focus: a bit warmer)_
+  - I feel a lot better after that nap. _(focus: a lot better)_
+  - Their new house is way bigger than ours. _(focus: way bigger)_
+  - Phone calls are lots cheaper now. _(focus: lots cheaper)_
+  - The spider was no bigger than a coin. _(focus: no bigger than a coin)_
+  - Is your knee any better today? _(focus: any better)_
+
+### 5.2.20 Equality and Inequality
+
+- **Pages:** Equal or Not? · The Same As · Not the Same as Before · The Same Height As · The Same Age as Me · Twice the Size Of · Equal or Not: Recap
+- **Key takeaways:** Same, or a measured difference. · The same as: equal. · Not the same as: different. · The same + noun + as. · Height, age, size, colour. · Multiples with a noun. · Same, same feature, or a multiple.
+- **Example sentences:**
+  - Ravi wore the same shirt as his twin. _(focus: the same shirt as his twin)_
+  - The ticket price is the same as last year. _(focus: the same as last year)_
+  - The park isn't the same as it was. _(focus: isn't the same as)_
+  - Her dress is same as mine.
+  - Anu is the same height as her mother. _(focus: the same height as her mother)_
+  - My cousin is the same age as me. _(focus: the same age as me)_
+  - Paint the door the same colour as the window. _(focus: the same colour as the window)_
+  - Their garden is twice the size of ours. _(focus: twice the size of ours)_
+  - The jacket was half the price of the coat. _(focus: half the price of the coat)_
+
+### 5.2.21 Comparison of Quantities
+
+- **Pages:** Comparing Amounts · More + Noun · More Time Than Money · Fewer or Less? · Fewer Cars, Less Noise · The Most, the Fewest, the Least · Comparing Amounts: Recap
+- **Key takeaways:** Nouns can be compared too. · More works with both kinds. · Two amounts side by side. · Count it: fewer. Measure it: less. · Countable or not decides. · Top and bottom amounts. · Count it or measure it.
+- **Example sentences:**
+  - We sold more tickets and spent less money than last year. _(focus: more tickets, less money)_
+  - We need more chairs for the guests. _(focus: more chairs)_
+  - Could I have more rice, please? _(focus: more rice)_
+  - Students often have more time than money. _(focus: more time than money)_
+  - Fewer people came this year.
+  - We used less paper this year.
+  - With fewer cars on the road, there's less noise. _(focus: fewer cars, less noise)_
+  - There were less people at the match.
+  - Priya scored the most goals. _(focus: the most goals)_
+  - Our class made the fewest mistakes. _(focus: the fewest mistakes)_
+  - This bulb uses the least electricity. _(focus: the least electricity)_
+
+### 5.2.22 Comparison with Like and Unlike
+
+- **Pages:** How Similar? · Just Like, a Bit Like, Nothing Like · A Bit Like a Lemon · Look Alike · My Sisters Think Alike · Like I Said or As I Said? · Like and Alike: Recap
+- **Key takeaways:** Likeness comes in degrees. · Measure the likeness. · A little similar. · Alike comes after the verb. · No object after alike. · Speech or writing. · How alike, where alike goes, like or as.
+- **Example sentences:**
+  - Rohan looks nothing like his brother. _(focus: nothing like his brother)_
+  - Your cat is just like mine. _(focus: just like mine)_
+  - This green fruit tastes a bit like a lemon. _(focus: a bit like a lemon)_
+  - The two houses look alike. _(focus: look alike)_
+  - My sisters think alike. _(focus: think alike)_
+  - Ravi looks alike his father.
+  - Like I said, the shop shuts at six.
+  - As I said, the shop shuts at six.
+
+### 5.2.23 Comparison of Nouns and Verbs
+
+- **Pages:** Comparing Actions and Things · Reads More, Sleeps Less · Who Travels the Most? · More of a Singer · More of a Hobby · Heavier Than Ravi's · Nouns and Verbs: Recap
+- **Key takeaways:** Verbs and nouns compare too. · More or less after the verb. · The most after the verb. · Which noun fits better? · A better label. · Compare like with like. · Actions, labels, and matching things.
+- **Example sentences:**
+  - Riya reads more than her brother. _(focus: reads more than her brother)_
+  - Our dog sleeps more than our cat. _(focus: sleeps more than our cat)_
+  - Of all my friends, Kunal travels the most. _(focus: travels the most)_
+  - I worry less these days. _(focus: worry less)_
+  - Tara is more of a singer than a dancer. _(focus: more of a singer than a dancer)_
+  - For Dad, gardening is more of a hobby than a chore. _(focus: more of a hobby than a chore)_
+  - My bag is heavier than Ravi's. _(focus: heavier than Ravi's)_
+  - The climate of Ooty is cooler than that of Chennai. _(focus: than that of Chennai)_
+  - My handwriting is neater than Asha.
+
+### 5.2.24 Common Errors in Comparison
+
+- **Pages:** Six Comparison Slips · Not More Taller · Not Very Bigger · Than, Not Then · As … As, Not As … Than · Older Than, Not Elder Than · Fewer Students, Not Less Students · Comparison Errors: Recap
+- **Key takeaways:** Check the marker, the partner and the word. · -er or more, not both. · Much or far, not very. · Compare with than. · As pairs with as. · Elder never takes than. · Count it: fewer. · Six slips, fixed.
+- **Example sentences:**
+  - Your idea is much better than mine. _(focus: much better than mine)_
+  - Aman is more taller than me.
+  - The new hall is very bigger.
+  - My sister is older then me.
+  - This box is as heavy than that one.
+  - Ravi is elder than Sunil.
+  - Less students came today.
+
+### 5.3.1 Introduction to Modifiers
+
+- **Pages:** Detail and Spotlight · Adding Detail · Moving the Spotlight · One Word, a Phrase, a Clause · Three Sizes in Action · Strip It Back · Modifiers and Emphasis: Recap
+- **Key takeaways:** Modifiers add; emphasis points. · Modifiers add detail. · Emphasis changes the focus. · Modifiers come in three sizes. · Word, phrase, clause. · Remove the modifiers; the core remains. · Add, size, strip back.
+- **Example sentences:**
+  - Our tiny grey kitten finally found its way home. _(focus: tiny grey, finally)_
+  - The noisy parrot on the balcony squawked all morning. _(focus: noisy, on the balcony, all morning)_
+  - It was the parrot that woke us up. _(focus: It was the parrot that)_
+  - The girl who sat beside me lent me a pen with blue ink. _(focus: who sat beside me, with blue ink)_
+  - Rohan bought a shiny bike. _(focus: shiny)_
+  - Rohan bought a bike with gears. _(focus: with gears)_
+  - Rohan bought a bike that folds in half. _(focus: that folds in half)_
+  - Our friendly neighbour quickly fixed the leaking tap. _(focus: friendly, quickly, leaking)_
+
+### 5.3.2 Adjective Modifiers
+
+- **Pages:** Nouns That Describe · A Noun Modifier Stays Singular · A Shoe Rack · Gold or Golden? · Wooden Spoons, Paper Cups · Next to the Noun · Noun Modifiers: Recap
+- **Key takeaways:** Nouns can describe other nouns. · Singular, even for many. · One noun describes the next. · Made of it, or like it. · Some materials have their own adjective. · The noun modifier sits closest. · Singular, material, closest.
+- **Example sentences:**
+  - We bought onions at the vegetable market. _(focus: vegetable market)_
+  - Kabir works in a toy shop. _(focus: toy shop)_
+  - Put your sandals on the shoe rack. _(focus: shoe rack)_
+  - Grandpa runs a vegetables stall.
+  - Mum wears a gold bangle.
+  - The field shone in the golden sunlight.
+  - Ayaan carved a wooden spoon. _(focus: wooden spoon)_
+  - Please bring paper cups for the picnic. _(focus: paper cups)_
+  - She filled a large steel bucket. _(focus: large steel bucket)_
+  - We sat on an old garden bench. _(focus: old garden bench)_
+
+### 5.3.3 Adverb Modifiers
+
+- **Pages:** Adverbs That Adjust · About Six, Roughly Ten · Approximately Two Thousand · Well Before Dawn · Long After Midnight · Almost Everyone, Nearly All · Adverb Modifiers: Recap
+- **Key takeaways:** Adverbs can adjust numbers and phrases. · Approximators soften a number. · Formal or everyday, still not exact. · Well, long and far stretch the gap. · A big gap in time. · Adverbs can adjust all and every. · Numbers, gaps, and every- words.
+- **Example sentences:**
+  - Almost everyone came, roughly forty people in all. _(focus: Almost everyone, roughly forty)_
+  - The journey takes about six hours. _(focus: about six hours)_
+  - Approximately two thousand fans watched the final. _(focus: Approximately two thousand)_
+  - Nearly a hundred guests came to the party. _(focus: Nearly a hundred)_
+  - The bakers start work well before dawn. _(focus: well before dawn)_
+  - The party went on long after midnight. _(focus: long after midnight)_
+  - Almost everyone in my class has a pet. _(focus: Almost everyone in my class)_
+  - Nearly all the stalls shut by eight. _(focus: Nearly all the stalls)_
+
+### 5.3.4 Premodifiers and Postmodifiers
+
+- **Pages:** Front or Back of the Noun? · Made of Leather, a Leather Bag · An Evening Walk · Too Many in Front · Six Words in Front · Phrase First, Then Clause · Pre and Post: Recap
+- **Key takeaways:** Modifiers can move around the noun. · Shorter in front. · Same meaning, fewer words. · Move some modifiers after the noun. · Unpack a crowded noun. · Short phrase, then the clause. · Shorten, unpack, order.
+- **Example sentences:**
+  - Mum bought a leather bag, not a bag made of plastic. _(focus: a leather bag, a bag made of plastic)_
+  - We need a new bag for school. _(focus: bag for school)_
+  - An evening walk helps me sleep. _(focus: An evening walk)_
+  - The village temple is very old. _(focus: The village temple)_
+  - We met the manager of the ticket office at the city bus depot. _(focus: the manager of the ticket office)_
+  - The new school sports day prize list is ready.
+  - We rented the house on the hill that has a red roof. _(focus: on the hill, that has a red roof)_
+  - I met a girl from Shillong who plays the drums. _(focus: from Shillong, who plays the drums)_
+
+### 5.3.5 Intensifiers
+
+- **Pages:** Turning Up the Volume · Absolutely + a Strong Adjective · Totally Exhausted · Wide Awake, Bitterly Cold · Highly Unlikely · A Complete Stranger · Intensifiers: Recap
+- **Key takeaways:** Intensifiers make words stronger. · Strong adjectives take absolutely. · Not very exhausted. · Some pairs just belong together. · Learn the pairs together. · Adjectives can intensify nouns. · Strong words, fixed pairs, strong nouns.
+- **Example sentences:**
+  - The lake was absolutely freezing. _(focus: absolutely freezing)_
+  - After the hike we were absolutely starving. _(focus: absolutely starving)_
+  - Arjun was totally exhausted after the trek. _(focus: totally exhausted)_
+  - The palace was very enormous.
+  - At midnight the baby was still wide awake. _(focus: wide awake)_
+  - Rain in March is highly unlikely here. _(focus: highly unlikely)_
+  - We are deeply grateful for your kindness. _(focus: deeply grateful)_
+  - The man at the door was a complete stranger. _(focus: a complete stranger)_
+  - Our picnic was a total disaster. _(focus: a total disaster)_
+
+### 5.3.6 Downtoners and Qualifiers
+
+- **Pages:** Turning Down the Volume · Quite Good or Quite Right? · Quite Impossible · Rather Cold · Rather Expensive · Sort Of, Somewhat · Downtoners: Recap
+- **Key takeaways:** Some modifiers make words weaker. · Fairly, or completely. · Completely, with absolute words. · More than expected, often unwelcome. · A polite complaint. · Hedges soften a claim. · Softer, surprised, or hedged.
+- **Example sentences:**
+  - The film was quite good, but rather long. _(focus: quite good, rather long)_
+  - The soup is quite good.
+  - You are quite right.
+  - Finishing by noon is quite impossible. _(focus: quite impossible)_
+  - The quiz was quite tricky. _(focus: quite tricky)_
+  - The water was rather cold for a swim. _(focus: rather cold)_
+  - The new café is rather expensive. _(focus: rather expensive)_
+  - I'm sort of tired, but I'll come. _(focus: sort of tired)_
+  - The plan was somewhat risky. _(focus: somewhat risky)_
+
+### 5.3.7 Degree Modifiers
+
+- **Pages:** How Much, With Verbs and Nouns · Completely Forgot, Slightly Prefer · I Quite Enjoy It · Quite a Crowd · Rather a Long Wait · Well Over a Hundred · Degree Modifiers: Recap
+- **Key takeaways:** Degree words work beyond adjectives. · Degree words before the main verb. · Before the main verb. · Quite a or rather a + noun. · Rather a + adjective + noun. · How far above or below a number. · Verbs, nouns, and amounts.
+- **Example sentences:**
+  - I completely forgot your birthday. _(focus: completely forgot)_
+  - Neha slightly prefers tea to coffee. _(focus: slightly prefers)_
+  - I quite enjoy long train journeys. _(focus: quite enjoy)_
+  - We totally agree with you. _(focus: totally agree)_
+  - Quite a crowd waited outside the temple gates. _(focus: Quite a crowd)_
+  - It was rather a long wait for the doctor. _(focus: rather a long wait)_
+  - Well over a hundred people came to the fair. _(focus: Well over a hundred)_
+  - The trip took just under three hours. _(focus: just under three hours)_
+
+### 5.3.8 Limiting Modifiers
+
+- **Pages:** Words That Set Limits · Almost Failed or Failed Almost? · Nearly Every Seat · Merely a Scratch · Simply a Mistake · At Least, At Most · Limiting Modifiers: Recap
+- **Key takeaways:** Limiting words narrow the meaning. · Move almost, change the meaning. · Next to the word it limits. · Nothing more than this. · Simply: just this. · A floor and a ceiling. · Close, merely, limits.
+- **Example sentences:**
+  - It was merely a scratch, so Kiran almost forgot it. _(focus: merely a scratch, almost forgot)_
+  - Raj almost failed every test.
+  - Raj failed almost every test.
+  - Nearly every seat on the bus was taken. _(focus: Nearly every seat)_
+  - Don't worry; it's merely a scratch. _(focus: merely a scratch)_
+  - It was simply a mistake, not a lie. _(focus: simply a mistake)_
+  - You need at least two photos for the form. _(focus: at least two photos)_
+  - The lift holds at most six people. _(focus: at most six people)_
+
+### 5.3.9 Focus Modifiers
+
+- **Pages:** Pointing at the Main Part · Particularly, Mainly, Mostly · Mostly Students · Exactly What I Wanted · Precisely at Noon · Ravi Alone Knew · Focus Modifiers: Recap
+- **Key takeaways:** Focus words single out a part. · Single out the main part. · The biggest part. · Exactly and precisely: no more, no less. · Precisely is a little formal. · Alone after a noun means only. · Main part, exact point, alone.
+- **Example sentences:**
+  - The guests mainly ate the biryani, which was exactly what Amma hoped. _(focus: mainly, exactly what Amma hoped)_
+  - I like all sweets, particularly jalebis. _(focus: particularly jalebis)_
+  - The audience was mostly students. _(focus: mostly students)_
+  - We travel mainly by train. _(focus: mainly by train)_
+  - This bag is exactly what I wanted. _(focus: exactly what I wanted)_
+  - The ceremony began precisely at noon. _(focus: precisely at noon)_
+  - Ravi alone knew the code to the safe. _(focus: Ravi alone)_
+  - Talent alone won't win the match. _(focus: Talent alone)_
+
+### 5.3.10 Restrictive and Non-Restrictive Modifiers
+
+- **Pages:** Which One, or Extra? · One-of-a-Kind Nouns Take Commas · The Only Hill Station · Such As With or Without Commas · Some Sports, Such As Hockey · The Girl in the Red Dress · Commas With Modifiers: Recap
+- **Key takeaways:** Some nouns always need commas. · Only one? Use commas. · A name takes commas. · Needed examples, or extra ones. · Extra examples sit between commas. · Prepositional phrases follow the same rule. · Unique nouns, such as, prepositional phrases.
+- **Example sentences:**
+  - My mother, who teaches maths, loves puzzles. _(focus: who teaches maths)_
+  - The Taj Mahal, which took about twenty years to build, draws millions of visitors. _(focus: which took about twenty years to build)_
+  - Mount Abu, which is the only hill station in Rajasthan, stays cool in summer. _(focus: which is the only hill station in Rajasthan)_
+  - My father who is a pilot flies on Sundays.
+  - Fruits such as mangoes ripen in summer.
+  - Tropical fruits, such as mangoes and papayas, grow here.
+  - Some sports, such as hockey and polo, use a stick. _(focus: such as hockey and polo)_
+  - The girl in the red dress is my cousin. _(focus: in the red dress)_
+  - Grandpa, in his best kurta, waved from the stage. _(focus: in his best kurta)_
+
+### 5.3.11 Misplaced Modifiers
+
+- **Pages:** When Modifiers Wander · Who Is Driving? · Elephants Can't Drive · Right After Its Noun · The Dog Wasn't Baked · Bright Red, the Door · Misplaced Modifiers: Recap
+- **Key takeaways:** A wandering modifier changes the picture. · An -ing phrase describes the nearest noun. · Put the doer next to the phrase. · An -ed phrase sits next to its noun. · Move the -ed phrase to its noun. · An adjective opener describes the subject. · Move it next to what it describes.
+- **Example sentences:**
+  - We ate the laddoos made by Grandma. _(focus: the laddoos made by Grandma)_
+  - Driving through the park, we saw the elephants. _(focus: Driving through the park)_
+  - We saw the elephants driving through the park.
+  - Dad framed the photo taken at the wedding. _(focus: the photo taken at the wedding)_
+  - I gave the cake to the dog baked by Grandma.
+  - Asha painted the door bright red. _(focus: bright red)_
+  - Bright red, Asha painted the door.
+
+### 5.3.12 Dangling Modifiers
+
+- **Pages:** More Openers That Dangle · A Dangling To-Opener · Training Doesn't Want to Win · While Still at School · Whose Childhood? · After Finishing Lunch · More Dangling Openers: Recap
+- **Key takeaways:** The subject must match the opener. · Who wants to do it? · Put the person in the subject. · A noun opener needs the right subject. · Make the opener's person the subject. · After + -ing needs a matching subject. · Purpose, person, action.
+- **Example sentences:**
+  - To catch the first bus, Neha set two alarms. _(focus: To catch the first bus)_
+  - To win the race, Kavya trained every morning. _(focus: To win the race)_
+  - To win the race, hours of training are needed.
+  - While still at school, Priya started a small business. _(focus: While still at school)_
+  - As a child, my father taught me to swim.
+  - After finishing lunch, we washed the plates. _(focus: After finishing lunch)_
+  - After finishing lunch, the plates were washed.
+
+### 5.3.13 Squinting Modifiers
+
+- **Pages:** A Modifier Looking Two Ways · Looking Both Ways · Two Possible Meanings · Fix It: Move the Adverb · Clearly With One Verb · Said on Monday She Would Call · Squinting Modifiers: Recap
+- **Key takeaways:** A squinting modifier could describe two things. · Between two words, unclear which. · Ask which word it belongs to. · Put the adverb clearly with one verb. · Before or after, but clear. · Time phrases can squint too. · Look both ways, then move it.
+- **Example sentences:**
+  - People who exercise often live longer. _(focus: often)_
+  - Eating sweets quickly makes me feel sick. _(focus: quickly)_
+  - Students who revise regularly get good marks. _(focus: regularly)_
+  - People who often exercise live longer. _(focus: often exercise)_
+  - Eating sweets makes me feel sick quickly. _(focus: feel sick quickly)_
+  - On Monday, Mum said she would call. _(focus: On Monday, Mum said)_
+  - Mum said that she would call on Monday. _(focus: call on Monday)_
+
+### 5.3.14 Ambiguous Modifiers
+
+- **Pages:** Two Meanings, One Sentence · How Far Does the Adjective Reach? · Old Men and Old Women · All … Didn't · Not All, or None · More Modern Buses · Ambiguous Modifiers: Recap
+- **Key takeaways:** Clear writing has one meaning. · Does it describe one noun or both? · Repeat or reorder to be clear. · All with not can mean two things. · Say exactly what you mean. · More + adjective + noun can mean two things. · One sentence, one meaning.
+- **Example sentences:**
+  - The shop sells old coins and stamps. _(focus: old coins and stamps)_
+  - The bus has seats for old men and women. _(focus: old men and women)_
+  - The bus has seats for old men and old women. _(focus: old men and old women)_
+  - The bus has seats for women and old men. _(focus: women and old men)_
+  - All the students didn't pass. _(focus: All the students didn't pass)_
+  - Not all the students passed. _(focus: Not all the students)_
+  - None of the students passed. _(focus: None of the students)_
+  - The town needs more modern buses. _(focus: more modern buses)_
+  - The town needs more buses that are modern. _(focus: more buses that are modern)_
+
+### 5.3.15 Modifier Placement and Meaning
+
+- **Pages:** Position Changes Meaning · The Present Owner or the People Present? · The Student Responsible · We All Agreed · They Have All Moved · Twenty Rupees Each · Placement and Meaning: Recap
+- **Key takeaways:** Where a word sits matters. · In front: current. After: there. · After the noun: the one who did it. · All and both can float. · After the first helper. · Each can end the sentence. · Position, floating words, each.
+- **Example sentences:**
+  - We all agreed with the people present. _(focus: We all agreed, the people present)_
+  - The present owner bought the shop last year.
+  - The people present voted for the plan.
+  - Arun is a responsible student. _(focus: a responsible student)_
+  - The student responsible will be found. _(focus: The student responsible)_
+  - The twins both learn the tabla. _(focus: The twins both learn)_
+  - My cousins have all moved to Pune. _(focus: have all moved)_
+  - We are both ready. _(focus: are both ready)_
+  - The mangoes cost twenty rupees each. _(focus: twenty rupees each)_
+  - The children got two balloons each. _(focus: two balloons each)_
+
+### 5.3.16 Emphasis through Word Order
+
+- **Pages:** The End Gets Noticed · End Focus · Saving the News for Last · End Weight · Too Heavy at the Front · Designed by a Famous Architect · Word Order for Emphasis: Recap
+- **Key takeaways:** Listeners notice the end most. · New information goes last. · Known first, new last. · Long parts go last. · Move the heavy part to the end. · The passive puts the doer last. · Save the important part for the end.
+- **Example sentences:**
+  - Who painted it? It was painted by my aunt. _(focus: by my aunt)_
+  - The winner of this year's quiz is Anjali. _(focus: is Anjali)_
+  - What did you get? I got a puppy! _(focus: a puppy)_
+  - We sent Grandma the photos that we took at the wedding. _(focus: the photos that we took at the wedding)_
+  - That the shop would close so soon surprised us.
+  - The bridge was designed by a famous architect. _(focus: by a famous architect)_
+  - This song was written by my brother. _(focus: by my brother)_
+
+### 5.3.17 Emphatic Do
+
+- **Pages:** Emphasis Without Raising Your Voice · I Do Hope, I Do Wish · I Do Wish You Could Stay · Do in Writing · Cats Do Recognise Their Names · I Did Not Take It! · Emphatic Do: Recap
+- **Key takeaways:** Do and not can carry the stress. · Do makes a wish warmer. · A warm, sincere feeling. · Writing can't raise its voice, so do does it. · Confirming a surprising fact. · Say not in full to stress it. · Warm, confirmed, or firmly negative.
+- **Example sentences:**
+  - I do hope you'll visit us again. _(focus: I do hope)_
+  - We do hope the rain stops before the wedding. _(focus: We do hope)_
+  - I do wish you could stay longer. _(focus: I do wish)_
+  - Some plants do grow in sand. _(focus: do grow)_
+  - Studies show that cats do recognise their names. _(focus: do recognise)_
+  - I did not take your pen! _(focus: did not take)_
+  - Please do not lean on the glass door. _(focus: do not lean)_
+
+### 5.3.18 Cleft Sentences
+
+- **Pages:** Splitting a Sentence for Focus · It Was + Person + Who · It Was the Cat That · It Was in 2010 That · It Was at the Station That · It Wasn't Ravi; It Was Anil · Cleft Sentences: Recap
+- **Key takeaways:** It was … that puts one part in the spotlight. · It was + who for people. · That for things and animals. · Time and place can be stressed too. · Where it happened. · Correct someone with a cleft. · Point, place, correct.
+- **Example sentences:**
+  - Anil called last night. It was Anil who called last night. _(focus: It was Anil who)_
+  - It was my grandmother who taught me to sing. _(focus: It was my grandmother who)_
+  - It was the cat that knocked over the milk. _(focus: It was the cat that)_
+  - It was in 2010 that we moved to Chennai. _(focus: It was in 2010 that)_
+  - It was at the railway station that I lost my wallet. _(focus: It was at the railway station that)_
+  - It wasn't Sunil who broke the lamp; it was his puppy. _(focus: It wasn't Sunil who, it was his puppy)_
+
+### 5.3.19 Pseudo-Cleft Sentences
+
+- **Pages:** Building Up to the Point · What + Clause + Is · What the Team Needs · All I Want Is … · The Reason Why · What She Did Was Call · Pseudo-Clefts: Recap
+- **Key takeaways:** A what-clause builds suspense. · What … is / was + the key part. · The key part at the end. · All, the thing, the reason work the same way. · The reason why … is that. · What X did was + base verb. · What, all, and what they did.
+- **Example sentences:**
+  - What I need is a long sleep. _(focus: What I need is)_
+  - What surprised me was the price. _(focus: What surprised me was)_
+  - What the team needs is a good goalkeeper. _(focus: What the team needs is)_
+  - All I want is a cup of chai. _(focus: All I want is)_
+  - The reason why I'm upset is that the bus broke down. _(focus: The reason why I'm upset is that)_
+  - The thing that worries me is the cost. _(focus: The thing that worries me is)_
+  - What Priya did was call the police. _(focus: What Priya did was call)_
+  - What we did was paint the whole room. _(focus: What we did was paint)_
+
+### 5.3.20 Fronting
+
+- **Pages:** Moving the Object to the Front · Object First for Contrast · Tea She Drinks · What He Said I'll Never Forget · Why She Left Nobody Knows · And Win She Did · Fronting: Recap
+- **Key takeaways:** Fronting puts an unusual part first. · Front the object to contrast it. · Two fronted objects, a sharp contrast. · A whole clause can come first. · The mystery comes first. · Put the verb first for drama. · Contrast, clause, or drama.
+- **Example sentences:**
+  - This one I like; that one I don't. _(focus: This one I like)_
+  - Mangoes I love; papayas I can't stand. _(focus: Mangoes I love)_
+  - Tea she drinks every morning, but coffee she never touches. _(focus: Tea she drinks, coffee she never touches)_
+  - What he said that day I'll never forget. _(focus: What he said that day)_
+  - Why she left so suddenly nobody knows. _(focus: Why she left so suddenly)_
+  - Arjun promised to finish the race, and finish it he did. _(focus: finish it he did)_
+  - She said she would win, and win she did. _(focus: win she did)_
+
+### 5.3.21 Inversion for Emphasis
+
+- **Pages:** Verb Before Subject for Effect · Place + Verb + Subject · Under the Old Bridge · Down Came the Rain · Away It Flew · So Loud Was the Music · Inversion for Emphasis: Recap
+- **Key takeaways:** Inversion adds drama. · A place phrase can pull the verb forward. · Storybook drama. · Movement words bring the verb forward. · A pronoun stays before the verb. · So + adjective + be + subject + that. · Place, movement, so.
+- **Example sentences:**
+  - On the hill stood an old temple. _(focus: On the hill stood an old temple)_
+  - In the corner sat a huge grey cat. _(focus: In the corner sat a huge grey cat)_
+  - Under the old bridge lived a family of otters. _(focus: Under the old bridge lived)_
+  - Out jumped a frog from the bucket. _(focus: Out jumped a frog)_
+  - The kite rose higher, and away it flew. _(focus: away it flew)_
+  - Off went they to the fair.
+  - So loud was the music that we couldn't hear ourselves. _(focus: So loud was the music that)_
+
+### 5.3.22 Negative Inversion
+
+- **Pages:** More Negative Openers · Not Until … Did · Not Until I Read the Letter · Under No Circumstances · On No Account · Little Did I Know · Negative Inversion: Recap
+- **Key takeaways:** Negative openers bring the helper forward. · Not until + time, then helper + subject. · Only then did it happen. · Strong rules invert. · Formal warnings. · Little did: no idea at all. · Not until, no account, little did.
+- **Example sentences:**
+  - Not until dawn did the fishermen return. _(focus: Not until dawn did the fishermen return)_
+  - Not until the rain stopped did we go outside. _(focus: did we go outside)_
+  - Not until I read the letter did I understand. _(focus: did I understand)_
+  - Under no circumstances should you open this door. _(focus: Under no circumstances should you)_
+  - On no account must the children swim alone. _(focus: On no account must the children)_
+  - At no time did the guard leave his post. _(focus: At no time did the guard)_
+  - Little did I know that a surprise was waiting. _(focus: Little did I know)_
+  - Little did they realise how deep the river was. _(focus: Little did they realise)_
+
+### 5.3.23 Repetition and Parallel Emphasis
+
+- **Pages:** Saying It Twice for Force · Again and Again · Very, Very Proud · Repeating an Opening Word · Every Day, Every Week · We Planned, We Practised, We Won · Repetition and Parallelism: Recap
+- **Key takeaways:** Repetition on purpose adds force. · Repeat a word to stress it. · Repetition shows strong feeling. · Start each part the same way. · The repeated word carries the feeling. · Matching clauses build rhythm. · Repeat, open the same way, match.
+- **Example sentences:**
+  - We waited and waited, but nobody came. _(focus: waited and waited)_
+  - The speech went on and on. _(focus: on and on)_
+  - I'm very, very proud of you. _(focus: very, very proud)_
+  - She read the letter again and again. _(focus: again and again)_
+  - Not this year, not next year, not ever. _(focus: Not this year, not next year, not ever)_
+  - She practised every day, every week, every month. _(focus: every day, every week, every month)_
+  - We planned, we practised, we won. _(focus: We planned, we practised, we won)_
+  - Some came to watch, some came to cheer, and some came for the food. _(focus: Some came to watch, some came to cheer)_
+
