@@ -62,6 +62,8 @@ test('explainer: the phone fits each stage, and the wide caption sits beside it'
   assert.ok(WIDE.phone.y + h * WIDE.phone.k <= WIDE.h, 'wide phone inside the frame');
   assert.ok(WIDE.phone.x + (PHONE.screenW + 2 * PHONE.bezel) * WIDE.phone.k < WIDE.text.x, 'caption clear of the phone');
   assert.ok(TALL.phone.y > 400 && TALL.phone.y < TALL.h * 0.3);
+  assert.ok(TALL.phone.y + h * TALL.phone.k <= TALL.h - 48, 'tall phone ends at least 48 px above the frame bottom');
+  assert.ok(WIDE.phone.y + h * WIDE.phone.k <= WIDE.h - 16, 'wide phone keeps its bottom bezel in frame');
 });
 
 test('explainer: voiced with the paid Play Store key', async () => {

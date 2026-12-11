@@ -26,7 +26,7 @@ These are candidate slips from comments, story quizzes and the team. Before writ
 | [R001](scripts/R001-myself-jay.md) | 1.3.15 Pronoun Usage and Common Errors | Hi everyone, myself Jay! → Hi everyone, I'm Jay! | meeting-people | literal-take | slip-cold-open | draft |  |
 | [R002](scripts/R002-having-two-brothers.md) | 2.1.8 Dynamic and Stative Verb Usage | I am having two brothers. → I have two brothers. | home-family | literal-take | reaction-freeze | draft |  |
 | [R003](scripts/R003-so-boring.md) | 1.5.11 Participial Adjectives | Nothing much, I'm so boring this weekend. → Nothing much, I'm so bored this weekend. | love-dating | meaning-flip | pov | draft |  |
-| [R004](scripts/R004-one-of-my-best-friend.md) | 1.2.14 Noun Usage and Common Errors | Rohan is one of my best friend. → Rohan is one of my best friends. | events-celebrations | escalation | slip-cold-open | draft |  |
+| [R004](scripts/R004-one-of-my-best-friend.md) | 1.2.14 Noun Usage and Common Errors | Rohan is one of my best friend. → Rohan is one of my best friends. | events-celebrations | escalation | slip-cold-open | posted | 2026-12-08 |
 | [R005](scripts/R005-me-and-him-gym.md) | 1.3.2 Personal Pronouns – Subject and Object | Me and him went to the gym today. → He and I went to the gym today. | health-fitness | over-correction | viewer-question | draft |  |
 | [R006](scripts/R006-he-dont-reply.md) | 2.4.17 Word Order in Negative Sentences | My manager? He don't reply to my messages. → My manager? He doesn't reply to my messages. | work-office | mimic-back | overheard | draft |  |
 | [R007](scripts/R007-an-university.md) | 1.4.3 Indefinite Article – An | I got into an university! → I got into a university! | study-exams | sound-twist | reaction-freeze | draft |  |

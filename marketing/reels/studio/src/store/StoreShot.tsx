@@ -4,7 +4,7 @@ import { loadFont as loadInter } from '@remotion/google-fonts/Inter';
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { PhoneFrame } from './PhoneFrame';
-import { CAPTION, MARGIN, P, PHONE, SUB, TEXT_TOP, WIDE_STORE, layout, runs, wideTextHeight, type Slide, type StoreShotProps } from './slides';
+import { CAPTION, MARGIN, P, SUB, TEXT_TOP, WIDE_STORE, layout, phoneScale, phoneSize, runs, wideTextHeight, widePhone, type Slide, type StoreShotProps } from './slides';
 
 const serif = loadFraunces('normal', { weights: ['700'], subsets: ['latin'] }).fontFamily;
 const sans = loadInter('normal', { weights: ['500'], subsets: ['latin'] }).fontFamily;
@@ -49,15 +49,15 @@ function CaptionText({ slide, size, subSize, gap }: { slide: Slide; size: number
 /** 16:9: phone on the left, caption ranged left and centred vertically on the right. */
 function WideShot({ slide, src, rawW, rawH }: StoreShotProps) {
   const L = WIDE_STORE;
-  const phoneW = PHONE.screenW + 2 * PHONE.bezel;
-  const phoneH = (PHONE.screenW * rawH) / rawW + 2 * PHONE.bezel;
+  const { w: phoneW, h: phoneH } = phoneSize(rawW, rawH);
+  const ph = widePhone(rawW, rawH);
   return (
     <AbsoluteFill style={{ background: P.bg, overflow: 'hidden' }}>
       <Backdrop accent={slide.accent} wide />
       <div style={{ position: 'absolute', left: L.text.x, width: L.text.w, top: (L.h - wideTextHeight(slide)) / 2 }}>
         <CaptionText slide={slide} size={L.text.captionSize} subSize={L.text.subSize} gap={L.text.gap} />
       </div>
-      <div style={{ position: 'absolute', left: L.phone.x, top: L.phone.y, width: phoneW, height: phoneH, transform: `scale(${L.phone.k})`, transformOrigin: 'top left' }}>
+      <div style={{ position: 'absolute', left: ph.x, top: ph.y, width: phoneW, height: phoneH, transform: `scale(${ph.k})`, transformOrigin: 'top left' }}>
         <PhoneFrame src={src} rawW={rawW} rawH={rawH} top={0} label={slide.screen} />
       </div>
     </AbsoluteFill>
@@ -68,13 +68,18 @@ export function StoreShot(props: StoreShotProps) {
   if (props.wide) return <WideShot {...props} />;
   const { slide, src, rawW, rawH } = props;
   const { phoneTop } = layout(slide);
+  const { w: phoneW, h: phoneH } = phoneSize(rawW, rawH);
+  const k = props.phoneK ?? phoneScale([slide], rawW, rawH);
   return (
     <AbsoluteFill style={{ background: P.bg, overflow: 'hidden' }}>
       <Backdrop accent={slide.accent} />
       <div style={{ position: 'absolute', top: TEXT_TOP, left: MARGIN, right: MARGIN, textAlign: 'center' }}>
         <CaptionText slide={slide} size={CAPTION.size} subSize={SUB.size} gap={SUB.gap} />
       </div>
-      <PhoneFrame src={src} rawW={rawW} rawH={rawH} top={phoneTop} label={slide.screen} />
+      {/* Scaled to fit above BOTTOM_MARGIN, top-centre anchored so the gap under the caption stays. */}
+      <div style={{ position: 'absolute', top: phoneTop, left: '50%', marginLeft: -phoneW / 2, width: phoneW, height: phoneH, transform: `scale(${k})`, transformOrigin: 'top center' }}>
+        <PhoneFrame src={src} rawW={rawW} rawH={rawH} top={0} label={slide.screen} />
+      </div>
     </AbsoluteFill>
   );
 }

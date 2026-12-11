@@ -6,7 +6,7 @@
 import { execFileSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import { captionProblems, type Slide, type StoreShotProps } from '../src/store/slides.ts';
+import { captionProblems, phoneScale, type Slide, type StoreShotProps } from '../src/store/slides.ts';
 
 const STUDIO = path.join(import.meta.dirname, '..');
 export const STORE_DIR = path.join(STUDIO, '..', '..', 'creatives', 'play-store');
@@ -58,6 +58,8 @@ if (process.argv[1] === import.meta.filename) {
       copyFileSync(raw, path.join(pub, s.raw));
       props = { slide: s, src: `store/${s.raw}`, rawW: w, rawH: h };
     }
+    // One phone size for the whole set (not just the slides picked), fitted to the slide with the tallest caption.
+    props.phoneK = phoneScale(slides, props.rawW, props.rawH);
     for (const fmt of formats) {
       const propsFile = path.join(propsDir, `store-${n}-${fmt.name}.json`);
       writeFileSync(propsFile, JSON.stringify({ ...props, wide: fmt.wide }));

@@ -41,13 +41,26 @@ for (const s of slides) {
   });
 }
 
-test('store 16:9: the phone stays left of the caption and its screen mostly in frame', async () => {
-  const { WIDE_STORE, wideTextHeight, PHONE } = await import('../src/store/slides.ts');
+test('store 9:16: the whole phone fits, the same size on every slide, with clear space below', async () => {
+  const { BOTTOM_MARGIN, phoneScale, phoneSize, STORE_W } = await import('../src/store/slides.ts');
+  const k = phoneScale(slides, 1080, 2400);
+  const { w, h } = phoneSize(1080, 2400);
+  assert.ok(k > 0.8 && k <= 1, `phone scale ${k}`);
+  assert.ok(w * k <= STORE_W - 2 * 120, 'phone leaves side space');
+  for (const s of slides) {
+    const bottom = layout(s).phoneTop + h * k;
+    assert.ok(bottom <= STORE_H - BOTTOM_MARGIN + 0.5, `${s.raw}: phone ends at ${bottom.toFixed(0)}`);
+    assert.ok(bottom <= STORE_H - 48, `${s.raw}: at least 48 px under the phone`);
+  }
+});
+
+test('store 16:9: the whole phone fits, left of the caption', async () => {
+  const { WIDE_STORE, wideTextHeight, phoneSize, widePhone } = await import('../src/store/slides.ts');
   const L = WIDE_STORE;
-  const phoneW = (PHONE.screenW + 2 * PHONE.bezel) * L.phone.k;
-  const phoneH = ((PHONE.screenW * 2400) / 1080 + 2 * PHONE.bezel) * L.phone.k;
-  assert.ok(L.phone.x + phoneW + 80 <= L.text.x, 'gap between phone and caption');
+  const { w, h } = phoneSize(1080, 2400);
+  const p = widePhone(1080, 2400);
+  assert.ok(p.y >= 48 && p.y + h * p.k <= L.h - 48, `phone spans ${p.y}–${(p.y + h * p.k).toFixed(0)}`);
+  assert.ok(p.x >= 48 && p.x + w * p.k + 80 <= L.text.x, 'gap between phone and caption');
   assert.ok(L.text.x + L.text.w <= L.w - 60, 'caption inside the right margin');
-  assert.ok(L.phone.y + phoneH - L.h < phoneH * 0.15, 'at most 15% of the phone below the frame');
   for (const s of slides) assert.ok(wideTextHeight(s) < L.h - 160, `${s.raw}: caption block fits`);
 });

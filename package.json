@@ -53,10 +53,12 @@
     "lesson:overlap": "node scripts/lesson-overlap.js",
     "art:cutout": "node scripts/art-cutout.js",
     "reels:check": "node scripts/reel-check.js",
+    "reels:approve": "node scripts/reel-approve.js",
     "reels:render": "npm --prefix marketing/reels/studio run render --",
     "creatives:store": "npm --prefix marketing/reels/studio run store --",
     "creatives:explainer": "npm --prefix marketing/reels/studio run explainer --",
-    "creatives:announce": "npm --prefix marketing/reels/studio run announce --"
+    "creatives:announce": "npm --prefix marketing/reels/studio run announce --",
+    "reels:upload": "npm --prefix marketing/reels/studio run upload --"
   },
   "private": true,
   "jest": {

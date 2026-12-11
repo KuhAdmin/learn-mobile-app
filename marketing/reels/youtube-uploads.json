@@ -1,0 +1,23 @@
+{
+  "uploads": {
+    "kuhedulearn:R004": {
+      "id": "R004",
+      "profile": "kuhedulearn",
+      "videoId": "35H6XhWieC4",
+      "url": "https://youtube.com/shorts/35H6XhWieC4",
+      "title": "\"Rohan is one of my best friend!\" 🥂 …so which one? #Shorts",
+      "sha256": "1193df1e4f8c412f2a4c77d65b4e9d7d65ce32b5dc2978dda015b9fabb22b960",
+      "uploadedAt": "2026-12-08T11:24:35.987Z",
+      "privacy": "public",
+      "requested": {
+        "privacy": "public"
+      },
+      "steps": {
+        "thumbnail": "done",
+        "playlist": "done"
+      },
+      "publishedAt": "2026-12-08T11:26:58Z",
+      "playlistId": "PLZZuRdITqGX8"
+    }
+  }
+}

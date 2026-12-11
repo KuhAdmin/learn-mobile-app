@@ -9,8 +9,9 @@ rule_line: "After one of, use a plural noun."
 context: events-celebrations
 comic_device: escalation
 hook_type: slip-cold-open
-status: draft
-posted_on: ""
+status: posted
+posted_on: "2026-12-08"
+youtube_url: "https://youtube.com/shorts/35H6XhWieC4"
 utm_campaign: slip_R004
 ---
 
