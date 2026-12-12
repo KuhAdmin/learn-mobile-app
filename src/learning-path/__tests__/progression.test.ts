@@ -89,7 +89,7 @@ describe('PATH_CURRICULUM', () => {
     expect(ALL_TOPICS.map((r) => r.topic.id)).toEqual(withLessons);
     expect(PATH_CURRICULUM.every((st) => st.subStages.length > 0 && st.subStages.every((sub) => sub.topics.length > 0))).toBe(true);
     // A topic without a lesson is not on the path, so it is never current or locked in the way.
-    expect(findTopic('s5.5.01')).toBeUndefined();
+    expect(findTopic('s5.1.10')).toBeUndefined();
   });
 
   it('unlocks the next lesson on the path, skipping topics without lessons', () => {

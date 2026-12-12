@@ -1,0 +1,655 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-13",
+    "title": "Dash and Hyphen",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Dash and Hyphen",
+    "lesson_summary": "A dash (—) is long and separates parts of a sentence; a hyphen (-) is short and joins parts of a word. A dash marks a sudden break or adds a comment. A pair of dashes makes extra words stand out, commas let them fit in, and brackets make them quiet. Hyphens join numbers from twenty-one to ninety-nine, fractions (one-third) and some prefixes (ex-captain, re-enter, self-made).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use a dash for a break or comment.",
+        "success_criteria": [
+          "A sudden turn."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Choose dashes, commas or brackets.",
+        "success_criteria": [
+          "Strong, normal or quiet."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use hyphens with numbers and prefixes.",
+        "success_criteria": [
+          "Twenty-one, ex-captain."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "The Dash",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Strong, Normal, Quiet",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "The Hyphen",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Long Line, Short Line",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "A dash (—) is long and separates parts of a sentence. A hyphen (-) is short and joins parts of a word."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "My ex-captain phoned — what a surprise!",
+              "highlight": [
+                "ex-captain",
+                "— what a surprise!"
+              ],
+              "explanation": "A hyphen joins; a dash separates."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A dash separates; a hyphen joins.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 45,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "A Sudden Break",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "A dash marks a sudden break or adds a comment at the end of a sentence.",
+          "scope": "Dash",
+          "examples": [
+            {
+              "sentence": "I opened the box and found — nothing.",
+              "highlight": [
+                "— nothing"
+              ],
+              "explanation": "A surprise."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A dash adds a twist or a comment.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 38,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "A Comment at the End",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "We reached the top at last — and the view was worth it.",
+              "highlight": [
+                "— and the view was worth it"
+              ],
+              "explanation": "An added comment."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The dash adds the last thought.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 27,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "comparison",
+      "pedagogical_role": "comparison",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Dashes, Commas or Brackets?",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "comparison",
+          "items": [
+            {
+              "label": "Dashes",
+              "description": "Strong: the extra words stand out.",
+              "example": "My sister — the one who hates dogs — adopted a puppy."
+            },
+            {
+              "label": "Commas",
+              "description": "Normal: the extra words fit in.",
+              "example": "My sister, a vet, adopted a puppy."
+            },
+            {
+              "label": "Brackets",
+              "description": "Quiet: the extra words are a side note.",
+              "example": "My sister (who lives in Pune) adopted a puppy."
+            }
+          ],
+          "comparison_points": [
+            "Dashes make the extra words loud.",
+            "Commas keep the sentence smooth.",
+            "Brackets almost whisper."
+          ],
+          "conclusion": "Choose the pair by how much the extra words matter."
+        }
+      ],
+      "key_takeaway": "Strong, normal or quiet.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 83,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Making It Stand Out",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The prize — a trip to Goa — went to Ravi.",
+              "highlight": [
+                "— a trip to Goa —"
+              ],
+              "explanation": "Dashes make the prize stand out."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A pair of dashes adds force.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 27,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Twenty-One, Ex-Captain",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Use a hyphen in numbers from twenty-one to ninety-nine, in fractions (one-third), and after some prefixes: ex-, self-, and re- before e (re-enter).",
+          "scope": "Hyphen",
+          "examples": [
+            {
+              "sentence": "Twenty-one players joined the camp.",
+              "highlight": [
+                "Twenty-one"
+              ],
+              "explanation": "A number."
+            },
+            {
+              "sentence": "Our ex-captain is a self-made businessman.",
+              "highlight": [
+                "ex-captain",
+                "self-made"
+              ],
+              "explanation": "Prefixes."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Hyphens in numbers and some prefixes.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 46,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Dash and Hyphen: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "A dash marks a break or adds a comment.",
+            "Dashes are strong, commas normal, brackets quiet.",
+            "Hyphens: twenty-one, one-third, ex-, self-, re-enter."
+          ]
+        }
+      ],
+      "key_takeaway": "Break, strength, joins.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 29,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which uses a dash for a sudden break?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "I reached for my wallet — it was gone."
+        },
+        {
+          "option_id": "B",
+          "text": "I reached for my wallet it was — gone."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The dash comes before the surprise."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "A dash can add a comment at the end of a sentence.",
+      "correct_answer": true,
+      "explanation": "— and the view was worth it."
+    },
+    {
+      "question_id": "Q003",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which mark is longer?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a dash"
+        },
+        {
+          "option_id": "B",
+          "text": "a hyphen"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The dash is long."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which makes the extra words stand out most?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Our coach — a former champion — trains us."
+        },
+        {
+          "option_id": "B",
+          "text": "Our coach (a former champion) trains us."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Dashes are strong."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Brackets make extra words quieter than dashes do.",
+      "correct_answer": true,
+      "explanation": "Brackets are quiet."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "forty-five"
+        },
+        {
+          "option_id": "B",
+          "text": "fortyfive"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A hyphen from twenty-one to ninety-nine."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "an ex-member"
+        },
+        {
+          "option_id": "B",
+          "text": "an ex member"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Ex- takes a hyphen."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which uses a dash correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "I rang the bell twice — but no one answered."
+        },
+        {
+          "option_id": "B",
+          "text": "I rang the bell-twice but no one answered."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A dash before the turn."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is the quietest way to add extra words?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "brackets"
+        },
+        {
+          "option_id": "B",
+          "text": "dashes"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Brackets are quiet."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "one-third of the cake"
+        },
+        {
+          "option_id": "B",
+          "text": "one third-of the cake"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The hyphen joins the fraction."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Self-made needs a hyphen.",
+      "correct_answer": true,
+      "explanation": "Self- takes a hyphen."
+    },
+    {
+      "question_id": "Q012",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "A hyphen joins parts of a word; a dash separates parts of a sentence.",
+      "correct_answer": true,
+      "explanation": "Short joins, long separates."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check The Dash",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Strong, Normal, Quiet",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check The Hyphen",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Dash and Hyphen: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Hyphens in compound nouns and adjectives",
+        "reason": "Taught in 1.2.7 and 1.5.10.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Commas for extra information",
+        "reason": "Taught in 4.3.10.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Brackets",
+        "reason": "Taught in 5-5-11.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

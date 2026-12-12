@@ -1,0 +1,653 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-17",
+    "title": "Capitalization of Days, Months and Languages",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Capitalization of Days, Months and Languages",
+    "lesson_summary": "Days, months and festivals take capitals (1.2.2), and so do adjectives from place names such as Indian (1.5.9). Languages always take a capital, even as school subjects; other subjects stay small (English, maths, history). Seasons stay small (summer, monsoon), and so do centuries and decades written in words (the twenty-first century, the sixties).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Capitalise languages, even as subjects.",
+        "success_criteria": [
+          "English, but maths."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Keep seasons small.",
+        "success_criteria": [
+          "summer, monsoon."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Keep centuries and decades small.",
+        "success_criteria": [
+          "the twenty-first century."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Languages and Subjects",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Seasons",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Centuries and Decades",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Which Words Get Capitals?",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know capitals for days, months and festivals (1.2.2) and for words like Indian (1.5.9). Languages, subjects, seasons and centuries follow their own rules."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "In the monsoon, our Tamil class meets on Mondays.",
+              "highlight": [
+                "monsoon",
+                "Tamil",
+                "Mondays"
+              ],
+              "explanation": "A small season, a capital language, a capital day."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Languages yes, seasons no.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 50,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "English, Maths, History",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Languages always take a capital letter, even as school subjects. Other subjects stay small: maths, history, science.",
+          "scope": "Subjects",
+          "examples": [
+            {
+              "sentence": "I have English, maths and history today.",
+              "highlight": [
+                "English",
+                "maths and history"
+              ],
+              "explanation": "A language subject, then two ordinary ones."
+            },
+            {
+              "sentence": "My cousin speaks Marathi and Kannada.",
+              "highlight": [
+                "Marathi and Kannada"
+              ],
+              "explanation": "Languages take capitals."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Only language subjects take capitals.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 49,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "A Language or a Subject?",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "After Hindi, we have geography.",
+              "highlight": [
+                "After Hindi",
+                "geography"
+              ],
+              "explanation": "A language and an ordinary subject."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Languages capital, other subjects small.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 21,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Summer, Winter, Monsoon",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Seasons stay small: summer, winter, spring, autumn, monsoon.",
+          "scope": "Seasons",
+          "examples": [
+            {
+              "sentence": "We visit Shimla every summer.",
+              "highlight": [
+                "every summer"
+              ],
+              "explanation": "A small letter."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Seasons stay small.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 23,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "No Capital for a Season",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "The Monsoon arrived early this year.",
+            "correct": "The monsoon arrived early this year.",
+            "reason": "Seasons take a small letter."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "Small, even at the start of a phrase.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "The Twenty-First Century",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Centuries and decades written in words stay small: the twenty-first century, the eighteenth century, the sixties.",
+          "scope": "Centuries",
+          "examples": [
+            {
+              "sentence": "The fort was built in the sixteenth century.",
+              "highlight": [
+                "the sixteenth century"
+              ],
+              "explanation": "A small c."
+            },
+            {
+              "sentence": "Grandma loves songs from the sixties.",
+              "highlight": [
+                "the sixties"
+              ],
+              "explanation": "A decade in words: small."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Centuries and decades stay small.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 47,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Languages and Seasons: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Languages take capitals, even as subjects.",
+            "Other subjects and seasons stay small.",
+            "Centuries and decades stay small."
+          ]
+        }
+      ],
+      "key_takeaway": "Languages capital; seasons and centuries small.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 27,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "She speaks fluent Bengali."
+        },
+        {
+          "option_id": "B",
+          "text": "She speaks fluent bengali."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A language takes a capital."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Our science test is on Friday."
+        },
+        {
+          "option_id": "B",
+          "text": "Our Science test is on Friday."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "An ordinary subject stays small."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "A language takes a capital letter even when it is a school subject.",
+      "correct_answer": true,
+      "explanation": "English, Hindi, French."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The winter was bitterly cold."
+        },
+        {
+          "option_id": "B",
+          "text": "The Winter was bitterly cold."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Seasons stay small."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Seasons take a capital letter.",
+      "correct_answer": false,
+      "explanation": "They stay small."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "the eighteenth century"
+        },
+        {
+          "option_id": "B",
+          "text": "the Eighteenth Century"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Centuries stay small."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "A decade written in words, such as the seventies, takes a capital.",
+      "correct_answer": false,
+      "explanation": "It stays small."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "My cousin is learning German."
+        },
+        {
+          "option_id": "B",
+          "text": "My cousin is learning german."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A language takes a capital."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "We study geography and French."
+        },
+        {
+          "option_id": "B",
+          "text": "We study Geography and french."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Only the language takes a capital."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Mangoes ripen in the hot season."
+        },
+        {
+          "option_id": "B",
+          "text": "Mangoes ripen in the Hot Season."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Seasons stay small."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Trains came to India in the nineteenth century."
+        },
+        {
+          "option_id": "B",
+          "text": "Trains came to India in the Nineteenth Century."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Centuries stay small."
+    },
+    {
+      "question_id": "Q012",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Monsoon takes a small letter.",
+      "correct_answer": true,
+      "explanation": "It is a season."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Languages and Subjects",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Seasons",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Centuries and Decades",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Languages, Seasons, Centuries: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Capitals for days, months and festivals",
+        "reason": "Taught in 1.2.2.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Adjectives from place names (Indian, Thai)",
+        "reason": "Taught in 1.5.9.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Decades in figures: the 1980s, the '80s",
+        "reason": "Taught in 5-5-8.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

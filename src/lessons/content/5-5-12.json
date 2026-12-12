@@ -1,0 +1,635 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-12",
+    "title": "Brackets",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Brackets",
+    "lesson_summary": "Square brackets [ ] show words that were not in the original. Writers add their own words to a quotation in square brackets so the reader understands it (\"She [the coach] was pleased\"). [sic] shows that a mistake was in the original, not added by the writer. When brackets are needed inside round brackets, the inner pair is square.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Add words to a quotation.",
+        "success_criteria": [
+          "She [the coach] …"
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use [sic] for a mistake in the original.",
+        "success_criteria": [
+          "Keep the mistake, mark it."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Put square brackets inside round ones.",
+        "success_criteria": [
+          "( … [ … ] )"
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Adding to a Quotation",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "[sic]",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Brackets Inside Brackets",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Square Brackets",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "Square brackets [ ] show words that were not in the original. They are used mostly with quotations."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The report said, \"They [the firefighters] arrived in minutes.\"",
+              "highlight": [
+                "[the firefighters]"
+              ],
+              "explanation": "Words added by the writer."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Words that were not in the original.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 41,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Adding Your Own Words",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Use square brackets to add your own words to a quotation, so the reader knows who or what it means.",
+          "scope": "Added words",
+          "examples": [
+            {
+              "sentence": "\"She [the coach] was pleased with our effort,\" Mira wrote.",
+              "highlight": [
+                "[the coach]"
+              ],
+              "explanation": "Who she is."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Explain a quotation without changing it.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 45,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Where Exactly?",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The note said, \"Meet me there [at the library] at five.\"",
+              "highlight": [
+                "[at the library]"
+              ],
+              "explanation": "Where there is."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Added words make the quote clear.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 22,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "[sic]",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "[sic] is Latin for thus. Put it straight after a mistake in a quotation to show the mistake was in the original, not yours.",
+          "scope": "sic",
+          "examples": [
+            {
+              "sentence": "The sign read, \"Fresh vegtables [sic] for sale.\"",
+              "highlight": [
+                "vegtables [sic]"
+              ],
+              "explanation": "The spelling mistake was on the sign."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The mistake was in the original.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 47,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Keep the Mistake",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "His letter began, \"I am writting [sic] to complain.\"",
+              "highlight": [
+                "writting [sic]"
+              ],
+              "explanation": "The mistake stays, marked by [sic]."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Don't fix it; mark it.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 23,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Brackets Inside Brackets",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "When you need brackets inside round brackets, make the inner pair square.",
+          "scope": "Nesting",
+          "examples": [
+            {
+              "sentence": "The results are in the report (see the last page [table 4]).",
+              "highlight": [
+                "[table 4]"
+              ],
+              "explanation": "Square inside round."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Square inside round.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 34,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Square Brackets: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Square brackets add your words to a quotation.",
+            "[sic] marks a mistake that was in the original.",
+            "Square brackets go inside round ones."
+          ]
+        }
+      ],
+      "key_takeaway": "Added words, [sic], inside round.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 31,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Why are square brackets used in \"He [Ravi] scored twice\"?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to add words that were not in the quote"
+        },
+        {
+          "option_id": "B",
+          "text": "to show a mistake"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The writer added Ravi."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which adds words to a quotation correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"They [the twins] won,\" said Dad."
+        },
+        {
+          "option_id": "B",
+          "text": "\"They (the twins) won,\" said Dad."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Square brackets show the added words weren't spoken."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Square brackets show words that the original speaker or writer did not use.",
+      "correct_answer": true,
+      "explanation": "They mark added words."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "What does [sic] show?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The mistake was in the original."
+        },
+        {
+          "option_id": "B",
+          "text": "The writer is unsure."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It keeps and marks the mistake."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "[sic] is used to correct a mistake in a quotation.",
+      "correct_answer": false,
+      "explanation": "The mistake stays; [sic] marks it."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "(see the map [page 7])"
+        },
+        {
+          "option_id": "B",
+          "text": "[see the map (page 7)]"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Square inside round."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Square brackets can sit inside round brackets.",
+      "correct_answer": true,
+      "explanation": "The inner pair is square."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which brackets add your words to a quotation?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "square brackets"
+        },
+        {
+          "option_id": "B",
+          "text": "round brackets"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Square brackets."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which shows that a spelling mistake was in the original?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"We recieved [sic] your letter.\""
+        },
+        {
+          "option_id": "B",
+          "text": "\"We received [sic] your letter.\""
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Recieved is the mistake."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Where does [sic] go?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "straight after the mistake"
+        },
+        {
+          "option_id": "B",
+          "text": "at the start of the quote"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Straight after it."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which brackets go inside round brackets?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "square brackets"
+        },
+        {
+          "option_id": "B",
+          "text": "more round brackets"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Square inside round."
+    },
+    {
+      "question_id": "Q012",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Square brackets can explain who he or she is in a quotation.",
+      "correct_answer": true,
+      "explanation": "\"She [the coach] was pleased …\""
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Adding to a Quotation",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check [sic]",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Brackets Inside Brackets",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Square Brackets: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Round brackets",
+        "reason": "Taught in 5-5-11.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Quotation marks",
+        "reason": "Taught in 5-5-9 and 5-5-10.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Leaving words out of a quotation",
+        "reason": "Taught in 5-5-14.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

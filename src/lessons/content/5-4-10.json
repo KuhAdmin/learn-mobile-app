@@ -1,0 +1,636 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-10",
+    "title": "Restatement",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Restatement",
+    "lesson_summary": "Clarifying makes a point exact (5-4-9); restating says the same idea again in other words. In other words introduces the same idea in different, usually simpler, words. Put simply gives a simpler version and to put it another way gives a different one. Or rather corrects what you have just said in writing; I mean does the same in casual speech.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use in other words.",
+        "success_criteria": [
+          "The same idea, reworded."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use put simply and to put it another way.",
+        "success_criteria": [
+          "A simpler or different version."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Correct yourself with or rather and I mean.",
+        "success_criteria": [
+          "Writing or speech."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "In Other Words",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Put Simply",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Or Rather",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Saying It Again, Differently",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "Clarifying makes a point exact (5-4-9). Restating says the same idea again in other words."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The plan is not affordable. In other words, it costs too much.",
+              "highlight": [
+                "In other words,"
+              ],
+              "explanation": "The same idea, simpler."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Restating helps the listener understand.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 40,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "In Other Words",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "In other words introduces the same idea in different, usually simpler, words.",
+          "scope": "Rewording",
+          "examples": [
+            {
+              "sentence": "Rahul is a night owl. In other words, he loves staying up past midnight.",
+              "highlight": [
+                "In other words, he loves staying up"
+              ],
+              "explanation": "The same idea, plainer."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Same idea, new words.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 38,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "In Other Words, No Party",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The manager said the budget was tight. In other words, there would be no party.",
+              "highlight": [
+                "In other words, there would be no party"
+              ],
+              "explanation": "The real meaning."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Restating to make it clear.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 28,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Put Simply",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Put simply gives a simpler version; to put it another way gives a different version.",
+          "scope": "Simpler versions",
+          "examples": [
+            {
+              "sentence": "Put simply, a vaccine teaches your body to fight a germ.",
+              "highlight": [
+                "Put simply,"
+              ],
+              "explanation": "A simple version."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Put simply: the easy version.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 38,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "To Put It Another Way",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The battery is at five per cent. To put it another way, your phone is about to die.",
+              "highlight": [
+                "To put it another way,"
+              ],
+              "explanation": "A second version."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A second version for clarity.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 31,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Or Rather, I Mean",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Or rather corrects what you have just said in writing or careful speech; I mean does the same in casual speech.",
+          "scope": "Self-correction",
+          "examples": [
+            {
+              "sentence": "The meeting is on Monday, or rather Tuesday.",
+              "highlight": [
+                "or rather Tuesday"
+              ],
+              "explanation": "A correction."
+            },
+            {
+              "sentence": "She's my cousin. I mean, my second cousin.",
+              "highlight": [
+                "I mean, my second cousin"
+              ],
+              "explanation": "A spoken correction."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Correct yourself as you go.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 52,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Restatement: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "In other words: the same idea, reworded.",
+            "Put simply / to put it another way: a simpler or different version.",
+            "Or rather (writing), I mean (speech): correcting yourself."
+          ]
+        }
+      ],
+      "key_takeaway": "Reword, simplify, correct.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 33,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "What does 'in other words' do?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "says the same idea differently"
+        },
+        {
+          "option_id": "B",
+          "text": "adds a new idea"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It rewords."
+    },
+    {
+      "question_id": "Q002",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the restatement marker in: 'The shop is closing down. In other words, everything is half price.'",
+      "target": "The restatement marker.",
+      "accepted_answers": [
+        "in other words"
+      ],
+      "explanation": "In other words."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "In other words introduces a completely new point.",
+      "correct_answer": false,
+      "explanation": "It rewords the same idea."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: ___, plants need light to grow.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Put simply"
+        },
+        {
+          "option_id": "B",
+          "text": "Put simple"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Put simply."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "To put it another way gives a different version of the same idea.",
+      "correct_answer": true,
+      "explanation": "Your phone is about to die."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: I'll call at six, ___ half past six.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "or rather"
+        },
+        {
+          "option_id": "B",
+          "text": "namely"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A correction."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which correction suits casual speech?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "I mean"
+        },
+        {
+          "option_id": "B",
+          "text": "or rather"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "I mean is spoken."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: The match is off. ___, we have a free afternoon.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "In other words"
+        },
+        {
+          "option_id": "B",
+          "text": "Namely"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The same idea, reworded."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which corrects what was just said?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The film starts at eight, or rather at quarter past."
+        },
+        {
+          "option_id": "B",
+          "text": "The film starts at eight, for example."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Or rather corrects it."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Put simply makes an idea simpler.",
+      "correct_answer": true,
+      "explanation": "Put simply, a vaccine teaches your body …"
+    },
+    {
+      "question_id": "Q011",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Identify the correction marker in: 'He's my uncle, or rather my great-uncle.'",
+      "target": "The correction marker.",
+      "accepted_answers": [
+        "or rather"
+      ],
+      "explanation": "Or rather."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which suits a formal report?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "To put it another way"
+        },
+        {
+          "option_id": "B",
+          "text": "I mean"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "I mean is casual."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check In Other Words",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Put Simply",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Or Rather",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Restatement: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Namely, that is, i.e.",
+        "reason": "Taught in 5-4-9.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Spoken markers",
+        "reason": "Taught in 5-4-23.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "Summarising",
+        "reason": "Taught in 5-4-14.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

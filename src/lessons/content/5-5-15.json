@@ -1,0 +1,651 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-15",
+    "title": "Capitalization Rules",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Capitalization Rules",
+    "lesson_summary": "Capitals for names, I, days and months are already known (1.2.2, 1.3.2). A quoted sentence starts with a capital wherever it sits. Short forms made from first letters are written in capitals with no full stops (UN, BBC, ATM). A whole word or sentence in capitals reads as shouting, so use it rarely.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Capitalise the first word of a quote.",
+        "success_criteria": [
+          "Wherever it sits."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Write short forms in capitals.",
+        "success_criteria": [
+          "UN, BBC, ATM."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Avoid whole sentences in capitals.",
+        "success_criteria": [
+          "They read as shouting."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Quoted Sentences",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Short Forms",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "All Capitals",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "More Capital Rules",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know capitals for names, I, days and months (1.2.2, 1.3.2). Here are three more capital rules."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Dev said, \"The ATM is out of cash.\"",
+              "highlight": [
+                "\"The",
+                "ATM"
+              ],
+              "explanation": "A quoted sentence and a short form."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Capitals for quotes and short forms.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 41,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "The First Word of a Quote",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "A quoted sentence starts with a capital letter, whether it comes first or after the reporting words.",
+          "scope": "Quotes",
+          "examples": [
+            {
+              "sentence": "Grandpa said, \"Dinner is on the table.\"",
+              "highlight": [
+                "\"Dinner"
+              ],
+              "explanation": "After the reporting words: still a capital."
+            },
+            {
+              "sentence": "\"Leave your shoes by the door,\" Nani added.",
+              "highlight": [
+                "\"Leave"
+              ],
+              "explanation": "At the start: a capital."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A quoted sentence starts with a capital.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 58,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "A Quoted Question",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The guard asked, \"Where are you going?\"",
+              "highlight": [
+                "\"Where"
+              ],
+              "explanation": "The quoted question starts with a capital."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Capital in the middle of your sentence.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 24,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "UN, BBC, ATM",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Short forms made from first letters are written in capitals, usually with no full stops: UN, BBC, ATM, PIN.",
+          "scope": "Short forms",
+          "examples": [
+            {
+              "sentence": "The UN has its headquarters in New York.",
+              "highlight": [
+                "UN"
+              ],
+              "explanation": "United Nations."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "First-letter short forms are capitals.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Short Forms Everywhere",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "I watched the BBC news and then took cash from an ATM.",
+              "highlight": [
+                "BBC",
+                "ATM"
+              ],
+              "explanation": "Both short forms are in capitals."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Every letter is a capital.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 26,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "ALL CAPS = Shouting",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "A whole word or sentence in capitals reads as shouting. In normal writing, use a strong word instead.",
+          "scope": "Shouting",
+          "examples": [
+            {
+              "sentence": "PLEASE REPLY TODAY.",
+              "highlight": [
+                "PLEASE REPLY TODAY."
+              ],
+              "explanation": "Reads as shouting."
+            },
+            {
+              "sentence": "Please reply by this evening.",
+              "highlight": [
+                "by this evening"
+              ],
+              "explanation": "Firm but polite."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Use whole capitals rarely.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 41,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Capital Rules: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "A quoted sentence starts with a capital.",
+            "Short forms in capitals: UN, BBC, ATM.",
+            "Whole capitals read as shouting."
+          ]
+        }
+      ],
+      "key_takeaway": "Quotes, short forms, no shouting.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 27,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Ravi asked, \"Is the shop open?\""
+        },
+        {
+          "option_id": "B",
+          "text": "Ravi asked, \"is the shop open?\""
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The quoted sentence starts with a capital."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"The bus is here,\" called Mira."
+        },
+        {
+          "option_id": "B",
+          "text": "\"the bus is here,\" called Mira."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A capital at the start of the quote."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "A quoted sentence starts with a capital letter.",
+      "correct_answer": true,
+      "explanation": "Wherever it sits."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "an ATM card"
+        },
+        {
+          "option_id": "B",
+          "text": "an atm card"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Short forms are capitals."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "BBC and UN are written in capital letters.",
+      "correct_answer": true,
+      "explanation": "First-letter short forms."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which message sounds like shouting?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "CALL ME BACK AT ONCE."
+        },
+        {
+          "option_id": "B",
+          "text": "Call me back when you can."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Whole capitals read as shouting."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "A whole message in capitals looks calm and polite.",
+      "correct_answer": false,
+      "explanation": "It reads as shouting."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The teacher said, \"Open your books.\""
+        },
+        {
+          "option_id": "B",
+          "text": "The teacher said, \"open your books.\""
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A capital starts the quote."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Mira whispered, \"Look behind you.\""
+        },
+        {
+          "option_id": "B",
+          "text": "Mira whispered, \"look behind you.\""
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A capital starts the quote."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is written correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a TV show on the BBC"
+        },
+        {
+          "option_id": "B",
+          "text": "a tv show on the bbc"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Short forms in capitals."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Why should you avoid writing whole sentences in capitals?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "They read as shouting."
+        },
+        {
+          "option_id": "B",
+          "text": "They are hard to type."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "They sound loud."
+    },
+    {
+      "question_id": "Q012",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Short forms like ATM are usually written in small letters.",
+      "correct_answer": false,
+      "explanation": "They are written in capitals."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Quoted Sentences",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Short Forms",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check All Capitals",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Capitalization Rules: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Capitals for names, I, days and months",
+        "reason": "Taught in 1.2.2 and 1.3.2.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Capitals in titles",
+        "reason": "Taught in 5-5-16.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "Capitals in split quotations",
+        "reason": "Taught in 5-5-21.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

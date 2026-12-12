@@ -1,0 +1,624 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-10",
+    "title": "Single and Double Quotation Marks",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Single and Double Quotation Marks",
+    "lesson_summary": "Quotation marks come in two shapes. British writing often uses single marks (' '), and American writing uses double marks (\" \"); choose one style and keep it all the way through. A quotation inside a quotation switches shape: single outside means double inside, and double outside means single inside. A closing single quotation mark looks like an apostrophe but ends a quotation.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Choose one style and stay consistent.",
+        "success_criteria": [
+          "Single or double."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Nest quotation marks correctly.",
+        "success_criteria": [
+          "Switch shape inside."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Tell a closing quote from an apostrophe.",
+        "success_criteria": [
+          "Same shape, different job."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "One Style Throughout",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Quotes Inside Quotes",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Quote or Apostrophe",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Two Shapes of Quotation Marks",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "Quotation marks come in two shapes: single (' ') and double (\" \"). Both mark quoted words."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "'The kettle has boiled,' called Nani.",
+              "highlight": [
+                "'The kettle has boiled,'"
+              ],
+              "explanation": "Single marks, often used in British writing."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Single and double marks do the same job.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "British Single, American Double",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "British writing often uses single quotation marks; American writing uses double ones. Either is fine, but use one style all the way through.",
+          "scope": "Consistency",
+          "examples": [
+            {
+              "sentence": "\"The gate is locked,\" said Om.",
+              "highlight": [
+                "\"The gate is locked,\""
+              ],
+              "explanation": "Double marks, the American style."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Pick one style and keep it.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 45,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Don't Mix the Styles",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "'Hurry up,' said Leela. \"The shop shuts at six,\" said Om.",
+            "correct": "'Hurry up,' said Leela. 'The shop shuts at six,' said Om.",
+            "reason": "Keep one style all the way through."
+          },
+          "related_learning_objective_ids": [
+            "OBJ001"
+          ]
+        }
+      ],
+      "key_takeaway": "One style for the whole piece.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Quotes Inside Quotes",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "When a quotation sits inside another, switch shapes: single outside means double inside, and double outside means single inside.",
+          "scope": "Nesting",
+          "examples": [
+            {
+              "sentence": "Asha said, 'The poster says \"Free Entry\".'",
+              "highlight": [
+                "\"Free Entry\""
+              ],
+              "explanation": "Double marks inside single ones."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Switch the shape inside.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Double Outside, Single Inside",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "\"Did the coach really say 'no phones'?\" asked Om.",
+              "highlight": [
+                "'no phones'"
+              ],
+              "explanation": "Single marks inside double ones."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The American way round.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 22,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Not an Apostrophe",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "A closing single quotation mark looks like an apostrophe, but it ends a quotation. Read the words to tell them apart.",
+          "scope": "Two jobs",
+          "examples": [
+            {
+              "sentence": "'Pass me Ravi's bag,' said Mira.",
+              "highlight": [
+                "Ravi's",
+                "bag,'"
+              ],
+              "explanation": "The mark in Ravi's is an apostrophe; the one after bag closes the quote."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Same shape, different job.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 50,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Single and Double: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "British: often single; American: double. Keep one style.",
+            "Switch shape for a quote inside a quote.",
+            "A closing single mark ends a quote; an apostrophe shows owning or a short form."
+          ]
+        }
+      ],
+      "key_takeaway": "One style, switch inside, spot the apostrophe.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 42,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which uses one style all the way through?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "'Sit down,' said Sir. 'Take out your notebooks,' he added."
+        },
+        {
+          "option_id": "B",
+          "text": "'Sit down,' said Sir. \"Take out your notebooks,\" he added."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Single marks throughout."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Single quotation marks are wrong in English.",
+      "correct_answer": false,
+      "explanation": "British writing often uses them."
+    },
+    {
+      "question_id": "Q003",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which style usually uses double quotation marks?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "American style"
+        },
+        {
+          "option_id": "B",
+          "text": "British style"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "American writing uses double marks."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which nests quotation marks correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "'The label says \"Handle with care\",' said Dev."
+        },
+        {
+          "option_id": "B",
+          "text": "'The label says 'Handle with care',' said Dev."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Double marks inside single ones."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Inside double quotation marks, a quote within the quote takes single marks.",
+      "correct_answer": true,
+      "explanation": "Switch the shape inside."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In 'Take Raj's,' said Om, what is the mark in Raj's?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "an apostrophe"
+        },
+        {
+          "option_id": "B",
+          "text": "a closing quotation mark"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It shows owning."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "A closing single quotation mark does the same job as an apostrophe.",
+      "correct_answer": false,
+      "explanation": "It ends a quotation."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "What matters most when choosing single or double quotation marks?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "using one style all the way through"
+        },
+        {
+          "option_id": "B",
+          "text": "using single marks for long quotes"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Be consistent."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which nests quotation marks correctly in American style?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"Who wrote 'Where the Mind Is Without Fear'?\" asked Sam."
+        },
+        {
+          "option_id": "B",
+          "text": "\"Who wrote \"Where the Mind Is Without Fear\"?\" asked Sam."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Single marks inside double ones."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "A quote inside single quotation marks takes double marks.",
+      "correct_answer": true,
+      "explanation": "Switch the shape inside."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In 'Bring Nina's coat,' said Dad, what does the last mark do?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "It closes the quotation."
+        },
+        {
+          "option_id": "B",
+          "text": "It shows ownership."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It ends the quote."
+    },
+    {
+      "question_id": "Q012",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Mixing single and double marks for the same job in one story is fine.",
+      "correct_answer": false,
+      "explanation": "Keep one style."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check One Style Throughout",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Quotes Inside Quotes",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Quote or Apostrophe",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Single and Double Quotes: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Quotation marks in direct speech",
+        "reason": "Taught in 3.5.2.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Other jobs of quotation marks",
+        "reason": "Taught in 5-5-9.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Apostrophes",
+        "reason": "Taught in 1.2.11 and 5-5-8.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

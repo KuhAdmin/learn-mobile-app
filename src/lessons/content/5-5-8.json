@@ -1,0 +1,665 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-8",
+    "title": "Apostrophe",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Apostrophe",
+    "lesson_summary": "Apostrophes for owners, its or it's and short forms are already known (1.2.11, 1.3.15, 2.4.17). Time and value phrases take an apostrophe like owners (a week's leave, three days' rain). Plain plurals take no apostrophe (1.2.14), so a decade is the 1980s; in the short form the '80s, the apostrophe stands for the missing digits. Who's means who is or who has; whose asks or tells who owns something.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use apostrophes in time and value phrases.",
+        "success_criteria": [
+          "A week's leave."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Write decades correctly.",
+        "success_criteria": [
+          "The 1980s, the '80s."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Choose who's or whose.",
+        "success_criteria": [
+          "Who is, or belonging to whom."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "A Week's Leave",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "The 1980s",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Who's or Whose",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Apostrophes in Tricky Places",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know apostrophes for owners, its or it's, and short forms (1.2.11, 1.3.15, 2.4.17). Here are three tricky cases."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Who's coming on the two days' trip?",
+              "highlight": [
+                "Who's coming",
+                "two days' trip"
+              ],
+              "explanation": "A short form and a time phrase."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Apostrophes show owning or missing letters.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "A Week's Leave",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Time and value phrases use an apostrophe like owners: a week's leave, three days' rain, a rupee's worth.",
+          "scope": "Time phrases",
+          "examples": [
+            {
+              "sentence": "Dad took a week's leave.",
+              "highlight": [
+                "a week's leave"
+              ],
+              "explanation": "One week: 's."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Time and value phrases take apostrophes.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Three Days' Rain",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "After three days' rain, the river rose.",
+              "highlight": [
+                "three days' rain"
+              ],
+              "explanation": "Plural: s'."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Plural time: s'.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 15,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "The 1980s and the '80s",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "You know plain plurals take no apostrophe (1.2.14), and a decade is no different: the 1980s. In the short form, an apostrophe replaces the missing digits: the '80s.",
+          "scope": "Decades",
+          "examples": [
+            {
+              "sentence": "My parents grew up in the 1980s.",
+              "highlight": [
+                "in the 1980s"
+              ],
+              "explanation": "A plural: no apostrophe."
+            },
+            {
+              "sentence": "Grandpa still plays songs from the '60s.",
+              "highlight": [
+                "the '60s"
+              ],
+              "explanation": "The apostrophe stands for 19."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The apostrophe stands for missing digits.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 63,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Where the Digits Were",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Bell-bottoms were popular in the 70's.",
+            "correct": "Bell-bottoms were popular in the '70s.",
+            "reason": "The apostrophe replaces the missing 19, so it goes before 70."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "The apostrophe goes before the number.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 33,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "comparison",
+      "pedagogical_role": "comparison",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Who's or Whose?",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "comparison",
+          "items": [
+            {
+              "label": "Who's",
+              "description": "Short for who is or who has.",
+              "example": "Who's bringing the snacks?"
+            },
+            {
+              "label": "Whose",
+              "description": "Asks or tells who owns something.",
+              "example": "Whose bag is this?"
+            }
+          ],
+          "comparison_points": [
+            "In the first sentence, who's means who is.",
+            "In the second, whose asks about the owner."
+          ],
+          "conclusion": "Try who is: if it fits, write who's."
+        }
+      ],
+      "key_takeaway": "Who is, or belonging to whom.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 56,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Apostrophe: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "A week's leave; three days' rain.",
+            "The 1980s; the '80s.",
+            "Who's = who is; whose = belonging to whom."
+          ]
+        }
+      ],
+      "key_takeaway": "Time, plurals, who's.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 24,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a day's work"
+        },
+        {
+          "option_id": "B",
+          "text": "a days work"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "One day: 's."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "two weeks' holiday"
+        },
+        {
+          "option_id": "B",
+          "text": "two week's holiday"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Plural: s'."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Time phrases such as a week's notice use an apostrophe.",
+      "correct_answer": true,
+      "explanation": "A week's leave."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "the 1970s"
+        },
+        {
+          "option_id": "B",
+          "text": "the 1970's"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No apostrophe in a plural."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "In the '90s, the apostrophe stands for the missing digits 19.",
+      "correct_answer": true,
+      "explanation": "It marks what is left out."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: ___ coming to the party?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Who's"
+        },
+        {
+          "option_id": "B",
+          "text": "Whose"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Who is coming?"
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: ___ umbrella is this?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Whose"
+        },
+        {
+          "option_id": "B",
+          "text": "Who's"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Who owns it?"
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "an hour's walk"
+        },
+        {
+          "option_id": "B",
+          "text": "an hours walk"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "One hour: 's."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "the '50s"
+        },
+        {
+          "option_id": "B",
+          "text": "the 50's"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The apostrophe replaces the missing digits."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: Do you know ___ left the gate open?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "who's"
+        },
+        {
+          "option_id": "B",
+          "text": "whose"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Who has left it open?"
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Whose is short for who is.",
+      "correct_answer": false,
+      "explanation": "Who's is short for who is."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "ten minutes' rest"
+        },
+        {
+          "option_id": "B",
+          "text": "ten minute's rest"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Plural: s'."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check A Week's Leave",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check The 1980s",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Who's or Whose",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Apostrophe: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Possessive nouns",
+        "reason": "Taught in 1.2.11.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "No apostrophe in plain plurals",
+        "reason": "Taught in 1.2.14.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Its or it's",
+        "reason": "Taught in 1.3.15.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Short forms",
+        "reason": "Taught in 2.4.17 and 3.2.2.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

@@ -1,0 +1,655 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-13",
+    "title": "Time Relationships",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Time Relationships",
+    "lesson_summary": "Sequence linkers order steps (5-4-12); time linkers show how two events relate in time. Meanwhile and in the meantime show something happening at the same time, or while we wait. Previously, beforehand and prior to that refer to an earlier time. Until then means up to that time; from then on means starting at that time and continuing.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use meanwhile and in the meantime.",
+        "success_criteria": [
+          "At the same time, or while waiting."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use previously, beforehand, prior to that.",
+        "success_criteria": [
+          "Earlier."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use until then and from then on.",
+        "success_criteria": [
+          "Up to a point, or starting from it."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Meanwhile",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Beforehand",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "From Then On",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Placing Events in Time",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "Sequence linkers order steps (5-4-12). Time linkers show how two events relate in time."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Dad made dinner. Meanwhile, we laid the table.",
+              "highlight": [
+                "Meanwhile, we laid the table"
+              ],
+              "explanation": "At the same time."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Time linkers relate two events.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 35,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Meanwhile, In the Meantime",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Meanwhile and in the meantime show that something happens at the same time, or while we wait for something else.",
+          "scope": "Same time",
+          "examples": [
+            {
+              "sentence": "The plumber is on his way. In the meantime, put a bucket under the leak.",
+              "highlight": [
+                "In the meantime,"
+              ],
+              "explanation": "While we wait."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "At the same time, or while waiting.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 51,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Meanwhile, Outside the Hall",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Asha was sitting her exam. Meanwhile, her parents waited outside.",
+              "highlight": [
+                "Meanwhile, her parents waited outside"
+              ],
+              "explanation": "At the same time."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Two places, one moment.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 22,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Previously, Beforehand",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Previously, beforehand and prior to that refer to an earlier time.",
+          "scope": "Earlier",
+          "examples": [
+            {
+              "sentence": "The guests arrive at six. Beforehand, we'll decorate the hall.",
+              "highlight": [
+                "Beforehand,"
+              ],
+              "explanation": "Earlier than six."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Earlier than the time we mean.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 33,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Prior to That",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "She joined the bank in 2020. Prior to that, she was a teacher.",
+              "highlight": [
+                "Prior to that,"
+              ],
+              "explanation": "Before 2020."
+            },
+            {
+              "sentence": "Kabir lives in Pune now. Previously, he lived in Kochi.",
+              "highlight": [
+                "Previously,"
+              ],
+              "explanation": "Earlier."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A formal way to say earlier.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 35,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Until Then, From Then On",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Until then means up to that time; from then on means starting at that time and continuing.",
+          "scope": "Up to or from a point",
+          "examples": [
+            {
+              "sentence": "The shop opens at ten. Until then, we can have breakfast.",
+              "highlight": [
+                "Until then,"
+              ],
+              "explanation": "Up to ten."
+            },
+            {
+              "sentence": "Mira joined the choir in May. From then on, she sang every day.",
+              "highlight": [
+                "From then on,"
+              ],
+              "explanation": "Starting in May."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Up to a point, or starting from it.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 66,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Time Linkers: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Meanwhile / in the meantime: at the same time, or while waiting.",
+            "Previously, beforehand, prior to that: earlier.",
+            "Until then: up to a point. From then on: starting from it."
+          ]
+        }
+      ],
+      "key_takeaway": "Same time, earlier, up to or from.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 40,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: The cake is baking. ___, let's wash up.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Meanwhile"
+        },
+        {
+          "option_id": "B",
+          "text": "Previously"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "At the same time."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "In the meantime can mean while we wait for something.",
+      "correct_answer": true,
+      "explanation": "The plumber is on his way. In the meantime, …"
+    },
+    {
+      "question_id": "Q003",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the time linker in: 'The bus is delayed. In the meantime, have a cup of tea.'",
+      "target": "The time linker.",
+      "accepted_answers": [
+        "in the meantime"
+      ],
+      "explanation": "In the meantime."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: The film starts at seven. ___, we'll have dinner.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Beforehand"
+        },
+        {
+          "option_id": "B",
+          "text": "From then on"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Earlier than seven."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is the most formal?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "prior to that"
+        },
+        {
+          "option_id": "B",
+          "text": "earlier"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Prior to that is formal."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: The road reopens in June. ___, use the bridge.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Until then"
+        },
+        {
+          "option_id": "B",
+          "text": "From then on"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Up to June."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "What does 'From then on, he walked to work' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "He started walking to work then and kept doing it."
+        },
+        {
+          "option_id": "B",
+          "text": "He walked to work only once."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Starting then and continuing."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: I live in Delhi now. ___, I lived in Patna.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Previously"
+        },
+        {
+          "option_id": "B",
+          "text": "Meanwhile"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Earlier."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: The doctor will see you soon. ___, please fill in this form.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "In the meantime"
+        },
+        {
+          "option_id": "B",
+          "text": "Previously"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "While you wait."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "From then on means up to that time.",
+      "correct_answer": false,
+      "explanation": "It means starting from that time."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: Ravi broke his arm on the slide in March. ___, he avoided the slide.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "From then on"
+        },
+        {
+          "option_id": "B",
+          "text": "Until then"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Starting in March."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the time linker in: 'The party starts at eight. Beforehand, we'll buy balloons.'",
+      "target": "The time linker.",
+      "accepted_answers": [
+        "beforehand"
+      ],
+      "explanation": "Beforehand."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Meanwhile",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Beforehand",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check From Then On",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Time Relationships: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Sequence linkers",
+        "reason": "Taught in 5-4-12.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "By then with the future perfect",
+        "reason": "Taught in 3.1.12.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Time conjunctions",
+        "reason": "Taught in 4.2.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

@@ -13,10 +13,10 @@ function seeded(seed: number) {
 describe('lesson registry', () => {
   it('knows which topics have lessons without loading them, and loads one on demand', () => {
     expect(hasLesson('s1.1.02')).toBe(true);
-    expect(hasLesson('s5.5.01')).toBe(false);
+    expect(hasLesson('s5.1.10')).toBe(false);
     expect(LESSON_TOPIC_IDS[0]).toBe('s1.1.01');
     expect(lessonForTopic('s1.1.02')?.id).toBe('1-1-2');
-    expect(lessonForTopic('s5.5.01')).toBeUndefined();
+    expect(lessonForTopic('s5.1.10')).toBeUndefined();
   });
 });
 

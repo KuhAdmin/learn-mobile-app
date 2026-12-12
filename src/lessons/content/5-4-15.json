@@ -1,0 +1,636 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-15",
+    "title": "Conclusion",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Conclusion",
+    "lesson_summary": "A summary repeats the main points (5-4-14); a conclusion gives your final judgement. In conclusion and to conclude open the last paragraph of an essay or talk. On balance, all things considered and overall give a judgement after weighing the good and bad points. Ultimately (formal) and at the end of the day (informal) give the point that matters most.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use in conclusion and to conclude.",
+        "success_criteria": [
+          "The formal ending."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use on balance, all things considered, overall.",
+        "success_criteria": [
+          "After weighing both sides."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use ultimately and at the end of the day.",
+        "success_criteria": [
+          "What matters most."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "In Conclusion",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "On Balance",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Ultimately",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Reaching a Final Judgement",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "A summary repeats the main points (5-4-14). A conclusion gives your final judgement."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "On balance, the new timetable is better.",
+              "highlight": [
+                "On balance,"
+              ],
+              "explanation": "A final judgement."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A conclusion gives your final view.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 33,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "In Conclusion",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "In conclusion and to conclude open the last paragraph of an essay or talk.",
+          "scope": "Formal ending",
+          "examples": [
+            {
+              "sentence": "In conclusion, school uniforms save families money.",
+              "highlight": [
+                "In conclusion,"
+              ],
+              "explanation": "The final view."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The formal ending.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 31,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "To Conclude",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "To conclude, I'd like to thank everyone who took part.",
+              "highlight": [
+                "To conclude,"
+              ],
+              "explanation": "Ending a speech."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Signal the end.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 18,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "On Balance",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "On balance, all things considered and overall give a judgement after weighing the good and bad points.",
+          "scope": "Weighing",
+          "examples": [
+            {
+              "sentence": "The flat is small but bright. All things considered, it's a good choice.",
+              "highlight": [
+                "All things considered,"
+              ],
+              "explanation": "After weighing both."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "After weighing both sides.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 40,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Overall, a Great Year",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "There were a few problems. Overall, though, it was a great year.",
+              "highlight": [
+                "Overall, though, it was a great year"
+              ],
+              "explanation": "A general view."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A general judgement.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 22,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Ultimately",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Ultimately (formal) and at the end of the day (informal) give the point that matters most.",
+          "scope": "The key point",
+          "examples": [
+            {
+              "sentence": "Ultimately, the decision is yours.",
+              "highlight": [
+                "Ultimately,"
+              ],
+              "explanation": "What matters most."
+            },
+            {
+              "sentence": "At the end of the day, we just want the children to be happy.",
+              "highlight": [
+                "At the end of the day,"
+              ],
+              "explanation": "Informal."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "What matters most.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 46,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Conclusion: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "In conclusion / to conclude: the formal ending.",
+            "On balance, all things considered, overall: after weighing.",
+            "Ultimately / at the end of the day: what matters most."
+          ]
+        }
+      ],
+      "key_takeaway": "End, weigh, decide.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Where does in conclusion usually come?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "in the last paragraph"
+        },
+        {
+          "option_id": "B",
+          "text": "in the first sentence"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The formal ending."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: ___, homework helps students learn.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "In conclusion"
+        },
+        {
+          "option_id": "B",
+          "text": "For instance"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A final view."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "To conclude signals the end of a talk.",
+      "correct_answer": true,
+      "explanation": "To conclude, I would like to thank …"
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "What does 'on balance' mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "after weighing both sides"
+        },
+        {
+          "option_id": "B",
+          "text": "by accident"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Weighing good and bad."
+    },
+    {
+      "question_id": "Q005",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the judgement marker in: 'Overall, the trip went well.'",
+      "target": "The judgement marker.",
+      "accepted_answers": [
+        "overall"
+      ],
+      "explanation": "Overall."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is informal?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "at the end of the day"
+        },
+        {
+          "option_id": "B",
+          "text": "ultimately"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "At the end of the day is informal."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Ultimately introduces the point that matters most.",
+      "correct_answer": true,
+      "explanation": "Ultimately, the decision is yours."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: The phone has flaws. ___, it is good value.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "All things considered"
+        },
+        {
+          "option_id": "B",
+          "text": "For example"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "After weighing both sides."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is formal?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "In conclusion"
+        },
+        {
+          "option_id": "B",
+          "text": "At the end of the day"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "In conclusion is formal."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "A conclusion simply repeats every point in a list.",
+      "correct_answer": false,
+      "explanation": "It gives a final judgement."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: ___, it's your health that matters.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "At the end of the day"
+        },
+        {
+          "option_id": "B",
+          "text": "In the meantime"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "What matters most."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the conclusion marker in: 'To conclude, the plan should go ahead.'",
+      "target": "The conclusion marker.",
+      "accepted_answers": [
+        "to conclude"
+      ],
+      "explanation": "To conclude."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check In Conclusion",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check On Balance",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Ultimately",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Conclusion: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Summarising",
+        "reason": "Taught in 5-4-14.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "In the end or at the end",
+        "reason": "Taught in 4.1.34.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Concession",
+        "reason": "Taught in 5-4-4.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

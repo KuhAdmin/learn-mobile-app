@@ -1,0 +1,650 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-12",
+    "title": "Sequence",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Sequence",
+    "lesson_summary": "To begin with is already known (5.1.8). Firstly, secondly and lastly number the points in an argument. Then, next and after that move a set of instructions from one step to the next. Finally marks the last item; at last means after a long wait.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use firstly, secondly, lastly.",
+        "success_criteria": [
+          "Points in an argument."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use then, next, after that.",
+        "success_criteria": [
+          "Steps in instructions."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Choose finally or at last.",
+        "success_criteria": [
+          "The last item, or after a long wait."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Firstly, Secondly",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Then, Next",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Finally or At Last",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Putting Things in Order",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know to begin with (5.1.8). Sequence linkers order points in an argument or steps in instructions."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Firstly, heat the milk. Then, add the tea leaves.",
+              "highlight": [
+                "Firstly,",
+                "Then,"
+              ],
+              "explanation": "Order."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Sequence linkers order points and steps.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Firstly, Secondly, Lastly",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Firstly, secondly and lastly number the points in an argument.",
+          "scope": "Points",
+          "examples": [
+            {
+              "sentence": "Firstly, the park is safe. Secondly, it is free. Lastly, it is close by.",
+              "highlight": [
+                "Firstly,",
+                "Secondly,",
+                "Lastly,"
+              ],
+              "explanation": "Three points in order."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Number your points.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 35,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Two Reasons in Order",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "We chose the train. Firstly, it is cheaper; secondly, it is greener.",
+              "highlight": [
+                "Firstly, it is cheaper",
+                "secondly, it is greener"
+              ],
+              "explanation": "Ordered reasons."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "First reason, second reason.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 22,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Then, Next, After That",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Then, next and after that move a set of instructions from one step to the next.",
+          "scope": "Steps",
+          "examples": [
+            {
+              "sentence": "Wash the rice. Next, soak it for twenty minutes.",
+              "highlight": [
+                "Next, soak it"
+              ],
+              "explanation": "The next step."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Steps in instructions.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 36,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "After That, the Spices",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Fry the onions until golden. After that, add the spices.",
+              "highlight": [
+                "After that, add the spices"
+              ],
+              "explanation": "The following step."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "One step after another.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 21,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "comparison",
+      "pedagogical_role": "comparison",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Finally or At Last?",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "comparison",
+          "items": [
+            {
+              "label": "Finally",
+              "description": "The last item in a list.",
+              "example": "Finally, sprinkle some coriander on top."
+            },
+            {
+              "label": "At last",
+              "description": "After a long wait.",
+              "example": "At last, the rain stopped."
+            }
+          ],
+          "comparison_points": [
+            "In the first sentence, the coriander is the last step.",
+            "In the second, we had waited a long time."
+          ],
+          "conclusion": "Use at last only for something you waited for."
+        }
+      ],
+      "key_takeaway": "The last item, or after a long wait.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 64,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Sequence: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Firstly, secondly, lastly: points in an argument.",
+            "Then, next, after that: steps in instructions.",
+            "Finally: the last item. At last: after a long wait."
+          ]
+        }
+      ],
+      "key_takeaway": "Points, steps, the end.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: ___, the hotel is near the beach. Secondly, it is cheap.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Firstly"
+        },
+        {
+          "option_id": "B",
+          "text": "Lastly"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The first point."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which word gives the last point in an argument?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Lastly"
+        },
+        {
+          "option_id": "B",
+          "text": "Next"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Lastly."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Firstly, secondly and lastly number points in an argument.",
+      "correct_answer": true,
+      "explanation": "Firstly, the park is safe …"
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Cut the paper. ___, fold it in half.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Next"
+        },
+        {
+          "option_id": "B",
+          "text": "In conclusion"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The next step."
+    },
+    {
+      "question_id": "Q005",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the sequence linker in: 'Plug in the kettle. After that, wait for it to boil.'",
+      "target": "The sequence linker.",
+      "accepted_answers": [
+        "after that"
+      ],
+      "explanation": "After that."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: We waited two hours. ___, the bus arrived.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "At last"
+        },
+        {
+          "option_id": "B",
+          "text": "Lastly"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "After a long wait."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: Add the salt, stir, and ___ serve hot.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "finally"
+        },
+        {
+          "option_id": "B",
+          "text": "at last"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The last step."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: ___, the plan saves money.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Firstly"
+        },
+        {
+          "option_id": "B",
+          "text": "At last"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The first point."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Mix the flour and sugar. ___, add the eggs.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Then"
+        },
+        {
+          "option_id": "B",
+          "text": "At last"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The next step."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "At last is used for the final step in a recipe.",
+      "correct_answer": false,
+      "explanation": "Finally is used for the last step."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which shows relief after a long wait?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "At last, the parcel came!"
+        },
+        {
+          "option_id": "B",
+          "text": "Finally, add the salt."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "At last: after waiting."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the linker in: 'Lastly, the costume has to be ready by Friday.'",
+      "target": "The linker.",
+      "accepted_answers": [
+        "lastly"
+      ],
+      "explanation": "Lastly."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Firstly, Secondly",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Then, Next",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Finally or At Last",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Sequence: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "To begin with",
+        "reason": "Taught in 5.1.8.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Time relationships",
+        "reason": "Taught in 5-4-13.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "Ordinal numbers",
+        "reason": "Taught in 1.4.13.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

@@ -1,0 +1,637 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-18",
+    "title": "Topic Shifts",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Topic Shifts",
+    "lesson_summary": "In conversation, topics change, and these markers make the change smooth. By the way introduces a thought not connected to what was being said. Speaking of or talking of + noun moves to a new topic linked to something just mentioned. Anyway and to get back to bring the talk back to the main topic after a side story.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use by the way.",
+        "success_criteria": [
+          "An unrelated thought."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use speaking of and talking of.",
+        "success_criteria": [
+          "A linked new topic."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use anyway and to get back to.",
+        "success_criteria": [
+          "Back to the main topic."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "By the Way",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Speaking Of",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Anyway",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Changing the Subject Smoothly",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "In conversation, topics change. These markers make the change smooth."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "By the way, have you seen my umbrella?",
+              "highlight": [
+                "By the way,"
+              ],
+              "explanation": "A sudden new topic."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Shift markers signal a new topic.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "By the Way",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "By the way introduces something not connected to what you were saying.",
+          "scope": "Unrelated thought",
+          "examples": [
+            {
+              "sentence": "The match was great. By the way, your parcel came.",
+              "highlight": [
+                "By the way, your parcel came"
+              ],
+              "explanation": "A new, unrelated topic."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A thought that just popped up.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Oh, By the Way",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "See you tomorrow. Oh, by the way, bring your calculator.",
+              "highlight": [
+                "by the way, bring your calculator"
+              ],
+              "explanation": "A last-minute reminder."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Often at the end of a chat.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 24,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Speaking of …",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Speaking of or talking of + noun moves to a new topic linked to something just mentioned.",
+          "scope": "Linked shift",
+          "examples": [
+            {
+              "sentence": "\"I had pizza for lunch.\" \"Speaking of food, I'm starving!\"",
+              "highlight": [
+                "Speaking of food"
+              ],
+              "explanation": "Linked to pizza."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Shift through a link.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Talking of Holidays",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "\"We went to Goa last May.\" \"Talking of holidays, where shall we go this year?\"",
+              "highlight": [
+                "Talking of holidays"
+              ],
+              "explanation": "Linked to Goa."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Pick up a word and move on.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 28,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Anyway, Back to the Point",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Anyway and to get back to bring the talk back to the main topic after a side story.",
+          "scope": "Returning",
+          "examples": [
+            {
+              "sentence": "Anyway, where was I? Oh yes, the wedding.",
+              "highlight": [
+                "Anyway, where was I"
+              ],
+              "explanation": "Back to the main story."
+            },
+            {
+              "sentence": "To get back to the budget, we need to save more.",
+              "highlight": [
+                "To get back to the budget"
+              ],
+              "explanation": "Back to the main topic."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Return to the main topic.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 58,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Topic Shifts: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "By the way: an unrelated thought.",
+            "Speaking of / talking of: a linked new topic.",
+            "Anyway / to get back to: back to the main topic."
+          ]
+        }
+      ],
+      "key_takeaway": "Jump, link, return.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "What does by the way show?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a new, unrelated topic"
+        },
+        {
+          "option_id": "B",
+          "text": "a result"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "An unrelated thought."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "By the way often introduces a sudden thought.",
+      "correct_answer": true,
+      "explanation": "By the way, your parcel came."
+    },
+    {
+      "question_id": "Q003",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: Nice to see you. ___, did you get my text?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "By the way"
+        },
+        {
+          "option_id": "B",
+          "text": "For this reason"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A new topic."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: 'I'm reading about birds.' '___ birds, there's a parrot outside!'",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Speaking of"
+        },
+        {
+          "option_id": "B",
+          "text": "Anyway"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A linked topic."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Speaking of links the new topic to something just said.",
+      "correct_answer": true,
+      "explanation": "Speaking of food …"
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "What does anyway do after a side story?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "brings the talk back to the main topic"
+        },
+        {
+          "option_id": "B",
+          "text": "adds an example"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Returning."
+    },
+    {
+      "question_id": "Q007",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Identify the marker that returns to the main topic in: 'To get back to the plan, who will drive?'",
+      "target": "The marker.",
+      "accepted_answers": [
+        "to get back to the plan",
+        "to get back to"
+      ],
+      "explanation": "To get back to the plan."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which marker returns to the main topic?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Anyway"
+        },
+        {
+          "option_id": "B",
+          "text": "By the way"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Anyway returns."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "After talking about stations, choose: ___ trains, did you book our tickets?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Talking of"
+        },
+        {
+          "option_id": "B",
+          "text": "By the way of"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A linked topic."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Speaking of introduces a topic with no link to what was said.",
+      "correct_answer": false,
+      "explanation": "It links to something just said."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: ___, back to the story: the dog ran off.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Anyway"
+        },
+        {
+          "option_id": "B",
+          "text": "Speaking of"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Back to the main story."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the shift marker in: 'Oh, by the way, Mum called.'",
+      "target": "The shift marker.",
+      "accepted_answers": [
+        "by the way"
+      ],
+      "explanation": "By the way."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check By the Way",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Speaking Of",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Anyway",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Topic Shifts: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Topic introduction",
+        "reason": "Taught in 5-4-17.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "As for + noun",
+        "reason": "Taught in 4.1.20.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Spoken markers",
+        "reason": "Taught in 5-4-23.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}
