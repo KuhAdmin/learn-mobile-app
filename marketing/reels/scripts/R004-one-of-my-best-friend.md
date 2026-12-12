@@ -11,6 +11,7 @@ comic_device: escalation
 hook_type: slip-cold-open
 status: posted
 posted_on: "2026-12-08"
+facebook_url: "https://www.facebook.com/reel/1161439656533090/"
 youtube_url: "https://youtube.com/shorts/35H6XhWieC4"
 utm_campaign: slip_R004
 ---
