@@ -1,0 +1,660 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-5",
+    "title": "Colon",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Colon",
+    "lesson_summary": "A colon points forward to what comes next, and the words before it must make a complete clause. Use a colon before a list (Pack three things: a torch, a jumper and snacks) and before an explanation or reason (We cancelled the picnic: the forecast was terrible). Never put a colon straight after a verb or a preposition (not My favourites are: …).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use a colon before a list.",
+        "success_criteria": [
+          "After a complete clause."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use a colon before an explanation.",
+        "success_criteria": [
+          "The second part explains the first."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Avoid a colon after a verb or preposition.",
+        "success_criteria": [
+          "Not are: or of:"
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Before a List",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Before an Explanation",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Not After a Verb",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "The Colon Points Ahead",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "A colon points forward to what comes next. It follows a complete clause."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "There was only one problem: the tyre was flat.",
+              "highlight": [
+                "one problem: the tyre was flat"
+              ],
+              "explanation": "The colon points to the problem."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A colon says: here it comes.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 38,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "A Colon Before a List",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Use a colon before a list when the words before it make a complete clause.",
+          "scope": "Lists",
+          "examples": [
+            {
+              "sentence": "Pack three things: a torch, a jumper and snacks.",
+              "highlight": [
+                "three things: a torch"
+              ],
+              "explanation": "A full clause, then the list."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A full clause, then the list.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 42,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Two Colours: Red and Gold",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The flag has two colours: red and gold.",
+              "highlight": [
+                "two colours: red and gold"
+              ],
+              "explanation": "The colon introduces the list."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The colon introduces the items.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 23,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "A Colon Before an Explanation",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Use a colon when the second part explains or gives the reason for the first.",
+          "scope": "Explanations",
+          "examples": [
+            {
+              "sentence": "We cancelled the picnic: the forecast was terrible.",
+              "highlight": [
+                "picnic: the forecast"
+              ],
+              "explanation": "The reason."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The second part explains the first.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "One Rule: Say Thank You",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Grandpa had one rule: always say thank you.",
+              "highlight": [
+                "one rule: always say thank you"
+              ],
+              "explanation": "What the rule is."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The colon opens the explanation.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 22,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Not After Are or Of",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Don't put a colon straight after a verb or a preposition. The words before a colon must make a complete clause.",
+          "scope": "Where not",
+          "examples": [
+            {
+              "sentence": "My favourite fruits are mangoes and grapes.",
+              "highlight": [
+                "are mangoes and grapes"
+              ],
+              "explanation": "No colon after are."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK008",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "The kit consists of: a bat, a ball and gloves.",
+            "correct": "The kit consists of a bat, a ball and gloves.",
+            "reason": "No colon after of."
+          },
+          "related_learning_objective_ids": [
+            "OBJ003"
+          ]
+        }
+      ],
+      "key_takeaway": "No colon straight after a verb or preposition.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 71,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Colon: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "A full clause, a colon, then a list.",
+            "A colon before an explanation or reason.",
+            "Never a colon straight after a verb or preposition."
+          ]
+        }
+      ],
+      "key_takeaway": "List, reason, never after are.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 31,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is punctuated correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "You need two things: a pen and paper."
+        },
+        {
+          "option_id": "B",
+          "text": "You need: two things a pen and paper."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A full clause before the colon."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "The words before a colon should make a complete clause.",
+      "correct_answer": true,
+      "explanation": "Pack three things: …"
+    },
+    {
+      "question_id": "Q003",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sentence uses a colon before a list?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "We grow three crops: rice, wheat and maize."
+        },
+        {
+          "option_id": "B",
+          "text": "We grow rice: wheat and maize."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A full clause, then the list."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The match was stopped: the floodlights failed."
+        },
+        {
+          "option_id": "B",
+          "text": "The match: was stopped the floodlights failed."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The second part explains the first."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "A colon can introduce the reason for the first part.",
+      "correct_answer": true,
+      "explanation": "We cancelled the picnic: the forecast was terrible."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The colours are blue and green."
+        },
+        {
+          "option_id": "B",
+          "text": "The colours are: blue and green."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No colon after are."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The box is full of toys and puzzles."
+        },
+        {
+          "option_id": "B",
+          "text": "The box is full of: toys and puzzles."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No colon after of."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "She has one dream: to fly a plane."
+        },
+        {
+          "option_id": "B",
+          "text": "She has one: dream to fly a plane."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The colon opens the explanation."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "My bag contains a phone and a wallet."
+        },
+        {
+          "option_id": "B",
+          "text": "My bag contains: a phone and a wallet."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No colon after a verb."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "A colon can come straight after a preposition.",
+      "correct_answer": false,
+      "explanation": "The words before it must be a complete clause."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which sentence uses a colon for a reason?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "We stayed in: it was pouring."
+        },
+        {
+          "option_id": "B",
+          "text": "We stayed: in it was pouring."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The reason follows the colon."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Where can a colon go?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "after a complete clause"
+        },
+        {
+          "option_id": "B",
+          "text": "straight after a verb"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "After a complete clause."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Before a List",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Before an Explanation",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Not After a Verb",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Colon: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Semicolons",
+        "reason": "Taught in 5-5-4.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Commas in lists",
+        "reason": "Taught in 4.2.3.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Bullet lists",
+        "reason": "Taught in 5-5-22.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

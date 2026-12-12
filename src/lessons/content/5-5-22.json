@@ -1,0 +1,649 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-22",
+    "title": "Punctuation in Lists",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Punctuation in Lists",
+    "lesson_summary": "Commas in lists and semicolons in lists are already known (4.2.3, 5-5-4). The serial (Oxford) comma before and is optional, but use it when it makes the meaning clearer. A bullet list follows a colon, and every item starts and ends the same way. Commas go between adjectives of the same kind (a dark, windy night), but not between layered adjectives such as size before colour (a small green hat).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use the serial comma for clarity.",
+        "success_criteria": [
+          "Before and."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Punctuate bullet lists.",
+        "success_criteria": [
+          "A colon, then matching items."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Choose commas between adjectives.",
+        "success_criteria": [
+          "Same kind or layered."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "The Serial Comma",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Bullet Lists",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Commas Between Adjectives",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "More Rules for Lists",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know commas in lists (4.2.3) and semicolons in lists (5-5-4). Here are three more list rules."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "We packed sandwiches, juice, and a big red blanket.",
+              "highlight": [
+                "juice, and",
+                "big red blanket"
+              ],
+              "explanation": "A serial comma and layered adjectives."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Lists need clear punctuation.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 40,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "The Oxford Comma",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "The serial (Oxford) comma comes before and at the end of a list. It is optional, but use it when it makes the meaning clearer.",
+          "scope": "Serial comma",
+          "examples": [
+            {
+              "sentence": "I thanked my parents, Asha, and Ravi.",
+              "highlight": [
+                "Asha, and Ravi"
+              ],
+              "explanation": "Four people: the comma shows Asha and Ravi are not my parents."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A comma before and, for clarity.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 55,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Rice and Dal as One Dish",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "For breakfast we had toast, eggs, and rice and dal.",
+              "highlight": [
+                "eggs, and rice and dal"
+              ],
+              "explanation": "The comma shows rice and dal is one dish."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The comma groups the items.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Bullet Lists",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Put a colon before a bullet list. Start and end every item the same way: no full stops for short items, a full stop for each full sentence.",
+          "scope": "Bullets",
+          "examples": []
+        },
+        {
+          "block_id": "BLOCK006",
+          "type": "list",
+          "introduction": "Bring these things:",
+          "list_style": "bulleted",
+          "items": [
+            "a water bottle",
+            "a cap",
+            "sun cream"
+          ]
+        }
+      ],
+      "key_takeaway": "A colon, then matching items.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 46,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Sentences as Bullets",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "text",
+          "text": "Each item below is a full sentence, so each starts with a capital and ends with a full stop."
+        },
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "introduction": "Before the test:",
+          "list_style": "bulleted",
+          "items": [
+            "Write your name at the top.",
+            "Read each question twice.",
+            "Leave five minutes to check."
+          ]
+        }
+      ],
+      "key_takeaway": "Full sentences take full stops.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 45,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "A Dark, Windy Night",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "rule",
+          "rule_id": "RULE009",
+          "rule_text": "Put a comma between adjectives of the same kind. Leave it out when the adjectives are layered, such as size before colour. Test: if and fits between them, use a comma.",
+          "scope": "Adjectives",
+          "examples": [
+            {
+              "sentence": "We walked home on a dark, windy night.",
+              "highlight": [
+                "dark, windy"
+              ],
+              "explanation": "Dark and windy works, so a comma."
+            },
+            {
+              "sentence": "She wore a small green hat.",
+              "highlight": [
+                "small green hat"
+              ],
+              "explanation": "Small and green sounds odd, so no comma."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "If and fits, use a comma.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 71,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Lists: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK010",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Use the serial comma when it makes the meaning clear.",
+            "A colon before bullets; every item matches.",
+            "A comma between same-kind adjectives, not layered ones."
+          ]
+        }
+      ],
+      "key_takeaway": "Serial comma, bullets, adjectives.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 31,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which shows that Leela and Om are not the cousins?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "I invited my cousins, Leela, and Om."
+        },
+        {
+          "option_id": "B",
+          "text": "I invited my cousins, Leela and Om."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The serial comma separates them."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "The serial comma comes before and at the end of a list.",
+      "correct_answer": true,
+      "explanation": "Asha, and Ravi."
+    },
+    {
+      "question_id": "Q003",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "What is the serial comma also called?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "the Oxford comma"
+        },
+        {
+          "option_id": "B",
+          "text": "the full comma"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The Oxford comma."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "What comes before a bullet list?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a colon"
+        },
+        {
+          "option_id": "B",
+          "text": "a question mark"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A colon introduces it."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "In a bullet list, some items can end with full stops and others with none.",
+      "correct_answer": false,
+      "explanation": "Every item matches."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a cold, rainy evening"
+        },
+        {
+          "option_id": "B",
+          "text": "a cold rainy, evening"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Cold and rainy works."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a large brown dog"
+        },
+        {
+          "option_id": "B",
+          "text": "a large, brown, dog"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Size before colour: no comma."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which uses the serial comma?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "red, white, and blue"
+        },
+        {
+          "option_id": "B",
+          "text": "red, white and blue"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A comma before and."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "If bullet items are full sentences, how should each end?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "with a full stop"
+        },
+        {
+          "option_id": "B",
+          "text": "with a comma"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Full sentences take full stops."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which needs a comma between the adjectives?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a bright sunny morning"
+        },
+        {
+          "option_id": "B",
+          "text": "two small boys"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Bright and sunny works."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "A comma goes between size and colour adjectives.",
+      "correct_answer": false,
+      "explanation": "They are layered."
+    },
+    {
+      "question_id": "Q012",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "The serial comma can stop a list from being misread.",
+      "correct_answer": true,
+      "explanation": "I thanked my parents, Asha, and Ravi."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check The Serial Comma",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Bullet Lists",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Commas Between Adjectives",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Punctuation in Lists: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Commas in lists",
+        "reason": "Taught in 4.2.3.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Semicolons in lists",
+        "reason": "Taught in 5-5-4.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Colon before a list",
+        "reason": "Taught in 5-5-5.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

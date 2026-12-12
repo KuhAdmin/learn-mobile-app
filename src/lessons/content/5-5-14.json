@@ -1,0 +1,667 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-14",
+    "title": "Ellipsis",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Ellipsis",
+    "lesson_summary": "An ellipsis is three dots (…). In a quotation, it shows that words have been left out. At the end of a sentence, it shows a thought that trails off or a speaker who hesitates. An ellipsis always has exactly three dots; when it ends a sentence, the full stop follows it.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Show words left out of a quotation.",
+        "success_criteria": [
+          "Shorten without changing."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Show a sentence trailing off.",
+        "success_criteria": [
+          "An unfinished thought."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use exactly three dots.",
+        "success_criteria": [
+          "Plus the full stop at the end."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Words Left Out",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Trailing Off",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Three Dots",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Three Little Dots",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "An ellipsis is three dots (…). It shows that something is missing or unfinished."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Hmm … I suppose we could try.",
+              "highlight": [
+                "Hmm …"
+              ],
+              "explanation": "A pause to think."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Something is missing or unfinished.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 33,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Shortening a Quotation",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Use an ellipsis to show that you have left words out of a quotation.",
+          "scope": "Left out",
+          "examples": [
+            {
+              "sentence": "Original: \"The library, which is on the first floor, opens at nine.\"",
+              "highlight": [
+                "which is on the first floor"
+              ],
+              "explanation": "The full quotation."
+            },
+            {
+              "sentence": "Shortened: \"The library … opens at nine.\"",
+              "highlight": [
+                "library … opens"
+              ],
+              "explanation": "The dots show where words were left out."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The dots replace the missing words.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 55,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Only the Words You Need",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The coach said, \"Practise every day … and you will improve.\"",
+              "highlight": [
+                "day … and"
+              ],
+              "explanation": "Some words in the middle were left out."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Keep the meaning; drop the extras.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "A Sentence That Trails Off",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "An ellipsis at the end shows a sentence that trails off, or a speaker who stops or hesitates.",
+          "scope": "Trailing off",
+          "examples": [
+            {
+              "sentence": "If only I had left earlier …",
+              "highlight": [
+                "earlier …"
+              ],
+              "explanation": "The thought is not finished."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "An unfinished thought.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 40,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Hesitating",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "\"Well … I'm not sure,\" said Leela.",
+              "highlight": [
+                "Well …"
+              ],
+              "explanation": "Leela hesitates."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The dots slow the speaker down.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 16,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Exactly Three Dots",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "An ellipsis has exactly three dots. When the left-out words come at the end of a sentence, the full stop follows, so you see four dots.",
+          "scope": "Three dots",
+          "examples": [
+            {
+              "sentence": "The note read, \"Pack light and bring water ….\"",
+              "highlight": [
+                "water …."
+              ],
+              "explanation": "Three dots for the missing words, then the full stop."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK008",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Wait for it.......",
+            "correct": "Wait for it …",
+            "reason": "Three dots only."
+          },
+          "related_learning_objective_ids": [
+            "OBJ003"
+          ]
+        }
+      ],
+      "key_takeaway": "Never more than three.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 64,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Ellipsis: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "An ellipsis shows words left out of a quotation.",
+            "At the end, it shows a thought trailing off.",
+            "Exactly three dots, plus the full stop at the end of a sentence."
+          ]
+        }
+      ],
+      "key_takeaway": "Missing words, trailing off, three dots.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "What does an ellipsis inside a quotation show?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Some words were left out."
+        },
+        {
+          "option_id": "B",
+          "text": "The speaker shouted."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Words are missing."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "You can use an ellipsis to shorten a long quotation.",
+      "correct_answer": true,
+      "explanation": "\"The library … opens at nine.\""
+    },
+    {
+      "question_id": "Q003",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which correctly shortens \"The hall, which seats 500, is full\"?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"The hall … is full\""
+        },
+        {
+          "option_id": "B",
+          "text": "\"The hall, is … full\""
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The dots replace the missing words."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which shows a speaker trailing off?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"I thought you knew …\""
+        },
+        {
+          "option_id": "B",
+          "text": "\"I thought you knew!\""
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The thought is unfinished."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "An ellipsis can show someone hesitating.",
+      "correct_answer": true,
+      "explanation": "\"Well … I'm not sure.\""
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "How many dots are in an ellipsis?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "three"
+        },
+        {
+          "option_id": "B",
+          "text": "five"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Always three."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Maybe tomorrow …"
+        },
+        {
+          "option_id": "B",
+          "text": "Maybe tomorrow ......"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Three dots only."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Why might a writer use an ellipsis in a quotation?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to leave out words that aren't needed"
+        },
+        {
+          "option_id": "B",
+          "text": "to add their own words"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It shows words left out."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which sentence trails off?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "If we had only listened …"
+        },
+        {
+          "option_id": "B",
+          "text": "We listened carefully."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The dots leave it unfinished."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "An ellipsis can have as many dots as you like.",
+      "correct_answer": false,
+      "explanation": "Exactly three."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "When an ellipsis ends a sentence, what follows it?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "a full stop"
+        },
+        {
+          "option_id": "B",
+          "text": "a comma"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Three dots, then the full stop."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which mark shows that words are missing from a quotation?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "an ellipsis"
+        },
+        {
+          "option_id": "B",
+          "text": "a hyphen"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Three dots."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Words Left Out",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Trailing Off",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Three Dots",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Ellipsis: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Square brackets in quotations",
+        "reason": "Taught in 5-5-12.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Dashes for a sudden break",
+        "reason": "Taught in 5-5-13.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Ellipses and tone",
+        "reason": "Taught in 5-5-24.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

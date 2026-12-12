@@ -1,0 +1,642 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-19",
+    "title": "Conversation Fillers",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Conversation Fillers",
+    "lesson_summary": "In casual talk, small words keep the conversation flowing but add little meaning; a few are fine, too many sound careless. You know checks that the listener follows or points to shared knowledge. In very casual speech, like comes before a rough number or a quote. Basically and literally are often overused; use them only when they add meaning.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use you know.",
+        "success_criteria": [
+          "Checking that we share an idea."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use like in casual speech.",
+        "success_criteria": [
+          "Rough numbers and quotes."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use basically and literally sparingly.",
+        "success_criteria": [
+          "Only with real meaning."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "You Know",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Like",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Basically and Literally",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Words That Keep Talk Flowing",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "In casual talk, people use small words that keep the conversation flowing. A few are fine; too many sound careless."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "It was, you know, a really long day.",
+              "highlight": [
+                "you know"
+              ],
+              "explanation": "A filler."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Fillers fill gaps but add little meaning.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 42,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "You Know",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "You know checks that the listener follows or shares the idea. Use it in casual speech only.",
+          "scope": "You know",
+          "examples": [
+            {
+              "sentence": "We need a bigger table, you know, for the guests.",
+              "highlight": [
+                "you know, for the guests"
+              ],
+              "explanation": "Checking the listener follows."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Checking that we share an idea.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 41,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "You Know That Café?",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "You know that café near the station? It's closed now.",
+              "highlight": [
+                "You know that café"
+              ],
+              "explanation": "Shared knowledge."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Pointing to something both people know.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 22,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Like",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "In very casual speech, like can come before a rough number or a quote. Avoid it in writing.",
+          "scope": "Like",
+          "examples": [
+            {
+              "sentence": "There were like fifty people at the party.",
+              "highlight": [
+                "like fifty"
+              ],
+              "explanation": "About fifty."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Like in very informal speech.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 35,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "And She Was Like …",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "And she was like, 'No way!'",
+              "highlight": [
+                "she was like"
+              ],
+              "explanation": "Reporting what she said, casually."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Like before a quote.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 20,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Basically, Literally",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Basically (in short) and literally (really, exactly) are often overused as fillers. Use them only when they add meaning.",
+          "scope": "Overused words",
+          "examples": [
+            {
+              "sentence": "Basically, the plan is to leave at six.",
+              "highlight": [
+                "Basically,"
+              ],
+              "explanation": "In short: fine once."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK008",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "I was literally dying of hunger.",
+            "correct": "I was really hungry.",
+            "reason": "Literally means exactly; you weren't actually dying."
+          },
+          "related_learning_objective_ids": [
+            "OBJ003"
+          ]
+        }
+      ],
+      "key_takeaway": "Use them sparingly.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 55,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Fillers: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "You know: checks the listener follows; casual only.",
+            "Like: rough numbers or quotes in very casual speech.",
+            "Basically / literally: use sparingly, with real meaning."
+          ]
+        }
+      ],
+      "key_takeaway": "Casual, sparing, meaningful.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Where does you know belong?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "casual speech"
+        },
+        {
+          "option_id": "B",
+          "text": "a formal essay"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Casual only."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "You know can check that the listener follows.",
+      "correct_answer": true,
+      "explanation": "We need a bigger table, you know, …"
+    },
+    {
+      "question_id": "Q003",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the filler in: 'It's, you know, quite far.'",
+      "target": "The filler.",
+      "accepted_answers": [
+        "you know"
+      ],
+      "explanation": "You know."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "What does like mean in 'It cost like a hundred rupees'?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "about"
+        },
+        {
+          "option_id": "B",
+          "text": "similar to"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A rough number."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Like before a number is fine in a formal report.",
+      "correct_answer": false,
+      "explanation": "Use about in writing."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which sentence uses literally correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The hall was literally silent: not one sound."
+        },
+        {
+          "option_id": "B",
+          "text": "I literally died laughing."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Literally means exactly."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "What does basically mean?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "in short"
+        },
+        {
+          "option_id": "B",
+          "text": "in contrast"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "In short."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is better in an essay?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "About twenty students came."
+        },
+        {
+          "option_id": "B",
+          "text": "Like twenty students came."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "About, not like."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is the most casual?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "It was, like, so cool."
+        },
+        {
+          "option_id": "B",
+          "text": "It was very impressive."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Like is very casual."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Using many fillers can make speech sound careless.",
+      "correct_answer": true,
+      "explanation": "A few are fine."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose the better sentence for a report.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The plan, in short, is to save money."
+        },
+        {
+          "option_id": "B",
+          "text": "The plan is basically, like, to save money."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No fillers in a report."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the filler in: 'There were like ten dogs.'",
+      "target": "The filler.",
+      "accepted_answers": [
+        "like"
+      ],
+      "explanation": "Like."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check You Know",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Like",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Basically and Literally",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Conversation Fillers: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Sort of, kind of",
+        "reason": "Taught in 5.3.6.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Hesitation",
+        "reason": "Taught in 5-4-20.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "Well",
+        "reason": "Taught in 5-4-23.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

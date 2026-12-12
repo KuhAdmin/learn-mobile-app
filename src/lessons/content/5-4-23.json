@@ -1,0 +1,636 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-23",
+    "title": "Discourse Markers in Spoken English",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Discourse Markers in Spoken English",
+    "lesson_summary": "Fillers fill gaps (5-4-19); these markers do a real job in speech. Well at the start of a reply gives a moment to think, or softens an answer the listener may not like. Right, okay and now open or close a stage in a talk or lesson. You see introduces an explanation; look makes a firm point, often when someone disagrees.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use well at the start of a reply.",
+        "success_criteria": [
+          "Thinking time, or softening a no."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use right, okay and now.",
+        "success_criteria": [
+          "Opening or closing a stage."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use you see and look.",
+        "success_criteria": [
+          "Explaining, or a firm point."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Well",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Right, Okay, Now",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "You See and Look",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Markers That Organise Talk",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "Fillers fill gaps (5-4-19). These markers do a real job: they start replies, move a talk on and frame a point."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Right, let's begin the meeting.",
+              "highlight": [
+                "Right, let's begin"
+              ],
+              "explanation": "Starting a stage."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Spoken markers steer a conversation.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 38,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Well at the Start of a Reply",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Well at the start of a reply gives you a moment to think, or softens an answer the listener may not like.",
+          "scope": "Well",
+          "examples": [
+            {
+              "sentence": "\"Can you lend me your bike?\" \"Well, I need it today.\"",
+              "highlight": [
+                "Well, I need it today"
+              ],
+              "explanation": "Softening a no."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Well gives thinking time or softens a no.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 52,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Well, It Depends",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "\"Is Pune better than Mumbai?\" \"Well, it depends what you like.\"",
+              "highlight": [
+                "Well, it depends"
+              ],
+              "explanation": "Thinking before answering."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A thoughtful start.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 20,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Right, Okay, Now",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Right, okay and now start or close a stage in a talk or lesson.",
+          "scope": "Stages",
+          "examples": [
+            {
+              "sentence": "Okay, that's everything for today.",
+              "highlight": [
+                "Okay, that's everything"
+              ],
+              "explanation": "Closing a stage."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Open or close a stage.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 31,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Now, the Next Slide",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Now, look at the next slide.",
+              "highlight": [
+                "Now, look at the next slide"
+              ],
+              "explanation": "A new stage."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Moving to the next stage.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 18,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "You See, Look",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "You see introduces an explanation; look makes a firm point, often when someone disagrees.",
+          "scope": "Framing",
+          "examples": [
+            {
+              "sentence": "You see, the shop shuts at noon on Sundays.",
+              "highlight": [
+                "You see, the shop shuts"
+              ],
+              "explanation": "An explanation."
+            },
+            {
+              "sentence": "Look, we can't afford a new car.",
+              "highlight": [
+                "Look, we can't afford"
+              ],
+              "explanation": "A firm point."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Explain, or make a firm point.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 45,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Spoken Markers: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Well: thinking time, or softening a no.",
+            "Right / okay / now: opening or closing a stage.",
+            "You see: explaining. Look: a firm point."
+          ]
+        }
+      ],
+      "key_takeaway": "Reply, stage, frame.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "What does well do in 'Well, I'm busy tonight'?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "softens the answer"
+        },
+        {
+          "option_id": "B",
+          "text": "adds an example"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Softening a no."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Well can give the speaker a moment to think.",
+      "correct_answer": true,
+      "explanation": "Well, it depends …"
+    },
+    {
+      "question_id": "Q003",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "'Do you like my hat?' Which reply softens a no?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Well, it's a bit bright."
+        },
+        {
+          "option_id": "B",
+          "text": "Yes, I love it."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Well softens it."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which marker closes a stage?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Okay, that's all for now."
+        },
+        {
+          "option_id": "B",
+          "text": "By the way, that's all."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Okay closes a stage."
+    },
+    {
+      "question_id": "Q005",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the stage marker in: 'Right, let's start.'",
+      "target": "The stage marker.",
+      "accepted_answers": [
+        "right"
+      ],
+      "explanation": "The word right opens a stage."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which introduces an explanation?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "You see"
+        },
+        {
+          "option_id": "B",
+          "text": "Look"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "You see explains."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Look can introduce a firm point.",
+      "correct_answer": true,
+      "explanation": "Look, we can't afford a new car."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: ___, the train was cancelled, so we took a taxi.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "You see"
+        },
+        {
+          "option_id": "B",
+          "text": "Over to you"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "An explanation."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which starts a new stage of a lesson?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Now, let's try the next exercise."
+        },
+        {
+          "option_id": "B",
+          "text": "Um, the next exercise."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Now opens a stage."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Well is only used in writing.",
+      "correct_answer": false,
+      "explanation": "It is a spoken marker."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which makes a firm point?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Look, I've already said no."
+        },
+        {
+          "option_id": "B",
+          "text": "Well, maybe later."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Look is firm."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the spoken marker in: 'Well, I'm not sure.'",
+      "target": "The spoken marker.",
+      "accepted_answers": [
+        "well"
+      ],
+      "explanation": "Well."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Well",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Right, Okay, Now",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check You See and Look",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Spoken Discourse Markers: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Fillers",
+        "reason": "Taught in 5-4-19.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Hesitation",
+        "reason": "Taught in 5-4-20.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Topic shifts",
+        "reason": "Taught in 5-4-18.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

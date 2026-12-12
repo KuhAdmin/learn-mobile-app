@@ -1,0 +1,640 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-17",
+    "title": "Topic Introduction",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Topic Introduction",
+    "lesson_summary": "About, regarding, concerning and as for are already known (4.1.20). When it comes to + noun or -ing names the topic you are about to comment on. As far as + noun + is concerned limits your comment to that topic or to one person's view (As far as I'm concerned, …). In terms of + noun looks at a subject from one angle (In terms of cost, …).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use when it comes to.",
+        "success_criteria": [
+          "Name the topic, then comment."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use as far as … is concerned.",
+        "success_criteria": [
+          "Limit the comment."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use in terms of + noun.",
+        "success_criteria": [
+          "One angle."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "When It Comes To",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "As Far As … Is Concerned",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "In Terms Of",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Bringing a Topic Into Focus",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know about, regarding and as for (4.1.20). These expressions bring a topic into focus before you comment on it."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "When it comes to cricket, my uncle knows everything.",
+              "highlight": [
+                "When it comes to cricket"
+              ],
+              "explanation": "The topic first."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Topic markers say what you're talking about.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 44,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "When It Comes To",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "When it comes to + noun or -ing names the topic you are about to comment on.",
+          "scope": "Topic",
+          "examples": [
+            {
+              "sentence": "When it comes to gardening, Dad is the expert.",
+              "highlight": [
+                "When it comes to gardening"
+              ],
+              "explanation": "The topic."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Name the topic, then comment.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 38,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "When It Comes to Maths",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "When it comes to maths, Riya never gives up.",
+              "highlight": [
+                "When it comes to maths"
+              ],
+              "explanation": "Topic, then comment."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Topic first, opinion second.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 21,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "As Far As … Is Concerned",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "As far as + noun + is concerned limits your comment to that topic, or to one person's view.",
+          "scope": "Limiting",
+          "examples": [
+            {
+              "sentence": "As far as money is concerned, we have enough.",
+              "highlight": [
+                "As far as money is concerned"
+              ],
+              "explanation": "Only about money."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Limit the comment to one topic or person.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 46,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "As Far As I'm Concerned",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "As far as I'm concerned, the plan is fine.",
+              "highlight": [
+                "As far as I'm concerned"
+              ],
+              "explanation": "My view."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK007",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "As far as the food, it was excellent.",
+            "correct": "As far as the food is concerned, it was excellent.",
+            "reason": "Don't drop is concerned."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "A personal view.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 41,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "In Terms Of",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "rule",
+          "rule_id": "RULE008",
+          "rule_text": "In terms of + noun looks at a subject from one angle: in terms of cost, in terms of size.",
+          "scope": "One angle",
+          "examples": [
+            {
+              "sentence": "In terms of cost, the bus is the best option.",
+              "highlight": [
+                "In terms of cost"
+              ],
+              "explanation": "Looking at cost only."
+            },
+            {
+              "sentence": "The flat is perfect in terms of size.",
+              "highlight": [
+                "in terms of size"
+              ],
+              "explanation": "Looking at size only."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Judge something from one angle.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 56,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Topic Markers: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "When it comes to + noun or -ing: the topic.",
+            "As far as … is concerned: only that topic or view.",
+            "In terms of + noun: one angle."
+          ]
+        }
+      ],
+      "key_takeaway": "Topic, limit, angle.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 34,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: ___ sports, Anu prefers tennis.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "When it comes to"
+        },
+        {
+          "option_id": "B",
+          "text": "When it comes"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "When it comes to + noun."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "When it comes to names the topic before a comment.",
+      "correct_answer": true,
+      "explanation": "When it comes to maths, Riya never gives up."
+    },
+    {
+      "question_id": "Q003",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the topic marker in: 'When it comes to music, I like old songs.'",
+      "target": "The topic marker.",
+      "accepted_answers": [
+        "when it comes to music",
+        "when it comes to"
+      ],
+      "explanation": "When it comes to music."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: As far as I'm ___, the hotel was great.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "concerned"
+        },
+        {
+          "option_id": "B",
+          "text": "concerning"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "As far as … is concerned."
+    },
+    {
+      "question_id": "Q005",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Fix the sentence: As far as the price, it's too high.",
+      "original_sentence": "As far as the price, it's too high.",
+      "corrected_sentence": "As far as the price is concerned, it's too high.",
+      "explanation": "Don't drop is concerned."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: ___ comfort, this sofa is the best.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "In terms of"
+        },
+        {
+          "option_id": "B",
+          "text": "In term"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "In terms of + noun."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "In terms of looks at a subject from one angle.",
+      "correct_answer": true,
+      "explanation": "In terms of cost."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: ___ weather, July is the best month.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "In terms of"
+        },
+        {
+          "option_id": "B",
+          "text": "On account"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "One angle."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which gives a personal view?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "As far as I'm concerned, it's a good idea."
+        },
+        {
+          "option_id": "B",
+          "text": "When it comes to it's a good idea."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "As far as I'm concerned."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "'As far as the food, it was good' is correct English.",
+      "correct_answer": false,
+      "explanation": "It needs is concerned."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: ___ chess, Kiran beats everyone.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "When it comes to"
+        },
+        {
+          "option_id": "B",
+          "text": "Speaking"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "When it comes to + noun."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Identify the angle in: 'In terms of speed, the train wins.'",
+      "target": "The angle.",
+      "accepted_answers": [
+        "speed",
+        "in terms of speed"
+      ],
+      "explanation": "Speed."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check When It Comes To",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check As Far As … Is Concerned",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check In Terms Of",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Topic Introduction: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "About, regarding, concerning, as for",
+        "reason": "Taught in 4.1.20.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Topic shifts",
+        "reason": "Taught in 5-4-18.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "Essay signposts",
+        "reason": "Taught in 5-4-24.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

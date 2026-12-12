@@ -1,0 +1,630 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-21",
+    "title": "Punctuation in Direct Speech",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Punctuation in Direct Speech",
+    "lesson_summary": "The comma inside the quotation marks and where to put the reporting words are already known (3.5.2). When the spoken words are a question or an exclamation, the question mark or exclamation mark replaces the comma. When the reporting words split one sentence, commas go on both sides of them and the second part starts with a small letter. Each new speaker starts on a new line.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Let ? or ! replace the comma.",
+        "success_criteria": [
+          "No comma after them."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Punctuate a split quotation.",
+        "success_criteria": [
+          "Commas and a small letter."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Start a new line for each speaker.",
+        "success_criteria": [
+          "One speaker per line."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "? and ! in Speech",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Split Quotations",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "New Speaker, New Line",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Speech Marks, Further Steps",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know the comma goes inside the quotation marks and where to put the reporting words (3.5.2). Here are three more rules."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "\"Can I come too?\" asked Om.",
+              "highlight": [
+                "too?\" asked"
+              ],
+              "explanation": "A question mark, no comma."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Three more rules for direct speech.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "The Question Mark Replaces the Comma",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "When the spoken words are a question or an exclamation, the question mark or exclamation mark replaces the comma. Don't add a comma too.",
+          "scope": "Replacing the comma",
+          "examples": [
+            {
+              "sentence": "\"Is the water hot yet?\" Nani asked.",
+              "highlight": [
+                "yet?\" Nani"
+              ],
+              "explanation": "A question mark, then the reporting words."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Don't add a comma as well.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 53,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "An Exclamation in Speech",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "\"Mind the step!\" shouted the guard.",
+              "highlight": [
+                "step!\" shouted"
+              ],
+              "explanation": "An exclamation mark, no comma."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The exclamation mark does the job.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 21,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "A Split Quotation",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "When the reporting words break one sentence in two, put a comma before and after them, and start the second part with a small letter.",
+          "scope": "Split quotes",
+          "examples": [
+            {
+              "sentence": "\"If we hurry,\" said Leela, \"we can catch the last bus.\"",
+              "highlight": [
+                "said Leela, \"we"
+              ],
+              "explanation": "One sentence, split: a small letter."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Commas on both sides, then a small letter.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 55,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Two Sentences, Not One",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "\"I'm tired,\" said Om. \"Let's rest here.\"",
+              "highlight": [
+                "said Om. \"Let's"
+              ],
+              "explanation": "Two sentences: a full stop and a capital."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A full stop and a capital.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 25,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "A New Line for Each Speaker",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Start a new line each time a different person speaks.",
+          "scope": "New lines",
+          "examples": [
+            {
+              "sentence": "\"Are you ready?\" asked Dev.",
+              "highlight": [
+                "asked Dev"
+              ],
+              "explanation": "Dev speaks: one line."
+            },
+            {
+              "sentence": "\"Almost,\" said Asha.",
+              "highlight": [
+                "said Asha"
+              ],
+              "explanation": "Asha speaks: a new line."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "One speaker per line.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Direct Speech: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "A question or exclamation mark replaces the comma.",
+            "Split quote: commas on both sides, a small letter after.",
+            "A new line for each speaker."
+          ]
+        }
+      ],
+      "key_takeaway": "?, !, split quotes, new lines.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 33,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"Where are my shoes?\" asked Dev."
+        },
+        {
+          "option_id": "B",
+          "text": "\"Where are my shoes?,\" asked Dev."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No comma after the question mark."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"Stop the bus!\" cried Asha."
+        },
+        {
+          "option_id": "B",
+          "text": "\"Stop the bus!,\" cried Asha."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No comma after the exclamation mark."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "After a quoted question, add a comma before the reporting words.",
+      "correct_answer": false,
+      "explanation": "The question mark replaces the comma."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"When you finish,\" said Mum, \"wash your plate.\""
+        },
+        {
+          "option_id": "B",
+          "text": "\"When you finish,\" said Mum, \"Wash your plate.\""
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The same sentence continues: a small letter."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "In a split quotation, the second part of the same sentence starts with a capital.",
+      "correct_answer": false,
+      "explanation": "It starts with a small letter."
+    },
+    {
+      "question_id": "Q006",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Each new speaker starts on a new line.",
+      "correct_answer": true,
+      "explanation": "One speaker per line."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "When do you start a new line in a conversation?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "when a different person speaks"
+        },
+        {
+          "option_id": "B",
+          "text": "after every comma"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A new speaker, a new line."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"Did you lock the shed?\" Dad asked."
+        },
+        {
+          "option_id": "B",
+          "text": "\"Did you lock the shed?\", Dad asked."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No comma after the question mark."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"This bag,\" said the porter, \"is too heavy.\""
+        },
+        {
+          "option_id": "B",
+          "text": "\"This bag,\" said the porter. \"Is too heavy.\""
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "One sentence: commas and a small letter."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which shows two separate sentences?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"We won,\" said Om. \"Let's celebrate.\""
+        },
+        {
+          "option_id": "B",
+          "text": "\"We won,\" said Om, \"let's celebrate.\""
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A full stop and a capital."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "A quoted exclamation can be followed by the reporting words with no comma.",
+      "correct_answer": true,
+      "explanation": "\"Mind the step!\" shouted the guard."
+    },
+    {
+      "question_id": "Q012",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Two different speakers can share one line of dialogue.",
+      "correct_answer": false,
+      "explanation": "Each speaker gets a new line."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check ? and ! in Speech",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Split Quotations",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check New Speaker, New Line",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Direct Speech Punctuation: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Direct speech basics",
+        "reason": "Taught in 3.5.2.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Capital at the start of a quote",
+        "reason": "Taught in 5-5-15.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Question mark outside the quotes",
+        "reason": "Taught in 5-5-6.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

@@ -1,0 +1,637 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-22",
+    "title": "Turn-Taking Expressions",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Turn-Taking Expressions",
+    "lesson_summary": "In a discussion, people take turns to speak. Can I just say … and Sorry to interrupt, but … let you take a turn politely. What do you think? and Over to you invite someone else to speak. Let me just finish and One more thing help you keep the turn until your point is complete.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Take a turn politely.",
+        "success_criteria": [
+          "Can I just say …; Sorry to interrupt, but …"
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Give the turn to someone.",
+        "success_criteria": [
+          "What do you think?; Over to you."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Keep your turn.",
+        "success_criteria": [
+          "Let me just finish; One more thing."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Taking a Turn",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Giving the Turn",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Keeping the Turn",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Whose Turn Is It?",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "In a discussion, people take turns to speak. These expressions help you join in, pass the turn and finish your point."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Sorry to interrupt, but the bus is here.",
+              "highlight": [
+                "Sorry to interrupt, but the bus is here"
+              ],
+              "explanation": "Taking a turn politely."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Turn-taking keeps discussions polite.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 41,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Can I Just Say …",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Can I just say … and Sorry to interrupt, but … let you take a turn politely.",
+          "scope": "Taking a turn",
+          "examples": [
+            {
+              "sentence": "Can I just say something about the timing?",
+              "highlight": [
+                "Can I just say"
+              ],
+              "explanation": "Asking to speak."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Join in politely.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Sorry to Interrupt",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Sorry to interrupt, but your phone is ringing.",
+              "highlight": [
+                "Sorry to interrupt, but your phone"
+              ],
+              "explanation": "A polite interruption."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Interrupt with an apology.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 18,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "What Do You Think?",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "What do you think? and Over to you invite someone else to speak.",
+          "scope": "Giving the turn",
+          "examples": [
+            {
+              "sentence": "That's my idea. What do you think, Meena?",
+              "highlight": [
+                "What do you think, Meena?"
+              ],
+              "explanation": "Inviting Meena to speak."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Pass the turn on.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 36,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Over to You",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "I've finished my part. Over to you, Arjun.",
+              "highlight": [
+                "Over to you, Arjun"
+              ],
+              "explanation": "Passing the turn."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Hand the turn over.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 18,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Let Me Just Finish",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Let me just finish and One more thing help you keep the turn until your point is complete.",
+          "scope": "Keeping the turn",
+          "examples": [
+            {
+              "sentence": "Please let me just finish this point.",
+              "highlight": [
+                "let me just finish"
+              ],
+              "explanation": "Keeping the turn."
+            },
+            {
+              "sentence": "One more thing: the hall closes at nine.",
+              "highlight": [
+                "One more thing:"
+              ],
+              "explanation": "Adding a point before you stop."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Keep your turn politely.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 53,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Turn-Taking: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Can I just say … / Sorry to interrupt, but …: taking a turn.",
+            "What do you think? / Over to you: giving the turn.",
+            "Let me just finish / One more thing: keeping the turn."
+          ]
+        }
+      ],
+      "key_takeaway": "Take, give, keep.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 41,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is a polite way to interrupt?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Sorry to interrupt, but …"
+        },
+        {
+          "option_id": "B",
+          "text": "Stop talking!"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Polite."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Can I just say … asks for a turn to speak.",
+      "correct_answer": true,
+      "explanation": "Asking to speak."
+    },
+    {
+      "question_id": "Q003",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the turn-taking phrase in: 'Can I just add a point?'",
+      "target": "The phrase.",
+      "accepted_answers": [
+        "can i just add",
+        "can i just"
+      ],
+      "explanation": "Can I just add."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which gives the turn to someone else?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Over to you."
+        },
+        {
+          "option_id": "B",
+          "text": "Let me just finish."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Passing the turn."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: That's my view. ___, Kabir?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "What do you think"
+        },
+        {
+          "option_id": "B",
+          "text": "One more thing"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Inviting Kabir."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which keeps your turn?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Let me just finish."
+        },
+        {
+          "option_id": "B",
+          "text": "Over to you."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Keeping the turn."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "One more thing tells listeners you are adding a last point.",
+      "correct_answer": true,
+      "explanation": "One more thing: the hall closes at nine."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which joins a discussion politely?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Can I just say something?"
+        },
+        {
+          "option_id": "B",
+          "text": "Be quiet, I'm talking."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Polite."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which invites someone to speak?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "What do you think?"
+        },
+        {
+          "option_id": "B",
+          "text": "Sorry to interrupt."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Giving the turn."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Over to you means you want to keep speaking.",
+      "correct_answer": false,
+      "explanation": "It passes the turn."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: ___: the trip costs extra.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "One more thing"
+        },
+        {
+          "option_id": "B",
+          "text": "Over to you"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Adding a last point."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Identify the phrase that passes the turn in: 'Over to you, Tara.'",
+      "target": "The phrase.",
+      "accepted_answers": [
+        "over to you"
+      ],
+      "explanation": "Over to you."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Taking a Turn",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Giving the Turn",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Keeping the Turn",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Turn-Taking: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Agreeing and disagreeing",
+        "reason": "Taught in 5-4-21.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Polite requests with modals",
+        "reason": "Taught in 3.3.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Spoken markers",
+        "reason": "Taught in 5-4-23.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

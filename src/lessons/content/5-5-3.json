@@ -1,0 +1,669 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-3",
+    "title": "Comma",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Comma",
+    "lesson_summary": "Commas in lists and with clauses are already known (4.2.3, 2.5.8). Commas also set off a name you are speaking to (Meena, your tea is ready). A comma follows yes, no, well or oh at the start of a sentence. In large numbers, commas group the digits: 45,000 in the international system, ₹6,50,000 in the Indian system.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use commas in direct address.",
+        "success_criteria": [
+          "Speaking to someone by name."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use a comma after yes, no, well, oh.",
+        "success_criteria": [
+          "A short opener."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use commas in large numbers.",
+        "success_criteria": [
+          "International or Indian grouping."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Direct Address",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Yes, No, Well",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Large Numbers",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Three More Comma Jobs",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know commas in lists and with clauses (4.2.3, 2.5.8). Here are three more comma jobs."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Yes, Ravi, we have 1,200 tickets left.",
+              "highlight": [
+                "Yes, Ravi, we",
+                "1,200"
+              ],
+              "explanation": "Three comma jobs."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Commas also mark names, openers and numbers.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Meena, Your Tea Is Ready",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "When you speak to someone by name, commas separate the name from the rest of the sentence.",
+          "scope": "Direct address",
+          "examples": [
+            {
+              "sentence": "Meena, your tea is ready.",
+              "highlight": [
+                "Meena, your tea"
+              ],
+              "explanation": "Speaking to Meena."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Commas set off the person you speak to.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 40,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Thanks for the Lift, Arjun",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Thanks for the lift, Arjun.",
+              "highlight": [
+                "the lift, Arjun"
+              ],
+              "explanation": "The name at the end."
+            },
+            {
+              "sentence": "Listen, children, the bell has rung.",
+              "highlight": [
+                "Listen, children, the bell"
+              ],
+              "explanation": "Commas on both sides in the middle."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "At the start, middle or end.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 34,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Yes, No, Well, Oh",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Put a comma after yes, no, well or oh at the start of a sentence.",
+          "scope": "Short openers",
+          "examples": [
+            {
+              "sentence": "No, the shop is shut today.",
+              "highlight": [
+                "No, the shop"
+              ],
+              "explanation": "A comma after no."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A comma after a short opener.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Well, We Could Try",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Well, we could try again tomorrow.",
+              "highlight": [
+                "Well, we could"
+              ],
+              "explanation": "A comma after well."
+            },
+            {
+              "sentence": "Oh, I forgot my keys.",
+              "highlight": [
+                "Oh, I forgot"
+              ],
+              "explanation": "A comma after oh."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The comma marks the pause.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 28,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "45,000 and 6,50,000",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Commas group the digits in large numbers: 10,000 in the international system; 1,00,000 (one lakh) in the Indian system.",
+          "scope": "Numbers",
+          "examples": [
+            {
+              "sentence": "The stadium holds 45,000 fans.",
+              "highlight": [
+                "45,000 fans"
+              ],
+              "explanation": "International grouping."
+            },
+            {
+              "sentence": "The car costs ₹6,50,000.",
+              "highlight": [
+                "₹6,50,000"
+              ],
+              "explanation": "Indian grouping: six lakh fifty thousand."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Commas group the digits.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 44,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Comma Jobs: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Commas set off a name you speak to.",
+            "A comma after yes, no, well or oh at the start.",
+            "Commas group the digits in large numbers."
+          ]
+        }
+      ],
+      "key_takeaway": "Names, openers, numbers.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sentence speaks to Priya?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Priya, open the door."
+        },
+        {
+          "option_id": "B",
+          "text": "Priya opens the door."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A comma after the name you speak to."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is punctuated correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Thank you, Mrs Das."
+        },
+        {
+          "option_id": "B",
+          "text": "Thank you Mrs, Das."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A comma before the name."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "A name you speak to in the middle of a sentence needs commas on both sides.",
+      "correct_answer": true,
+      "explanation": "Listen, children, the bell has rung."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is punctuated correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Yes, I can come."
+        },
+        {
+          "option_id": "B",
+          "text": "Yes I, can come."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A comma after yes."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "A comma follows well at the start of a reply.",
+      "correct_answer": true,
+      "explanation": "Well, we could try again tomorrow."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "How is one lakh written in the Indian system?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "1,00,000"
+        },
+        {
+          "option_id": "B",
+          "text": "10,0000"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Indian grouping."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct in the international system?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "25,000"
+        },
+        {
+          "option_id": "B",
+          "text": "2,5000"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Groups of three digits."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sentence speaks to Dad?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Dad, the kettle is boiling."
+        },
+        {
+          "option_id": "B",
+          "text": "Dad the kettle is boiling."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A comma after the name."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is punctuated correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Oh, the rain has stopped."
+        },
+        {
+          "option_id": "B",
+          "text": "Oh the, rain has stopped."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A comma after oh."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is written correctly in the international system?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "150,000"
+        },
+        {
+          "option_id": "B",
+          "text": "15,0000"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Groups of three digits."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "No comma is needed after no at the start of a reply.",
+      "correct_answer": false,
+      "explanation": "No, the shop is shut today."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is punctuated correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Sit down, everyone, and listen."
+        },
+        {
+          "option_id": "B",
+          "text": "Sit down everyone, and listen."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Commas on both sides of the word you speak to."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Direct Address",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Yes, No, Well",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Large Numbers",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Comma: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Commas in lists and with clauses",
+        "reason": "Taught in 4.2.3, 2.5.8 and 2.5.9.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Commas with sentence adverbs",
+        "reason": "Taught in 2.2.13.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "The serial comma",
+        "reason": "Taught in 5-5-22.",
+        "coverage": "excluded"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

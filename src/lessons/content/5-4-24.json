@@ -1,0 +1,638 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-24",
+    "title": "Discourse Markers in Formal Writing",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Discourse Markers in Formal Writing",
+    "lesson_summary": "Spoken markers organise talk (5-4-23); in formal writing, other markers guide the reader. Signposts such as This essay will discuss … and The next section looks at … tell the reader what comes next. It is worth noting that and It should be noted that draw attention to an important point. The former means the first of two things mentioned, the latter the second; as mentioned above refers to an earlier part of the text.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use essay signposts.",
+        "success_criteria": [
+          "Tell the reader what comes next."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use It is worth noting that.",
+        "success_criteria": [
+          "Draw attention to a point."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use the former / the latter and as mentioned above.",
+        "success_criteria": [
+          "Refer back."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Essay Signposts",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Drawing Attention",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Referring Back",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Guiding the Reader",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "Spoken markers organise talk (5-4-23). In formal writing, other markers guide the reader."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "This essay will discuss the benefits of cycling to school.",
+              "highlight": [
+                "This essay will discuss"
+              ],
+              "explanation": "A signpost."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Formal markers guide a reader through a text.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 36,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "This Essay Will Discuss",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Signposts such as This essay will discuss … and The next section looks at … tell the reader what comes next.",
+          "scope": "Signposts",
+          "examples": [
+            {
+              "sentence": "The next section looks at the costs.",
+              "highlight": [
+                "The next section looks at"
+              ],
+              "explanation": "What comes next."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Tell the reader what is coming.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 42,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "The First Part Explains",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The first part explains the problem; the second suggests a solution.",
+              "highlight": [
+                "The first part explains"
+              ],
+              "explanation": "A map of the essay."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Map the essay.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 23,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "It Is Worth Noting That",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "It is worth noting that and It should be noted that draw the reader's attention to an important point.",
+          "scope": "Drawing attention",
+          "examples": [
+            {
+              "sentence": "It is worth noting that the survey was small.",
+              "highlight": [
+                "It is worth noting that"
+              ],
+              "explanation": "An important point."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Point out something important.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 42,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "It Should Be Noted",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "It should be noted that prices may change.",
+              "highlight": [
+                "It should be noted that"
+              ],
+              "explanation": "A formal warning."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A formal flag.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 18,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "The Former and the Latter",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "The former means the first of two things mentioned; the latter means the second. As mentioned above refers to an earlier part of the text.",
+          "scope": "Referring back",
+          "examples": [
+            {
+              "sentence": "Tea and coffee are popular; the former is cheaper, the latter stronger.",
+              "highlight": [
+                "the former is cheaper",
+                "the latter stronger"
+              ],
+              "explanation": "Tea, then coffee."
+            },
+            {
+              "sentence": "As mentioned above, the study took six months.",
+              "highlight": [
+                "As mentioned above,"
+              ],
+              "explanation": "An earlier point."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Refer back without repeating.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 62,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Formal Markers: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Signposts: This essay will discuss …; The next section looks at …",
+            "It is worth noting / It should be noted that: an important point.",
+            "The former / the latter; as mentioned above: referring back."
+          ]
+        }
+      ],
+      "key_takeaway": "Map, flag, refer back.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 42,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is an essay signpost?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "This essay will discuss three causes."
+        },
+        {
+          "option_id": "B",
+          "text": "Anyway, three causes."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A signpost."
+    },
+    {
+      "question_id": "Q002",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Signposts tell the reader what comes next.",
+      "correct_answer": true,
+      "explanation": "The next section looks at the costs."
+    },
+    {
+      "question_id": "Q003",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the signpost in: 'The next section looks at solutions.'",
+      "target": "The signpost.",
+      "accepted_answers": [
+        "the next section looks at",
+        "the next section"
+      ],
+      "explanation": "The next section looks at."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which draws attention to an important point?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "It is worth noting that …"
+        },
+        {
+          "option_id": "B",
+          "text": "By the way, …"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A formal flag."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is more formal?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "It should be noted that"
+        },
+        {
+          "option_id": "B",
+          "text": "You know"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Formal writing."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "'Rice and wheat are grown here; the latter needs less rain.' Which needs less rain?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "wheat"
+        },
+        {
+          "option_id": "B",
+          "text": "rice"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The latter: the second one."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "The former refers to the second of two things.",
+      "correct_answer": false,
+      "explanation": "It refers to the first."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "'Ravi and Anu both applied; the former got the job.' Who got the job?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Ravi"
+        },
+        {
+          "option_id": "B",
+          "text": "Anu"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The former: the first one."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which suits a formal essay?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "As mentioned above, costs are rising."
+        },
+        {
+          "option_id": "B",
+          "text": "Like I said, costs are rising."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "As mentioned above is formal."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "It is worth noting that points out something important.",
+      "correct_answer": true,
+      "explanation": "It is worth noting that the survey was small."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which opens an essay?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "This essay will examine the effects of noise."
+        },
+        {
+          "option_id": "B",
+          "text": "Okay, noise."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A signpost."
+    },
+    {
+      "question_id": "Q012",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Identify the reference phrase in: 'Trains and buses are cheap; the latter are slower.'",
+      "target": "The reference phrase.",
+      "accepted_answers": [
+        "the latter"
+      ],
+      "explanation": "The latter."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Essay Signposts",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Drawing Attention",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Referring Back",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Formal Writing Markers: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Hedges in writing",
+        "reason": "Taught in 5.3.6.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Spoken markers",
+        "reason": "Taught in 5-4-23.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Topic introduction",
+        "reason": "Taught in 5-4-17.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

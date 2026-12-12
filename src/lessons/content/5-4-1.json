@@ -1,0 +1,652 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-1",
+    "title": "Introduction to Linking Words",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Introduction to Linking Words",
+    "lesson_summary": "Conjunctions join clauses inside one sentence (4.2). Linking adverbs link separate sentences, usually after a full stop or semicolon (Nevertheless, the café was open). Linking words come in families: addition, contrast, cause, result, example, order and summary. In speech, discourse markers such as well and by the way organise the talk.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Tell conjunctions from linking adverbs.",
+        "success_criteria": [
+          "One sentence, or two."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Name the families of linking words.",
+        "success_criteria": [
+          "Addition, contrast, cause, result, example, order, summary."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Spot discourse markers in speech.",
+        "success_criteria": [
+          "Well, by the way."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Joining or Linking",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "The Families",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Markers in Speech",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Glue Between Ideas",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know conjunctions join clauses in one sentence (4.2). This chapter looks at words that link whole sentences and organise speech."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The trek was long. Moreover, it rained all day.",
+              "highlight": [
+                "Moreover,"
+              ],
+              "explanation": "It links two sentences."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Linking words show how ideas connect.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "comparison",
+      "pedagogical_role": "comparison",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "One Sentence or Two?",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "comparison",
+          "items": [
+            {
+              "label": "A conjunction",
+              "description": "Joins two clauses in one sentence.",
+              "example": "The shop was shut, but the café was open."
+            },
+            {
+              "label": "A linking adverb",
+              "description": "Links two separate sentences.",
+              "example": "The shop was shut. Nevertheless, the café was open."
+            }
+          ],
+          "comparison_points": [
+            "In the first sentence, but joins two clauses with a comma.",
+            "In the second, Nevertheless starts a new sentence."
+          ],
+          "conclusion": "Look for the full stop: a linking adverb usually follows one."
+        }
+      ],
+      "key_takeaway": "Conjunctions join; linking adverbs link.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 72,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Linking With a Semicolon",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The pitch was wet; consequently, the match was delayed.",
+              "highlight": [
+                "; consequently,"
+              ],
+              "explanation": "A semicolon, then the linker."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A semicolon can come before a linker.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 25,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Families of Linking Words",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Linking words come in families: addition (moreover), contrast (on the other hand), cause (for this reason), result (as a result), example (for instance), order (firstly) and summary (in short).",
+          "scope": "Families",
+          "examples": [
+            {
+              "sentence": "Firstly, the hall is too small. Secondly, it has no parking.",
+              "highlight": [
+                "Firstly,",
+                "Secondly,"
+              ],
+              "explanation": "The order family."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Each family has its own job.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 54,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Choosing the Right Family",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The museum is free. In addition, it has a lovely garden.",
+              "highlight": [
+                "In addition,"
+              ],
+              "explanation": "Addition."
+            },
+            {
+              "sentence": "Tickets sold out quickly. As a result, many fans missed the show.",
+              "highlight": [
+                "As a result,"
+              ],
+              "explanation": "Result."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Match the linker to the idea.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 35,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Markers in Speech",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "In speech, discourse markers organise the talk: well starts a reply, by the way changes the topic.",
+          "scope": "Speech",
+          "examples": [
+            {
+              "sentence": "Well, I'm not sure. By the way, did you get my message?",
+              "highlight": [
+                "Well,",
+                "By the way,"
+              ],
+              "explanation": "Steering a conversation."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Speakers use markers to steer a chat.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Linking Words: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Conjunctions join clauses; linking adverbs link sentences.",
+            "Families: addition, contrast, cause, result, example, order, summary.",
+            "Discourse markers organise speech."
+          ]
+        }
+      ],
+      "key_takeaway": "Join, link, organise.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 25,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which word links two separate sentences?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Moreover"
+        },
+        {
+          "option_id": "B",
+          "text": "and"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A linking adverb."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is punctuated correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The road was closed. Consequently, we took a detour."
+        },
+        {
+          "option_id": "B",
+          "text": "The road was closed, consequently, we took a detour."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A full stop before the linking adverb."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "A conjunction like but joins two clauses inside one sentence.",
+      "correct_answer": true,
+      "explanation": "The shop was shut, but the café was open."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which family does for instance belong to?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "example"
+        },
+        {
+          "option_id": "B",
+          "text": "result"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It brings in an example."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which family does in short belong to?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "summary"
+        },
+        {
+          "option_id": "B",
+          "text": "contrast"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It sums up."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "What does by the way do in a conversation?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "It changes the topic."
+        },
+        {
+          "option_id": "B",
+          "text": "It gives a result."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A spoken marker."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Discourse markers are mainly used to organise speech.",
+      "correct_answer": true,
+      "explanation": "Well, by the way."
+    },
+    {
+      "question_id": "Q008",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the linking word in: 'The bus was full. Meanwhile, it started to rain.'",
+      "target": "The linking word.",
+      "accepted_answers": [
+        "meanwhile"
+      ],
+      "explanation": "Meanwhile."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which family does on the other hand belong to?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "contrast"
+        },
+        {
+          "option_id": "B",
+          "text": "addition"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It shows the other side."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sentence uses a linking adverb?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "We were tired. Nevertheless, we kept walking."
+        },
+        {
+          "option_id": "B",
+          "text": "We were tired, but we kept walking."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Nevertheless links two sentences."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Linking adverbs are only used in speech.",
+      "correct_answer": false,
+      "explanation": "They are common in writing too."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which family does firstly belong to?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "order"
+        },
+        {
+          "option_id": "B",
+          "text": "cause"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "It orders points."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Joining or Linking",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check The Families",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Markers in Speech",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Introduction to Linking Words: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Conjunctions",
+        "reason": "Taught in 4.2.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "However and therefore",
+        "reason": "Taught in 4.2.40 and 2.2.9.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Each family in detail",
+        "reason": "Taught in 5-4-2 to 5-4-16.",
+        "coverage": "introduced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

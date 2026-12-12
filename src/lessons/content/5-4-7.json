@@ -1,0 +1,649 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-7",
+    "title": "Purpose",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Purpose",
+    "lesson_summary": "To, in order to, so that and for + noun are already known (2.2.9, 4.2.24, 4.1.12). So as to and so as not to + base give a purpose a little more formally. With the aim of and with a view to + -ing give a purpose in formal writing; with a view to takes -ing, because to is a preposition there. In order for + someone + to names who must carry out the purpose (in order for the plan to work).",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use so as to and so as not to.",
+        "success_criteria": [
+          "Purpose + base verb."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use with the aim of / with a view to + -ing.",
+        "success_criteria": [
+          "Formal purpose."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use in order for + someone + to.",
+        "success_criteria": [
+          "A purpose with its own doer."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "So As To",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "With the Aim Of",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "In Order For",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Saying Why, Formally",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "You know to, in order to, so that and for + noun (2.2.9, 4.2.24, 4.1.12). These forms give a purpose in other ways."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "We left at dawn so as to avoid the traffic.",
+              "highlight": [
+                "so as to avoid the traffic"
+              ],
+              "explanation": "A purpose."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "More ways to give a purpose.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 44,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "So As To, So As Not To",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "So as to and so as not to + base give a purpose, a little more formally than to.",
+          "scope": "So as to",
+          "examples": [
+            {
+              "sentence": "Close the gate so as not to let the goats out.",
+              "highlight": [
+                "so as not to let the goats out"
+              ],
+              "explanation": "A negative purpose."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "So as (not) to + base.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 49,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "So As to Save Time",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Kavya booked online so as to save time.",
+              "highlight": [
+                "so as to save time"
+              ],
+              "explanation": "Her purpose."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Formal purpose with a base verb.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 21,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "With the Aim Of",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "With the aim of and with a view to + -ing give a purpose in formal writing.",
+          "scope": "Formal",
+          "examples": [
+            {
+              "sentence": "The club was set up with the aim of helping young players.",
+              "highlight": [
+                "with the aim of helping"
+              ],
+              "explanation": "The purpose."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "With the aim of / with a view to + -ing.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 47,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "With a View to Buying",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "They visited the flat with a view to buying it.",
+              "highlight": [
+                "with a view to buying"
+              ],
+              "explanation": "To + -ing."
+            }
+          ]
+        },
+        {
+          "block_id": "BLOCK007",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "They saved money with a view to buy a car.",
+            "correct": "They saved money with a view to buying a car.",
+            "reason": "In with a view to, to is a preposition, so use -ing."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "To + -ing, not to + base.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 57,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "In Order for the Plan to Work",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "rule",
+          "rule_id": "RULE008",
+          "rule_text": "In order for + someone or something + to + base gives a purpose that someone else has to carry out.",
+          "scope": "Purpose with a doer",
+          "examples": [
+            {
+              "sentence": "In order for the plan to work, everyone has to take part.",
+              "highlight": [
+                "In order for the plan to work"
+              ],
+              "explanation": "The plan is the doer."
+            },
+            {
+              "sentence": "We left the gate open in order for the dog to come in.",
+              "highlight": [
+                "in order for the dog to come in"
+              ],
+              "explanation": "The dog comes in."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Name the doer of the purpose.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 72,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Purpose Linkers: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "So as (not) to + base.",
+            "With the aim of / with a view to + -ing.",
+            "In order for + someone + to: a purpose with its own doer."
+          ]
+        }
+      ],
+      "key_takeaway": "So as to, with a view to, in order for.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: Leave now so as ___ miss the train.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "not to"
+        },
+        {
+          "option_id": "B",
+          "text": "to not"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "So as not to."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: She spoke slowly so as ___ understood.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to be"
+        },
+        {
+          "option_id": "B",
+          "text": "being"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "So as to + base."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "So as to + base gives a purpose.",
+      "correct_answer": true,
+      "explanation": "So as to save time."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: The charity was started with the aim of ___ children read.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "helping"
+        },
+        {
+          "option_id": "B",
+          "text": "help"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "With the aim of + -ing."
+    },
+    {
+      "question_id": "Q005",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Fix the sentence: We moved with a view to find a bigger home.",
+      "original_sentence": "We moved with a view to find a bigger home.",
+      "corrected_sentence": "We moved with a view to finding a bigger home.",
+      "explanation": "With a view to + -ing."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: ___ the seeds to grow, they need sunlight.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "In order for"
+        },
+        {
+          "option_id": "B",
+          "text": "In order to"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "In order for + doer + to."
+    },
+    {
+      "question_id": "Q007",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Identify the doer in: 'In order for the cake to rise, add baking powder.'",
+      "target": "The doer.",
+      "accepted_answers": [
+        "the cake",
+        "cake"
+      ],
+      "explanation": "The cake."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: Lock the door so as ___ keep the dog in.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to"
+        },
+        {
+          "option_id": "B",
+          "text": "for"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "So as to + base."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is the most formal?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "with a view to"
+        },
+        {
+          "option_id": "B",
+          "text": "so we can"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Formal purpose."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "With a view to is followed by the base verb.",
+      "correct_answer": false,
+      "explanation": "It takes -ing."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: We spoke slowly in order ___ understand.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "for the visitors to"
+        },
+        {
+          "option_id": "B",
+          "text": "to the visitors"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "In order for + doer + to."
+    },
+    {
+      "question_id": "Q012",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Fix the sentence: The school raised funds with the aim of build a library.",
+      "original_sentence": "The school raised funds with the aim of build a library.",
+      "corrected_sentence": "The school raised funds with the aim of building a library.",
+      "explanation": "With the aim of + -ing."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check So As To",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check With the Aim Of",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check In Order For",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Purpose: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "To, in order to",
+        "reason": "Taught in 2.2.9.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "So that, in order that",
+        "reason": "Taught in 4.2.24 and 4.2.25.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "For + noun for purpose",
+        "reason": "Taught in 4.1.12.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

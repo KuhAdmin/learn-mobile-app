@@ -1,0 +1,644 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-24",
+    "title": "Punctuation in Formal and Informal Writing",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Punctuation in Formal and Informal Writing",
+    "lesson_summary": "Punctuation sets the tone. Letters and emails put a comma after the greeting (Dear Mrs Rao,) and after the sign-off, where only the first word takes a capital (Yours sincerely,). Dashes, brackets and ellipses give a chatty tone, so formal writing uses them sparingly. Message habits such as no capitals, no full stops, u and pls stay out of formal writing.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Punctuate a letter greeting and sign-off.",
+        "success_criteria": [
+          "Dear Mrs Rao, … Yours sincerely,"
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use chatty marks sparingly in formal writing.",
+        "success_criteria": [
+          "Dashes, brackets, ellipses."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Keep message habits out of formal writing.",
+        "success_criteria": [
+          "No u or pls."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Letters and Emails",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Chatty Marks",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Message Habits",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Punctuation Sets the Tone",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "Punctuation sets the tone. You know short forms suit friendly writing (2.4.17). A letter, a report and a text to a friend each look different."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Dear Mr Iyer,",
+              "highlight": [
+                "Dear Mr Iyer,"
+              ],
+              "explanation": "A formal greeting ends with a comma."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A report and a text look different.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 46,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Dear Mrs Rao,",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "In a letter or email, put a comma after the greeting. End with a sign-off and a comma, with your name on the next line. Only the first word of the sign-off takes a capital.",
+          "scope": "Letters",
+          "examples": [
+            {
+              "sentence": "Dear Principal,",
+              "highlight": [
+                "Dear Principal,"
+              ],
+              "explanation": "Greeting, then a comma."
+            },
+            {
+              "sentence": "Yours sincerely,",
+              "highlight": [
+                "Yours sincerely,"
+              ],
+              "explanation": "A small s, then a comma."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "A comma after the greeting.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 58,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Not Yours Sincerely",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Yours Faithfully",
+            "correct": "Yours faithfully,",
+            "reason": "Only the first word takes a capital, and a comma follows."
+          },
+          "related_learning_objective_ids": [
+            "OBJ001"
+          ]
+        }
+      ],
+      "key_takeaway": "Capital first word only.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 22,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Dashes, Brackets, Ellipses",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "Dashes, brackets and ellipses give writing a chatty tone. Use them sparingly in formal writing.",
+          "scope": "Chatty marks",
+          "examples": [
+            {
+              "sentence": "The party was great — well, mostly!",
+              "highlight": [
+                "— well, mostly!"
+              ],
+              "explanation": "Chatty: a dash and an aside."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Chatty marks; use sparingly in formal writing.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 40,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Chatty or Plain",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "So the bus broke down — again …",
+              "highlight": [
+                "— again …"
+              ],
+              "explanation": "Chatty: a dash and an ellipsis."
+            },
+            {
+              "sentence": "The bus broke down for the second time this week.",
+              "highlight": [
+                "for the second time this week"
+              ],
+              "explanation": "Formal: a plain sentence."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "The same news, two tones.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 36,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "No u, pls or thx",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "In text messages, people often skip capitals and full stops and write u, pls or thx. Keep these habits out of formal writing.",
+          "scope": "Messages",
+          "examples": [
+            {
+              "sentence": "ok see u at 5",
+              "highlight": [
+                "see u at 5"
+              ],
+              "explanation": "A text message."
+            },
+            {
+              "sentence": "I will meet you at five o'clock.",
+              "highlight": [
+                "at five o'clock"
+              ],
+              "explanation": "Formal."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Message habits stay in messages.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 50,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Formal and Informal: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Dear …, at the start; Yours sincerely, at the end.",
+            "Dashes, brackets and ellipses sound chatty.",
+            "No message habits in formal writing."
+          ]
+        }
+      ],
+      "key_takeaway": "Letters, chatty marks, text habits.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 31,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which greeting is punctuated correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Dear Mr Khan,"
+        },
+        {
+          "option_id": "B",
+          "text": "Dear, Mr Khan"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The comma comes after the name."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which sign-off is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Yours truly,"
+        },
+        {
+          "option_id": "B",
+          "text": "Yours Truly"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A small second word and a comma."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Every word of a sign-off such as Yours sincerely takes a capital.",
+      "correct_answer": false,
+      "explanation": "Only the first word."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which sounds chattier?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The food was … interesting (very spicy!)."
+        },
+        {
+          "option_id": "B",
+          "text": "The food was very spicy."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "An ellipsis and brackets."
+    },
+    {
+      "question_id": "Q005",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Dashes and ellipses can make writing sound chatty.",
+      "correct_answer": true,
+      "explanation": "Use them sparingly in formal writing."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which suits an email to a principal?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Please let me know."
+        },
+        {
+          "option_id": "B",
+          "text": "pls let me know"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No message habits."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Writing u for you is fine in a formal application.",
+      "correct_answer": false,
+      "explanation": "Keep it for messages."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct at the end of an email?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Kind regards,"
+        },
+        {
+          "option_id": "B",
+          "text": "Kind Regards"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A small second word and a comma."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which suits a school report?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The results were mixed."
+        },
+        {
+          "option_id": "B",
+          "text": "The results were … well … mixed!"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Plain and formal."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which would you see in a casual text?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "thx c u soon"
+        },
+        {
+          "option_id": "B",
+          "text": "Thank you. See you soon."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A message habit."
+    },
+    {
+      "question_id": "Q011",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "A comma follows the greeting in a letter.",
+      "correct_answer": true,
+      "explanation": "Dear Principal,"
+    },
+    {
+      "question_id": "Q012",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Message habits such as skipping capitals belong in formal writing.",
+      "correct_answer": false,
+      "explanation": "Keep them out."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Letters and Emails",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Chatty Marks",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Message Habits",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Formal and Informal Punctuation: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Exclamation marks and formality",
+        "reason": "Taught in 5-5-7.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Short forms",
+        "reason": "Taught in 2.4.17 and 3.2.2.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Dashes, brackets and ellipses",
+        "reason": "Taught in 5-5-11 to 5-5-14.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

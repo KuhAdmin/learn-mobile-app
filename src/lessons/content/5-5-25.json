@@ -1,0 +1,718 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-5-25",
+    "title": "Common Punctuation Mistakes",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Common Punctuation Mistakes",
+    "lesson_summary": "Six common punctuation slips from this chapter, each with a quick fix: no apostrophe in a decade (the 1990s); whose, not who's, for an owner; no colon straight after are; no semicolon before because; a small letter for a season; and no comma after a quoted question mark.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Fix apostrophe slips.",
+        "success_criteria": [
+          "The 1990s; whose."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Fix colon and semicolon slips.",
+        "success_criteria": [
+          "Not after are; not before because."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Fix capital and speech slips.",
+        "success_criteria": [
+          "summer; no comma after ?"
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 8
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Apostrophe Slips",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Colon and Semicolon Slips",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Capital and Speech Slips",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006",
+        "PAGE007"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Six Punctuation Slips",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "These six slips come up again and again. Each has a quick fix."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "My parents met in the 1990s.",
+              "highlight": [
+                "the 1990s"
+              ],
+              "explanation": "Correct: no apostrophe in a decade."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Check the mark, then the reason.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 34,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Not the 1990's",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Cricket boomed in the 1990's.",
+            "correct": "Cricket boomed in the 1990s.",
+            "reason": "A decade is a plain plural: no apostrophe."
+          },
+          "related_learning_objective_ids": [
+            "OBJ001"
+          ]
+        }
+      ],
+      "key_takeaway": "A decade is a plain plural.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 27,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Whose Book, Not Who's",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Who's book is lying on my desk?",
+            "correct": "Whose book is lying on my desk?",
+            "reason": "Whose asks about the owner; who's means who is."
+          },
+          "related_learning_objective_ids": [
+            "OBJ001"
+          ]
+        }
+      ],
+      "key_takeaway": "Whose asks about the owner.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "No Colon After Are",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "The winners are: Asha and Dev.",
+            "correct": "The winners are Asha and Dev.",
+            "reason": "No colon straight after are."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "A full clause before a colon.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 27,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "No Semicolon Before Because",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "I stayed home; because I had a fever.",
+            "correct": "I stayed home because I had a fever.",
+            "reason": "Because starts a dependent clause, so no semicolon."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "Because needs no semicolon.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 32,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Not Summer With a Capital",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "We go to the hills every Summer.",
+            "correct": "We go to the hills every summer.",
+            "reason": "Seasons take a small letter."
+          },
+          "related_learning_objective_ids": [
+            "OBJ003"
+          ]
+        }
+      ],
+      "key_takeaway": "A season needs a small letter.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 30,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "No Comma After ?",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "\"Has the courier been?\", she asked.",
+            "correct": "\"Has the courier been?\" she asked.",
+            "reason": "The question mark replaces the comma."
+          },
+          "related_learning_objective_ids": [
+            "OBJ003"
+          ]
+        }
+      ],
+      "key_takeaway": "The question mark replaces the comma.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 28,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE008",
+      "page_number": 8,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Punctuation Errors: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "The 1990s; whose book.",
+            "No colon after are; no semicolon before because.",
+            "summer, small; no comma after a quoted question mark."
+          ]
+        }
+      ],
+      "key_takeaway": "Six punctuation slips, fixed.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 28,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "the 2000s"
+        },
+        {
+          "option_id": "B",
+          "text": "the 2000's"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No apostrophe in a decade."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Whose turn is it?"
+        },
+        {
+          "option_id": "B",
+          "text": "Who's turn is it?"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Whose asks about the owner."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Who's is the right word for asking who owns a book.",
+      "correct_answer": false,
+      "explanation": "Use whose."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Our best players are Om and Leela."
+        },
+        {
+          "option_id": "B",
+          "text": "Our best players are: Om and Leela."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No colon after are."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The road was closed because of a landslide."
+        },
+        {
+          "option_id": "B",
+          "text": "The road was closed; because of a landslide."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No semicolon before because."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "We visit Grandma every winter."
+        },
+        {
+          "option_id": "B",
+          "text": "We visit Grandma every Winter."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Seasons stay small."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"Who's there?\" called Dev."
+        },
+        {
+          "option_id": "B",
+          "text": "\"Who's there?\", called Dev."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No comma after the question mark."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "the 1960s"
+        },
+        {
+          "option_id": "B",
+          "text": "the 1960's"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No apostrophe in a decade."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: ___ shoes are these?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Whose"
+        },
+        {
+          "option_id": "B",
+          "text": "Who's"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Whose asks about the owner."
+    },
+    {
+      "question_id": "Q010",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The main dishes are biryani and raita."
+        },
+        {
+          "option_id": "B",
+          "text": "The main dishes are: biryani and raita."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No colon after are."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "She left early because she felt sick."
+        },
+        {
+          "option_id": "B",
+          "text": "She left early; because she felt sick."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No semicolon before because."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The spring flowers are out."
+        },
+        {
+          "option_id": "B",
+          "text": "The Spring flowers are out."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Seasons stay small."
+    },
+    {
+      "question_id": "Q013",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "\"What a goal!\" yelled Ravi."
+        },
+        {
+          "option_id": "B",
+          "text": "\"What a goal!\", yelled Ravi."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No comma after the exclamation mark."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Apostrophe Slips",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Colon and Semicolon Slips",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Capital and Speech Slips",
+        "after_page_id": "PAGE007",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Punctuation Errors: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012",
+        "Q013"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Its or it's",
+        "reason": "Taught in 1.3.15.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "Comma splices",
+        "reason": "Taught in 2.5.12 and 5-5-19.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "Each mark in detail",
+        "reason": "Taught in 5-5-2 to 5-5-21.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

@@ -1,0 +1,679 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-25",
+    "title": "Common Errors in Linking and Discourse Markers",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Common Errors in Linking and Discourse Markers",
+    "lesson_summary": "Six common slips with linking words, each with a quick fix: in addition to takes a noun, not a clause; use one contrast word, not although … however; as a result of takes a noun; drop etc. after such as; put a full stop or semicolon, not just a comma, before a linking adverb; and say on the other hand, not in the other hand.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Fix in addition to and although … however.",
+        "success_criteria": [
+          "In addition to + noun; one contrast word."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Fix as a result of and such as … etc.",
+        "success_criteria": [
+          "As a result of + noun; no etc. after such as."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Fix punctuation and on the other hand.",
+        "success_criteria": [
+          "A full stop or semicolon; on, not in."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 8
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Wrong Pattern",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "Wrong Partner",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "Wrong Mark, Wrong Word",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006",
+        "PAGE007"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Six Linking Slips",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "These six slips are common with linking words. Each has a quick fix."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The flat is small. In addition, it has no lift.",
+              "highlight": [
+                "In addition, it has no lift"
+              ],
+              "explanation": "Correct: in addition, then a comma and a sentence."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Check the pattern, the partner and the punctuation.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 43,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "In Addition To + Noun",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "In addition to it was cold, it rained.",
+            "correct": "In addition to the cold, it rained.",
+            "reason": "In addition to takes a noun or -ing, not a clause."
+          },
+          "related_learning_objective_ids": [
+            "OBJ001"
+          ]
+        }
+      ],
+      "key_takeaway": "In addition to needs a noun.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 37,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Although … However",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Although it rained, however we played.",
+            "correct": "Although it rained, we played.",
+            "reason": "Use one contrast word: although or however, not both."
+          },
+          "related_learning_objective_ids": [
+            "OBJ001"
+          ]
+        }
+      ],
+      "key_takeaway": "Pick although or however, not both.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 29,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "As a Result Of + Noun",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "As a result of it snowed, school closed.",
+            "correct": "As a result of the snow, school closed.",
+            "reason": "As a result of takes a noun; use As a result, + a sentence for a clause."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "As a result of needs a noun.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 46,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "Such As, Without Etc.",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "Bring snacks such as fruit, nuts, etc.",
+            "correct": "Bring snacks such as fruit and nuts.",
+            "reason": "Such as already means there are more; drop etc."
+          },
+          "related_learning_objective_ids": [
+            "OBJ002"
+          ]
+        }
+      ],
+      "key_takeaway": "Such as already shows the list isn't complete.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 35,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Not Just a Comma",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "The road was blocked, consequently we turned back.",
+            "correct": "The road was blocked; consequently, we turned back.",
+            "reason": "A linking adverb needs a full stop or semicolon before it."
+          },
+          "related_learning_objective_ids": [
+            "OBJ003"
+          ]
+        }
+      ],
+      "key_takeaway": "A full stop or semicolon before the linker.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 39,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "common_mistake",
+      "pedagogical_role": "error_analysis",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "On the Other Hand, Not In",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "warning",
+          "title": "Common mistake",
+          "mistake": {
+            "incorrect": "In the other hand, the rent is high.",
+            "correct": "On the other hand, the rent is high.",
+            "reason": "The phrase is on the other hand."
+          },
+          "related_learning_objective_ids": [
+            "OBJ003"
+          ]
+        }
+      ],
+      "key_takeaway": "The phrase uses on.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 33,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE008",
+      "page_number": 8,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Linking Errors: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK009",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "In addition to + noun; one contrast word, not although … however.",
+            "As a result of + noun; no etc. after such as.",
+            "A full stop or semicolon before a linking adverb; on the other hand, not in."
+          ]
+        }
+      ],
+      "key_takeaway": "Six linking slips, fixed.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 45,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Fix the sentence: In addition to it was noisy, the room was cold.",
+      "original_sentence": "In addition to it was noisy, the room was cold.",
+      "corrected_sentence": "In addition to the noise, the room was cold.",
+      "accepted_corrections": [
+        "In addition to being noisy, the room was cold."
+      ],
+      "explanation": "In addition to + noun."
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Although it was cold, we swam."
+        },
+        {
+          "option_id": "B",
+          "text": "Although it was cold, however we swam."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "One contrast word."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Although and however can both join the same two clauses.",
+      "correct_answer": false,
+      "explanation": "Use one of them."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "As a result of the strike, trains stopped."
+        },
+        {
+          "option_id": "B",
+          "text": "As a result of there was a strike, trains stopped."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "As a result of + noun."
+    },
+    {
+      "question_id": "Q005",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Fix the sentence: We sell fruit such as mangoes, bananas, etc.",
+      "original_sentence": "We sell fruit such as mangoes, bananas, etc.",
+      "corrected_sentence": "We sell fruit such as mangoes and bananas.",
+      "explanation": "No etc. after such as."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is punctuated correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "It rained; nevertheless, we went out."
+        },
+        {
+          "option_id": "B",
+          "text": "It rained, nevertheless we went out."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A semicolon before the linker."
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "On the other hand, it's expensive."
+        },
+        {
+          "option_id": "B",
+          "text": "In the other hand, it's expensive."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "On the other hand."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "In addition to the dull colour, the size is wrong."
+        },
+        {
+          "option_id": "B",
+          "text": "In addition to the colour is dull, the size is wrong."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "In addition to + noun."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Though tired, she kept working."
+        },
+        {
+          "option_id": "B",
+          "text": "Though tired, however she kept working."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "One contrast word."
+    },
+    {
+      "question_id": "Q010",
+      "type": "sentence_correction",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Fix the sentence: As a result of it rained, the match stopped.",
+      "original_sentence": "As a result of it rained, the match stopped.",
+      "corrected_sentence": "As a result of the rain, the match stopped.",
+      "accepted_corrections": [
+        "As a result of rain, the match stopped."
+      ],
+      "explanation": "As a result of + noun."
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which is correct?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "Pack warm clothes such as jumpers and socks."
+        },
+        {
+          "option_id": "B",
+          "text": "Pack warm clothes such as jumpers, socks, etc."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "No etc. after such as."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Which is punctuated correctly?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "The shop closed. Consequently, the staff lost their jobs."
+        },
+        {
+          "option_id": "B",
+          "text": "The shop closed, consequently the staff lost their jobs."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "A full stop before the linker."
+    },
+    {
+      "question_id": "Q013",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "The correct phrase is on the other hand.",
+      "correct_answer": true,
+      "explanation": "Not in the other hand."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Wrong Pattern",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check Wrong Partner",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check Wrong Mark, Wrong Word",
+        "after_page_id": "PAGE007",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Linking Errors: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012",
+        "Q013"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Addition and result linkers",
+        "reason": "Taught in 5-4-2 and 5-4-6.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Although and however",
+        "reason": "Taught in 4.2.12 and 4.2.40.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Such as",
+        "reason": "Taught in 5.3.10.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}

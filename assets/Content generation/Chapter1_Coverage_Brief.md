@@ -6321,3 +6321,672 @@ Do not reuse any sentence, focus word, page title or key takeaway listed below. 
   - We planned, we practised, we won. _(focus: We planned, we practised, we won)_
   - Some came to watch, some came to cheer, and some came for the food. _(focus: Some came to watch, some came to cheer)_
 
+### 5.4.1 Introduction to Linking Words
+
+- **Pages:** Glue Between Ideas · One Sentence or Two? · Linking With a Semicolon · Families of Linking Words · Choosing the Right Family · Markers in Speech · Linking Words: Recap
+- **Key takeaways:** Linking words show how ideas connect. · Conjunctions join; linking adverbs link. · A semicolon can come before a linker. · Each family has its own job. · Match the linker to the idea. · Speakers use markers to steer a chat. · Join, link, organise.
+- **Example sentences:**
+  - The trek was long. Moreover, it rained all day. _(focus: Moreover,)_
+  - The shop was shut, but the café was open.
+  - The shop was shut. Nevertheless, the café was open.
+  - The pitch was wet; consequently, the match was delayed. _(focus: ; consequently,)_
+  - Firstly, the hall is too small. Secondly, it has no parking. _(focus: Firstly,, Secondly,)_
+  - The museum is free. In addition, it has a lovely garden. _(focus: In addition,)_
+  - Tickets sold out quickly. As a result, many fans missed the show. _(focus: As a result,)_
+  - Well, I'm not sure. By the way, did you get my message? _(focus: Well,, By the way,)_
+
+### 5.4.2 Addition
+
+- **Pages:** Adding Another Point · Moreover and Furthermore · In Addition, Then a Sentence · What's More, Plus · On Top of That · Not to Mention · Addition: Recap
+- **Key takeaways:** Addition linkers add a new point. · Formal addition starts the sentence. · In addition, + a full sentence. · Informal addition for speech. · Speech piles on another point. · Add something obvious. · Formal, informal, obvious.
+- **Example sentences:**
+  - The flat is close to school. Furthermore, the rent is low. _(focus: Furthermore,)_
+  - The plan is cheap. Moreover, it can start next week. _(focus: Moreover,)_
+  - The course is free. In addition, every learner gets a certificate. _(focus: In addition,)_
+  - The pizza was cold. What's more, it arrived an hour after we ordered. _(focus: What's more,)_
+  - I missed the bus, and on top of that, I forgot my lunch. _(focus: on top of that)_
+  - The hotel has a pool. Plus, breakfast is free. _(focus: Plus,)_
+  - Running a café is tiring, not to mention expensive. _(focus: not to mention expensive)_
+
+### 5.4.3 Contrast
+
+- **Pages:** Showing a Difference Between Sentences · However in the Middle or at the End · It Was Worth It, However · On the Other Hand or In Contrast? · Two Sides of a Choice · On the Contrary · Contrast Linkers: Recap
+- **Key takeaways:** Contrast linkers show two different ideas. · Commas around however in the middle. · At the end: one comma. · Two sides of a choice, or two different facts. · Weigh the good and the bad. · On the contrary rejects what was said. · Position, two sides, the opposite.
+- **Example sentences:**
+  - The hotel looked grand. The rooms, however, were tiny. _(focus: The rooms, however, were tiny)_
+  - The food, however, was cold. _(focus: The food, however, was cold)_
+  - The walk was tiring. It was worth it, however. _(focus: It was worth it, however)_
+  - The city has good jobs. On the other hand, rents are high.
+  - Kerala gets heavy rain. In contrast, Rajasthan is very dry.
+  - The new phone has a great camera. On the other hand, the battery is weak. _(focus: On the other hand,)_
+  - The test wasn't easy. On the contrary, it was the toughest of the year. _(focus: On the contrary, it was the toughest)_
+  - "Are you bored?" "On the contrary, I'm loving it." _(focus: On the contrary, I'm loving it)_
+
+### 5.4.4 Concession
+
+- **Pages:** True, But We Carry On · Nevertheless and Nonetheless · Nevertheless, She Smiled · Even So, Still · Thanks All the Same · Admittedly … But · Concession: Recap
+- **Key takeaways:** Concession admits a point, then goes on. · In spite of that. · The reaction is surprising. · Even so and still in speech. · Still and all the same. · Give the point, then reply. · Admit it, then carry on.
+- **Example sentences:**
+  - The tickets were expensive. Nevertheless, we went. _(focus: Nevertheless,)_
+  - The roads were icy; nonetheless, the post arrived on time. _(focus: ; nonetheless,)_
+  - Meera lost the final. Nevertheless, she smiled for the photos. _(focus: Nevertheless, she smiled)_
+  - It's only a small flat. Even so, it feels cosy. _(focus: Even so,)_
+  - The hike was cancelled. Still, we had a picnic. _(focus: Still, we had a picnic)_
+  - You can't come, but thanks all the same. _(focus: thanks all the same)_
+  - Admittedly, the hotel is far from the beach, but the views are amazing. _(focus: Admittedly,)_
+  - Granted, the bike is old, but it never breaks down. _(focus: Granted,)_
+
+### 5.4.5 Cause and Reason
+
+- **Pages:** Reasons Across Sentences · This Is Because … · Fact First, Reason Second · For This Reason · Ginger Sweets for the Trip · On Account Of, In View Of · Reason Linkers: Recap
+- **Key takeaways:** Some reason linkers point back. · Explain what you just said. · Fact first, reason second. · Link a reason to the next sentence. · Reason first, then what follows. · Formal reasons + noun. · Back, forward, formal.
+- **Example sentences:**
+  - The streets are wet. This is because it rained all night. _(focus: This is because)_
+  - The milk smells odd. That's because it was left out of the fridge. _(focus: That's because)_
+  - The bakery is always busy. This is because its bread is fresh every hour. _(focus: This is because its bread is fresh)_
+  - The bus stopped. This is why the engine failed.
+  - The bridge is old. For this reason, heavy lorries can't cross it. _(focus: For this reason,)_
+  - Leela gets carsick on long trips. For this reason, she keeps ginger sweets in her bag. _(focus: For this reason, she keeps ginger sweets)_
+  - The match was postponed on account of the storm. _(focus: on account of the storm)_
+  - In view of the heat, school will close at noon. _(focus: In view of the heat)_
+
+### 5.4.6 Result
+
+- **Pages:** What Happened Next · As a Result, Consequently · The Class Was Cancelled · Thus and Hence · Thus, the Accident · With the Result That · Result: Recap
+- **Key takeaways:** Result linkers show what followed. · Full stop or semicolon, then the linker. · Cause, then result. · Formal and short. · Thus in formal writing. · One sentence, cause and result. · Result sentence, formal word, one sentence.
+- **Example sentences:**
+  - The river flooded. As a result, the village was cut off. _(focus: As a result, the village was cut off)_
+  - The factory closed; consequently, many people lost their jobs. _(focus: ; consequently,)_
+  - Too few people signed up. As a result, the class was cancelled. _(focus: As a result, the class was cancelled)_
+  - The town sits on seven hills, hence its name. _(focus: hence its name)_
+  - Nobody checked the brakes. Thus, the accident could not be avoided. _(focus: Thus,)_
+  - The printer jammed, with the result that the posters were not ready. _(focus: with the result that)_
+
+### 5.4.7 Purpose
+
+- **Pages:** Saying Why, Formally · So As To, So As Not To · So As to Save Time · With the Aim Of · With a View to Buying · In Order for the Plan to Work · Purpose Linkers: Recap
+- **Key takeaways:** More ways to give a purpose. · So as (not) to + base. · Formal purpose with a base verb. · With the aim of / with a view to + -ing. · To + -ing, not to + base. · Name the doer of the purpose. · So as to, with a view to, in order for.
+- **Example sentences:**
+  - We left at dawn so as to avoid the traffic. _(focus: so as to avoid the traffic)_
+  - Close the gate so as not to let the goats out. _(focus: so as not to let the goats out)_
+  - Kavya booked online so as to save time. _(focus: so as to save time)_
+  - The club was set up with the aim of helping young players. _(focus: with the aim of helping)_
+  - They visited the flat with a view to buying it. _(focus: with a view to buying)_
+  - They saved money with a view to buy a car.
+  - In order for the plan to work, everyone has to take part. _(focus: In order for the plan to work)_
+  - We left the gate open in order for the dog to come in. _(focus: in order for the dog to come in)_
+
+### 5.4.8 Example and Illustration
+
+- **Pages:** Showing What You Mean · For Example, For Instance · Cobras, for Example · Take Mumbai, for Example · Pick a Number, Say, Seven · A Case in Point · Examples: Recap
+- **Key takeaways:** Examples make a point concrete. · Start or middle, with commas. · In the middle, between commas. · Take + one case to look at closely. · Say gives a sample case. · Formal ways to give an example. · Example, a close look, formal case.
+- **Example sentences:**
+  - Some birds can't fly. Penguins, for example, swim instead. _(focus: Penguins, for example, swim instead)_
+  - Many fruits are rich in vitamin C. For instance, an orange has plenty. _(focus: For instance,)_
+  - Some snakes, for example cobras, are venomous. _(focus: for example cobras)_
+  - Big cities are crowded. Take Mumbai, for example. _(focus: Take Mumbai, for example)_
+  - Pick a number, say, seven, and double it. _(focus: say, seven)_
+  - Let's meet soon, say, on Friday. _(focus: say, on Friday)_
+  - Old buildings are often reused. The station café is a case in point. _(focus: a case in point)_
+  - To illustrate, the town recycled half its waste last year. _(focus: To illustrate,)_
+
+### 5.4.9 Clarification
+
+- **Pages:** Making It Exact · Namely · Two Cities, Namely … · That Is, i.e. · i.e. or e.g.? · Specifically, To Be Precise · Clarification: Recap
+- **Key takeaways:** Clarifying makes a point precise. · Namely names exactly which. · After a number or a general word. · That is gives the exact meaning. · i.e. explains; e.g. gives examples. · Narrow it down. · Name it, define it, narrow it.
+- **Example sentences:**
+  - Two students, namely Asha and Ravi, got full marks. _(focus: namely Asha and Ravi)_
+  - We need one more thing, namely a ladder. _(focus: namely a ladder)_
+  - The tour covers two cities, namely Jaipur and Udaipur. _(focus: namely Jaipur and Udaipur)_
+  - The shop opens on weekdays, that is, Monday to Friday. _(focus: that is, Monday to Friday)_
+  - The museum is free for seniors, i.e. people over sixty.
+  - Bring a snack, e.g. fruit or nuts.
+  - The parcel arrives next week, specifically on Tuesday. _(focus: specifically on Tuesday)_
+  - We waited a long time, two hours to be precise. _(focus: two hours to be precise)_
+
+### 5.4.10 Restatement
+
+- **Pages:** Saying It Again, Differently · In Other Words · In Other Words, No Party · Put Simply · To Put It Another Way · Or Rather, I Mean · Restatement: Recap
+- **Key takeaways:** Restating helps the listener understand. · Same idea, new words. · Restating to make it clear. · Put simply: the easy version. · A second version for clarity. · Correct yourself as you go. · Reword, simplify, correct.
+- **Example sentences:**
+  - The plan is not affordable. In other words, it costs too much. _(focus: In other words,)_
+  - Rahul is a night owl. In other words, he loves staying up past midnight. _(focus: In other words, he loves staying up)_
+  - The manager said the budget was tight. In other words, there would be no party. _(focus: In other words, there would be no party)_
+  - Put simply, a vaccine teaches your body to fight a germ. _(focus: Put simply,)_
+  - The battery is at five per cent. To put it another way, your phone is about to die. _(focus: To put it another way,)_
+  - The meeting is on Monday, or rather Tuesday. _(focus: or rather Tuesday)_
+  - She's my cousin. I mean, my second cousin. _(focus: I mean, my second cousin)_
+
+### 5.4.11 Comparison
+
+- **Pages:** Linking Similar Ideas · Similarly · Similarly, in Our School · Likewise · Nice to Meet You. Likewise. · In the Same Way, Equally · Similarity Linkers: Recap
+- **Key takeaways:** Similarity linkers join two alike ideas. · Similarly: the same is true here. · Apply the same idea elsewhere. · Likewise: in the same manner. · A short, polite reply. · Two more ways to show similarity. · Similarly, likewise, equally.
+- **Example sentences:**
+  - Cats need regular check-ups. Similarly, dogs should see a vet once a year. _(focus: Similarly, dogs should see a vet)_
+  - Running builds strong legs. Similarly, cycling strengthens the knees. _(focus: Similarly, cycling strengthens the knees)_
+  - Many offices now recycle paper. Similarly, our school collects old notebooks. _(focus: Similarly, our school collects old notebooks)_
+  - The teacher stayed calm. Likewise, the students kept quiet. _(focus: Likewise, the students kept quiet)_
+  - "Nice to meet you." "Likewise." _(focus: "Likewise.")_
+  - A garden needs regular weeding. In the same way, a friendship needs regular care. _(focus: In the same way,)_
+  - Saving energy matters. Equally, saving fuel is important. _(focus: Equally,)_
+
+### 5.4.12 Sequence
+
+- **Pages:** Putting Things in Order · Firstly, Secondly, Lastly · Two Reasons in Order · Then, Next, After That · After That, the Spices · Finally or At Last? · Sequence: Recap
+- **Key takeaways:** Sequence linkers order points and steps. · Number your points. · First reason, second reason. · Steps in instructions. · One step after another. · The last item, or after a long wait. · Points, steps, the end.
+- **Example sentences:**
+  - Firstly, heat the milk. Then, add the tea leaves. _(focus: Firstly,, Then,)_
+  - Firstly, the park is safe. Secondly, it is free. Lastly, it is close by. _(focus: Firstly,, Secondly,, Lastly,)_
+  - We chose the train. Firstly, it is cheaper; secondly, it is greener. _(focus: Firstly, it is cheaper, secondly, it is greener)_
+  - Wash the rice. Next, soak it for twenty minutes. _(focus: Next, soak it)_
+  - Fry the onions until golden. After that, add the spices. _(focus: After that, add the spices)_
+  - Finally, sprinkle some coriander on top.
+  - At last, the rain stopped.
+
+### 5.4.13 Time Relationships
+
+- **Pages:** Placing Events in Time · Meanwhile, In the Meantime · Meanwhile, Outside the Hall · Previously, Beforehand · Prior to That · Until Then, From Then On · Time Linkers: Recap
+- **Key takeaways:** Time linkers relate two events. · At the same time, or while waiting. · Two places, one moment. · Earlier than the time we mean. · A formal way to say earlier. · Up to a point, or starting from it. · Same time, earlier, up to or from.
+- **Example sentences:**
+  - Dad made dinner. Meanwhile, we laid the table. _(focus: Meanwhile, we laid the table)_
+  - The plumber is on his way. In the meantime, put a bucket under the leak. _(focus: In the meantime,)_
+  - Asha was sitting her exam. Meanwhile, her parents waited outside. _(focus: Meanwhile, her parents waited outside)_
+  - The guests arrive at six. Beforehand, we'll decorate the hall. _(focus: Beforehand,)_
+  - She joined the bank in 2020. Prior to that, she was a teacher. _(focus: Prior to that,)_
+  - Kabir lives in Pune now. Previously, he lived in Kochi. _(focus: Previously,)_
+  - The shop opens at ten. Until then, we can have breakfast. _(focus: Until then,)_
+  - Mira joined the choir in May. From then on, she sang every day. _(focus: From then on,)_
+
+### 5.4.14 Summarising
+
+- **Pages:** The Main Points, Briefly · In Short, In Brief · In Brief · To Sum Up, To Summarise · To Summarise the Talk · A Summary Sentence · Summarising: Recap
+- **Key takeaways:** Summarising restates the main points. · Short versions of a longer point. · A formal short summary. · A formal summary at the end. · Signal that the summary is coming. · List the main points in one sentence. · Short, formal, listed.
+- **Example sentences:**
+  - The hotel was clean, cheap and close to the sea. In short, it was perfect. _(focus: In short, it was perfect)_
+  - The film had great songs, a funny plot and lovely scenery. In a nutshell, go and see it. _(focus: In a nutshell,)_
+  - The report is long. In brief, sales went up and costs went down. _(focus: In brief,)_
+  - To sum up, the project was a success. _(focus: To sum up,)_
+  - To summarise, we need more volunteers and a bigger hall. _(focus: To summarise,)_
+  - To sum up, the new park is safe, green and free. _(focus: safe, green and free)_
+
+### 5.4.15 Conclusion
+
+- **Pages:** Reaching a Final Judgement · In Conclusion · To Conclude · On Balance · Overall, a Great Year · Ultimately · Conclusion: Recap
+- **Key takeaways:** A conclusion gives your final view. · The formal ending. · Signal the end. · After weighing both sides. · A general judgement. · What matters most. · End, weigh, decide.
+- **Example sentences:**
+  - On balance, the new timetable is better. _(focus: On balance,)_
+  - In conclusion, school uniforms save families money. _(focus: In conclusion,)_
+  - To conclude, I'd like to thank everyone who took part. _(focus: To conclude,)_
+  - The flat is small but bright. All things considered, it's a good choice. _(focus: All things considered,)_
+  - There were a few problems. Overall, though, it was a great year. _(focus: Overall, though, it was a great year)_
+  - Ultimately, the decision is yours. _(focus: Ultimately,)_
+  - At the end of the day, we just want the children to be happy. _(focus: At the end of the day,)_
+
+### 5.4.16 Emphasis
+
+- **Pages:** Making a Point Stronger · Indeed · Very Good Indeed · In Fact or On the Contrary? · As a Matter of Fact · Above All · Emphasis Linkers: Recap
+- **Key takeaways:** Emphasis linkers strengthen a point. · Indeed confirms and strengthens. · Indeed after very + adjective. · Stronger, or the opposite. · A surprising detail. · The most important point. · Confirm, strengthen, rank first.
+- **Example sentences:**
+  - The view was lovely. In fact, it was breathtaking. _(focus: In fact, it was breathtaking)_
+  - The climb was steep. Indeed, few people reached the top. _(focus: Indeed, few people reached the top)_
+  - The food at the wedding was very good indeed. _(focus: very good indeed)_
+  - The quiz was easy. In fact, I finished in ten minutes.
+  - The quiz wasn't tricky. On the contrary, it was very easy.
+  - "Do you know Mr Iyer?" "As a matter of fact, he's my uncle." _(focus: As a matter of fact,)_
+  - Bring snacks, a map and, above all, a hat. _(focus: above all, a hat)_
+  - Most importantly, stay with the group. _(focus: Most importantly,)_
+
+### 5.4.17 Topic Introduction
+
+- **Pages:** Bringing a Topic Into Focus · When It Comes To · When It Comes to Maths · As Far As … Is Concerned · As Far As I'm Concerned · In Terms Of · Topic Markers: Recap
+- **Key takeaways:** Topic markers say what you're talking about. · Name the topic, then comment. · Topic first, opinion second. · Limit the comment to one topic or person. · A personal view. · Judge something from one angle. · Topic, limit, angle.
+- **Example sentences:**
+  - When it comes to cricket, my uncle knows everything. _(focus: When it comes to cricket)_
+  - When it comes to gardening, Dad is the expert. _(focus: When it comes to gardening)_
+  - When it comes to maths, Riya never gives up. _(focus: When it comes to maths)_
+  - As far as money is concerned, we have enough. _(focus: As far as money is concerned)_
+  - As far as I'm concerned, the plan is fine. _(focus: As far as I'm concerned)_
+  - As far as the food, it was excellent.
+  - In terms of cost, the bus is the best option. _(focus: In terms of cost)_
+  - The flat is perfect in terms of size. _(focus: in terms of size)_
+
+### 5.4.18 Topic Shifts
+
+- **Pages:** Changing the Subject Smoothly · By the Way · Oh, By the Way · Speaking of … · Talking of Holidays · Anyway, Back to the Point · Topic Shifts: Recap
+- **Key takeaways:** Shift markers signal a new topic. · A thought that just popped up. · Often at the end of a chat. · Shift through a link. · Pick up a word and move on. · Return to the main topic. · Jump, link, return.
+- **Example sentences:**
+  - By the way, have you seen my umbrella? _(focus: By the way,)_
+  - The match was great. By the way, your parcel came. _(focus: By the way, your parcel came)_
+  - See you tomorrow. Oh, by the way, bring your calculator. _(focus: by the way, bring your calculator)_
+  - "I had pizza for lunch." "Speaking of food, I'm starving!" _(focus: Speaking of food)_
+  - "We went to Goa last May." "Talking of holidays, where shall we go this year?" _(focus: Talking of holidays)_
+  - Anyway, where was I? Oh yes, the wedding. _(focus: Anyway, where was I)_
+  - To get back to the budget, we need to save more. _(focus: To get back to the budget)_
+
+### 5.4.19 Conversation Fillers
+
+- **Pages:** Words That Keep Talk Flowing · You Know · You Know That Café? · Like · And She Was Like … · Basically, Literally · Fillers: Recap
+- **Key takeaways:** Fillers fill gaps but add little meaning. · Checking that we share an idea. · Pointing to something both people know. · Like in very informal speech. · Like before a quote. · Use them sparingly. · Casual, sparing, meaningful.
+- **Example sentences:**
+  - It was, you know, a really long day. _(focus: you know)_
+  - We need a bigger table, you know, for the guests. _(focus: you know, for the guests)_
+  - You know that café near the station? It's closed now. _(focus: You know that café)_
+  - There were like fifty people at the party. _(focus: like fifty)_
+  - And she was like, 'No way!' _(focus: she was like)_
+  - Basically, the plan is to leave at six. _(focus: Basically,)_
+  - I was literally dying of hunger.
+
+### 5.4.20 Hesitation and Thinking Expressions
+
+- **Pages:** Buying Time to Think · Um and Er · Er, Which Bus? · Let Me See, Hang On · Hang On a Second · How Can I Put It? · Hesitation: Recap
+- **Key takeaways:** Hesitation markers buy thinking time. · Thinking sounds. · A short pause. · Ask for a moment. · Informal: wait a moment. · Looking for the right words. · Sound, pause, search.
+- **Example sentences:**
+  - Hmm, let me think. Was it Tuesday? _(focus: let me think)_
+  - Um, I think the answer is twelve. _(focus: Um,)_
+  - The bus to, er, Kochi leaves at nine. _(focus: er,)_
+  - Let me see, the key should be in this drawer. _(focus: Let me see,)_
+  - Hang on, I'll just check my diary. _(focus: Hang on,)_
+  - He's very, how can I put it, thrifty with money. _(focus: how can I put it)_
+  - It's a kind of, what's the word, telescope. _(focus: what's the word)_
+
+### 5.4.21 Agreement and Disagreement Markers
+
+- **Pages:** Saying Yes, Maybe or No · I Couldn't Agree More · Exactly! · That's True, But … · I See Your Point, But … · I'm Not So Sure · Agreeing and Disagreeing: Recap
+- **Key takeaways:** Markers show how much you agree. · Strong agreement. · A one-word yes. · Agree a little, then add a but. · Polite and fair. · Disagree gently. · Yes, partly, politely no.
+- **Example sentences:**
+  - "This dosa is delicious." "Absolutely!" _(focus: "Absolutely!")_
+  - "Let's order more dosas." "I couldn't agree more." _(focus: I couldn't agree more)_
+  - "The traffic gets worse every year." "Exactly. Something has to change." _(focus: Exactly. Something has to change)_
+  - "Buses are cheap." "That's true, but they're slow." _(focus: That's true, but)_
+  - I see your point, but the park is too far away. _(focus: I see your point, but)_
+  - "Maths is boring." "I'm not so sure about that." _(focus: I'm not so sure)_
+  - I'm afraid I disagree with the new rule. _(focus: I'm afraid I disagree)_
+
+### 5.4.22 Turn-Taking Expressions
+
+- **Pages:** Whose Turn Is It? · Can I Just Say … · Sorry to Interrupt · What Do You Think? · Over to You · Let Me Just Finish · Turn-Taking: Recap
+- **Key takeaways:** Turn-taking keeps discussions polite. · Join in politely. · Interrupt with an apology. · Pass the turn on. · Hand the turn over. · Keep your turn politely. · Take, give, keep.
+- **Example sentences:**
+  - Sorry to interrupt, but the bus is here. _(focus: Sorry to interrupt, but the bus is here)_
+  - Can I just say something about the timing? _(focus: Can I just say)_
+  - Sorry to interrupt, but your phone is ringing. _(focus: Sorry to interrupt, but your phone)_
+  - That's my idea. What do you think, Meena? _(focus: What do you think, Meena?)_
+  - I've finished my part. Over to you, Arjun. _(focus: Over to you, Arjun)_
+  - Please let me just finish this point. _(focus: let me just finish)_
+  - One more thing: the hall closes at nine. _(focus: One more thing:)_
+
+### 5.4.23 Discourse Markers in Spoken English
+
+- **Pages:** Markers That Organise Talk · Well at the Start of a Reply · Well, It Depends · Right, Okay, Now · Now, the Next Slide · You See, Look · Spoken Markers: Recap
+- **Key takeaways:** Spoken markers steer a conversation. · Well gives thinking time or softens a no. · A thoughtful start. · Open or close a stage. · Moving to the next stage. · Explain, or make a firm point. · Reply, stage, frame.
+- **Example sentences:**
+  - Right, let's begin the meeting. _(focus: Right, let's begin)_
+  - "Can you lend me your bike?" "Well, I need it today." _(focus: Well, I need it today)_
+  - "Is Pune better than Mumbai?" "Well, it depends what you like." _(focus: Well, it depends)_
+  - Okay, that's everything for today. _(focus: Okay, that's everything)_
+  - Now, look at the next slide. _(focus: Now, look at the next slide)_
+  - You see, the shop shuts at noon on Sundays. _(focus: You see, the shop shuts)_
+  - Look, we can't afford a new car. _(focus: Look, we can't afford)_
+
+### 5.4.24 Discourse Markers in Formal Writing
+
+- **Pages:** Guiding the Reader · This Essay Will Discuss · The First Part Explains · It Is Worth Noting That · It Should Be Noted · The Former and the Latter · Formal Markers: Recap
+- **Key takeaways:** Formal markers guide a reader through a text. · Tell the reader what is coming. · Map the essay. · Point out something important. · A formal flag. · Refer back without repeating. · Map, flag, refer back.
+- **Example sentences:**
+  - This essay will discuss the benefits of cycling to school. _(focus: This essay will discuss)_
+  - The next section looks at the costs. _(focus: The next section looks at)_
+  - The first part explains the problem; the second suggests a solution. _(focus: The first part explains)_
+  - It is worth noting that the survey was small. _(focus: It is worth noting that)_
+  - It should be noted that prices may change. _(focus: It should be noted that)_
+  - Tea and coffee are popular; the former is cheaper, the latter stronger. _(focus: the former is cheaper, the latter stronger)_
+  - As mentioned above, the study took six months. _(focus: As mentioned above,)_
+
+### 5.4.25 Common Errors in Linking and Discourse Markers
+
+- **Pages:** Six Linking Slips · In Addition To + Noun · Although … However · As a Result Of + Noun · Such As, Without Etc. · Not Just a Comma · On the Other Hand, Not In · Linking Errors: Recap
+- **Key takeaways:** Check the pattern, the partner and the punctuation. · In addition to needs a noun. · Pick although or however, not both. · As a result of needs a noun. · Such as already shows the list isn't complete. · A full stop or semicolon before the linker. · The phrase uses on. · Six linking slips, fixed.
+- **Example sentences:**
+  - The flat is small. In addition, it has no lift. _(focus: In addition, it has no lift)_
+  - In addition to it was cold, it rained.
+  - Although it rained, however we played.
+  - As a result of it snowed, school closed.
+  - Bring snacks such as fruit, nuts, etc.
+  - The road was blocked, consequently we turned back.
+  - In the other hand, the rent is high.
+
+### 5.5.1 Introduction to English Punctuation
+
+- **Pages:** Little Marks, Big Jobs · Three Families of Marks · Marks Inside a Sentence · Who Was Late? · The Panda and the Commas · None Before, One After · Punctuation Families: Recap
+- **Key takeaways:** Punctuation helps readers follow you. · End, inside, around. · Inside marks organise the middle. · Two commas, a different speaker. · Commas change who does what. · Marks hug the word before them. · Families, meaning, spacing.
+- **Example sentences:**
+  - Wait, is that our bus? _(focus: Wait, is, our bus?)_
+  - Asha (my cousin) said, "We're late; let's run!" _(focus: (my cousin), "We're late; let's run!")_
+  - We packed three things: towels, snacks and a map. _(focus: three things: towels, snacks and a map)_
+  - The teacher said the student was late.
+  - The panda eats shoots and leaves. _(focus: eats shoots and leaves)_
+  - Are you ready? Then let's go. _(focus: ready? Then)_
+
+### 5.5.2 Full Stop / Period
+
+- **Pages:** More Jobs for the Full Stop · Mr, Dr, e.g., etc. · Prof. and Rd · One Full Stop After etc. · Not Two Full Stops · 4.5 km and 7.15 am · Full Stop: Recap
+- **Key takeaways:** The full stop does more than end sentences. · Short titles: no stop; shortened words: a stop. · Check the last letter. · Don't double the full stop. · One stop at the end. · A point in numbers and times. · Abbreviations, one stop, points.
+- **Example sentences:**
+  - Dr Mehta left at 6.30 pm. _(focus: Dr Mehta, 6.30 pm)_
+  - Mrs Iyer brought fruit, sweets, etc. _(focus: Mrs Iyer, sweets, etc.)_
+  - Prof. Sen lives on Lake Rd, approx. 2 km away. _(focus: Prof. Sen, Lake Rd, approx.)_
+  - We bought pens, pencils, rulers, etc. _(focus: rulers, etc.)_
+  - The shop sells rice, dal, oil, etc..
+  - The trail is 4.5 km long. _(focus: 4.5 km)_
+  - The train leaves at 7.15 am. _(focus: 7.15 am)_
+
+### 5.5.3 Comma
+
+- **Pages:** Three More Comma Jobs · Meena, Your Tea Is Ready · Thanks for the Lift, Arjun · Yes, No, Well, Oh · Well, We Could Try · 45,000 and 6,50,000 · Comma Jobs: Recap
+- **Key takeaways:** Commas also mark names, openers and numbers. · Commas set off the person you speak to. · At the start, middle or end. · A comma after a short opener. · The comma marks the pause. · Commas group the digits. · Names, openers, numbers.
+- **Example sentences:**
+  - Yes, Ravi, we have 1,200 tickets left. _(focus: Yes, Ravi, we, 1,200)_
+  - Meena, your tea is ready. _(focus: Meena, your tea)_
+  - Thanks for the lift, Arjun. _(focus: the lift, Arjun)_
+  - Listen, children, the bell has rung. _(focus: Listen, children, the bell)_
+  - No, the shop is shut today. _(focus: No, the shop)_
+  - Well, we could try again tomorrow. _(focus: Well, we could)_
+  - Oh, I forgot my keys. _(focus: Oh, I forgot)_
+  - The stadium holds 45,000 fans. _(focus: 45,000 fans)_
+  - The car costs ₹6,50,000. _(focus: ₹6,50,000)_
+
+### 5.5.4 Semicolon
+
+- **Pages:** The Semicolon's Other Jobs · Lists With Commas Inside · Three Dates, Three Places · Only Between Complete Clauses · Not Before Because · A Small Letter After · Semicolon: Recap
+- **Key takeaways:** A semicolon can do more than join clauses. · Semicolons between items, commas inside them. · Each item has its own comma. · A sentence on each side. · No semicolon before because. · No capital after a semicolon. · Lists, clauses, small letters.
+- **Example sentences:**
+  - We visited Pune, Maharashtra; Mysuru, Karnataka; and Kochi, Kerala. _(focus: Pune, Maharashtra; Mysuru, Karnataka;)_
+  - The winners were Asha, a singer; Dev, a drummer; and Ravi, a poet. _(focus: Asha, a singer; Dev, a drummer;)_
+  - The fairs are on 3 May, Delhi; 10 May, Agra; and 17 May, Jaipur. _(focus: 3 May, Delhi; 10 May, Agra;)_
+  - The road was closed; we took the ferry. _(focus: closed; we took)_
+  - The match was cancelled; because the pitch flooded.
+  - The bell rang; the children ran out. _(focus: rang; the children)_
+  - The film was long; Asha fell asleep. _(focus: long; Asha fell)_
+
+### 5.5.5 Colon
+
+- **Pages:** The Colon Points Ahead · A Colon Before a List · Two Colours: Red and Gold · A Colon Before an Explanation · One Rule: Say Thank You · Not After Are or Of · Colon: Recap
+- **Key takeaways:** A colon says: here it comes. · A full clause, then the list. · The colon introduces the items. · The second part explains the first. · The colon opens the explanation. · No colon straight after a verb or preposition. · List, reason, never after are.
+- **Example sentences:**
+  - There was only one problem: the tyre was flat. _(focus: one problem: the tyre was flat)_
+  - Pack three things: a torch, a jumper and snacks. _(focus: three things: a torch)_
+  - The flag has two colours: red and gold. _(focus: two colours: red and gold)_
+  - We cancelled the picnic: the forecast was terrible. _(focus: picnic: the forecast)_
+  - Grandpa had one rule: always say thank you. _(focus: one rule: always say thank you)_
+  - My favourite fruits are mangoes and grapes. _(focus: are mangoes and grapes)_
+  - The kit consists of: a bat, a ball and gloves.
+
+### 5.5.6 Question Mark
+
+- **Pages:** Questions That Don't Look Like Questions · Could You …? · Would You Check My Essay? · Isn't It? · You Locked It, Didn't You? · Outside the Quotes · Question Mark: Recap
+- **Key takeaways:** Some questions hide inside requests and tags. · Requests in question form take a question mark. · Polite, and still a question. · A tag makes the sentence a question. · Comma before, question mark after. · Outside when the whole sentence asks. · Requests, tags, outside.
+- **Example sentences:**
+  - Could you feed the goldfish tonight? _(focus: the goldfish tonight?)_
+  - Could you send the photos by Friday? _(focus: by Friday?)_
+  - Would you check my essay for mistakes? _(focus: for mistakes?)_
+  - It's chilly today, isn't it? _(focus: today, isn't it?)_
+  - You locked the gate, didn't you? _(focus: gate, didn't you?)_
+  - Did Ravi really say "never"? _(focus: say "never"?)_
+
+### 5.5.7 Exclamation Mark
+
+- **Pages:** Using the Exclamation Mark Well · Strong Oh or Mild Oh? · Wow! or Ah, · Nothing Straight After It · Not an Exclamation Mark and a Full Stop · Rare in Formal Writing · Exclamation Mark: Recap
+- **Key takeaways:** Exclamation marks show strong feeling. · Strong feeling: an exclamation mark; mild: a comma. · Surprise or a calm reaction. · The exclamation mark ends the sentence. · One end mark only. · Let the words show the feeling. · Strength, nothing after, rare in reports.
+- **Example sentences:**
+  - Ouch! That pan is hot. _(focus: Ouch!)_
+  - Oh! The cake is burning!
+  - Oh, the cake is ready.
+  - Wow! You finished the whole puzzle. _(focus: Wow!)_
+  - Ah, now I understand. _(focus: Ah, now)_
+  - What a catch! The crowd jumped up. _(focus: What a catch!)_
+  - The kites are flying!.
+  - The results were remarkable. _(focus: were remarkable.)_
+  - The results were amazing! _(focus: were amazing!)_
+
+### 5.5.8 Apostrophe
+
+- **Pages:** Apostrophes in Tricky Places · A Week's Leave · Three Days' Rain · The 1980s and the '80s · Where the Digits Were · Who's or Whose? · Apostrophe: Recap
+- **Key takeaways:** Apostrophes show owning or missing letters. · Time and value phrases take apostrophes. · Plural time: s'. · The apostrophe stands for missing digits. · The apostrophe goes before the number. · Who is, or belonging to whom. · Time, plurals, who's.
+- **Example sentences:**
+  - Who's coming on the two days' trip? _(focus: Who's coming, two days' trip)_
+  - Dad took a week's leave. _(focus: a week's leave)_
+  - After three days' rain, the river rose. _(focus: three days' rain)_
+  - My parents grew up in the 1980s. _(focus: in the 1980s)_
+  - Grandpa still plays songs from the '60s. _(focus: the '60s)_
+  - Bell-bottoms were popular in the 70's.
+  - Who's bringing the snacks?
+  - Whose bag is this?
+
+### 5.5.9 Quotation Marks
+
+- **Pages:** More Than Speech · Songs, Poems and Articles · An Article Title · Talking About a Word · How Do You Spell It? · The "Shortcut" · Quotation Marks: Recap
+- **Key takeaways:** Quotation marks have jobs beyond speech. · Short works go in quotation marks. · The marks wrap the whole title. · Quotation marks pick out the word itself. · The word is the topic. · Quotation marks can show doubt. · Titles, exact words, doubt.
+- **Example sentences:**
+  - Our class sang "Ekla Chalo Re" at assembly. _(focus: "Ekla Chalo Re")_
+  - Meena recited the poem "The Road Not Taken" from memory. _(focus: "The Road Not Taken")_
+  - The article "Saving Our Lakes" won first prize. _(focus: "Saving Our Lakes")_
+  - The word "bandana" comes from Hindi. _(focus: "bandana")_
+  - How many letters are in "rhythm"? _(focus: "rhythm")_
+  - The "shortcut" took us an extra hour. _(focus: "shortcut")_
+
+### 5.5.10 Single and Double Quotation Marks
+
+- **Pages:** Two Shapes of Quotation Marks · British Single, American Double · Don't Mix the Styles · Quotes Inside Quotes · Double Outside, Single Inside · Not an Apostrophe · Single and Double: Recap
+- **Key takeaways:** Single and double marks do the same job. · Pick one style and keep it. · One style for the whole piece. · Switch the shape inside. · The American way round. · Same shape, different job. · One style, switch inside, spot the apostrophe.
+- **Example sentences:**
+  - 'The kettle has boiled,' called Nani. _(focus: 'The kettle has boiled,')_
+  - "The gate is locked," said Om. _(focus: "The gate is locked,")_
+  - 'Hurry up,' said Leela. "The shop shuts at six," said Om.
+  - Asha said, 'The poster says "Free Entry".' _(focus: "Free Entry")_
+  - "Did the coach really say 'no phones'?" asked Om. _(focus: 'no phones')_
+  - 'Pass me Ravi's bag,' said Mira. _(focus: Ravi's, bag,')_
+
+### 5.5.11 Parentheses
+
+- **Pages:** Words You Could Leave Out · Extra Information · A Side Comment · Full Stop Inside or Outside? · Outside for Part of a Sentence · The World Health Organization (WHO) · Parentheses: Recap
+- **Key takeaways:** Brackets hold extras. · The sentence must work without it. · A quiet aside. · It depends on what the brackets hold. · Close the brackets, then the full stop. · The short form follows the full name. · Extras, full stops, short forms.
+- **Example sentences:**
+  - The museum (open since 1950) has a dinosaur skeleton. _(focus: (open since 1950))_
+  - Our new neighbour (a retired pilot) grows roses. _(focus: (a retired pilot))_
+  - Pack a raincoat (the forecast says showers) for the trip. _(focus: (the forecast says showers))_
+  - The pool is open till eight (except on Mondays). _(focus: (except on Mondays).)_
+  - The bus was late again. (It always is.) _(focus: (It always is.))_
+  - The trip was fun (we saw elephants.)
+  - The World Health Organization (WHO) gives health advice. _(focus: (WHO))_
+  - We ate dal (lentil soup) with rice. _(focus: (lentil soup))_
+
+### 5.5.12 Brackets
+
+- **Pages:** Square Brackets · Adding Your Own Words · Where Exactly? · [sic] · Keep the Mistake · Brackets Inside Brackets · Square Brackets: Recap
+- **Key takeaways:** Words that were not in the original. · Explain a quotation without changing it. · Added words make the quote clear. · The mistake was in the original. · Don't fix it; mark it. · Square inside round. · Added words, [sic], inside round.
+- **Example sentences:**
+  - The report said, "They [the firefighters] arrived in minutes." _(focus: [the firefighters])_
+  - "She [the coach] was pleased with our effort," Mira wrote. _(focus: [the coach])_
+  - The note said, "Meet me there [at the library] at five." _(focus: [at the library])_
+  - The sign read, "Fresh vegtables [sic] for sale." _(focus: vegtables [sic])_
+  - His letter began, "I am writting [sic] to complain." _(focus: writting [sic])_
+  - The results are in the report (see the last page [table 4]). _(focus: [table 4])_
+
+### 5.5.13 Dash and Hyphen
+
+- **Pages:** Long Line, Short Line · A Sudden Break · A Comment at the End · Dashes, Commas or Brackets? · Making It Stand Out · Twenty-One, Ex-Captain · Dash and Hyphen: Recap
+- **Key takeaways:** A dash separates; a hyphen joins. · A dash adds a twist or a comment. · The dash adds the last thought. · Strong, normal or quiet. · A pair of dashes adds force. · Hyphens in numbers and some prefixes. · Break, strength, joins.
+- **Example sentences:**
+  - My ex-captain phoned — what a surprise! _(focus: ex-captain, — what a surprise!)_
+  - I opened the box and found — nothing. _(focus: — nothing)_
+  - We reached the top at last — and the view was worth it. _(focus: — and the view was worth it)_
+  - My sister — the one who hates dogs — adopted a puppy.
+  - My sister, a vet, adopted a puppy.
+  - My sister (who lives in Pune) adopted a puppy.
+  - The prize — a trip to Goa — went to Ravi. _(focus: — a trip to Goa —)_
+  - Twenty-one players joined the camp. _(focus: Twenty-one)_
+  - Our ex-captain is a self-made businessman. _(focus: ex-captain, self-made)_
+
+### 5.5.14 Ellipsis
+
+- **Pages:** Three Little Dots · Shortening a Quotation · Only the Words You Need · A Sentence That Trails Off · Hesitating · Exactly Three Dots · Ellipsis: Recap
+- **Key takeaways:** Something is missing or unfinished. · The dots replace the missing words. · Keep the meaning; drop the extras. · An unfinished thought. · The dots slow the speaker down. · Never more than three. · Missing words, trailing off, three dots.
+- **Example sentences:**
+  - Hmm … I suppose we could try. _(focus: Hmm …)_
+  - Original: "The library, which is on the first floor, opens at nine." _(focus: which is on the first floor)_
+  - Shortened: "The library … opens at nine." _(focus: library … opens)_
+  - The coach said, "Practise every day … and you will improve." _(focus: day … and)_
+  - If only I had left earlier … _(focus: earlier …)_
+  - "Well … I'm not sure," said Leela. _(focus: Well …)_
+  - The note read, "Pack light and bring water …." _(focus: water ….)_
+  - Wait for it.......
+
+### 5.5.15 Capitalization Rules
+
+- **Pages:** More Capital Rules · The First Word of a Quote · A Quoted Question · UN, BBC, ATM · Short Forms Everywhere · ALL CAPS = Shouting · Capital Rules: Recap
+- **Key takeaways:** Capitals for quotes and short forms. · A quoted sentence starts with a capital. · Capital in the middle of your sentence. · First-letter short forms are capitals. · Every letter is a capital. · Use whole capitals rarely. · Quotes, short forms, no shouting.
+- **Example sentences:**
+  - Dev said, "The ATM is out of cash." _(focus: "The, ATM)_
+  - Grandpa said, "Dinner is on the table." _(focus: "Dinner)_
+  - "Leave your shoes by the door," Nani added. _(focus: "Leave)_
+  - The guard asked, "Where are you going?" _(focus: "Where)_
+  - The UN has its headquarters in New York. _(focus: UN)_
+  - I watched the BBC news and then took cash from an ATM. _(focus: BBC, ATM)_
+  - PLEASE REPLY TODAY. _(focus: PLEASE REPLY TODAY.)_
+  - Please reply by this evening. _(focus: by this evening)_
+
+### 5.5.16 Capital Letters in Names and Titles
+
+- **Pages:** Capitals for Titles and Names · Small Words Stay Small · A Poem Title · Dr Rao or the Doctor? · Principal Mehta, Our Principal · Grandma or My Grandma? · Names and Titles: Recap
+- **Key takeaways:** Which words in a title or name take capitals. · Small words stay small, except first. · First word capital, small words small. · A title with a name takes a capital. · A title, then a plain noun. · A name gets a capital; after my, it stays small. · Title case, titles, family words.
+- **Example sentences:**
+  - Dr Rao read Alice in Wonderland to the class. _(focus: Dr Rao, Alice in Wonderland)_
+  - My favourite film is The Boy in the Striped Pyjamas. _(focus: The Boy in the Striped Pyjamas)_
+  - The poem is called "The Song of the River". _(focus: The Song of the River)_
+  - Dr Rao checked my throat. _(focus: Dr Rao)_
+  - The doctor told me to rest. _(focus: The doctor)_
+  - Principal Mehta opened the sports day. _(focus: Principal Mehta)_
+  - Our principal gave out the medals. _(focus: Our principal)_
+  - Did Grandma find her glasses? _(focus: Did Grandma)_
+  - My grandma knits jumpers for everyone. _(focus: My grandma)_
+
+### 5.5.17 Capitalization of Days, Months and Languages
+
+- **Pages:** Which Words Get Capitals? · English, Maths, History · A Language or a Subject? · Summer, Winter, Monsoon · No Capital for a Season · The Twenty-First Century · Languages and Seasons: Recap
+- **Key takeaways:** Languages yes, seasons no. · Only language subjects take capitals. · Languages capital, other subjects small. · Seasons stay small. · Small, even at the start of a phrase. · Centuries and decades stay small. · Languages capital; seasons and centuries small.
+- **Example sentences:**
+  - In the monsoon, our Tamil class meets on Mondays. _(focus: monsoon, Tamil, Mondays)_
+  - I have English, maths and history today. _(focus: English, maths and history)_
+  - My cousin speaks Marathi and Kannada. _(focus: Marathi and Kannada)_
+  - After Hindi, we have geography. _(focus: After Hindi, geography)_
+  - We visit Shimla every summer. _(focus: every summer)_
+  - The Monsoon arrived early this year.
+  - The fort was built in the sixteenth century. _(focus: the sixteenth century)_
+  - Grandma loves songs from the sixties. _(focus: the sixties)_
+
+### 5.5.18 Sentence Boundaries
+
+- **Pages:** Where Do the Breaks Go? · New Idea, New Paragraph · A Change of Place · Not 20 at the Start · Words for the First Number · Headings, Captions, Signs · Sentence Boundaries: Recap
+- **Key takeaways:** Breaks show where ideas end. · Break when the idea, time or place changes. · A new place, a new paragraph. · Write the number in words. · Spell it out. · No full stop needed. · Paragraphs, numbers, headings.
+- **Example sentences:**
+  - Fifteen kites flew over the beach. Ours was the highest. _(focus: Fifteen kites, Ours was the highest.)_
+  - The next morning, we set off for the waterfall. _(focus: The next morning,)_
+  - Meanwhile, back at home, Grandpa was baking a cake. _(focus: Meanwhile, back at home,)_
+  - Thirty students signed up. _(focus: Thirty students)_
+  - The trip had 120 places. _(focus: had 120 places)_
+  - 25 runs came in the last over.
+  - Chapter 3: The Lost Key _(focus: The Lost Key)_
+  - No Entry _(focus: No Entry)_
+
+### 5.5.19 Comma Splices
+
+- **Pages:** Splices That Hide · Then Is Not a Joining Word · Not Just a Comma Before Then · A Command After a Comma · Not Just a Comma Before a Command · Short Clauses in Stories · Comma Splices: Recap
+- **Key takeaways:** Two kinds are easy to miss. · Add and, or use a full stop. · Add and. · A command is a full clause too. · Add so, or use a full stop. · Fine for effect, not in reports. · Then, commands, stories.
+- **Example sentences:**
+  - We finished lunch, and then we went for a walk. _(focus: and then)_
+  - We packed the car, and then we set off. _(focus: and then)_
+  - The rain stopped. Then the sun came out. _(focus: Then the sun came out.)_
+  - I finished my homework, then I watched a film.
+  - It's cold, so wear a jumper. _(focus: so wear a jumper)_
+  - The floor is wet. Walk slowly. _(focus: Walk slowly.)_
+  - The film starts at six, come early.
+  - We ran, we hid, we waited. _(focus: ran, we hid, we waited)_
+
+### 5.5.20 Run-on Sentences
+
+- **Pages:** Sentences That Go On and On · Stringy Sentences · Too Many Ands · So … So … So · Breaking a So Chain · Splitting a Long Sentence · Long Sentences: Recap
+- **Key takeaways:** Too many joins tire the reader. · Keep one or two joins. · Split the chain. · Chains of so and then cause the same problem. · Full stops and different links. · Find each subject and verb. · And, so, then; split.
+- **Example sentences:**
+  - We woke up and we had breakfast and we caught the bus and we were still late. _(focus: and we had breakfast and we caught the bus and)_
+  - We woke up early. After breakfast, we caught the bus. _(focus: early. After breakfast,)_
+  - The dog barked and the cat ran and the baby cried and Dad woke up.
+  - It rained, so we stayed in. Later, we played chess. _(focus: Later, we played chess.)_
+  - We got lost so we asked a man so he showed us the way so we arrived on time.
+  - Our class planted trees in the park. Each of us looks after one. _(focus: in the park. Each of us)_
+
+### 5.5.21 Punctuation in Direct Speech
+
+- **Pages:** Speech Marks, Further Steps · The Question Mark Replaces the Comma · An Exclamation in Speech · A Split Quotation · Two Sentences, Not One · A New Line for Each Speaker · Direct Speech: Recap
+- **Key takeaways:** Three more rules for direct speech. · Don't add a comma as well. · The exclamation mark does the job. · Commas on both sides, then a small letter. · A full stop and a capital. · One speaker per line. · ?, !, split quotes, new lines.
+- **Example sentences:**
+  - "Can I come too?" asked Om. _(focus: too?" asked)_
+  - "Is the water hot yet?" Nani asked. _(focus: yet?" Nani)_
+  - "Mind the step!" shouted the guard. _(focus: step!" shouted)_
+  - "If we hurry," said Leela, "we can catch the last bus." _(focus: said Leela, "we)_
+  - "I'm tired," said Om. "Let's rest here." _(focus: said Om. "Let's)_
+  - "Are you ready?" asked Dev. _(focus: asked Dev)_
+  - "Almost," said Asha. _(focus: said Asha)_
+
+### 5.5.22 Punctuation in Lists
+
+- **Pages:** More Rules for Lists · The Oxford Comma · Rice and Dal as One Dish · Bullet Lists · Sentences as Bullets · A Dark, Windy Night · Lists: Recap
+- **Key takeaways:** Lists need clear punctuation. · A comma before and, for clarity. · The comma groups the items. · A colon, then matching items. · Full sentences take full stops. · If and fits, use a comma. · Serial comma, bullets, adjectives.
+- **Example sentences:**
+  - We packed sandwiches, juice, and a big red blanket. _(focus: juice, and, big red blanket)_
+  - I thanked my parents, Asha, and Ravi. _(focus: Asha, and Ravi)_
+  - For breakfast we had toast, eggs, and rice and dal. _(focus: eggs, and rice and dal)_
+  - We walked home on a dark, windy night. _(focus: dark, windy)_
+  - She wore a small green hat. _(focus: small green hat)_
+
+### 5.5.23 Punctuation with Clauses and Conjunctions
+
+- **Pages:** Small Commas, Big Changes · Because, With or Without a Comma · Making the Reason Clear · Very Short Clauses · Short and Clear · Meera, Not Asha · Clauses and Conjunctions: Recap
+- **Key takeaways:** A comma can change what a sentence means. · After a negative, the comma matters. · The comma separates the reason. · The comma is optional. · No comma, no confusion. · Commas round a not-phrase. · Because, short clauses, not.
+- **Example sentences:**
+  - We lost, but we played well. _(focus: lost, but)_
+  - Ravi didn't join the club because his friends did.
+  - Ravi didn't join the club, because he had no time.
+  - Priya didn't enter the contest, because she was ill. _(focus: contest, because)_
+  - I called and he came. _(focus: called and he came)_
+  - We waited at the station for an hour, but the train never arrived. _(focus: an hour, but)_
+  - It rained but we played. _(focus: rained but we played)_
+  - Meera, not Asha, won the race. _(focus: Meera, not Asha,)_
+  - We meet on Thursday, not Friday. _(focus: Thursday, not Friday)_
+
+### 5.5.24 Punctuation in Formal and Informal Writing
+
+- **Pages:** Punctuation Sets the Tone · Dear Mrs Rao, · Not Yours Sincerely · Dashes, Brackets, Ellipses · Chatty or Plain · No u, pls or thx · Formal and Informal: Recap
+- **Key takeaways:** A report and a text look different. · A comma after the greeting. · Capital first word only. · Chatty marks; use sparingly in formal writing. · The same news, two tones. · Message habits stay in messages. · Letters, chatty marks, text habits.
+- **Example sentences:**
+  - Dear Mr Iyer, _(focus: Dear Mr Iyer,)_
+  - Dear Principal, _(focus: Dear Principal,)_
+  - Yours sincerely, _(focus: Yours sincerely,)_
+  - Yours Faithfully
+  - The party was great — well, mostly! _(focus: — well, mostly!)_
+  - So the bus broke down — again … _(focus: — again …)_
+  - The bus broke down for the second time this week. _(focus: for the second time this week)_
+  - ok see u at 5 _(focus: see u at 5)_
+  - I will meet you at five o'clock. _(focus: at five o'clock)_
+
+### 5.5.25 Common Punctuation Mistakes
+
+- **Pages:** Six Punctuation Slips · Not the 1990's · Whose Book, Not Who's · No Colon After Are · No Semicolon Before Because · Not Summer With a Capital · No Comma After ? · Punctuation Errors: Recap
+- **Key takeaways:** Check the mark, then the reason. · A decade is a plain plural. · Whose asks about the owner. · A full clause before a colon. · Because needs no semicolon. · A season needs a small letter. · The question mark replaces the comma. · Six punctuation slips, fixed.
+- **Example sentences:**
+  - My parents met in the 1990s. _(focus: the 1990s)_
+  - Cricket boomed in the 1990's.
+  - Who's book is lying on my desk?
+  - The winners are: Asha and Dev.
+  - I stayed home; because I had a fever.
+  - We go to the hills every Summer.
+  - "Has the courier been?", she asked.
+

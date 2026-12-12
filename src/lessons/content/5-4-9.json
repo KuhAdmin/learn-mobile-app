@@ -1,0 +1,644 @@
+{
+  "schema_version": "2.0",
+  "content_type": "grammar_lesson",
+  "generation_context": {
+    "target_audience": "English learners",
+    "language_level": "ELI5",
+    "learning_context": "Mobile learning",
+    "content_language": "en"
+  },
+  "topic": {
+    "topic_id": "5-4-9",
+    "title": "Clarification",
+    "learning_stage": null,
+    "learner_level": "ELI5",
+    "language": "en"
+  },
+  "lesson": {
+    "lesson_title": "Clarification",
+    "lesson_summary": "Clarifying makes a general point exact. Namely names exactly the people or things just mentioned (two cities, namely Jaipur and Udaipur). That is (i.e. in writing) gives the exact meaning, while e.g. gives examples. Specifically and to be precise narrow a point down to the exact detail.",
+    "learning_objectives": [
+      {
+        "objective_id": "OBJ001",
+        "description": "Use namely.",
+        "success_criteria": [
+          "Exactly which."
+        ]
+      },
+      {
+        "objective_id": "OBJ002",
+        "description": "Use that is / i.e., and tell i.e. from e.g.",
+        "success_criteria": [
+          "The exact meaning, or examples."
+        ]
+      },
+      {
+        "objective_id": "OBJ003",
+        "description": "Use specifically and to be precise.",
+        "success_criteria": [
+          "The exact detail."
+        ]
+      }
+    ],
+    "estimated_duration_minutes": 10,
+    "total_pages": 7
+  },
+  "learning_dimensions": [
+    {
+      "dimension_id": "DIM001",
+      "dimension": "Namely",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "page_ids": [
+        "PAGE002",
+        "PAGE003"
+      ],
+      "assessment_id": "DA001"
+    },
+    {
+      "dimension_id": "DIM002",
+      "dimension": "That Is",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "page_ids": [
+        "PAGE004",
+        "PAGE005"
+      ],
+      "assessment_id": "DA002"
+    },
+    {
+      "dimension_id": "DIM003",
+      "dimension": "To Be Precise",
+      "applicability": "applicable",
+      "status": "covered",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "page_ids": [
+        "PAGE006"
+      ],
+      "assessment_id": "DA003"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE001",
+      "page_number": 1,
+      "page_type": "introduction",
+      "pedagogical_role": "introduction",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Making It Exact",
+      "content": [
+        {
+          "block_id": "BLOCK001",
+          "type": "text",
+          "text": "Sometimes a point is too general. These linkers make it exact."
+        },
+        {
+          "block_id": "BLOCK002",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "Two students, namely Asha and Ravi, got full marks.",
+              "highlight": [
+                "namely Asha and Ravi"
+              ],
+              "explanation": "Exactly which two."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Clarifying makes a point precise.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 31,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE002",
+      "page_number": 2,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Namely",
+      "content": [
+        {
+          "block_id": "BLOCK003",
+          "type": "rule",
+          "rule_id": "RULE003",
+          "rule_text": "Namely names exactly the people or things you just mentioned.",
+          "scope": "Naming",
+          "examples": [
+            {
+              "sentence": "We need one more thing, namely a ladder.",
+              "highlight": [
+                "namely a ladder"
+              ],
+              "explanation": "Exactly which thing."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Namely names exactly which.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 27,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE003",
+      "page_number": 3,
+      "page_type": "example",
+      "pedagogical_role": "demonstration",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "title": "Two Cities, Namely …",
+      "content": [
+        {
+          "block_id": "BLOCK004",
+          "type": "example",
+          "examples": [
+            {
+              "sentence": "The tour covers two cities, namely Jaipur and Udaipur.",
+              "highlight": [
+                "namely Jaipur and Udaipur"
+              ],
+              "explanation": "The two cities named."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "After a number or a general word.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 24,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE004",
+      "page_number": 4,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "That Is, i.e.",
+      "content": [
+        {
+          "block_id": "BLOCK005",
+          "type": "rule",
+          "rule_id": "RULE005",
+          "rule_text": "That is (i.e. in writing) explains exactly what you mean. e.g. gives examples instead.",
+          "scope": "That is",
+          "examples": [
+            {
+              "sentence": "The shop opens on weekdays, that is, Monday to Friday.",
+              "highlight": [
+                "that is, Monday to Friday"
+              ],
+              "explanation": "Exactly which days."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "That is gives the exact meaning.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 38,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE005",
+      "page_number": 5,
+      "page_type": "comparison",
+      "pedagogical_role": "comparison",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "title": "i.e. or e.g.?",
+      "content": [
+        {
+          "block_id": "BLOCK006",
+          "type": "comparison",
+          "items": [
+            {
+              "label": "i.e.",
+              "description": "That is: the exact meaning.",
+              "example": "The museum is free for seniors, i.e. people over sixty."
+            },
+            {
+              "label": "e.g.",
+              "description": "For example: some cases.",
+              "example": "Bring a snack, e.g. fruit or nuts."
+            }
+          ],
+          "comparison_points": [
+            "In the first sentence, i.e. says exactly who seniors are.",
+            "In the second, e.g. gives two possible snacks."
+          ],
+          "conclusion": "Use i.e. to explain and e.g. to give examples."
+        }
+      ],
+      "key_takeaway": "i.e. explains; e.g. gives examples.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 63,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE006",
+      "page_number": 6,
+      "page_type": "rule",
+      "pedagogical_role": "rule_application",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "title": "Specifically, To Be Precise",
+      "content": [
+        {
+          "block_id": "BLOCK007",
+          "type": "rule",
+          "rule_id": "RULE007",
+          "rule_text": "Specifically and to be precise narrow a general point down to the exact detail.",
+          "scope": "Precision",
+          "examples": [
+            {
+              "sentence": "The parcel arrives next week, specifically on Tuesday.",
+              "highlight": [
+                "specifically on Tuesday"
+              ],
+              "explanation": "The exact day."
+            },
+            {
+              "sentence": "We waited a long time, two hours to be precise.",
+              "highlight": [
+                "two hours to be precise"
+              ],
+              "explanation": "The exact time."
+            }
+          ]
+        }
+      ],
+      "key_takeaway": "Narrow it down.",
+      "page_audit": {
+        "primary_objective_count": 1,
+        "estimated_visible_word_count": 46,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    },
+    {
+      "page_id": "PAGE007",
+      "page_number": 7,
+      "page_type": "summary",
+      "pedagogical_role": "reinforcement",
+      "learning_objective_ids": [
+        "OBJ001",
+        "OBJ002",
+        "OBJ003"
+      ],
+      "title": "Clarification: Recap",
+      "content": [
+        {
+          "block_id": "BLOCK008",
+          "type": "list",
+          "list_style": "bulleted",
+          "items": [
+            "Namely: exactly which.",
+            "That is / i.e.: the exact meaning. e.g.: examples.",
+            "Specifically / to be precise: the exact detail."
+          ]
+        }
+      ],
+      "key_takeaway": "Name it, define it, narrow it.",
+      "page_audit": {
+        "primary_objective_count": 3,
+        "estimated_visible_word_count": 28,
+        "density_status": "passed",
+        "standalone_understanding": "passed"
+      }
+    }
+  ],
+  "question_bank": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: Two players were injured, ___ Kiran and Dev.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "namely"
+        },
+        {
+          "option_id": "B",
+          "text": "for instance of"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Exactly which two."
+    },
+    {
+      "question_id": "Q002",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Identify the clarifying word in: 'One subject worries me, namely maths.'",
+      "target": "The clarifying word.",
+      "accepted_answers": [
+        "namely"
+      ],
+      "explanation": "Namely."
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Namely names exactly the people or things just mentioned.",
+      "correct_answer": true,
+      "explanation": "Namely a ladder."
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: Bring something warm, ___ a shawl or a jacket.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "e.g."
+        },
+        {
+          "option_id": "B",
+          "text": "i.e."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Examples."
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: The office is shut on public holidays, ___ days when banks close.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "i.e."
+        },
+        {
+          "option_id": "B",
+          "text": "e.g."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The exact meaning."
+    },
+    {
+      "question_id": "Q006",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Choose: The concert lasted ages, three hours ___.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "to be precise"
+        },
+        {
+          "option_id": "B",
+          "text": "in contrast"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The exact detail."
+    },
+    {
+      "question_id": "Q007",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Specifically makes a general point more exact.",
+      "correct_answer": true,
+      "explanation": "Specifically on Tuesday."
+    },
+    {
+      "question_id": "Q008",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Which means 'that is'?",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "i.e."
+        },
+        {
+          "option_id": "B",
+          "text": "e.g."
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "i.e. = that is."
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ001"
+      ],
+      "prompt": "Choose: We visited three states, ___ Goa, Kerala and Karnataka.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "namely"
+        },
+        {
+          "option_id": "B",
+          "text": "such that"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "Exactly which three."
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "e.g. means that is.",
+      "correct_answer": false,
+      "explanation": "e.g. means for example."
+    },
+    {
+      "question_id": "Q011",
+      "type": "identify",
+      "learning_objective_ids": [
+        "OBJ003"
+      ],
+      "prompt": "Identify the clarifying phrase in: 'The bus leaves soon, at 6:15 to be precise.'",
+      "target": "The clarifying phrase.",
+      "accepted_answers": [
+        "to be precise"
+      ],
+      "explanation": "To be precise."
+    },
+    {
+      "question_id": "Q012",
+      "type": "multiple_choice",
+      "learning_objective_ids": [
+        "OBJ002"
+      ],
+      "prompt": "Choose: The prize goes to the youngest player, ___ Riya.",
+      "options": [
+        {
+          "option_id": "A",
+          "text": "that is"
+        },
+        {
+          "option_id": "B",
+          "text": "for example"
+        }
+      ],
+      "correct_answers": [
+        "A"
+      ],
+      "explanation": "The exact meaning."
+    }
+  ],
+  "assessments": {
+    "dimension_assessments": [
+      {
+        "assessment_id": "DA001",
+        "dimension_id": "DIM001",
+        "title": "Check Namely",
+        "after_page_id": "PAGE003",
+        "question_ids": [
+          "Q001",
+          "Q002",
+          "Q003"
+        ]
+      },
+      {
+        "assessment_id": "DA002",
+        "dimension_id": "DIM002",
+        "title": "Check That Is",
+        "after_page_id": "PAGE005",
+        "question_ids": [
+          "Q004",
+          "Q005"
+        ]
+      },
+      {
+        "assessment_id": "DA003",
+        "dimension_id": "DIM003",
+        "title": "Check To Be Precise",
+        "after_page_id": "PAGE006",
+        "question_ids": [
+          "Q006",
+          "Q007"
+        ]
+      }
+    ],
+    "final_assessment": {
+      "assessment_id": "FA001",
+      "title": "Clarification: Final Check",
+      "question_ids": [
+        "Q008",
+        "Q009",
+        "Q010",
+        "Q011",
+        "Q012"
+      ]
+    }
+  },
+  "coverage": {
+    "cross_references": [
+      {
+        "concept": "Restating in other words",
+        "reason": "Taught in 5-4-10.",
+        "coverage": "excluded"
+      },
+      {
+        "concept": "For example",
+        "reason": "Taught in 5-4-8.",
+        "coverage": "referenced_only"
+      },
+      {
+        "concept": "Appositives",
+        "reason": "Taught in 4.3.10.",
+        "coverage": "referenced_only"
+      }
+    ]
+  },
+  "quality_audit": {
+    "grammar_accuracy": "passed",
+    "content_completeness": "passed",
+    "pedagogical_sequence": "passed",
+    "eli5_readability": "passed",
+    "mobile_page_density": "passed",
+    "example_quality": "passed",
+    "interaction_validity": "passed",
+    "json_schema_validity": "passed",
+    "duplicate_content_check": "passed",
+    "assessment_audit": {
+      "dimension_assessment_coverage": "passed",
+      "final_assessment_coverage": "passed",
+      "question_objective_alignment": "passed",
+      "duplicate_question_check": "passed",
+      "answer_key_validation": "passed",
+      "interaction_structure_validation": "passed"
+    },
+    "overall_status": "passed",
+    "issues_found": [],
+    "corrections_made": []
+  }
+}
