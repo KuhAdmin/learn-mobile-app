@@ -15,7 +15,7 @@ Friendly, calm and bookish, never loud. A pale aqua page carries white cards wit
   - `kuhedu-learn-logo-master.webp`: master artwork.
   - `learn-logo.png`: full lockup, K and wordmark, transparent.
   - `learn-mark.png`: K mark only.
-  - `learn-icon.png`, `learn-adaptive-foreground.png`, `learn-monochrome.png`, `learn-play-icon-512.png`, `learn-favicon.png`: app icons.
+  - `learn-icon.png`, `learn-adaptive-foreground.png`, `learn-monochrome.png`, `learn-play-icon-512.png`: app icons, the full K + "Learn" lockup (the adaptive and monochrome ones sized inside Android's safe circle). `learn-favicon.png` (web, 48 px) is the K mark alone.
 - **Logo rules:**
   - Prefer the **full lockup** over the K alone wherever it fits.
   - On teal or busy backgrounds, place the lockup on a **white tile with tight padding** (~6 px).

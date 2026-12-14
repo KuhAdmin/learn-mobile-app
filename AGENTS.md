@@ -37,6 +37,6 @@ Docs: https://docs.expo.dev/eas/index.md
 ## Rules
 
 - If `ios/` and `android/` directories do not exist, they are generated (Continuous Native Generation). Never create or edit them by hand — configure native behavior in `app.json` and config plugins.
-- `app.config.js` only renames the app to "Learn English" on Expo Go's loading screen (under `expo start`); builds keep `app.json`'s name, "English Grammar". Put every other setting in `app.json`.
+- `app.config.js` only renames the app to "Learn English" on Expo Go's loading screen (under `expo start`); builds keep `app.json`'s name, "English" (the label under the installed icon). Put every other setting in `app.json`.
 - Expo Go only includes its bundled native modules. After adding a library with native code, the app needs a development build: `npx expo run:ios|android` locally, or `eas build --profile development`.
 - Prefer recommended Expo modules over third-party libraries, and check your available skills before adding dependencies. Docs: https://docs.expo.dev/versions/latest/index.md
