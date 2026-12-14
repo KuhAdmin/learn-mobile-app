@@ -2,7 +2,7 @@
   "expo": {
     "name": "English Grammar",
     "slug": "learn",
-    "version": "1.0",
+    "version": "2.0",
     "orientation": "portrait",
     "icon": "./assets/brand/learn-icon.png",
     "scheme": "learn",
