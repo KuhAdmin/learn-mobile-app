@@ -61,8 +61,32 @@ Splash (every launch, 3 s progress bar, auto-forwards; once onboarding is finish
 - **Flow** (`src/lessons/lesson-flow.ts`): page screens → in-page practice → quick checks after their pages (2.0 dimension assessments) → final check → result. Continue is enabled once a question is answered. The button before an assessment names it ("Quick Check", "Take Final Check"); quick-check questions show "Check i/N" in the header and "Quick check - N questions" under the title.
 - **Screens** (`src/lessons/screens.ts`): screen 1 = title + intro text + picture below it; remaining blocks are packed by estimated height for the phone's real window so no screen scrolls. The Key Takeaway is on the page's last screen and never alone if a block can join it; summary pages, and pages with no intro text, end with picture + takeaway. A comparison taller than a screen splits into its items, then its points + conclusion; a list taller than a screen continues on the next screen (between grid rows, numbering carried on).
 - **Presentation** (page illustrations; example and comparison pictures per `block_id`, `null` for none; phrase labels) lives in `src/lessons/presentation.ts`, keyed by `page_id` / `block_id`, never in the content JSON. A lesson with no entry still renders, text-only.
-- **Artwork:** `assets/lessons/<topic_id>/`, cut out of the lesson mockups.
+- **Artwork:** `assets/lessons/<topic_id>/`, cut out of the lesson mockups. Served from the CDN (see **Lesson pictures on the CDN**).
 - **Repetition check:** `npm run lesson:overlap -- <workbench .md or .json>` lists sentences, page titles and takeaways a new lesson repeats from lessons already in the app, pages that re-teach the parts of speech one per page, wrong identify answer keys, comparison examples missing their word, and assessment placement problems, then prints a fix list to paste into the lesson generator (`--strict` exits 1). `--write-brief` refreshes `assets/Content generation/Chapter1_Coverage_Brief.md`, the "already covered" list to give the lesson generator.
+
+## Lesson pictures on the CDN
+
+Lesson pictures (≈ 200 MB) aren't bundled. They're served from Cloudflare R2, which keeps the app download small. Lesson text stays in the app, so the path, lessons and practice work instantly and offline.
+
+- **Where:** bucket `kuhedu-learn-media`. The public URL is in `app.json` → `expo.extra.artBaseUrl`. Switch it to a custom domain before heavy traffic: the r2.dev URL is rate-limited.
+- **Addresses:** `lessons/<topic_id>/<name>.<hash8>.webp`, where `hash8` is a fingerprint of the file. A changed picture gets a new address, so phones never show a stale copy.
+- **Bundled:** only lesson `1.1.1.EP001` keeps its pictures in the app, so a new learner sees them offline.
+- **On the phone:** expo-image keeps downloaded pictures on disk. When a lesson opens, its pictures and the next 2 lessons' pictures download in the background (`src/lessons/art-prefetch.ts`). While a picture loads, or if it can't load offline, its space stays reserved.
+
+```bash
+npm run art:publish                # fingerprint pictures → dist/art/ + src/lessons/art-manifest.ts
+npm run art:publish -- --upload    # the same, then copy new files to the bucket (never deletes)
+npm run art:publish -- --check     # is art-manifest.ts up to date?
+```
+
+**Release order:** `art:publish -- --upload` → build → submit. Pictures must be in the bucket before the app that needs them ships.
+
+**One-time upload setup:**
+1. Install rclone: `brew install rclone`.
+2. Create an R2 API token with Object Read & Write on the bucket only.
+3. Run `rclone config` and add a remote named `r2`: provider Cloudflare, region `auto`, and the endpoint `https://<account-id>.us.r2.cloudflarestorage.com` (the bucket is in the **US jurisdiction**; the plain endpoint answers "bucket does not exist"). The token needs **Object Read & Write** on `kuhedu-learn-media`.
+
+Keys stay in rclone's config, never in this repo.
 
 ## Layout
 

@@ -1,6 +1,6 @@
-import { MaterialCommunityIcons } from '@expo/vector-icons';
+import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import { Image } from 'expo-image';
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Platform, StyleSheet, View, type DimensionValue, type StyleProp, type ViewStyle } from 'react-native';
 
 import { AppText } from '@/components/AppText';
@@ -53,17 +53,39 @@ export function BodyText({ children }: { children: string }) {
   return <AppText style={styles.body}>{children}</AppText>;
 }
 
+/**
+ * A lesson picture. Most come from the CDN (`remote-art.ts`): the box keeps the picture's shape while it loads
+ * (a soft mint fill, gone once loaded, since the art is transparent), and offline it stays with a small icon, so
+ * the page never jumps or collapses. Bundled pictures (`require` numbers) show at once.
+ */
 export function LessonArtImage({ art, width = '100%' }: { art: LessonArt; width?: DimensionValue }) {
+  const source = art.source as { uri?: unknown } | number | undefined;
+  const uri = source && typeof source === 'object' && typeof source.uri === 'string' && /^https?:/.test(source.uri) ? source.uri : undefined;
+  const remote = uri !== undefined;
+  // Keyed by picture: when this slot shows a different picture (next page), it starts over as "loading".
+  const [status, setStatus] = useState<{ uri?: string; state: 'loading' | 'loaded' | 'failed' }>({ uri, state: remote ? 'loading' : 'loaded' });
+  const state = status.uri === uri ? status.state : remote ? 'loading' : 'loaded';
+  const setState = (s: 'loaded' | 'failed') => setStatus({ uri, state: s });
   return (
-    <Image
-      source={art.source}
-      style={{ width, aspectRatio: art.aspect }}
-      contentFit="contain"
-      // expo-image forwards `accessible` to the DOM on web (React warning); it only matters on native.
-      accessible={Platform.OS === 'web' ? undefined : true}
-      accessibilityRole="image"
-      accessibilityLabel={art.label}
-    />
+    <View style={[{ width, aspectRatio: art.aspect }, state !== 'loaded' && styles.artPending]}>
+      <Image
+        source={art.source}
+        style={StyleSheet.absoluteFill}
+        contentFit="contain"
+        transition={remote ? 150 : 0}
+        onLoad={() => setState('loaded')}
+        onError={() => setState('failed')}
+        // expo-image forwards `accessible` to the DOM on web (React warning); it only matters on native.
+        accessible={Platform.OS === 'web' ? undefined : true}
+        accessibilityRole="image"
+        accessibilityLabel={art.label}
+      />
+      {state === 'failed' ? (
+        <View style={styles.artMissing} pointerEvents="none">
+          <MaterialCommunityIcons name="image-off-outline" size={22} color={colors.inkSubtle} />
+        </View>
+      ) : null}
+    </View>
   );
 }
 
@@ -552,6 +574,8 @@ const styles = StyleSheet.create({
   gapMd: { gap: space.md },
   stack: { gap: space.lg },
   wideArt: { alignItems: 'center' },
+  artPending: { backgroundColor: colors.mintCard, borderRadius: radii.card },
+  artMissing: { position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, alignItems: 'center', justifyContent: 'center' },
   lessonPill: {
     alignSelf: 'flex-start',
     paddingHorizontal: space.lg,

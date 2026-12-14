@@ -1,4 +1,5 @@
-import { MaterialCommunityIcons } from '@expo/vector-icons';
+import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
+import { useFocusEffect } from 'expo-router';
 import { useCallback, useMemo, useRef, useState } from 'react';
 import { FlatList, Platform, StyleSheet, View, type ListViewToken } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -13,6 +14,7 @@ import { AppText } from '@/components/AppText';
 import { openTopic } from '@/learning-path/open-topic';
 import { currentTopicId, findTopic, PATH_CURRICULUM, stageProgress, stageStatus } from '@/learning-path/progression';
 import { buildPathRows, type PathRow } from '@/learning-path/rows';
+import { prefetchArt, topicsFrom } from '@/lessons/art-prefetch';
 import { useProgress } from '@/state/progress-context';
 import { colors, space } from '@/theme/tokens';
 
@@ -26,6 +28,13 @@ export default function LearningPathScreen() {
   const rows = useMemo(() => buildPathRows(statuses), [statuses]);
   const currentId = currentTopicId(statuses);
   const learnerStage = currentId ? findTopic(currentId)!.stage.number : PATH_CURRICULUM.length;
+
+  // The current lesson's pictures (and the next one's) download while the learner looks at the path.
+  useFocusEffect(
+    useCallback(() => {
+      if (currentId) prefetchArt(topicsFrom(currentId, 1));
+    }, [currentId]),
+  );
 
   // Header follows the stage in view; starts at the learner's current stage.
   const [visibleStage, setVisibleStage] = useState(learnerStage);

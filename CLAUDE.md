@@ -54,8 +54,13 @@ Schema 1.0 lessons (`1.1.1.EP001`) have no learning dimensions, only a final qui
 2. **Make the cutout with `npm run art:cutout -- <crops…> --out assets/lessons/<topic_id>`** (needs ffmpeg).
    - It removes only the warm-ivory background connected to the image edge.
    - Look at the result over a dark or coloured background before using it.
-3. **The tests enforce rule 1.** `lessons.test.ts` fails on any lesson image without transparency. `npm run art:cutout -- --check` lists them.
-4. **Never cut a hole or notch into a picture.** Every lesson image is either a scene with its own rectangular frame (rounded corners are fine) or an outlined figure on transparency.
+3. **Lesson pictures are served from the CDN, not bundled** (Cloudflare R2, `app.json` → `expo.extra.artBaseUrl`). This keeps the app download small.
+   - `presentation.ts` refers to them with `remoteArt('<lesson>/<file>.webp')`. Only the starter lesson `1.1.1.EP001` keeps `require(...)`, so a new learner sees pictures offline.
+   - After adding or changing lesson art, run `npm run art:publish` (updates `src/lessons/art-manifest.ts`). Run `npm run art:publish -- --upload` **before** releasing an app that needs the pictures. The upload only adds files, so older app versions keep working.
+   - `remote-art.test.ts` fails if the manifest is stale or a lesson-art `require` appears outside the starter lesson.
+   - Never import a whole icon or font package (`@expo/vector-icons`, `@expo-google-fonts/<font>`). Import one file, e.g. `@expo/vector-icons/MaterialCommunityIcons`. `bundle-size.test.ts` enforces it.
+4. **The tests enforce rule 1.** `lessons.test.ts` fails on any lesson image without transparency. `npm run art:cutout -- --check` lists them.
+5. **Never cut a hole or notch into a picture.** Every lesson image is either a scene with its own rectangular frame (rounded corners are fine) or an outlined figure on transparency.
    - Never paint over a speech bubble, pill or label that sits *inside* a scene and let the cutout remove it.
    - If a speech bubble sits inside the scene, keep it: crop the whole scene as one rectangle, bubble included.
    - A bubble or pill that only touches the scene's edge may be left out by stopping the rectangle short of it.
