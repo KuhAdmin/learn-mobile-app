@@ -1,0 +1,29 @@
+{
+  "sections": [
+    {
+      "id": "right-word",
+      "title": "The right word",
+      "icon": "book-alphabet",
+      "order": 10
+    },
+    {
+      "id": "say-it-better",
+      "title": "Say it better",
+      "icon": "auto-fix",
+      "order": 20
+    },
+    {
+      "id": "idioms",
+      "title": "Idioms",
+      "subtitle": "For IELTS Speaking",
+      "icon": "comment-quote-outline",
+      "order": 30
+    },
+    {
+      "id": "conversations",
+      "title": "Conversations",
+      "icon": "forum-outline",
+      "order": 40
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "not-a-piece",
+  "order": 150,
+  "added": "2026-12-14",
+  "kind": "right_word",
+  "section": "right-word",
+  "title": "Not ‘a piece of’",
+  "subtitle": "The right word for part of a food",
+  "icon": "food-apple-outline",
+  "insteadOf": "piece",
+  "items": [
+    {
+      "sentence": "Crush a clove of garlic.",
+      "word": "clove",
+      "meaning": "one small section of a garlic bulb"
+    },
+    {
+      "sentence": "Can I have a segment of your orange?",
+      "word": "segment",
+      "meaning": "one natural section inside an orange"
+    },
+    {
+      "sentence": "Squeeze a wedge of lemon over the fish.",
+      "word": "wedge",
+      "meaning": "a thick, triangle-shaped piece"
+    },
+    {
+      "sentence": "I had a slice of bread with butter.",
+      "word": "slice",
+      "meaning": "a thin, flat piece cut from something bigger"
+    },
+    {
+      "sentence": "A kernel of corn is stuck in my teeth.",
+      "word": "kernel",
+      "meaning": "one seed of corn"
+    },
+    {
+      "sentence": "There’s a grain of rice on your shirt.",
+      "word": "grain",
+      "meaning": "one tiny seed of rice"
+    },
+    {
+      "sentence": "Cut me a wedge of watermelon, please.",
+      "word": "wedge"
+    },
+    {
+      "sentence": "Put a slice of cheese in the sandwich.",
+      "word": "slice"
+    },
+    {
+      "sentence": "Grate a knob of ginger into the tea.",
+      "word": "knob",
+      "meaning": "a small, rounded lump"
+    }
+  ]
+}

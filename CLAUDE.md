@@ -74,11 +74,16 @@ Schema 1.0 lessons (`1.1.1.EP001`) have no learning dimensions, only a final qui
 2. **To add or change a set:** edit the JSON → `npm test` → `npm run vocab:publish -- --upload`.
    - Sets and pictures upload first, then the index, so learners never see a half-published set. Phones pick up the index within 5 minutes.
    - A published set file never changes: an edit publishes a new file (new hash), and the index points to it.
-3. **Kinds:** `right_word`, `upgrade`, `dialogue`, `scene` (`src/vocab/schema.ts`). A new kind, or a new field the app should show, needs an app release; older apps skip kinds they don't know.
-4. **`vocab-content.test.ts` must pass:** every set validates exactly as published (a misspelt field fails), and its Quick Check has unique questions.
+   - To hide a set without deleting it, add `"draft": true`. It's still checked but not published; a kind with no published sets has no section on the Words tab.
+3. **Sections are content too.** The Words-tab headings (title, optional subtitle, icon, order) are in `content/vocab/_sections.json`, and every set names one with `"section"`.
+   - Adding, renaming, reordering or re-iconing a section is upload-only. Icons must be MaterialCommunityIcons names (`vocab-content.test.ts` checks).
+   - A section's sets can be of any kind; the kind decides the card layout, the section only the heading.
+   - A set with a missing or unknown section falls back to a heading for its kind (`src/vocab/sections.ts`), so it's never hidden.
+4. **Kinds:** `right_word`, `upgrade`, `dialogue` (`src/vocab/schema.ts`). The "Describe it" (`scene`) kind was removed. A new kind, or a new field the app should show, needs an app release; older apps skip kinds they don't know.
+5. **`vocab-content.test.ts` must pass:** every set validates exactly as published (a misspelt field fails), and its Quick Check has unique questions.
    - The Quick Check is built from the items (`src/vocab/quiz.ts`) unless the set has `questions`. Only build questions with a single right answer.
    - The option-order rule applies: never write "all of the above", "option B" and the like.
-5. **Saved vocabulary state** (index, opened sets, scores) goes through `storage.ts` like all learner state (`src/state/vocab-model.ts`).
+6. **Saved vocabulary state** (index, opened sets, scores) goes through `storage.ts` like all learner state (`src/state/vocab-model.ts`).
 
 ## Learner state
 

@@ -8,7 +8,7 @@
  */
 import type { Question } from '@/lessons/model';
 
-export const VOCAB_KINDS = ['right_word', 'upgrade', 'dialogue', 'scene'] as const;
+export const VOCAB_KINDS = ['right_word', 'upgrade', 'dialogue'] as const;
 export type VocabKind = (typeof VOCAB_KINDS)[number];
 
 /** Format of `vocab/index.v1.json`. Bump the file name (`index.v2.json`) on an incompatible change. */
@@ -58,13 +58,6 @@ export interface DialogueItem {
   lines: DialogueLine[];
 }
 
-/** A picture and model sentences describing it; `words` are highlighted. */
-export interface SceneItem {
-  sentence: string;
-  words: string[];
-  art?: VocabArt;
-}
-
 interface SetBase {
   id: string;
   title: string;
@@ -86,8 +79,7 @@ export type VocabSet =
       quizPrompt?: string;
       items: UpgradeItem[];
     })
-  | (SetBase & { kind: 'dialogue'; items: DialogueItem[] })
-  | (SetBase & { kind: 'scene'; items: SceneItem[] });
+  | (SetBase & { kind: 'dialogue'; items: DialogueItem[] });
 
 export interface VocabIndexEntry {
   id: string;
@@ -101,10 +93,23 @@ export interface VocabIndexEntry {
   hash: string;
   /** ISO date the set was first published. */
   added: string;
+  /** Id of the Words-tab section it's listed under (`VocabIndex.sections`). */
+  section?: string;
+}
+
+/** A Words-tab section heading, defined by the content (`content/vocab/_sections.json`). */
+export interface VocabSection {
+  id: string;
+  title: string;
+  subtitle?: string;
+  /** A MaterialCommunityIcons name. */
+  icon?: string;
 }
 
 export interface VocabIndex {
   version: typeof VOCAB_INDEX_VERSION;
+  /** In display order. Empty from an index published before sections existed. */
+  sections: VocabSection[];
   sets: VocabIndexEntry[];
 }
 
@@ -164,15 +169,6 @@ function parseDialogue(v: unknown): DialogueItem | null {
   return { ...pickStr(v, ['title'] as const), lines: lines as DialogueLine[] };
 }
 
-function parseScene(v: unknown): SceneItem | null {
-  if (!isObj(v) || !str(v.sentence) || !Array.isArray(v.words) || !v.words.every(str)) return null;
-  const sentence = v.sentence.toLowerCase();
-  if (!v.words.every((w) => sentence.includes((w as string).toLowerCase()))) return null;
-  const art = parseArt(v.art);
-  if (art === null) return null;
-  return { sentence: v.sentence, words: v.words as string[], ...(art ? { art } : {}) };
-}
-
 /** Authored check questions: the choice and typed types the vocabulary player supports. */
 function parseQuestion(v: unknown): Question | null {
   if (!isObj(v) || !str(v.id) || !str(v.prompt) || !str(v.explanation)) return null;
@@ -199,7 +195,6 @@ const ITEM_PARSERS: { [K in VocabKind]: (v: unknown) => unknown } = {
   right_word: parseRightWord,
   upgrade: parseUpgrade,
   dialogue: parseDialogue,
-  scene: parseScene,
 };
 
 /**
@@ -234,8 +229,6 @@ export function parseVocabSet(raw: unknown): VocabSet | null {
       return { ...base, kind: raw.kind, ...pickStr(raw, ['fromLabel', 'toLabel', 'quizPrompt'] as const), items: items as UpgradeItem[] };
     case 'dialogue':
       return { ...base, kind: raw.kind, items: items as DialogueItem[] };
-    case 'scene':
-      return { ...base, kind: raw.kind, items: items as SceneItem[] };
   }
 }
 
@@ -243,25 +236,29 @@ function parseEntry(v: unknown): VocabIndexEntry | null {
   if (!isObj(v) || typeof v.id !== 'string' || !ID.test(v.id) || !str(v.title) || !isKind(v.kind)) return null;
   if (typeof v.hash !== 'string' || !HASH.test(v.hash) || !str(v.added) || Number.isNaN(Date.parse(v.added))) return null;
   if (typeof v.count !== 'number' || !Number.isInteger(v.count) || v.count < 1 || !optStr(v.subtitle) || !optStr(v.icon)) return null;
-  return { id: v.id, title: v.title, kind: v.kind, count: v.count, hash: v.hash, added: v.added, ...pickStr(v, ['subtitle', 'icon'] as const) };
+  const section = typeof v.section === 'string' && ID.test(v.section) ? { section: v.section } : {};
+  return { id: v.id, title: v.title, kind: v.kind, count: v.count, hash: v.hash, added: v.added, ...pickStr(v, ['subtitle', 'icon'] as const), ...section };
+}
+
+function parseSection(v: unknown): VocabSection | null {
+  if (!isObj(v) || typeof v.id !== 'string' || !ID.test(v.id) || !str(v.title) || !optStr(v.subtitle) || !optStr(v.icon)) return null;
+  return { id: v.id, title: v.title, ...pickStr(v, ['subtitle', 'icon'] as const) };
+}
+
+/** Keeps the first of each id. */
+function uniqueById<T extends { id: string }>(items: (T | null)[]): T[] {
+  const seen = new Set<string>();
+  return items.filter((x): x is T => !!x && !seen.has(x.id) && !!seen.add(x.id));
 }
 
 /**
  * The downloaded index → `VocabIndex`, or null when it isn't one. Entries of unknown kinds (published for
- * a newer app) and malformed entries are dropped, not fatal; a repeated id keeps its first entry.
+ * a newer app), malformed entries and malformed sections are dropped, not fatal; a repeated id keeps its first.
  */
 export function parseVocabIndex(raw: unknown): VocabIndex | null {
   if (!isObj(raw) || raw.version !== VOCAB_INDEX_VERSION || !Array.isArray(raw.sets)) return null;
-  const seen = new Set<string>();
-  const sets: VocabIndexEntry[] = [];
-  for (const e of raw.sets) {
-    const entry = parseEntry(e);
-    if (entry && !seen.has(entry.id)) {
-      seen.add(entry.id);
-      sets.push(entry);
-    }
-  }
-  return { version: VOCAB_INDEX_VERSION, sets };
+  const sections = Array.isArray(raw.sections) ? uniqueById(raw.sections.map(parseSection)) : [];
+  return { version: VOCAB_INDEX_VERSION, sections, sets: uniqueById(raw.sets.map(parseEntry)) };
 }
 
 /** Number of items a set shows (what the index's `count` says). */

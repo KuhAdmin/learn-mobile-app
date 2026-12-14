@@ -3,6 +3,7 @@
   "order": 60,
   "added": "2026-12-13",
   "kind": "upgrade",
+  "section": "say-it-better",
   "title": "Stronger words",
   "subtitle": "One strong word instead of ‘very’ + a plain one",
   "icon": "fire",

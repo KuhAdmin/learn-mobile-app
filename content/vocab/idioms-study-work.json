@@ -1,0 +1,168 @@
+{
+  "id": "idioms-study-work",
+  "order": 110,
+  "added": "2026-12-14",
+  "kind": "upgrade",
+  "section": "idioms",
+  "title": "Idioms: study and work",
+  "subtitle": "IELTS Speaking: talking about study and work",
+  "icon": "school-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "context": "How do you prepare for exams?",
+      "from": "I study really hard the week before.",
+      "to": "I hit the books the week before.",
+      "why": "Hit the books means study hard."
+    },
+    {
+      "context": "Do you ever work late?",
+      "from": "Yes, I often work late into the night before a deadline.",
+      "to": "Yes, I often burn the midnight oil before a deadline.",
+      "why": "Burn the midnight oil means work late into the night."
+    },
+    {
+      "context": "What was your first job like?",
+      "from": "It was hard to learn at first.",
+      "to": "There was a steep learning curve.",
+      "why": "A steep learning curve is something hard to learn at first."
+    },
+    {
+      "context": "How did you start your new job?",
+      "from": "I spent the first month learning the basics.",
+      "to": "I spent the first month learning the ropes.",
+      "why": "Learn the ropes means learn the basics."
+    },
+    {
+      "context": "Are you a creative person?",
+      "from": "I try to be creative when I solve problems.",
+      "to": "I try to think outside the box when I solve problems.",
+      "why": "Think outside the box means be creative."
+    },
+    {
+      "context": "What makes a good employee?",
+      "from": "Someone who makes an extra effort for customers.",
+      "to": "Someone who goes the extra mile for customers.",
+      "why": "Go the extra mile means make an extra effort."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-study-work:1",
+      "type": "multiple_choice",
+      "prompt": "What does “hit the books” mean?",
+      "explanation": "Hit the books means study hard: I hit the books before every exam.",
+      "options": [
+        {
+          "id": "a",
+          "text": "study hard"
+        },
+        {
+          "id": "b",
+          "text": "think creatively"
+        },
+        {
+          "id": "c",
+          "text": "learn the basics"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-study-work:2",
+      "type": "multiple_choice",
+      "prompt": "What does “burn the midnight oil” mean?",
+      "explanation": "Burn the midnight oil means work late into the night.",
+      "options": [
+        {
+          "id": "a",
+          "text": "work late into the night"
+        },
+        {
+          "id": "b",
+          "text": "think creatively"
+        },
+        {
+          "id": "c",
+          "text": "learn the basics"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-study-work:3",
+      "type": "multiple_choice",
+      "prompt": "What does “a steep learning curve” mean?",
+      "explanation": "A steep learning curve is something hard to learn at first.",
+      "options": [
+        {
+          "id": "a",
+          "text": "something hard to learn at first"
+        },
+        {
+          "id": "b",
+          "text": "work late into the night"
+        },
+        {
+          "id": "c",
+          "text": "think creatively"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-study-work:4",
+      "type": "multiple_choice",
+      "prompt": "What does “learn the ropes” mean?",
+      "explanation": "Learn the ropes means learn the basics of a job or activity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "learn the basics"
+        },
+        {
+          "id": "b",
+          "text": "make an extra effort"
+        },
+        {
+          "id": "c",
+          "text": "work late into the night"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-study-work:5",
+      "type": "multiple_choice",
+      "prompt": "What does “go the extra mile” mean?",
+      "explanation": "Go the extra mile means make an extra effort.",
+      "options": [
+        {
+          "id": "a",
+          "text": "make an extra effort"
+        },
+        {
+          "id": "b",
+          "text": "learn the basics"
+        },
+        {
+          "id": "c",
+          "text": "think creatively"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

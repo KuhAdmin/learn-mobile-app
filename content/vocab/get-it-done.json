@@ -3,6 +3,7 @@
   "order": 50,
   "added": "2026-12-13",
   "kind": "upgrade",
+  "section": "say-it-better",
   "title": "Get it done",
   "subtitle": "When someone else does the job for you",
   "icon": "content-cut",

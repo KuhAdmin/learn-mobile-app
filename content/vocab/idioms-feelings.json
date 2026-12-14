@@ -1,0 +1,133 @@
+{
+  "id": "idioms-feelings",
+  "order": 120,
+  "added": "2026-12-14",
+  "kind": "upgrade",
+  "section": "idioms",
+  "title": "Idioms: feelings",
+  "subtitle": "IELTS Speaking: talking about how you feel",
+  "icon": "emoticon-happy-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "context": "How did you feel when you passed your exams?",
+      "from": "I was very happy.",
+      "to": "I was over the moon.",
+      "why": "Over the moon means very happy."
+    },
+    {
+      "context": "What is the happiest day you remember?",
+      "from": "My graduation day. I was extremely happy.",
+      "to": "My graduation day. I was on cloud nine.",
+      "why": "On cloud nine means extremely happy."
+    },
+    {
+      "context": "Have you ever missed an important event?",
+      "from": "Yes, I felt ill on my best friend’s birthday.",
+      "to": "Yes, I was under the weather on my best friend’s birthday.",
+      "why": "Under the weather means feeling ill."
+    },
+    {
+      "context": "How do you feel when it rains for days?",
+      "from": "I feel a bit sad.",
+      "to": "I feel a bit down in the dumps.",
+      "why": "Down in the dumps means sad."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-feelings:1",
+      "type": "multiple_choice",
+      "prompt": "What does “over the moon” mean?",
+      "explanation": "Over the moon means very happy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "very happy"
+        },
+        {
+          "id": "b",
+          "text": "feeling ill"
+        },
+        {
+          "id": "c",
+          "text": "sad"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-feelings:2",
+      "type": "multiple_choice",
+      "prompt": "What does “on cloud nine” mean?",
+      "explanation": "On cloud nine means extremely happy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "extremely happy"
+        },
+        {
+          "id": "b",
+          "text": "feeling ill"
+        },
+        {
+          "id": "c",
+          "text": "sad"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-feelings:3",
+      "type": "multiple_choice",
+      "prompt": "What does “under the weather” mean?",
+      "explanation": "Under the weather means feeling ill, not about the actual weather.",
+      "options": [
+        {
+          "id": "a",
+          "text": "feeling ill"
+        },
+        {
+          "id": "b",
+          "text": "very happy"
+        },
+        {
+          "id": "c",
+          "text": "sad"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-feelings:4",
+      "type": "multiple_choice",
+      "prompt": "What does “down in the dumps” mean?",
+      "explanation": "Down in the dumps means sad.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sad"
+        },
+        {
+          "id": "b",
+          "text": "feeling ill"
+        },
+        {
+          "id": "c",
+          "text": "very happy"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

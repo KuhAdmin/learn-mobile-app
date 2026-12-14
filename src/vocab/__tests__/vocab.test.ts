@@ -1,8 +1,9 @@
 import { describe, expect, it } from '@jest/globals';
 
-import { blankOut, quizFor, spread } from '../quiz';
+import { blankOut, matchGroups, quizFor, spread } from '../quiz';
 import { vocabSetUrl } from '../remote';
 import { parseVocabIndex, parseVocabSet } from '../schema';
+import { FALLBACK_SECTION_ICON, groupSets } from '../sections';
 import { highlightParts, plainLine } from '../text';
 
 const rightWord = {
@@ -119,9 +120,22 @@ describe('quizFor', () => {
   });
 
   it('uses authored questions when a set has them', () => {
-    const q = { id: 'q1', type: 'true_false', prompt: 'Off means away from.', explanation: 'It does.', correct: true };
-    expect(quizFor(parseVocabSet({ id: 's', title: 'S', kind: 'scene', items: [{ sentence: 'He knocks it off.', words: ['off'] }], questions: [q] })!)).toEqual([q]);
-    expect(quizFor(parseVocabSet({ id: 's', title: 'S', kind: 'scene', items: [{ sentence: 'He knocks it off.', words: ['off'] }] })!)).toEqual([]);
+    const q = { id: 'q1', type: 'true_false', prompt: 'Starving means very hungry.', explanation: 'It does.', correct: true };
+    const set = { id: 's', title: 'S', kind: 'upgrade', items: [{ from: 'very hungry', to: 'starving' }] };
+    expect(quizFor(parseVocabSet({ ...set, questions: [q] })!)).toEqual([q]);
+    // The removed "Describe it" kind is now unknown, so an old scene set is skipped.
+    expect(parseVocabSet({ ...set, kind: 'scene', items: [{ sentence: 'He knocks it off.', words: ['off'] }] })).toBeNull();
+  });
+
+  it('never puts the same word twice in one matching question', () => {
+    const w = (word: string) => ({ word });
+    const groups = matchGroups(['clove', 'wedge', 'slice', 'wedge', 'kernel', 'grain', 'slice'].map(w), 5);
+    expect(groups.map((g) => g.map((i) => i.word))).toEqual([
+      ['clove', 'wedge', 'slice', 'kernel', 'grain'],
+      ['wedge', 'slice'],
+    ]);
+    // No repeats: plain chunks of five, in order (the ids of existing sets' questions don't change).
+    expect(matchGroups('abcdefg'.split('').map(w), 5).map((g) => g.length)).toEqual([5, 2]);
   });
 
   it('spreads picks evenly and blanks the first match only', () => {
@@ -155,5 +169,44 @@ describe('plainLine', () => {
   it('prefers the item’s own plain line, and has none without one', () => {
     expect(plainLine({ sentence: 'I add salt to the soup.', word: 'add', from: 'I put salt in the soup.' }, 'put')).toBe('I put salt in the soup.');
     expect(plainLine({ sentence: 'The flag is fluttering.', word: 'fluttering' })).toBeUndefined();
+  });
+});
+
+describe('sections', () => {
+  const e = (id: string, kind: 'right_word' | 'upgrade' | 'dialogue', section?: string) => ({
+    id, title: id, kind, count: 1, hash: '0123abcd', added: '2026-12-14', ...(section ? { section } : {}),
+  });
+
+  it('parses sections, dropping bad and repeated ones; an old index has none', () => {
+    const index = parseVocabIndex({
+      version: 1,
+      sections: [{ id: 'idioms', title: 'Idioms', icon: 'comment-quote-outline' }, { id: 'Bad Id', title: 'X' }, { id: 'idioms', title: 'Again' }],
+      sets: [e('a', 'upgrade', 'idioms'), { ...e('b', 'upgrade'), section: 'Not An Id' }],
+    });
+    expect(index?.sections).toEqual([{ id: 'idioms', title: 'Idioms', icon: 'comment-quote-outline' }]);
+    expect(index?.sets.map((s) => s.section)).toEqual(['idioms', undefined]);
+    expect(parseVocabIndex({ version: 1, sets: [] })?.sections).toEqual([]);
+  });
+
+  it('groups by section in order, hides empty sections, and falls back to the kind', () => {
+    const groups = groupSets(
+      {
+        sections: [
+          { id: 'idioms', title: 'Idioms', subtitle: 'For IELTS', icon: 'good-icon' },
+          { id: 'empty', title: 'Empty', icon: 'good-icon' },
+          { id: 'better', title: 'Say it better', icon: 'missing-icon' },
+        ],
+        sets: [e('a', 'upgrade', 'better'), e('b', 'upgrade', 'idioms'), e('c', 'dialogue'), e('d', 'upgrade', 'gone'), e('f', 'upgrade', 'idioms')],
+      },
+      (name) => name === 'good-icon' || name === 'forum-outline' || name === 'auto-fix',
+    );
+    expect(groups.map((g) => [g.title, g.icon, g.sets.map((s) => s.id)])).toEqual([
+      ['Idioms', 'good-icon', ['b', 'f']],
+      ['Say it better', FALLBACK_SECTION_ICON, ['a']],
+      // No section, or an unknown one: grouped by kind, so the set is never hidden.
+      ['Say it better', 'auto-fix', ['d']],
+      ['Conversations', 'forum-outline', ['c']],
+    ]);
+    expect(groups[0].subtitle).toBe('For IELTS');
   });
 });

@@ -16,7 +16,7 @@ const set = { id: 'a', title: 'A', kind: 'upgrade', items: [{ from: 'very hungry
 
 describe('vocab model', () => {
   it('restores a saved index, or nothing when it is unusable', () => {
-    expect(restoreSavedIndex({ fetchedAt: 5, index: { version: 1, sets: [entry] } })).toEqual({ fetchedAt: 5, index: { version: 1, sets: [entry] } });
+    expect(restoreSavedIndex({ fetchedAt: 5, index: { version: 1, sets: [entry] } })).toEqual({ fetchedAt: 5, index: { version: 1, sections: [], sets: [entry] } });
     expect(restoreSavedIndex({ fetchedAt: '5', index: { version: 1, sets: [] } })).toBeNull();
     expect(restoreSavedIndex({ fetchedAt: 5, index: { version: 9, sets: [] } })).toBeNull();
     expect(restoreSavedIndex(undefined)).toBeNull();
@@ -54,7 +54,7 @@ describe('vocab model', () => {
 
   it('checks the index again after a few minutes, and prunes unpublished sets', () => {
     expect(indexIsStale(null, 0)).toBe(true);
-    const saved = { fetchedAt: 1000, index: { version: 1 as const, sets: [entry] } };
+    const saved = { fetchedAt: 1000, index: { version: 1 as const, sections: [], sets: [entry] } };
     expect(indexIsStale(saved, 1000 + INDEX_MAX_AGE_MS)).toBe(false);
     expect(indexIsStale(saved, 1001 + INDEX_MAX_AGE_MS)).toBe(true);
     const sets = restoreSavedSets({ a: { hash: '0123abcd', set }, z: { hash: '0123abcd', set: { ...set, id: 'z' } } })!;

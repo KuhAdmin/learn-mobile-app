@@ -3,6 +3,7 @@
   "order": 80,
   "added": "2026-12-13",
   "kind": "dialogue",
+  "section": "conversations",
   "title": "Me too or me neither?",
   "subtitle": "Agreeing with someone",
   "icon": "forum-outline",
