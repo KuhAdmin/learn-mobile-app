@@ -7,8 +7,7 @@
  * - right_word: match each sentence to its word (one-to-one, so near-synonyms can't both fit), plus
  *   "which word means …" for items with a meaning;
  * - upgrade: pick the better of the two lines;
- * - dialogue: pick the right reply for each line that has a common wrong one;
- * - scene: authored questions only.
+ * - dialogue: pick the right reply for each line that has a common wrong one.
  */
 import type { Question } from '@/lessons/model';
 
@@ -33,14 +32,38 @@ export function blankOut(sentence: string, word: string): string {
   return at < 0 ? sentence : `${sentence.slice(0, at)}_____${sentence.slice(at + word.length)}`;
 }
 
+/**
+ * Items split into matching questions of up to `MATCH_MAX`, in order, with no word twice in one question.
+ * Matching is graded on exact pairs, so two "wedge" tiles in one question would mark a right answer wrong:
+ * an item whose word is already in the current question waits for the next one.
+ */
+export function matchGroups<T extends { word: string }>(items: readonly T[], max: number = MATCH_MAX): T[][] {
+  const groups: T[][] = [];
+  let rest = [...items];
+  while (rest.length) {
+    const group: T[] = [];
+    const words = new Set<string>();
+    const later: T[] = [];
+    for (const item of rest) {
+      const w = item.word.trim().toLowerCase();
+      if (group.length < max && !words.has(w)) {
+        group.push(item);
+        words.add(w);
+      } else later.push(item);
+    }
+    groups.push(group);
+    rest = later;
+  }
+  return groups;
+}
+
 function rightWordQuestions(set: Extract<VocabSet, { kind: 'right_word' }>): Question[] {
   const out: Question[] = [];
   const items = set.items;
-  for (let start = 0; start < items.length; start += MATCH_MAX) {
-    const group = items.slice(start, start + MATCH_MAX);
+  for (const [g, group] of matchGroups(items).entries()) {
     if (group.length < 2) break;
     out.push({
-      id: `${set.id}:match${start / MATCH_MAX + 1}`,
+      id: `${set.id}:match${g + 1}`,
       type: 'match_the_pair',
       prompt: set.insteadOf
         ? `Match each sentence with the word that replaces ${quote(set.insteadOf)}.`
@@ -119,7 +142,5 @@ export function quizFor(set: VocabSet): Question[] {
       return upgradeQuestions(set);
     case 'dialogue':
       return dialogueQuestions(set);
-    case 'scene':
-      return [];
   }
 }

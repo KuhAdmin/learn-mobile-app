@@ -1,26 +1,24 @@
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import { router, useFocusEffect } from 'expo-router';
-import { useCallback, useEffect } from 'react';
+import { useCallback, useEffect, useMemo } from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, View } from 'react-native';
 
 import { AppText, ScreenTitle } from '@/components/AppText';
 import { OutlineButton } from '@/components/Buttons';
 import { Screen } from '@/components/Screen';
-import { setIcon } from '@/components/vocab/VocabCards';
+import { hasIcon, setIcon } from '@/components/vocab/VocabCards';
+import type { IconName } from '@/data/options';
 import { useVocab } from '@/state/vocab-context';
 import { borderWidth, colors, fonts, radii, space } from '@/theme/tokens';
-import { VOCAB_KINDS, type VocabIndexEntry, type VocabKind } from '@/vocab/schema';
+import type { VocabIndexEntry } from '@/vocab/schema';
+import { groupSets } from '@/vocab/sections';
 
-const KIND_HEADINGS: Record<VocabKind, string> = {
-  right_word: 'The right word',
-  upgrade: 'Say it better',
-  dialogue: 'Conversations',
-  scene: 'Describe it',
-};
-
-/** Words tab: vocabulary sets from the CDN, grouped by kind. New sets appear without an app update. */
+/**
+ * Words tab: vocabulary sets from the CDN, grouped into sections that also come from the CDN (title, icon,
+ * order), so new sets and new sections appear without an app update.
+ */
 export default function WordsScreen() {
-  const { entries, status, saved, progress, refresh, markListed } = useVocab();
+  const { entries, sections, status, saved, progress, refresh, markListed } = useVocab();
 
   useFocusEffect(
     useCallback(() => {
@@ -32,7 +30,7 @@ export default function WordsScreen() {
   }, [entries, markListed]);
 
   const known = new Set(progress.known);
-  const groups = VOCAB_KINDS.map((kind) => ({ kind, sets: entries.filter((e) => e.kind === kind) })).filter((g) => g.sets.length);
+  const groups = useMemo(() => groupSets({ sections, sets: entries }, hasIcon), [sections, entries]);
 
   return (
     <Screen>
@@ -58,10 +56,16 @@ export default function WordsScreen() {
       ) : (
         <View style={styles.groups}>
           {groups.map((g) => (
-            <View key={g.kind} style={styles.group}>
-              <AppText variant="title" accessibilityRole="header">
-                {KIND_HEADINGS[g.kind]}
-              </AppText>
+            <View key={g.key} style={styles.group}>
+              <View style={styles.sectionHead} accessible accessibilityRole="header" accessibilityLabel={[g.title, g.subtitle].filter(Boolean).join(', ')}>
+                <View style={styles.sectionIcon}>
+                  <MaterialCommunityIcons name={g.icon as IconName} size={18} color={colors.ink} />
+                </View>
+                <View style={styles.flex}>
+                  <AppText variant="title">{g.title}</AppText>
+                  {g.subtitle ? <AppText variant="caption">{g.subtitle}</AppText> : null}
+                </View>
+              </View>
               {g.sets.map((e) => (
                 <SetCard
                   key={e.id}
@@ -132,6 +136,15 @@ const styles = StyleSheet.create({
   empty: { alignItems: 'center', gap: space.lg, paddingTop: space.xxl },
   groups: { gap: space.xl },
   group: { gap: space.md },
+  sectionHead: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
+  sectionIcon: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    backgroundColor: colors.mintCard,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
   card: {
     flexDirection: 'row',
     alignItems: 'center',

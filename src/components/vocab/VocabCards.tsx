@@ -7,19 +7,16 @@ import { LessonArtImage, NoteCard, wideArtWidth } from '@/components/lesson/Less
 import type { IconName } from '@/data/options';
 import { borderWidth, colors, fonts, radii, space } from '@/theme/tokens';
 import { vocabArtUrl } from '@/vocab/remote';
-import type { DialogueItem, RightWordItem, SceneItem, UpgradeItem, VocabArt, VocabKind, VocabSet } from '@/vocab/schema';
+import type { DialogueItem, RightWordItem, UpgradeItem, VocabArt, VocabKind, VocabSet } from '@/vocab/schema';
+import { KIND_SECTIONS } from '@/vocab/sections';
 import { highlightParts, plainLine } from '@/vocab/text';
 
-const KIND_ICONS: Record<VocabKind, IconName> = {
-  right_word: 'book-alphabet',
-  upgrade: 'auto-fix',
-  dialogue: 'forum-outline',
-  scene: 'image-outline',
-};
+/** Whether the bundled icon font has this icon (names in content are only trusted after this check). */
+export const hasIcon = (name: string) => name in MaterialCommunityIcons.glyphMap;
 
 /** A set's own icon if it names a real one, else its kind's. */
 export const setIcon = (entry: { icon?: string; kind: VocabKind }): IconName =>
-  entry.icon && entry.icon in MaterialCommunityIcons.glyphMap ? (entry.icon as IconName) : KIND_ICONS[entry.kind];
+  (entry.icon && hasIcon(entry.icon) ? entry.icon : KIND_SECTIONS[entry.kind].icon) as IconName;
 
 /** A sentence with some words on a soft salmon wash (the lesson word-chip colour). */
 function Highlighted({ sentence, words, style }: { sentence: string; words: string[]; style?: TextStyle }) {
@@ -131,15 +128,6 @@ function DialogueCard({ item }: { item: DialogueItem }) {
   );
 }
 
-function SceneCard({ item }: { item: SceneItem }) {
-  return (
-    <View style={styles.card}>
-      {item.art ? <Art art={item.art} /> : null}
-      <Highlighted sentence={item.sentence} words={item.words} />
-    </View>
-  );
-}
-
 /** Everything a set teaches, before its Quick Check: the intro note, then one card per item. */
 export function VocabSetCards({ set }: { set: VocabSet }) {
   return (
@@ -151,7 +139,6 @@ export function VocabSetCards({ set }: { set: VocabSet }) {
           <UpgradeCard key={i} item={item} fromLabel={set.fromLabel ?? 'Instead of'} toLabel={set.toLabel ?? 'Say'} />
         ))}
       {set.kind === 'dialogue' && set.items.map((item, i) => <DialogueCard key={i} item={item} />)}
-      {set.kind === 'scene' && set.items.map((item, i) => <SceneCard key={i} item={item} />)}
     </View>
   );
 }

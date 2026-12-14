@@ -1,0 +1,41 @@
+{
+  "id": "polite-requests",
+  "order": 160,
+  "added": "2026-12-14",
+  "kind": "upgrade",
+  "section": "say-it-better",
+  "title": "Polite requests",
+  "subtitle": "Ask instead of ordering",
+  "icon": "hand-heart-outline",
+  "fromLabel": "Harsh",
+  "toLabel": "Polite",
+  "quizPrompt": "Which is more polite?",
+  "intro": "Could you…? turns an order into a request, and it sounds far kinder.",
+  "items": [
+    {
+      "from": "Shut up.",
+      "to": "Could you stay quiet?",
+      "why": "Asks for quiet without being rude."
+    },
+    {
+      "from": "Move.",
+      "to": "Could you step aside?",
+      "why": "Could you…? turns an order into a request."
+    },
+    {
+      "from": "Hurry up.",
+      "to": "Could you be a bit quicker?",
+      "why": "A bit makes the request softer."
+    },
+    {
+      "from": "Do it now.",
+      "to": "Could you do it now, please?",
+      "why": "Still urgent, but polite: Could you… and please."
+    },
+    {
+      "from": "What do you want?",
+      "to": "How can I help you?",
+      "why": "Offers help instead of sounding annoyed."
+    }
+  ]
+}

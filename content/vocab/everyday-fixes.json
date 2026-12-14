@@ -3,6 +3,7 @@
   "order": 70,
   "added": "2026-12-13",
   "kind": "upgrade",
+  "section": "say-it-better",
   "title": "Everyday fixes",
   "subtitle": "Small changes that sound natural",
   "icon": "auto-fix",

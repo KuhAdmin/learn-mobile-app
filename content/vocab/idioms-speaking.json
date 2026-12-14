@@ -1,0 +1,162 @@
+{
+  "id": "idioms-speaking",
+  "order": 140,
+  "added": "2026-12-14",
+  "kind": "upgrade",
+  "section": "idioms",
+  "title": "Idioms: speaking naturally",
+  "subtitle": "IELTS Speaking: useful phrases for any answer",
+  "icon": "lightbulb-on-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "context": "Tell me about a time you were almost late.",
+      "from": "I got to the airport just before it was too late.",
+      "to": "I got to the airport in the nick of time.",
+      "why": "In the nick of time means just in time."
+    },
+    {
+      "context": "Is money the most important thing in a job?",
+      "from": "Money matters, but most importantly, I want to enjoy my work.",
+      "to": "Money matters, but at the end of the day, I want to enjoy my work.",
+      "why": "At the end of the day means most importantly."
+    },
+    {
+      "context": "Describe a time something bad turned out well.",
+      "from": "Losing that job was bad luck that turned out to be good.",
+      "to": "Losing that job was a blessing in disguise.",
+      "why": "A blessing in disguise is something that seems bad but turns out to be good."
+    },
+    {
+      "context": "Have you ever had to make a hard decision?",
+      "from": "Yes, I finally faced it and moved to a new city.",
+      "to": "Yes, I finally bit the bullet and moved to a new city.",
+      "why": "Bite the bullet means face something difficult."
+    },
+    {
+      "context": "Is it easy to learn a language quickly?",
+      "from": "It sounds simple, but it’s hard to actually do.",
+      "to": "It sounds simple, but it’s easier said than done.",
+      "why": "Easier said than done means hard to actually do."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-speaking:1",
+      "type": "multiple_choice",
+      "prompt": "What does “in the nick of time” mean?",
+      "explanation": "In the nick of time means just in time, just before it’s too late.",
+      "options": [
+        {
+          "id": "a",
+          "text": "just in time"
+        },
+        {
+          "id": "b",
+          "text": "most importantly"
+        },
+        {
+          "id": "c",
+          "text": "hard to actually do"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-speaking:2",
+      "type": "multiple_choice",
+      "prompt": "What does “at the end of the day” mean?",
+      "explanation": "At the end of the day means most importantly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "most importantly"
+        },
+        {
+          "id": "b",
+          "text": "just in time"
+        },
+        {
+          "id": "c",
+          "text": "face something difficult"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-speaking:3",
+      "type": "multiple_choice",
+      "prompt": "What does “a blessing in disguise” mean?",
+      "explanation": "A blessing in disguise seems bad at first but turns out to be good.",
+      "options": [
+        {
+          "id": "a",
+          "text": "something bad that turns out to be good"
+        },
+        {
+          "id": "b",
+          "text": "just in time"
+        },
+        {
+          "id": "c",
+          "text": "most importantly"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-speaking:4",
+      "type": "multiple_choice",
+      "prompt": "What does “bite the bullet” mean?",
+      "explanation": "Bite the bullet means face something difficult you’ve been putting off.",
+      "options": [
+        {
+          "id": "a",
+          "text": "face something difficult"
+        },
+        {
+          "id": "b",
+          "text": "just in time"
+        },
+        {
+          "id": "c",
+          "text": "something bad that turns out to be good"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-speaking:5",
+      "type": "multiple_choice",
+      "prompt": "What does “easier said than done” mean?",
+      "explanation": "Easier said than done means it sounds simple but is hard to actually do.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hard to actually do"
+        },
+        {
+          "id": "b",
+          "text": "most importantly"
+        },
+        {
+          "id": "c",
+          "text": "just in time"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

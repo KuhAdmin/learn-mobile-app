@@ -7,7 +7,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 
 import { fetchVocabIndex, fetchVocabSet, prefetchVocabArt } from '@/vocab/remote';
-import type { VocabIndexEntry, VocabSet } from '@/vocab/schema';
+import type { VocabIndexEntry, VocabSection, VocabSet } from '@/vocab/schema';
 
 import { readJSON, STORAGE_KEYS, usePersistedReducer, writeJSON } from './storage';
 import {
@@ -28,6 +28,8 @@ export type IndexStatus = 'idle' | 'loading' | 'offline';
 interface VocabContextValue {
   /** Sets in the order they're published; empty until the first successful download. */
   entries: VocabIndexEntry[];
+  /** Words-tab sections from the CDN, in display order (empty from an index published before sections). */
+  sections: VocabSection[];
   /** Whether the last check of the CDN is running or failed. */
   status: IndexStatus;
   /** Ids of sets saved for offline use (any version). */
@@ -110,10 +112,11 @@ export function VocabProvider({ children }: { children: ReactNode }) {
   const resetVocab = useCallback(() => dispatch({ type: 'reset' }), [dispatch]);
 
   const entries = useMemo(() => savedIndex?.index.sets ?? [], [savedIndex]);
+  const sections = useMemo(() => savedIndex?.index.sections ?? [], [savedIndex]);
   const saved = useMemo(() => new Set(Object.keys(sets)), [sets]);
   const value = useMemo(
-    () => ({ entries, status, saved, progress, refresh, loadSet, markListed, markOpened, recordScore, resetVocab }),
-    [entries, status, saved, progress, refresh, loadSet, markListed, markOpened, recordScore, resetVocab],
+    () => ({ entries, sections, status, saved, progress, refresh, loadSet, markListed, markOpened, recordScore, resetVocab }),
+    [entries, sections, status, saved, progress, refresh, loadSet, markListed, markOpened, recordScore, resetVocab],
   );
   return <VocabContext.Provider value={value}>{children}</VocabContext.Provider>;
 }

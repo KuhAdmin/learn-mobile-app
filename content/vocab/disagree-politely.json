@@ -1,0 +1,41 @@
+{
+  "id": "disagree-politely",
+  "order": 170,
+  "added": "2026-12-14",
+  "kind": "upgrade",
+  "section": "say-it-better",
+  "title": "Disagree politely",
+  "subtitle": "Say no to an idea without offending anyone",
+  "icon": "handshake-outline",
+  "fromLabel": "Harsh",
+  "toLabel": "Polite",
+  "quizPrompt": "Which is more polite?",
+  "intro": "Disagree with the idea, not the person. Talk about how you see it, not about what the other person got wrong.",
+  "items": [
+    {
+      "from": "You’re wrong.",
+      "to": "I see it differently.",
+      "why": "Talks about your view, not their mistake."
+    },
+    {
+      "from": "That’s stupid.",
+      "to": "That doesn’t seem right.",
+      "why": "Questions the idea without insulting anyone."
+    },
+    {
+      "from": "I don’t care.",
+      "to": "It doesn’t matter much to me.",
+      "why": "Says the same thing without sounding cold."
+    },
+    {
+      "from": "What nonsense!",
+      "to": "That doesn’t make sense to me.",
+      "why": "To me keeps it about your understanding."
+    },
+    {
+      "from": "It’s your fault.",
+      "to": "I think there was a mistake.",
+      "why": "Focuses on fixing the problem, not blaming."
+    }
+  ]
+}

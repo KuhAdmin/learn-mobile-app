@@ -3,6 +3,7 @@
   "order": 30,
   "added": "2026-12-13",
   "kind": "upgrade",
+  "section": "say-it-better",
   "title": "Short answers",
   "subtitle": "Answer with the question’s first word",
   "icon": "comment-question-outline",

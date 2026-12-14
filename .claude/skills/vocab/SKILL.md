@@ -17,7 +17,6 @@ The Words tab downloads vocabulary from the CDN, so a new or changed set goes li
 | `right_word` | a precise word instead of a plain one ("Not ‘moving’") | `{ sentence, word, meaning?, from? }`; the set has `insteadOf` |
 | `upgrade` | plain or wrong → better ("Common vs Pro", office phrases, short answers) | `{ from, to, why?, context? }`; the set may have `fromLabel`, `toLabel`, `quizPrompt` |
 | `dialogue` | a short exchange where a reply is often wrong | `{ title?, lines: [{ speaker, text, wrong?, note? }] }` |
-| `scene` | describe a picture | `{ sentence, words[], art? }`; needs authored `questions` |
 
 - **The same idea as an existing set:** add the items to that set. Keep its `id` and `added` unchanged; a new `id` resets learners' scores.
 - **Something new:** create `content/vocab/<id>.json`.
@@ -25,6 +24,9 @@ The Words tab downloads vocabulary from the CDN, so a new or changed set goes li
   - `order` is the next multiple of 10 after the highest one used.
   - `added` is today's date.
   - Pick an `icon` from MaterialCommunityIcons; it must exist in `@expo/vector-icons/build/vendor/react-native-vector-icons/glyphmaps/MaterialCommunityIcons.json`.
+- **Section:** every set needs `"section"`, one of the ids in `content/vocab/_sections.json` (the Words-tab headings).
+  - Put the set in the section that fits. The kind only decides the card layout, so an idiom set (kind `upgrade`) goes in `idioms`.
+  - If no section fits, **propose** a new one to the user: `id`, `title`, optional `subtitle`, an `icon` from the same glyph map, and an `order`. Add it only once they agree. Sections need no app release.
 - **A topic with no examples** (like "I prefer / I would prefer"): write a short `intro` and a few items. Tell the user which lines you wrote yourself.
 - **A note that fits no kind:** don't invent a new kind. A new kind needs an app release; say so and ask.
 
@@ -62,6 +64,9 @@ curl -s https://pub-ef9b364bdc5b4fe6a6e9d6f6c75c7606.r2.dev/vocab/index.v1.json
 - Check that the new or changed sets are in the live index, with the hashes the publish step printed.
 - Tell the user phones pick it up within about 5 minutes, and that new sets show a "New" badge.
 - Remind them nothing is committed to git.
+
+## Hiding a set
+Add `"draft": true` to its file (after `added`). It's still checked but not published; publish as in steps 4–6. Remove the flag to bring it back. A kind with no published sets has no section on the Words tab.
 
 ## Removing a set
 Delete its file, check as in step 4, show the user, and upload once they agree. Phones drop the set from the list and delete their saved copy.
