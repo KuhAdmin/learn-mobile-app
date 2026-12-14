@@ -1,0 +1,35 @@
+{
+  "id": "get-it-done",
+  "order": 50,
+  "added": "2026-12-13",
+  "kind": "upgrade",
+  "title": "Get it done",
+  "subtitle": "When someone else does the job for you",
+  "icon": "content-cut",
+  "fromLabel": "Common",
+  "toLabel": "Pro",
+  "quizPrompt": "Someone else does the job. Which is right?",
+  "intro": "When you pay someone to do something for you, use get + the thing + the past participle: I want to get my hair cut (the barber cuts it, not you).",
+  "items": [
+    {
+      "from": "I want to cut my hair.",
+      "to": "I want to get my hair cut.",
+      "why": "A barber cuts it, so: get + my hair + cut."
+    },
+    {
+      "from": "I want to paint my house.",
+      "to": "I want to get my house painted.",
+      "why": "Painters do the work, so: get + my house + painted."
+    },
+    {
+      "from": "I want to fix my phone.",
+      "to": "I want to get my phone fixed.",
+      "why": "A repair shop fixes it, so: get + my phone + fixed."
+    },
+    {
+      "from": "I want to wash my car.",
+      "to": "I want to get my car washed.",
+      "why": "A car wash does it, so: get + my car + washed."
+    }
+  ]
+}

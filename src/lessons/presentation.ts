@@ -5,6 +5,8 @@
  */
 import type { ImageSource } from 'expo-image';
 
+import { remoteArt } from './remote-art';
+
 export interface LessonArt {
   source: ImageSource;
   /** width / height of the artwork. */
@@ -43,5051 +45,5052 @@ export interface LessonVisuals {
   resultArt?: LessonArt;
 }
 
-// Metro needs literal require paths, so each file is listed once here.
+// Lesson pictures come from the CDN (remote-art.ts); only the starter lesson 1.1.1 still bundles its own (literal
+// require paths, for Metro). Paths are relative to assets/lessons/.
 const ART_113 = {
-  blocks: require('../../assets/lessons/1-1-3/blocks.webp'),
-  girlread: require('../../assets/lessons/1-1-3/girlread.webp'),
-  maya: require('../../assets/lessons/1-1-3/maya.webp'),
-  boybook: require('../../assets/lessons/1-1-3/boybook.webp'),
-  tablecat: require('../../assets/lessons/1-1-3/tablecat.webp'),
-  girlbook: require('../../assets/lessons/1-1-3/girlbook.webp'),
-  pointbook: require('../../assets/lessons/1-1-3/pointbook.webp'),
-  girlopen: require('../../assets/lessons/1-1-3/girlopen.webp'),
-  selfie: require('../../assets/lessons/1-1-3/selfie.webp'),
-  google: require('../../assets/lessons/1-1-3/google.webp'),
-  boyclosed: require('../../assets/lessons/1-1-3/boyclosed.webp'),
-  plant: require('../../assets/lessons/1-1-3/plant.webp'),
-  lock: require('../../assets/lessons/1-1-3/lock.webp'),
-  magnifier: require('../../assets/lessons/1-1-3/magnifier.webp'),
-  chingirl: require('../../assets/lessons/1-1-3/chingirl.webp'),
-  books: require('../../assets/lessons/1-1-3/books.webp'),
-  puzzle: require('../../assets/lessons/1-1-3/puzzle.webp'),
-  spotboy: require('../../assets/lessons/1-1-3/spotboy.webp'),
-  teamgirl: require('../../assets/lessons/1-1-3/teamgirl.webp'),
-  readboy: require('../../assets/lessons/1-1-3/readboy.webp'),
-  shortgirl: require('../../assets/lessons/1-1-3/shortgirl.webp'),
-  thinkboy: require('../../assets/lessons/1-1-3/thinkboy.webp'),
-  thumbs: require('../../assets/lessons/1-1-3/thumbs.webp'),
+  blocks: remoteArt('1-1-3/blocks.webp'),
+  girlread: remoteArt('1-1-3/girlread.webp'),
+  maya: remoteArt('1-1-3/maya.webp'),
+  boybook: remoteArt('1-1-3/boybook.webp'),
+  tablecat: remoteArt('1-1-3/tablecat.webp'),
+  girlbook: remoteArt('1-1-3/girlbook.webp'),
+  pointbook: remoteArt('1-1-3/pointbook.webp'),
+  girlopen: remoteArt('1-1-3/girlopen.webp'),
+  selfie: remoteArt('1-1-3/selfie.webp'),
+  google: remoteArt('1-1-3/google.webp'),
+  boyclosed: remoteArt('1-1-3/boyclosed.webp'),
+  plant: remoteArt('1-1-3/plant.webp'),
+  lock: remoteArt('1-1-3/lock.webp'),
+  magnifier: remoteArt('1-1-3/magnifier.webp'),
+  chingirl: remoteArt('1-1-3/chingirl.webp'),
+  books: remoteArt('1-1-3/books.webp'),
+  puzzle: remoteArt('1-1-3/puzzle.webp'),
+  spotboy: remoteArt('1-1-3/spotboy.webp'),
+  teamgirl: remoteArt('1-1-3/teamgirl.webp'),
+  readboy: remoteArt('1-1-3/readboy.webp'),
+  shortgirl: remoteArt('1-1-3/shortgirl.webp'),
+  thinkboy: remoteArt('1-1-3/thinkboy.webp'),
+  thumbs: remoteArt('1-1-3/thumbs.webp'),
 } satisfies Record<string, ImageSource>;
 type Art113 = keyof typeof ART_113;
 
 const ART_115 = {
-  wordjobs: require('../../assets/lessons/1-1-5/wordjobs.webp'),
-  masks: require('../../assets/lessons/1-1-5/masks.webp'),
-  ballboy: require('../../assets/lessons/1-1-5/ballboy.webp'),
-  glass: require('../../assets/lessons/1-1-5/glass.webp'),
-  watering: require('../../assets/lessons/1-1-5/watering.webp'),
-  question: require('../../assets/lessons/1-1-5/question.webp'),
-  handshake: require('../../assets/lessons/1-1-5/handshake.webp'),
-  family: require('../../assets/lessons/1-1-5/family.webp'),
-  poorman: require('../../assets/lessons/1-1-5/poorman.webp'),
-  room: require('../../assets/lessons/1-1-5/room.webp'),
-  cleaner: require('../../assets/lessons/1-1-5/cleaner.webp'),
-  runnergirl: require('../../assets/lessons/1-1-5/runnergirl.webp'),
-  fastgirl: require('../../assets/lessons/1-1-5/fastgirl.webp'),
-  car: require('../../assets/lessons/1-1-5/car.webp'),
-  train: require('../../assets/lessons/1-1-5/train.webp'),
-  catbox: require('../../assets/lessons/1-1-5/catbox.webp'),
-  sleepcat: require('../../assets/lessons/1-1-5/sleepcat.webp'),
-  lamp: require('../../assets/lessons/1-1-5/lamp.webp'),
-  feather: require('../../assets/lessons/1-1-5/feather.webp'),
-  candle: require('../../assets/lessons/1-1-5/candle.webp'),
-  tvboy: require('../../assets/lessons/1-1-5/tvboy.webp'),
-  watch: require('../../assets/lessons/1-1-5/watch.webp'),
-  runninggirl: require('../../assets/lessons/1-1-5/runninggirl.webp'),
+  wordjobs: remoteArt('1-1-5/wordjobs.webp'),
+  masks: remoteArt('1-1-5/masks.webp'),
+  ballboy: remoteArt('1-1-5/ballboy.webp'),
+  glass: remoteArt('1-1-5/glass.webp'),
+  watering: remoteArt('1-1-5/watering.webp'),
+  question: remoteArt('1-1-5/question.webp'),
+  handshake: remoteArt('1-1-5/handshake.webp'),
+  family: remoteArt('1-1-5/family.webp'),
+  poorman: remoteArt('1-1-5/poorman.webp'),
+  room: remoteArt('1-1-5/room.webp'),
+  cleaner: remoteArt('1-1-5/cleaner.webp'),
+  runnergirl: remoteArt('1-1-5/runnergirl.webp'),
+  fastgirl: remoteArt('1-1-5/fastgirl.webp'),
+  car: remoteArt('1-1-5/car.webp'),
+  train: remoteArt('1-1-5/train.webp'),
+  catbox: remoteArt('1-1-5/catbox.webp'),
+  sleepcat: remoteArt('1-1-5/sleepcat.webp'),
+  lamp: remoteArt('1-1-5/lamp.webp'),
+  feather: remoteArt('1-1-5/feather.webp'),
+  candle: remoteArt('1-1-5/candle.webp'),
+  tvboy: remoteArt('1-1-5/tvboy.webp'),
+  watch: remoteArt('1-1-5/watch.webp'),
+  runninggirl: remoteArt('1-1-5/runninggirl.webp'),
 } satisfies Record<string, ImageSource>;
 type Art115 = keyof typeof ART_115;
 
 const ART_116 = {
-  jobtags: require('../../assets/lessons/1-1-6/jobtags.webp'),
-  runboy: require('../../assets/lessons/1-1-6/runboy.webp'),
-  smallbrown: require('../../assets/lessons/1-1-6/smallbrown.webp'),
-  boxboy: require('../../assets/lessons/1-1-6/boxboy.webp'),
-  friends: require('../../assets/lessons/1-1-6/friends.webp'),
-  cheerboy: require('../../assets/lessons/1-1-6/cheerboy.webp'),
+  jobtags: remoteArt('1-1-6/jobtags.webp'),
+  runboy: remoteArt('1-1-6/runboy.webp'),
+  smallbrown: remoteArt('1-1-6/smallbrown.webp'),
+  boxboy: remoteArt('1-1-6/boxboy.webp'),
+  friends: remoteArt('1-1-6/friends.webp'),
+  cheerboy: remoteArt('1-1-6/cheerboy.webp'),
 } satisfies Record<string, ImageSource>;
 type Art116 = keyof typeof ART_116;
 
 const ART_117 = {
-  magnifytags: require('../../assets/lessons/1-1-7/magnifytags.webp'),
-  pointgirl: require('../../assets/lessons/1-1-7/pointgirl.webp'),
-  calendar: require('../../assets/lessons/1-1-7/calendar.webp'),
-  chef: require('../../assets/lessons/1-1-7/chef.webp'),
-  cheerbooks: require('../../assets/lessons/1-1-7/cheerbooks.webp'),
+  magnifytags: remoteArt('1-1-7/magnifytags.webp'),
+  pointgirl: remoteArt('1-1-7/pointgirl.webp'),
+  calendar: remoteArt('1-1-7/calendar.webp'),
+  chef: remoteArt('1-1-7/chef.webp'),
+  cheerbooks: remoteArt('1-1-7/cheerbooks.webp'),
 };
 type Art117 = keyof typeof ART_117;
 
 const ART_121 = {
-  bird: require('../../assets/lessons/1-2-1/bird.webp'),
-  wedding: require('../../assets/lessons/1-2-1/wedding.webp'),
-  seasons: require('../../assets/lessons/1-2-1/seasons.webp'),
-  nurse: require('../../assets/lessons/1-2-1/nurse.webp'),
-  thinker: require('../../assets/lessons/1-2-1/thinker.webp'),
-  lighthouse: require('../../assets/lessons/1-2-1/lighthouse.webp'),
-  market: require('../../assets/lessons/1-2-1/market.webp'),
-  magnifier: require('../../assets/lessons/1-2-1/magnifier.webp'),
-  toolkit: require('../../assets/lessons/1-2-1/toolkit.webp'),
+  bird: remoteArt('1-2-1/bird.webp'),
+  wedding: remoteArt('1-2-1/wedding.webp'),
+  seasons: remoteArt('1-2-1/seasons.webp'),
+  nurse: remoteArt('1-2-1/nurse.webp'),
+  thinker: remoteArt('1-2-1/thinker.webp'),
+  lighthouse: remoteArt('1-2-1/lighthouse.webp'),
+  market: remoteArt('1-2-1/market.webp'),
+  magnifier: remoteArt('1-2-1/magnifier.webp'),
+  toolkit: remoteArt('1-2-1/toolkit.webp'),
 } satisfies Record<string, ImageSource>;
 type Art121 = keyof typeof ART_121;
 
 const ART_122 = {
-  city: require('../../assets/lessons/1-2-2/city.webp'),
-  doctor: require('../../assets/lessons/1-2-2/doctor.webp'),
-  boycat: require('../../assets/lessons/1-2-2/boycat.webp'),
-  dog: require('../../assets/lessons/1-2-2/dog.webp'),
-  bruno: require('../../assets/lessons/1-2-2/bruno.webp'),
-  neha: require('../../assets/lessons/1-2-2/neha.webp'),
-  diwali: require('../../assets/lessons/1-2-2/diwali.webp'),
-  films: require('../../assets/lessons/1-2-2/films.webp'),
-  school: require('../../assets/lessons/1-2-2/school.webp'),
-  lotuslake: require('../../assets/lessons/1-2-2/lotuslake.webp'),
-  recap: require('../../assets/lessons/1-2-2/recap.webp'),
-  clipboard: require('../../assets/lessons/1-2-2/clipboard.webp'),
+  city: remoteArt('1-2-2/city.webp'),
+  doctor: remoteArt('1-2-2/doctor.webp'),
+  boycat: remoteArt('1-2-2/boycat.webp'),
+  dog: remoteArt('1-2-2/dog.webp'),
+  bruno: remoteArt('1-2-2/bruno.webp'),
+  neha: remoteArt('1-2-2/neha.webp'),
+  diwali: remoteArt('1-2-2/diwali.webp'),
+  films: remoteArt('1-2-2/films.webp'),
+  school: remoteArt('1-2-2/school.webp'),
+  lotuslake: remoteArt('1-2-2/lotuslake.webp'),
+  recap: remoteArt('1-2-2/recap.webp'),
+  clipboard: remoteArt('1-2-2/clipboard.webp'),
 } satisfies Record<string, ImageSource>;
 type Art122 = keyof typeof ART_122;
 
 const ART_123 = {
-  drummer: require('../../assets/lessons/1-2-3/drummer.webp'),
-  soup: require('../../assets/lessons/1-2-3/soup.webp'),
-  hug: require('../../assets/lessons/1-2-3/hug.webp'),
-  cave: require('../../assets/lessons/1-2-3/cave.webp'),
-  honesty: require('../../assets/lessons/1-2-3/honesty.webp'),
-  victory: require('../../assets/lessons/1-2-3/victory.webp'),
-  nurse: require('../../assets/lessons/1-2-3/nurse.webp'),
-  recap: require('../../assets/lessons/1-2-3/recap.webp'),
-  clipboard: require('../../assets/lessons/1-2-3/clipboard.webp'),
+  drummer: remoteArt('1-2-3/drummer.webp'),
+  soup: remoteArt('1-2-3/soup.webp'),
+  hug: remoteArt('1-2-3/hug.webp'),
+  cave: remoteArt('1-2-3/cave.webp'),
+  honesty: remoteArt('1-2-3/honesty.webp'),
+  victory: remoteArt('1-2-3/victory.webp'),
+  nurse: remoteArt('1-2-3/nurse.webp'),
+  recap: remoteArt('1-2-3/recap.webp'),
+  clipboard: remoteArt('1-2-3/clipboard.webp'),
 } satisfies Record<string, ImageSource>;
 type Art123 = keyof typeof ART_123;
 
 const ART_124 = {
-  team: require('../../assets/lessons/1-2-4/team.webp'),
-  audience: require('../../assets/lessons/1-2-4/audience.webp'),
-  bees: require('../../assets/lessons/1-2-4/bees.webp'),
-  people: require('../../assets/lessons/1-2-4/people.webp'),
-  animals: require('../../assets/lessons/1-2-4/animals.webp'),
-  things: require('../../assets/lessons/1-2-4/things.webp'),
-  doctors: require('../../assets/lessons/1-2-4/doctors.webp'),
-  papers: require('../../assets/lessons/1-2-4/papers.webp'),
-  recap: require('../../assets/lessons/1-2-4/recap.webp'),
-  clipboard: require('../../assets/lessons/1-2-4/clipboard.webp'),
+  team: remoteArt('1-2-4/team.webp'),
+  audience: remoteArt('1-2-4/audience.webp'),
+  bees: remoteArt('1-2-4/bees.webp'),
+  people: remoteArt('1-2-4/people.webp'),
+  animals: remoteArt('1-2-4/animals.webp'),
+  things: remoteArt('1-2-4/things.webp'),
+  doctors: remoteArt('1-2-4/doctors.webp'),
+  papers: remoteArt('1-2-4/papers.webp'),
+  recap: remoteArt('1-2-4/recap.webp'),
+  clipboard: remoteArt('1-2-4/clipboard.webp'),
 } satisfies Record<string, ImageSource>;
 type Art124 = keyof typeof ART_124;
 
 const ART_125 = {
-  mangorice: require('../../assets/lessons/1-2-5/mangorice.webp'),
-  kittens: require('../../assets/lessons/1-2-5/kittens.webp'),
-  pencils: require('../../assets/lessons/1-2-5/pencils.webp'),
-  bottles: require('../../assets/lessons/1-2-5/bottles.webp'),
-  sand: require('../../assets/lessons/1-2-5/sand.webp'),
-  window: require('../../assets/lessons/1-2-5/window.webp'),
-  salt: require('../../assets/lessons/1-2-5/salt.webp'),
-  luggage: require('../../assets/lessons/1-2-5/luggage.webp'),
-  furniture: require('../../assets/lessons/1-2-5/furniture.webp'),
-  flour: require('../../assets/lessons/1-2-5/flour.webp'),
-  advice: require('../../assets/lessons/1-2-5/advice.webp'),
-  units: require('../../assets/lessons/1-2-5/units.webp'),
-  coffeepot: require('../../assets/lessons/1-2-5/coffeepot.webp'),
-  cup: require('../../assets/lessons/1-2-5/cup.webp'),
-  books: require('../../assets/lessons/1-2-5/books.webp'),
-  clipboard: require('../../assets/lessons/1-2-5/clipboard.webp'),
+  mangorice: remoteArt('1-2-5/mangorice.webp'),
+  kittens: remoteArt('1-2-5/kittens.webp'),
+  pencils: remoteArt('1-2-5/pencils.webp'),
+  bottles: remoteArt('1-2-5/bottles.webp'),
+  sand: remoteArt('1-2-5/sand.webp'),
+  window: remoteArt('1-2-5/window.webp'),
+  salt: remoteArt('1-2-5/salt.webp'),
+  luggage: remoteArt('1-2-5/luggage.webp'),
+  furniture: remoteArt('1-2-5/furniture.webp'),
+  flour: remoteArt('1-2-5/flour.webp'),
+  advice: remoteArt('1-2-5/advice.webp'),
+  units: remoteArt('1-2-5/units.webp'),
+  coffeepot: remoteArt('1-2-5/coffeepot.webp'),
+  cup: remoteArt('1-2-5/cup.webp'),
+  books: remoteArt('1-2-5/books.webp'),
+  clipboard: remoteArt('1-2-5/clipboard.webp'),
 } satisfies Record<string, ImageSource>;
 type Art125 = keyof typeof ART_125;
 
 const ART_126 = {
-  doorlogs: require('../../assets/lessons/1-2-6/doorlogs.webp'),
-  gold: require('../../assets/lessons/1-2-6/gold.webp'),
-  potter: require('../../assets/lessons/1-2-6/potter.webp'),
-  sources: require('../../assets/lessons/1-2-6/sources.webp'),
-  window: require('../../assets/lessons/1-2-6/window.webp'),
-  lemonade: require('../../assets/lessons/1-2-6/lemonade.webp'),
-  tracks: require('../../assets/lessons/1-2-6/tracks.webp'),
-  iron: require('../../assets/lessons/1-2-6/iron.webp'),
-  dress: require('../../assets/lessons/1-2-6/dress.webp'),
-  bench: require('../../assets/lessons/1-2-6/bench.webp'),
-  plainring: require('../../assets/lessons/1-2-6/plainring.webp'),
-  diamondring: require('../../assets/lessons/1-2-6/diamondring.webp'),
-  recap: require('../../assets/lessons/1-2-6/recap.webp'),
-  clipboard: require('../../assets/lessons/1-2-6/clipboard.webp'),
+  doorlogs: remoteArt('1-2-6/doorlogs.webp'),
+  gold: remoteArt('1-2-6/gold.webp'),
+  potter: remoteArt('1-2-6/potter.webp'),
+  sources: remoteArt('1-2-6/sources.webp'),
+  window: remoteArt('1-2-6/window.webp'),
+  lemonade: remoteArt('1-2-6/lemonade.webp'),
+  tracks: remoteArt('1-2-6/tracks.webp'),
+  iron: remoteArt('1-2-6/iron.webp'),
+  dress: remoteArt('1-2-6/dress.webp'),
+  bench: remoteArt('1-2-6/bench.webp'),
+  plainring: remoteArt('1-2-6/plainring.webp'),
+  diamondring: remoteArt('1-2-6/diamondring.webp'),
+  recap: remoteArt('1-2-6/recap.webp'),
+  clipboard: remoteArt('1-2-6/clipboard.webp'),
 } satisfies Record<string, ImageSource>;
 type Art126 = keyof typeof ART_126;
 
 const ART_127 = {
-  toothbrush: require('../../assets/lessons/1-2-7/toothbrush.webp'),
-  postman: require('../../assets/lessons/1-2-7/postman.webp'),
-  busstop: require('../../assets/lessons/1-2-7/busstop.webp'),
-  sunflower: require('../../assets/lessons/1-2-7/sunflower.webp'),
-  classroom: require('../../assets/lessons/1-2-7/classroom.webp'),
-  postoffice: require('../../assets/lessons/1-2-7/postoffice.webp'),
-  icecream: require('../../assets/lessons/1-2-7/icecream.webp'),
-  brother: require('../../assets/lessons/1-2-7/brother.webp'),
-  medal: require('../../assets/lessons/1-2-7/medal.webp'),
-  teacup: require('../../assets/lessons/1-2-7/teacup.webp'),
-  schoolbus: require('../../assets/lessons/1-2-7/schoolbus.webp'),
-  houseboat: require('../../assets/lessons/1-2-7/houseboat.webp'),
-  boathouse: require('../../assets/lessons/1-2-7/boathouse.webp'),
-  recap: require('../../assets/lessons/1-2-7/recap.webp'),
-  clipboard: require('../../assets/lessons/1-2-7/clipboard.webp'),
+  toothbrush: remoteArt('1-2-7/toothbrush.webp'),
+  postman: remoteArt('1-2-7/postman.webp'),
+  busstop: remoteArt('1-2-7/busstop.webp'),
+  sunflower: remoteArt('1-2-7/sunflower.webp'),
+  classroom: remoteArt('1-2-7/classroom.webp'),
+  postoffice: remoteArt('1-2-7/postoffice.webp'),
+  icecream: remoteArt('1-2-7/icecream.webp'),
+  brother: remoteArt('1-2-7/brother.webp'),
+  medal: remoteArt('1-2-7/medal.webp'),
+  teacup: remoteArt('1-2-7/teacup.webp'),
+  schoolbus: remoteArt('1-2-7/schoolbus.webp'),
+  houseboat: remoteArt('1-2-7/houseboat.webp'),
+  boathouse: remoteArt('1-2-7/boathouse.webp'),
+  recap: remoteArt('1-2-7/recap.webp'),
+  clipboard: remoteArt('1-2-7/clipboard.webp'),
 } satisfies Record<string, ImageSource>;
 type Art127 = keyof typeof ART_127;
 
 const ART_128 = {
-  stars: require('../../assets/lessons/1-2-8/stars.webp'),
-  parrot: require('../../assets/lessons/1-2-8/parrot.webp'),
-  girl: require('../../assets/lessons/1-2-8/girl.webp'),
-  parrots: require('../../assets/lessons/1-2-8/parrots.webp'),
-  sisters: require('../../assets/lessons/1-2-8/sisters.webp'),
-  cake: require('../../assets/lessons/1-2-8/cake.webp'),
-  beans: require('../../assets/lessons/1-2-8/beans.webp'),
-  bus: require('../../assets/lessons/1-2-8/bus.webp'),
-  painter: require('../../assets/lessons/1-2-8/painter.webp'),
-  glasses: require('../../assets/lessons/1-2-8/glasses.webp'),
-  scissors: require('../../assets/lessons/1-2-8/scissors.webp'),
-  jeans: require('../../assets/lessons/1-2-8/jeans.webp'),
-  shorts: require('../../assets/lessons/1-2-8/shorts.webp'),
-  news: require('../../assets/lessons/1-2-8/news.webp'),
-  maths: require('../../assets/lessons/1-2-8/maths.webp'),
-  recap: require('../../assets/lessons/1-2-8/recap.webp'),
-  clipboard: require('../../assets/lessons/1-2-8/clipboard.webp'),
+  stars: remoteArt('1-2-8/stars.webp'),
+  parrot: remoteArt('1-2-8/parrot.webp'),
+  girl: remoteArt('1-2-8/girl.webp'),
+  parrots: remoteArt('1-2-8/parrots.webp'),
+  sisters: remoteArt('1-2-8/sisters.webp'),
+  cake: remoteArt('1-2-8/cake.webp'),
+  beans: remoteArt('1-2-8/beans.webp'),
+  bus: remoteArt('1-2-8/bus.webp'),
+  painter: remoteArt('1-2-8/painter.webp'),
+  glasses: remoteArt('1-2-8/glasses.webp'),
+  scissors: remoteArt('1-2-8/scissors.webp'),
+  jeans: remoteArt('1-2-8/jeans.webp'),
+  shorts: remoteArt('1-2-8/shorts.webp'),
+  news: remoteArt('1-2-8/news.webp'),
+  maths: remoteArt('1-2-8/maths.webp'),
+  recap: remoteArt('1-2-8/recap.webp'),
+  clipboard: remoteArt('1-2-8/clipboard.webp'),
 } satisfies Record<string, ImageSource>;
 type Art128 = keyof typeof ART_128;
 
 const ART_129 = {
-  kids: require('../../assets/lessons/1-2-9/kids.webp'),
-  kites: require('../../assets/lessons/1-2-9/kites.webp'),
-  gate: require('../../assets/lessons/1-2-9/gate.webp'),
-  dishes: require('../../assets/lessons/1-2-9/dishes.webp'),
-  fox: require('../../assets/lessons/1-2-9/fox.webp'),
-  monkey: require('../../assets/lessons/1-2-9/monkey.webp'),
-  leaves: require('../../assets/lessons/1-2-9/leaves.webp'),
-  knife: require('../../assets/lessons/1-2-9/knife.webp'),
-  produce: require('../../assets/lessons/1-2-9/produce.webp'),
-  camera: require('../../assets/lessons/1-2-9/camera.webp'),
-  geese: require('../../assets/lessons/1-2-9/geese.webp'),
-  oxen: require('../../assets/lessons/1-2-9/oxen.webp'),
-  sheep: require('../../assets/lessons/1-2-9/sheep.webp'),
-  busstop: require('../../assets/lessons/1-2-9/busstop.webp'),
-  boy: require('../../assets/lessons/1-2-9/boy.webp'),
-  children: require('../../assets/lessons/1-2-9/children.webp'),
+  kids: remoteArt('1-2-9/kids.webp'),
+  kites: remoteArt('1-2-9/kites.webp'),
+  gate: remoteArt('1-2-9/gate.webp'),
+  dishes: remoteArt('1-2-9/dishes.webp'),
+  fox: remoteArt('1-2-9/fox.webp'),
+  monkey: remoteArt('1-2-9/monkey.webp'),
+  leaves: remoteArt('1-2-9/leaves.webp'),
+  knife: remoteArt('1-2-9/knife.webp'),
+  produce: remoteArt('1-2-9/produce.webp'),
+  camera: remoteArt('1-2-9/camera.webp'),
+  geese: remoteArt('1-2-9/geese.webp'),
+  oxen: remoteArt('1-2-9/oxen.webp'),
+  sheep: remoteArt('1-2-9/sheep.webp'),
+  busstop: remoteArt('1-2-9/busstop.webp'),
+  boy: remoteArt('1-2-9/boy.webp'),
+  children: remoteArt('1-2-9/children.webp'),
 } satisfies Record<string, ImageSource>;
 type Art129 = keyof typeof ART_129;
 
 const ART_1210 = {
-  classroom: require('../../assets/lessons/1-2-10/classroom.webp'),
-  genders: require('../../assets/lessons/1-2-10/genders.webp'),
-  kite: require('../../assets/lessons/1-2-10/kite.webp'),
-  royals: require('../../assets/lessons/1-2-10/royals.webp'),
-  prince: require('../../assets/lessons/1-2-10/prince.webp'),
-  hens: require('../../assets/lessons/1-2-10/hens.webp'),
-  people: require('../../assets/lessons/1-2-10/people.webp'),
-  fireman: require('../../assets/lessons/1-2-10/fireman.webp'),
-  firefighter: require('../../assets/lessons/1-2-10/firefighter.webp'),
-  recap: require('../../assets/lessons/1-2-10/recap.webp'),
+  classroom: remoteArt('1-2-10/classroom.webp'),
+  genders: remoteArt('1-2-10/genders.webp'),
+  kite: remoteArt('1-2-10/kite.webp'),
+  royals: remoteArt('1-2-10/royals.webp'),
+  prince: remoteArt('1-2-10/prince.webp'),
+  hens: remoteArt('1-2-10/hens.webp'),
+  people: remoteArt('1-2-10/people.webp'),
+  fireman: remoteArt('1-2-10/fireman.webp'),
+  firefighter: remoteArt('1-2-10/firefighter.webp'),
+  recap: remoteArt('1-2-10/recap.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1210 = keyof typeof ART_1210;
 
 const ART_1211 = {
-  bicycle: require('../../assets/lessons/1-2-11/bicycle.webp'),
-  clinic: require('../../assets/lessons/1-2-11/clinic.webp'),
-  dog: require('../../assets/lessons/1-2-11/dog.webp'),
-  giraffe: require('../../assets/lessons/1-2-11/giraffe.webp'),
-  hostel: require('../../assets/lessons/1-2-11/hostel.webp'),
-  shirt: require('../../assets/lessons/1-2-11/shirt.webp'),
-  park: require('../../assets/lessons/1-2-11/park.webp'),
-  trophy: require('../../assets/lessons/1-2-11/trophy.webp'),
-  james: require('../../assets/lessons/1-2-11/james.webp'),
-  house: require('../../assets/lessons/1-2-11/house.webp'),
-  phones: require('../../assets/lessons/1-2-11/phones.webp'),
-  doormountain: require('../../assets/lessons/1-2-11/doormountain.webp'),
-  cats: require('../../assets/lessons/1-2-11/cats.webp'),
-  catbowl: require('../../assets/lessons/1-2-11/catbowl.webp'),
+  bicycle: remoteArt('1-2-11/bicycle.webp'),
+  clinic: remoteArt('1-2-11/clinic.webp'),
+  dog: remoteArt('1-2-11/dog.webp'),
+  giraffe: remoteArt('1-2-11/giraffe.webp'),
+  hostel: remoteArt('1-2-11/hostel.webp'),
+  shirt: remoteArt('1-2-11/shirt.webp'),
+  park: remoteArt('1-2-11/park.webp'),
+  trophy: remoteArt('1-2-11/trophy.webp'),
+  james: remoteArt('1-2-11/james.webp'),
+  house: remoteArt('1-2-11/house.webp'),
+  phones: remoteArt('1-2-11/phones.webp'),
+  doormountain: remoteArt('1-2-11/doormountain.webp'),
+  cats: remoteArt('1-2-11/cats.webp'),
+  catbowl: remoteArt('1-2-11/catbowl.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1211 = keyof typeof ART_1211;
 
 const ART_1212 = {
-  boyblocks: require('../../assets/lessons/1-2-12/boyblocks.webp'),
-  invitation: require('../../assets/lessons/1-2-12/invitation.webp'),
-  family: require('../../assets/lessons/1-2-12/family.webp'),
-  calmgirl: require('../../assets/lessons/1-2-12/calmgirl.webp'),
-  fireplace: require('../../assets/lessons/1-2-12/fireplace.webp'),
-  people: require('../../assets/lessons/1-2-12/people.webp'),
-  street: require('../../assets/lessons/1-2-12/street.webp'),
-  notepad: require('../../assets/lessons/1-2-12/notepad.webp'),
-  recap: require('../../assets/lessons/1-2-12/recap.webp'),
-  clipboard: require('../../assets/lessons/1-2-12/clipboard.webp'),
+  boyblocks: remoteArt('1-2-12/boyblocks.webp'),
+  invitation: remoteArt('1-2-12/invitation.webp'),
+  family: remoteArt('1-2-12/family.webp'),
+  calmgirl: remoteArt('1-2-12/calmgirl.webp'),
+  fireplace: remoteArt('1-2-12/fireplace.webp'),
+  people: remoteArt('1-2-12/people.webp'),
+  street: remoteArt('1-2-12/street.webp'),
+  notepad: remoteArt('1-2-12/notepad.webp'),
+  recap: remoteArt('1-2-12/recap.webp'),
+  clipboard: remoteArt('1-2-12/clipboard.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1212 = keyof typeof ART_1212;
 
 const ART_1213 = {
-  goalie: require('../../assets/lessons/1-2-13/goalie.webp'),
-  grandpa: require('../../assets/lessons/1-2-13/grandpa.webp'),
-  chef: require('../../assets/lessons/1-2-13/chef.webp'),
-  doormat: require('../../assets/lessons/1-2-13/doormat.webp'),
-  cyclists: require('../../assets/lessons/1-2-13/cyclists.webp'),
-  lawyer: require('../../assets/lessons/1-2-13/lawyer.webp'),
-  coach: require('../../assets/lessons/1-2-13/coach.webp'),
-  kitten: require('../../assets/lessons/1-2-13/kitten.webp'),
-  zoya: require('../../assets/lessons/1-2-13/zoya.webp'),
-  mrsrao: require('../../assets/lessons/1-2-13/mrsrao.webp'),
-  kabir: require('../../assets/lessons/1-2-13/kabir.webp'),
-  girl: require('../../assets/lessons/1-2-13/girl.webp'),
-  books: require('../../assets/lessons/1-2-13/books.webp'),
+  goalie: remoteArt('1-2-13/goalie.webp'),
+  grandpa: remoteArt('1-2-13/grandpa.webp'),
+  chef: remoteArt('1-2-13/chef.webp'),
+  doormat: remoteArt('1-2-13/doormat.webp'),
+  cyclists: remoteArt('1-2-13/cyclists.webp'),
+  lawyer: remoteArt('1-2-13/lawyer.webp'),
+  coach: remoteArt('1-2-13/coach.webp'),
+  kitten: remoteArt('1-2-13/kitten.webp'),
+  zoya: remoteArt('1-2-13/zoya.webp'),
+  mrsrao: remoteArt('1-2-13/mrsrao.webp'),
+  kabir: remoteArt('1-2-13/kabir.webp'),
+  girl: remoteArt('1-2-13/girl.webp'),
+  books: remoteArt('1-2-13/books.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1213 = keyof typeof ART_1213;
 
 const ART_1214 = {
-  girl: require('../../assets/lessons/1-2-14/girl.webp'),
-  guide: require('../../assets/lessons/1-2-14/guide.webp'),
-  girls: require('../../assets/lessons/1-2-14/girls.webp'),
-  puddle: require('../../assets/lessons/1-2-14/puddle.webp'),
-  friends: require('../../assets/lessons/1-2-14/friends.webp'),
-  scissors: require('../../assets/lessons/1-2-14/scissors.webp'),
-  bananas: require('../../assets/lessons/1-2-14/bananas.webp'),
-  cars: require('../../assets/lessons/1-2-14/cars.webp'),
-  taj: require('../../assets/lessons/1-2-14/taj.webp'),
-  winkgirl: require('../../assets/lessons/1-2-14/winkgirl.webp'),
+  girl: remoteArt('1-2-14/girl.webp'),
+  guide: remoteArt('1-2-14/guide.webp'),
+  girls: remoteArt('1-2-14/girls.webp'),
+  puddle: remoteArt('1-2-14/puddle.webp'),
+  friends: remoteArt('1-2-14/friends.webp'),
+  scissors: remoteArt('1-2-14/scissors.webp'),
+  bananas: remoteArt('1-2-14/bananas.webp'),
+  cars: remoteArt('1-2-14/cars.webp'),
+  taj: remoteArt('1-2-14/taj.webp'),
+  winkgirl: remoteArt('1-2-14/winkgirl.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1214 = keyof typeof ART_1214;
 
 const ART_131 = {
-  kiran: require('../../assets/lessons/1-3-1/kiran.webp'),
-  parcel: require('../../assets/lessons/1-3-1/parcel.webp'),
-  antecedents: require('../../assets/lessons/1-3-1/antecedents.webp'),
-  umbrella: require('../../assets/lessons/1-3-1/umbrella.webp'),
-  ishita: require('../../assets/lessons/1-3-1/ishita.webp'),
-  pencil: require('../../assets/lessons/1-3-1/pencil.webp'),
+  kiran: remoteArt('1-3-1/kiran.webp'),
+  parcel: remoteArt('1-3-1/parcel.webp'),
+  antecedents: remoteArt('1-3-1/antecedents.webp'),
+  umbrella: remoteArt('1-3-1/umbrella.webp'),
+  ishita: remoteArt('1-3-1/ishita.webp'),
+  pencil: remoteArt('1-3-1/pencil.webp'),
 } satisfies Record<string, ImageSource>;
 type Art131 = keyof typeof ART_131;
 
 const ART_132 = {
-  crowd: require('../../assets/lessons/1-3-2/crowd.webp'),
-  persons: require('../../assets/lessons/1-3-2/persons.webp'),
-  train: require('../../assets/lessons/1-3-2/train.webp'),
-  painter: require('../../assets/lessons/1-3-2/painter.webp'),
-  coach: require('../../assets/lessons/1-3-2/coach.webp'),
-  ferry: require('../../assets/lessons/1-3-2/ferry.webp'),
-  pushing: require('../../assets/lessons/1-3-2/pushing.webp'),
-  bumped: require('../../assets/lessons/1-3-2/bumped.webp'),
-  walkers: require('../../assets/lessons/1-3-2/walkers.webp'),
-  sofa: require('../../assets/lessons/1-3-2/sofa.webp'),
-  nani: require('../../assets/lessons/1-3-2/nani.webp'),
-  tulips: require('../../assets/lessons/1-3-2/tulips.webp'),
-  librarian: require('../../assets/lessons/1-3-2/librarian.webp'),
-  trophy: require('../../assets/lessons/1-3-2/trophy.webp'),
-  clipboard: require('../../assets/lessons/1-3-2/clipboard.webp'),
+  crowd: remoteArt('1-3-2/crowd.webp'),
+  persons: remoteArt('1-3-2/persons.webp'),
+  train: remoteArt('1-3-2/train.webp'),
+  painter: remoteArt('1-3-2/painter.webp'),
+  coach: remoteArt('1-3-2/coach.webp'),
+  ferry: remoteArt('1-3-2/ferry.webp'),
+  pushing: remoteArt('1-3-2/pushing.webp'),
+  bumped: remoteArt('1-3-2/bumped.webp'),
+  walkers: remoteArt('1-3-2/walkers.webp'),
+  sofa: remoteArt('1-3-2/sofa.webp'),
+  nani: remoteArt('1-3-2/nani.webp'),
+  tulips: remoteArt('1-3-2/tulips.webp'),
+  librarian: remoteArt('1-3-2/librarian.webp'),
+  trophy: remoteArt('1-3-2/trophy.webp'),
+  clipboard: remoteArt('1-3-2/clipboard.webp'),
 } satisfies Record<string, ImageSource>;
 type Art132 = keyof typeof ART_132;
 
 const ART_133 = {
-  towels: require('../../assets/lessons/1-3-3/towels.webp'),
-  owners: require('../../assets/lessons/1-3-3/owners.webp'),
-  easels: require('../../assets/lessons/1-3-3/easels.webp'),
-  whose: require('../../assets/lessons/1-3-3/whose.webp'),
-  nosign: require('../../assets/lessons/1-3-3/nosign.webp'),
-  pizza: require('../../assets/lessons/1-3-3/pizza.webp'),
-  bees: require('../../assets/lessons/1-3-3/bees.webp'),
+  towels: remoteArt('1-3-3/towels.webp'),
+  owners: remoteArt('1-3-3/owners.webp'),
+  easels: remoteArt('1-3-3/easels.webp'),
+  whose: remoteArt('1-3-3/whose.webp'),
+  nosign: remoteArt('1-3-3/nosign.webp'),
+  pizza: remoteArt('1-3-3/pizza.webp'),
+  bees: remoteArt('1-3-3/bees.webp'),
 } satisfies Record<string, ImageSource>;
 type Art133 = keyof typeof ART_133;
 
 const ART_134 = {
-  kitchen: require('../../assets/lessons/1-3-4/kitchen.webp'),
-  pointer: require('../../assets/lessons/1-3-4/pointer.webp'),
-  folder: require('../../assets/lessons/1-3-4/folder.webp'),
-  bags: require('../../assets/lessons/1-3-4/bags.webp'),
-  yellow: require('../../assets/lessons/1-3-4/yellow.webp'),
-  pink: require('../../assets/lessons/1-3-4/pink.webp'),
-  raj: require('../../assets/lessons/1-3-4/raj.webp'),
-  meera: require('../../assets/lessons/1-3-4/meera.webp'),
-  tortoise: require('../../assets/lessons/1-3-4/tortoise.webp'),
+  kitchen: remoteArt('1-3-4/kitchen.webp'),
+  pointer: remoteArt('1-3-4/pointer.webp'),
+  folder: remoteArt('1-3-4/folder.webp'),
+  bags: remoteArt('1-3-4/bags.webp'),
+  yellow: remoteArt('1-3-4/yellow.webp'),
+  pink: remoteArt('1-3-4/pink.webp'),
+  raj: remoteArt('1-3-4/raj.webp'),
+  meera: remoteArt('1-3-4/meera.webp'),
+  tortoise: remoteArt('1-3-4/tortoise.webp'),
 } satisfies Record<string, ImageSource>;
 type Art134 = keyof typeof ART_134;
 
 const ART_135 = {
-  mirror: require('../../assets/lessons/1-3-5/mirror.webp'),
-  kitten: require('../../assets/lessons/1-3-5/kitten.webp'),
-  family: require('../../assets/lessons/1-3-5/family.webp'),
-  blamed: require('../../assets/lessons/1-3-5/blamed.webp'),
-  blamedself: require('../../assets/lessons/1-3-5/blamedself.webp'),
-  party: require('../../assets/lessons/1-3-5/party.webp'),
-  shed: require('../../assets/lessons/1-3-5/shed.webp'),
+  mirror: remoteArt('1-3-5/mirror.webp'),
+  kitten: remoteArt('1-3-5/kitten.webp'),
+  family: remoteArt('1-3-5/family.webp'),
+  blamed: remoteArt('1-3-5/blamed.webp'),
+  blamedself: remoteArt('1-3-5/blamedself.webp'),
+  party: remoteArt('1-3-5/party.webp'),
+  shed: remoteArt('1-3-5/shed.webp'),
 } satisfies Record<string, ImageSource>;
 type Art135 = keyof typeof ART_135;
 
 const ART_136 = {
-  chef: require('../../assets/lessons/1-3-6/chef.webp'),
-  mayor: require('../../assets/lessons/1-3-6/mayor.webp'),
-  hut: require('../../assets/lessons/1-3-6/hut.webp'),
-  baker: require('../../assets/lessons/1-3-6/baker.webp'),
-  bike: require('../../assets/lessons/1-3-6/bike.webp'),
-  guitar: require('../../assets/lessons/1-3-6/guitar.webp'),
-  teacher: require('../../assets/lessons/1-3-6/teacher.webp'),
-  singers: require('../../assets/lessons/1-3-6/singers.webp'),
+  chef: remoteArt('1-3-6/chef.webp'),
+  mayor: remoteArt('1-3-6/mayor.webp'),
+  hut: remoteArt('1-3-6/hut.webp'),
+  baker: remoteArt('1-3-6/baker.webp'),
+  bike: remoteArt('1-3-6/bike.webp'),
+  guitar: remoteArt('1-3-6/guitar.webp'),
+  teacher: remoteArt('1-3-6/teacher.webp'),
+  singers: remoteArt('1-3-6/singers.webp'),
 } satisfies Record<string, ImageSource>;
 type Art136 = keyof typeof ART_136;
 
 const ART_137 = {
-  dish: require('../../assets/lessons/1-3-7/dish.webp'),
-  distance: require('../../assets/lessons/1-3-7/distance.webp'),
-  park: require('../../assets/lessons/1-3-7/park.webp'),
-  keys: require('../../assets/lessons/1-3-7/keys.webp'),
-  hawk: require('../../assets/lessons/1-3-7/hawk.webp'),
-  mangoes: require('../../assets/lessons/1-3-7/mangoes.webp'),
-  box: require('../../assets/lessons/1-3-7/box.webp'),
-  boxnoun: require('../../assets/lessons/1-3-7/boxnoun.webp'),
-  boys: require('../../assets/lessons/1-3-7/boys.webp'),
+  dish: remoteArt('1-3-7/dish.webp'),
+  distance: remoteArt('1-3-7/distance.webp'),
+  park: remoteArt('1-3-7/park.webp'),
+  keys: remoteArt('1-3-7/keys.webp'),
+  hawk: remoteArt('1-3-7/hawk.webp'),
+  mangoes: remoteArt('1-3-7/mangoes.webp'),
+  box: remoteArt('1-3-7/box.webp'),
+  boxnoun: remoteArt('1-3-7/boxnoun.webp'),
+  boys: remoteArt('1-3-7/boys.webp'),
 } satisfies Record<string, ImageSource>;
 type Art137 = keyof typeof ART_137;
 
 const ART_138 = {
-  gate: require('../../assets/lessons/1-3-8/gate.webp'),
-  goal: require('../../assets/lessons/1-3-8/goal.webp'),
-  committee: require('../../assets/lessons/1-3-8/committee.webp'),
-  whose: require('../../assets/lessons/1-3-8/whose.webp'),
-  basket: require('../../assets/lessons/1-3-8/basket.webp'),
-  drinks: require('../../assets/lessons/1-3-8/drinks.webp'),
-  paintings: require('../../assets/lessons/1-3-8/paintings.webp'),
+  gate: remoteArt('1-3-8/gate.webp'),
+  goal: remoteArt('1-3-8/goal.webp'),
+  committee: remoteArt('1-3-8/committee.webp'),
+  whose: remoteArt('1-3-8/whose.webp'),
+  basket: remoteArt('1-3-8/basket.webp'),
+  drinks: remoteArt('1-3-8/drinks.webp'),
+  paintings: remoteArt('1-3-8/paintings.webp'),
 } satisfies Record<string, ImageSource>;
 type Art138 = keyof typeof ART_138;
 
 const ART_139 = {
-  bee: require('../../assets/lessons/1-3-9/bee.webp'),
-  dentist: require('../../assets/lessons/1-3-9/dentist.webp'),
-  singer: require('../../assets/lessons/1-3-9/singer.webp'),
-  bus: require('../../assets/lessons/1-3-9/bus.webp'),
-  pie: require('../../assets/lessons/1-3-9/pie.webp'),
-  dog: require('../../assets/lessons/1-3-9/dog.webp'),
-  tree: require('../../assets/lessons/1-3-9/tree.webp'),
-  asker: require('../../assets/lessons/1-3-9/asker.webp'),
-  artist: require('../../assets/lessons/1-3-9/artist.webp'),
+  bee: remoteArt('1-3-9/bee.webp'),
+  dentist: remoteArt('1-3-9/dentist.webp'),
+  singer: remoteArt('1-3-9/singer.webp'),
+  bus: remoteArt('1-3-9/bus.webp'),
+  pie: remoteArt('1-3-9/pie.webp'),
+  dog: remoteArt('1-3-9/dog.webp'),
+  tree: remoteArt('1-3-9/tree.webp'),
+  asker: remoteArt('1-3-9/asker.webp'),
+  artist: remoteArt('1-3-9/artist.webp'),
 } satisfies Record<string, ImageSource>;
 type Art139 = keyof typeof ART_139;
 
 const ART_1310 = {
-  wonder: require('../../assets/lessons/1-3-10/wonder.webp'),
-  kinds: require('../../assets/lessons/1-3-10/kinds.webp'),
-  juice: require('../../assets/lessons/1-3-10/juice.webp'),
-  drawer: require('../../assets/lessons/1-3-10/drawer.webp'),
-  nothing: require('../../assets/lessons/1-3-10/nothing.webp'),
-  cheer: require('../../assets/lessons/1-3-10/cheer.webp'),
-  apples: require('../../assets/lessons/1-3-10/apples.webp'),
+  wonder: remoteArt('1-3-10/wonder.webp'),
+  kinds: remoteArt('1-3-10/kinds.webp'),
+  juice: remoteArt('1-3-10/juice.webp'),
+  drawer: remoteArt('1-3-10/drawer.webp'),
+  nothing: remoteArt('1-3-10/nothing.webp'),
+  cheer: remoteArt('1-3-10/cheer.webp'),
+  apples: remoteArt('1-3-10/apples.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1310 = keyof typeof ART_1310;
 
 const ART_1311 = {
-  cousins: require('../../assets/lessons/1-3-11/cousins.webp'),
-  chutney: require('../../assets/lessons/1-3-11/chutney.webp'),
-  pens: require('../../assets/lessons/1-3-11/pens.webp'),
-  raincoats: require('../../assets/lessons/1-3-11/raincoats.webp'),
-  parcels: require('../../assets/lessons/1-3-11/parcels.webp'),
-  samosa: require('../../assets/lessons/1-3-11/samosa.webp'),
-  thumbs: require('../../assets/lessons/1-3-11/thumbs.webp'),
-  roads: require('../../assets/lessons/1-3-11/roads.webp'),
+  cousins: remoteArt('1-3-11/cousins.webp'),
+  chutney: remoteArt('1-3-11/chutney.webp'),
+  pens: remoteArt('1-3-11/pens.webp'),
+  raincoats: remoteArt('1-3-11/raincoats.webp'),
+  parcels: remoteArt('1-3-11/parcels.webp'),
+  samosa: remoteArt('1-3-11/samosa.webp'),
+  thumbs: remoteArt('1-3-11/thumbs.webp'),
+  roads: remoteArt('1-3-11/roads.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1311 = keyof typeof ART_1311;
 
 const ART_1312 = {
-  wave: require('../../assets/lessons/1-3-12/wave.webp'),
-  puppies: require('../../assets/lessons/1-3-12/puppies.webp'),
-  team: require('../../assets/lessons/1-3-12/team.webp'),
-  twins: require('../../assets/lessons/1-3-12/twins.webp'),
-  blameother: require('../../assets/lessons/1-3-12/blameother.webp'),
-  blameself: require('../../assets/lessons/1-3-12/blameself.webp'),
+  wave: remoteArt('1-3-12/wave.webp'),
+  puppies: remoteArt('1-3-12/puppies.webp'),
+  team: remoteArt('1-3-12/team.webp'),
+  twins: remoteArt('1-3-12/twins.webp'),
+  blameother: remoteArt('1-3-12/blameother.webp'),
+  blameself: remoteArt('1-3-12/blameself.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1312 = keyof typeof ART_1312;
 
 const ART_1313 = {
-  bakery: require('../../assets/lessons/1-3-13/bakery.webp'),
-  watch: require('../../assets/lessons/1-3-13/watch.webp'),
-  sandals: require('../../assets/lessons/1-3-13/sandals.webp'),
-  relatives: require('../../assets/lessons/1-3-13/relatives.webp'),
-  meena: require('../../assets/lessons/1-3-13/meena.webp'),
-  door: require('../../assets/lessons/1-3-13/door.webp'),
-  lunch: require('../../assets/lessons/1-3-13/lunch.webp'),
-  committee: require('../../assets/lessons/1-3-13/committee.webp'),
-  team: require('../../assets/lessons/1-3-13/team.webp'),
+  bakery: remoteArt('1-3-13/bakery.webp'),
+  watch: remoteArt('1-3-13/watch.webp'),
+  sandals: remoteArt('1-3-13/sandals.webp'),
+  relatives: remoteArt('1-3-13/relatives.webp'),
+  meena: remoteArt('1-3-13/meena.webp'),
+  door: remoteArt('1-3-13/door.webp'),
+  lunch: remoteArt('1-3-13/lunch.webp'),
+  committee: remoteArt('1-3-13/committee.webp'),
+  team: remoteArt('1-3-13/team.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1313 = keyof typeof ART_1313;
 
 const ART_1314 = {
-  boys: require('../../assets/lessons/1-3-14/boys.webp'),
-  cooks: require('../../assets/lessons/1-3-14/cooks.webp'),
-  chase: require('../../assets/lessons/1-3-14/chase.webp'),
-  news: require('../../assets/lessons/1-3-14/news.webp'),
-  weather: require('../../assets/lessons/1-3-14/weather.webp'),
-  museum: require('../../assets/lessons/1-3-14/museum.webp'),
+  boys: remoteArt('1-3-14/boys.webp'),
+  cooks: remoteArt('1-3-14/cooks.webp'),
+  chase: remoteArt('1-3-14/chase.webp'),
+  news: remoteArt('1-3-14/news.webp'),
+  weather: remoteArt('1-3-14/weather.webp'),
+  museum: remoteArt('1-3-14/museum.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1314 = keyof typeof ART_1314;
 
 const ART_1315 = {
-  magnifier: require('../../assets/lessons/1-3-15/magnifier.webp'),
-  stadium: require('../../assets/lessons/1-3-15/stadium.webp'),
-  whisper: require('../../assets/lessons/1-3-15/whisper.webp'),
-  parrot: require('../../assets/lessons/1-3-15/parrot.webp'),
-  boats: require('../../assets/lessons/1-3-15/boats.webp'),
-  books: require('../../assets/lessons/1-3-15/books.webp'),
-  door: require('../../assets/lessons/1-3-15/door.webp'),
-  sitar: require('../../assets/lessons/1-3-15/sitar.webp'),
+  magnifier: remoteArt('1-3-15/magnifier.webp'),
+  stadium: remoteArt('1-3-15/stadium.webp'),
+  whisper: remoteArt('1-3-15/whisper.webp'),
+  parrot: remoteArt('1-3-15/parrot.webp'),
+  boats: remoteArt('1-3-15/boats.webp'),
+  books: remoteArt('1-3-15/books.webp'),
+  door: remoteArt('1-3-15/door.webp'),
+  sitar: remoteArt('1-3-15/sitar.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1315 = keyof typeof ART_1315;
 
 const ART_141 = {
-  squirrel: require('../../assets/lessons/1-4-1/squirrel.webp'),
-  questions: require('../../assets/lessons/1-4-1/questions.webp'),
-  doorstep: require('../../assets/lessons/1-4-1/doorstep.webp'),
-  pencils: require('../../assets/lessons/1-4-1/pencils.webp'),
-  pencil: require('../../assets/lessons/1-4-1/pencil.webp'),
-  gate: require('../../assets/lessons/1-4-1/gate.webp'),
-  tree: require('../../assets/lessons/1-4-1/tree.webp'),
+  squirrel: remoteArt('1-4-1/squirrel.webp'),
+  questions: remoteArt('1-4-1/questions.webp'),
+  doorstep: remoteArt('1-4-1/doorstep.webp'),
+  pencils: remoteArt('1-4-1/pencils.webp'),
+  pencil: remoteArt('1-4-1/pencil.webp'),
+  gate: remoteArt('1-4-1/gate.webp'),
+  tree: remoteArt('1-4-1/tree.webp'),
 } satisfies Record<string, ImageSource>;
 type Art141 = keyof typeof ART_141;
 
 const ART_142 = {
-  rainbow: require('../../assets/lessons/1-4-2/rainbow.webp'),
-  kitten: require('../../assets/lessons/1-4-2/kitten.webp'),
-  mango: require('../../assets/lessons/1-4-2/mango.webp'),
-  pilot: require('../../assets/lessons/1-4-2/pilot.webp'),
-  tulsi: require('../../assets/lessons/1-4-2/tulsi.webp'),
+  rainbow: remoteArt('1-4-2/rainbow.webp'),
+  kitten: remoteArt('1-4-2/kitten.webp'),
+  mango: remoteArt('1-4-2/mango.webp'),
+  pilot: remoteArt('1-4-2/pilot.webp'),
+  tulsi: remoteArt('1-4-2/tulsi.webp'),
 } satisfies Record<string, ImageSource>;
 type Art142 = keyof typeof ART_142;
 
 const ART_143 = {
-  oranges: require('../../assets/lessons/1-4-3/oranges.webp'),
-  earring: require('../../assets/lessons/1-4-3/earring.webp'),
-  lizard: require('../../assets/lessons/1-4-3/lizard.webp'),
-  ferry: require('../../assets/lessons/1-4-3/ferry.webp'),
-  shopkeeper: require('../../assets/lessons/1-4-3/shopkeeper.webp'),
-  uniform: require('../../assets/lessons/1-4-3/uniform.webp'),
-  oneway: require('../../assets/lessons/1-4-3/oneway.webp'),
-  xray: require('../../assets/lessons/1-4-3/xray.webp'),
-  bicycle: require('../../assets/lessons/1-4-3/bicycle.webp'),
-  apple: require('../../assets/lessons/1-4-3/apple.webp'),
+  oranges: remoteArt('1-4-3/oranges.webp'),
+  earring: remoteArt('1-4-3/earring.webp'),
+  lizard: remoteArt('1-4-3/lizard.webp'),
+  ferry: remoteArt('1-4-3/ferry.webp'),
+  shopkeeper: remoteArt('1-4-3/shopkeeper.webp'),
+  uniform: remoteArt('1-4-3/uniform.webp'),
+  oneway: remoteArt('1-4-3/oneway.webp'),
+  xray: remoteArt('1-4-3/xray.webp'),
+  bicycle: remoteArt('1-4-3/bicycle.webp'),
+  apple: remoteArt('1-4-3/apple.webp'),
 } satisfies Record<string, ImageSource>;
 type Art143 = keyof typeof ART_143;
 
 const ART_144 = {
-  plant: require('../../assets/lessons/1-4-4/plant.webp'),
-  notebook: require('../../assets/lessons/1-4-4/notebook.webp'),
-  fan: require('../../assets/lessons/1-4-4/fan.webp'),
-  moon: require('../../assets/lessons/1-4-4/moon.webp'),
-  bag: require('../../assets/lessons/1-4-4/bag.webp'),
-  biscuits: require('../../assets/lessons/1-4-4/biscuits.webp'),
-  water: require('../../assets/lessons/1-4-4/water.webp'),
+  plant: remoteArt('1-4-4/plant.webp'),
+  notebook: remoteArt('1-4-4/notebook.webp'),
+  fan: remoteArt('1-4-4/fan.webp'),
+  moon: remoteArt('1-4-4/moon.webp'),
+  bag: remoteArt('1-4-4/bag.webp'),
+  biscuits: remoteArt('1-4-4/biscuits.webp'),
+  water: remoteArt('1-4-4/water.webp'),
 } satisfies Record<string, ImageSource>;
 type Art144 = keyof typeof ART_144;
 
 const ART_145 = {
-  puppets: require('../../assets/lessons/1-4-5/puppets.webp'),
-  mangoes: require('../../assets/lessons/1-4-5/mangoes.webp'),
-  honey: require('../../assets/lessons/1-4-5/honey.webp'),
-  travel: require('../../assets/lessons/1-4-5/travel.webp'),
-  school: require('../../assets/lessons/1-4-5/school.webp'),
+  puppets: remoteArt('1-4-5/puppets.webp'),
+  mangoes: remoteArt('1-4-5/mangoes.webp'),
+  honey: remoteArt('1-4-5/honey.webp'),
+  travel: remoteArt('1-4-5/travel.webp'),
+  school: remoteArt('1-4-5/school.webp'),
 } satisfies Record<string, ImageSource>;
 type Art145 = keyof typeof ART_145;
 
 const ART_146 = {
-  bees: require('../../assets/lessons/1-4-6/bees.webp'),
-  night: require('../../assets/lessons/1-4-6/night.webp'),
-  temple: require('../../assets/lessons/1-4-6/temple.webp'),
-  field: require('../../assets/lessons/1-4-6/field.webp'),
-  burnt: require('../../assets/lessons/1-4-6/burnt.webp'),
-  koala: require('../../assets/lessons/1-4-6/koala.webp'),
+  bees: remoteArt('1-4-6/bees.webp'),
+  night: remoteArt('1-4-6/night.webp'),
+  temple: remoteArt('1-4-6/temple.webp'),
+  field: remoteArt('1-4-6/field.webp'),
+  burnt: remoteArt('1-4-6/burnt.webp'),
+  koala: remoteArt('1-4-6/koala.webp'),
 } satisfies Record<string, ImageSource>;
 type Art146 = keyof typeof ART_146;
 
 const ART_147 = {
-  umbrella: require('../../assets/lessons/1-4-7/umbrella.webp'),
-  scooter: require('../../assets/lessons/1-4-7/scooter.webp'),
-  box: require('../../assets/lessons/1-4-7/box.webp'),
-  guavas: require('../../assets/lessons/1-4-7/guavas.webp'),
-  newspaper: require('../../assets/lessons/1-4-7/newspaper.webp'),
-  paper: require('../../assets/lessons/1-4-7/paper.webp'),
+  umbrella: remoteArt('1-4-7/umbrella.webp'),
+  scooter: remoteArt('1-4-7/scooter.webp'),
+  box: remoteArt('1-4-7/box.webp'),
+  guavas: remoteArt('1-4-7/guavas.webp'),
+  newspaper: remoteArt('1-4-7/newspaper.webp'),
+  paper: remoteArt('1-4-7/paper.webp'),
 } satisfies Record<string, ImageSource>;
 type Art147 = keyof typeof ART_147;
 
 const ART_148 = {
-  ganga: require('../../assets/lessons/1-4-8/ganga.webp'),
-  everest: require('../../assets/lessons/1-4-8/everest.webp'),
-  water: require('../../assets/lessons/1-4-8/water.webp'),
-  islands: require('../../assets/lessons/1-4-8/islands.webp'),
-  countries: require('../../assets/lessons/1-4-8/countries.webp'),
-  fort: require('../../assets/lessons/1-4-8/fort.webp'),
+  ganga: remoteArt('1-4-8/ganga.webp'),
+  everest: remoteArt('1-4-8/everest.webp'),
+  water: remoteArt('1-4-8/water.webp'),
+  islands: remoteArt('1-4-8/islands.webp'),
+  countries: remoteArt('1-4-8/countries.webp'),
+  fort: remoteArt('1-4-8/fort.webp'),
 } satisfies Record<string, ImageSource>;
 type Art148 = keyof typeof ART_148;
 
 const ART_149 = {
-  jackets: require('../../assets/lessons/1-4-9/jackets.webp'),
-  marbles: require('../../assets/lessons/1-4-9/marbles.webp'),
-  milk: require('../../assets/lessons/1-4-9/milk.webp'),
-  time: require('../../assets/lessons/1-4-9/time.webp'),
-  beach: require('../../assets/lessons/1-4-9/beach.webp'),
-  mangoes: require('../../assets/lessons/1-4-9/mangoes.webp'),
-  school: require('../../assets/lessons/1-4-9/school.webp'),
+  jackets: remoteArt('1-4-9/jackets.webp'),
+  marbles: remoteArt('1-4-9/marbles.webp'),
+  milk: remoteArt('1-4-9/milk.webp'),
+  time: remoteArt('1-4-9/time.webp'),
+  beach: remoteArt('1-4-9/beach.webp'),
+  mangoes: remoteArt('1-4-9/mangoes.webp'),
+  school: remoteArt('1-4-9/school.webp'),
 } satisfies Record<string, ImageSource>;
 type Art149 = keyof typeof ART_149;
 
 const ART_1410 = {
-  kite: require('../../assets/lessons/1-4-10/kite.webp'),
-  umbrella: require('../../assets/lessons/1-4-10/umbrella.webp'),
-  friends: require('../../assets/lessons/1-4-10/friends.webp'),
-  twins: require('../../assets/lessons/1-4-10/twins.webp'),
-  shoes: require('../../assets/lessons/1-4-10/shoes.webp'),
+  kite: remoteArt('1-4-10/kite.webp'),
+  umbrella: remoteArt('1-4-10/umbrella.webp'),
+  friends: remoteArt('1-4-10/friends.webp'),
+  twins: remoteArt('1-4-10/twins.webp'),
+  shoes: remoteArt('1-4-10/shoes.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1410 = keyof typeof ART_1410;
 
 const ART_1411 = {
-  tickets: require('../../assets/lessons/1-4-11/tickets.webp'),
-  cousins: require('../../assets/lessons/1-4-11/cousins.webp'),
-  petrol: require('../../assets/lessons/1-4-11/petrol.webp'),
-  afew: require('../../assets/lessons/1-4-11/afew.webp'),
-  few: require('../../assets/lessons/1-4-11/few.webp'),
-  rice: require('../../assets/lessons/1-4-11/rice.webp'),
-  cloud: require('../../assets/lessons/1-4-11/cloud.webp'),
-  homework: require('../../assets/lessons/1-4-11/homework.webp'),
+  tickets: remoteArt('1-4-11/tickets.webp'),
+  cousins: remoteArt('1-4-11/cousins.webp'),
+  petrol: remoteArt('1-4-11/petrol.webp'),
+  afew: remoteArt('1-4-11/afew.webp'),
+  few: remoteArt('1-4-11/few.webp'),
+  rice: remoteArt('1-4-11/rice.webp'),
+  cloud: remoteArt('1-4-11/cloud.webp'),
+  homework: remoteArt('1-4-11/homework.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1411 = keyof typeof ART_1411;
 
 const ART_1413 = {
-  kittens: require('../../assets/lessons/1-4-13/kittens.webp'),
-  balcony: require('../../assets/lessons/1-4-13/balcony.webp'),
-  saplings: require('../../assets/lessons/1-4-13/saplings.webp'),
-  hall: require('../../assets/lessons/1-4-13/hall.webp'),
-  school: require('../../assets/lessons/1-4-13/school.webp'),
-  book: require('../../assets/lessons/1-4-13/book.webp'),
-  sets: require('../../assets/lessons/1-4-13/sets.webp'),
+  kittens: remoteArt('1-4-13/kittens.webp'),
+  balcony: remoteArt('1-4-13/balcony.webp'),
+  saplings: remoteArt('1-4-13/saplings.webp'),
+  hall: remoteArt('1-4-13/hall.webp'),
+  school: remoteArt('1-4-13/school.webp'),
+  book: remoteArt('1-4-13/book.webp'),
+  sets: remoteArt('1-4-13/sets.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1413 = keyof typeof ART_1413;
 
 const ART_1414 = {
-  bus: require('../../assets/lessons/1-4-14/bus.webp'),
-  kurta: require('../../assets/lessons/1-4-14/kurta.webp'),
-  thinker: require('../../assets/lessons/1-4-14/thinker.webp'),
+  bus: remoteArt('1-4-14/bus.webp'),
+  kurta: remoteArt('1-4-14/kurta.webp'),
+  thinker: remoteArt('1-4-14/thinker.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1414 = keyof typeof ART_1414;
 
 const ART_1415 = {
-  samosa: require('../../assets/lessons/1-4-15/samosa.webp'),
-  others: require('../../assets/lessons/1-4-15/others.webp'),
-  queue: require('../../assets/lessons/1-4-15/queue.webp'),
-  hilltop: require('../../assets/lessons/1-4-15/hilltop.webp'),
-  teams: require('../../assets/lessons/1-4-15/teams.webp'),
-  museum: require('../../assets/lessons/1-4-15/museum.webp'),
-  whole: require('../../assets/lessons/1-4-15/whole.webp'),
-  all: require('../../assets/lessons/1-4-15/all.webp'),
+  samosa: remoteArt('1-4-15/samosa.webp'),
+  others: remoteArt('1-4-15/others.webp'),
+  queue: remoteArt('1-4-15/queue.webp'),
+  hilltop: remoteArt('1-4-15/hilltop.webp'),
+  teams: remoteArt('1-4-15/teams.webp'),
+  museum: remoteArt('1-4-15/museum.webp'),
+  whole: remoteArt('1-4-15/whole.webp'),
+  all: remoteArt('1-4-15/all.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1415 = keyof typeof ART_1415;
 
 const ART_1416 = {
-  tabla: require('../../assets/lessons/1-4-16/tabla.webp'),
-  slots: require('../../assets/lessons/1-4-16/slots.webp'),
-  kittens: require('../../assets/lessons/1-4-16/kittens.webp'),
-  mangoes: require('../../assets/lessons/1-4-16/mangoes.webp'),
-  cake: require('../../assets/lessons/1-4-16/cake.webp'),
-  puzzle: require('../../assets/lessons/1-4-16/puzzle.webp'),
+  tabla: remoteArt('1-4-16/tabla.webp'),
+  slots: remoteArt('1-4-16/slots.webp'),
+  kittens: remoteArt('1-4-16/kittens.webp'),
+  mangoes: remoteArt('1-4-16/mangoes.webp'),
+  cake: remoteArt('1-4-16/cake.webp'),
+  puzzle: remoteArt('1-4-16/puzzle.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1416 = keyof typeof ART_1416;
 
 const ART_151 = {
-  kitten: require('../../assets/lessons/1-5-1/kitten.webp'),
-  words: require('../../assets/lessons/1-5-1/words.webp'),
-  rasam: require('../../assets/lessons/1-5-1/rasam.webp'),
-  grandpa: require('../../assets/lessons/1-5-1/grandpa.webp'),
-  owls: require('../../assets/lessons/1-5-1/owls.webp'),
+  kitten: remoteArt('1-5-1/kitten.webp'),
+  words: remoteArt('1-5-1/words.webp'),
+  rasam: remoteArt('1-5-1/rasam.webp'),
+  grandpa: remoteArt('1-5-1/grandpa.webp'),
+  owls: remoteArt('1-5-1/owls.webp'),
 } satisfies Record<string, ImageSource>;
 type Art151 = keyof typeof ART_151;
 
 const ART_152 = {
-  parrot: require('../../assets/lessons/1-5-2/parrot.webp'),
-  opinion: require('../../assets/lessons/1-5-2/opinion.webp'),
-  fact: require('../../assets/lessons/1-5-2/fact.webp'),
-  stream: require('../../assets/lessons/1-5-2/stream.webp'),
-  biryani: require('../../assets/lessons/1-5-2/biryani.webp'),
+  parrot: remoteArt('1-5-2/parrot.webp'),
+  opinion: remoteArt('1-5-2/opinion.webp'),
+  fact: remoteArt('1-5-2/fact.webp'),
+  stream: remoteArt('1-5-2/stream.webp'),
+  biryani: remoteArt('1-5-2/biryani.webp'),
 } satisfies Record<string, ImageSource>;
 type Art152 = keyof typeof ART_152;
 
 const ART_153 = {
-  kites: require('../../assets/lessons/1-5-3/kites.webp'),
-  guavas: require('../../assets/lessons/1-5-3/guavas.webp'),
-  ripe: require('../../assets/lessons/1-5-3/ripe.webp'),
-  several: require('../../assets/lessons/1-5-3/several.webp'),
-  tiffin: require('../../assets/lessons/1-5-3/tiffin.webp'),
+  kites: remoteArt('1-5-3/kites.webp'),
+  guavas: remoteArt('1-5-3/guavas.webp'),
+  ripe: remoteArt('1-5-3/ripe.webp'),
+  several: remoteArt('1-5-3/several.webp'),
+  tiffin: remoteArt('1-5-3/tiffin.webp'),
 } satisfies Record<string, ImageSource>;
 type Art153 = keyof typeof ART_153;
 
 const ART_159 = {
-  fair: require('../../assets/lessons/1-5-9/fair.webp'),
-  cooking: require('../../assets/lessons/1-5-9/cooking.webp'),
-  wedding: require('../../assets/lessons/1-5-9/wedding.webp'),
-  shawls: require('../../assets/lessons/1-5-9/shawls.webp'),
-  tea: require('../../assets/lessons/1-5-9/tea.webp'),
+  fair: remoteArt('1-5-9/fair.webp'),
+  cooking: remoteArt('1-5-9/cooking.webp'),
+  wedding: remoteArt('1-5-9/wedding.webp'),
+  shawls: remoteArt('1-5-9/shawls.webp'),
+  tea: remoteArt('1-5-9/tea.webp'),
 } satisfies Record<string, ImageSource>;
 type Art159 = keyof typeof ART_159;
 
 const ART_1510 = {
-  author: require('../../assets/lessons/1-5-10/author.webp'),
-  curly: require('../../assets/lessons/1-5-10/curly.webp'),
-  tent: require('../../assets/lessons/1-5-10/tent.webp'),
-  path: require('../../assets/lessons/1-5-10/path.webp'),
-  girl: require('../../assets/lessons/1-5-10/girl.webp'),
-  boy: require('../../assets/lessons/1-5-10/boy.webp'),
+  author: remoteArt('1-5-10/author.webp'),
+  curly: remoteArt('1-5-10/curly.webp'),
+  tent: remoteArt('1-5-10/tent.webp'),
+  path: remoteArt('1-5-10/path.webp'),
+  girl: remoteArt('1-5-10/girl.webp'),
+  boy: remoteArt('1-5-10/boy.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1510 = keyof typeof ART_1510;
 
 const ART_1511 = {
-  stadium: require('../../assets/lessons/1-5-11/stadium.webp'),
-  puppets: require('../../assets/lessons/1-5-11/puppets.webp'),
-  audience: require('../../assets/lessons/1-5-11/audience.webp'),
-  speech: require('../../assets/lessons/1-5-11/speech.webp'),
-  sleepy: require('../../assets/lessons/1-5-11/sleepy.webp'),
-  tree: require('../../assets/lessons/1-5-11/tree.webp'),
-  peas: require('../../assets/lessons/1-5-11/peas.webp'),
+  stadium: remoteArt('1-5-11/stadium.webp'),
+  puppets: remoteArt('1-5-11/puppets.webp'),
+  audience: remoteArt('1-5-11/audience.webp'),
+  speech: remoteArt('1-5-11/speech.webp'),
+  sleepy: remoteArt('1-5-11/sleepy.webp'),
+  tree: remoteArt('1-5-11/tree.webp'),
+  peas: remoteArt('1-5-11/peas.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1511 = keyof typeof ART_1511;
 
 const ART_1512 = {
-  kitten: require('../../assets/lessons/1-5-12/kitten.webp'),
-  beach: require('../../assets/lessons/1-5-12/beach.webp'),
-  dal: require('../../assets/lessons/1-5-12/dal.webp'),
-  baby: require('../../assets/lessons/1-5-12/baby.webp'),
-  gate: require('../../assets/lessons/1-5-12/gate.webp'),
+  kitten: remoteArt('1-5-12/kitten.webp'),
+  beach: remoteArt('1-5-12/beach.webp'),
+  dal: remoteArt('1-5-12/dal.webp'),
+  baby: remoteArt('1-5-12/baby.webp'),
+  gate: remoteArt('1-5-12/gate.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1512 = keyof typeof ART_1512;
 
 const ART_1513 = {
-  dupatta: require('../../assets/lessons/1-5-13/dupatta.webp'),
-  pebble: require('../../assets/lessons/1-5-13/pebble.webp'),
-  car: require('../../assets/lessons/1-5-13/car.webp'),
-  spicy: require('../../assets/lessons/1-5-13/spicy.webp'),
+  dupatta: remoteArt('1-5-13/dupatta.webp'),
+  pebble: remoteArt('1-5-13/pebble.webp'),
+  car: remoteArt('1-5-13/car.webp'),
+  spicy: remoteArt('1-5-13/spicy.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1513 = keyof typeof ART_1513;
 
 const ART_1514 = {
-  thunder: require('../../assets/lessons/1-5-14/thunder.webp'),
-  rose: require('../../assets/lessons/1-5-14/rose.webp'),
-  chess: require('../../assets/lessons/1-5-14/chess.webp'),
-  angry: require('../../assets/lessons/1-5-14/angry.webp'),
-  vase: require('../../assets/lessons/1-5-14/vase.webp'),
-  coins: require('../../assets/lessons/1-5-14/coins.webp'),
+  thunder: remoteArt('1-5-14/thunder.webp'),
+  rose: remoteArt('1-5-14/rose.webp'),
+  chess: remoteArt('1-5-14/chess.webp'),
+  angry: remoteArt('1-5-14/angry.webp'),
+  vase: remoteArt('1-5-14/vase.webp'),
+  coins: remoteArt('1-5-14/coins.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1514 = keyof typeof ART_1514;
 
 const ART_1515 = {
-  kites: require('../../assets/lessons/1-5-15/kites.webp'),
-  puppy: require('../../assets/lessons/1-5-15/puppy.webp'),
-  kitten: require('../../assets/lessons/1-5-15/kitten.webp'),
-  sun: require('../../assets/lessons/1-5-15/sun.webp'),
-  star: require('../../assets/lessons/1-5-15/star.webp'),
-  opposites: require('../../assets/lessons/1-5-15/opposites.webp'),
+  kites: remoteArt('1-5-15/kites.webp'),
+  puppy: remoteArt('1-5-15/puppy.webp'),
+  kitten: remoteArt('1-5-15/kitten.webp'),
+  sun: remoteArt('1-5-15/sun.webp'),
+  star: remoteArt('1-5-15/star.webp'),
+  opposites: remoteArt('1-5-15/opposites.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1515 = keyof typeof ART_1515;
 
 const ART_1516 = {
-  writer: require('../../assets/lessons/1-5-16/writer.webp'),
-  apples: require('../../assets/lessons/1-5-16/apples.webp'),
-  boy: require('../../assets/lessons/1-5-16/boy.webp'),
-  momos: require('../../assets/lessons/1-5-16/momos.webp'),
-  cinema: require('../../assets/lessons/1-5-16/cinema.webp'),
-  painting: require('../../assets/lessons/1-5-16/painting.webp'),
-  bucket: require('../../assets/lessons/1-5-16/bucket.webp'),
-  baby: require('../../assets/lessons/1-5-16/baby.webp'),
+  writer: remoteArt('1-5-16/writer.webp'),
+  apples: remoteArt('1-5-16/apples.webp'),
+  boy: remoteArt('1-5-16/boy.webp'),
+  momos: remoteArt('1-5-16/momos.webp'),
+  cinema: remoteArt('1-5-16/cinema.webp'),
+  painting: remoteArt('1-5-16/painting.webp'),
+  bucket: remoteArt('1-5-16/bucket.webp'),
+  baby: remoteArt('1-5-16/baby.webp'),
 } satisfies Record<string, ImageSource>;
 type Art1516 = keyof typeof ART_1516;
 
 const ART_211 = {
-  ferry: require('../../assets/lessons/2-1-1/ferry.webp'),
-  kites: require('../../assets/lessons/2-1-1/kites.webp'),
-  grandma: require('../../assets/lessons/2-1-1/grandma.webp'),
-  firefighter: require('../../assets/lessons/2-1-1/firefighter.webp'),
-  giggle: require('../../assets/lessons/2-1-1/giggle.webp'),
+  ferry: remoteArt('2-1-1/ferry.webp'),
+  kites: remoteArt('2-1-1/kites.webp'),
+  grandma: remoteArt('2-1-1/grandma.webp'),
+  firefighter: remoteArt('2-1-1/firefighter.webp'),
+  giggle: remoteArt('2-1-1/giggle.webp'),
 } satisfies Record<string, ImageSource>;
 type Art211 = keyof typeof ART_211;
 
 const ART_212 = {
-  painting: require('../../assets/lessons/2-1-2/painting.webp'),
-  chef: require('../../assets/lessons/2-1-2/chef.webp'),
-  cousins: require('../../assets/lessons/2-1-2/cousins.webp'),
-  helpers: require('../../assets/lessons/2-1-2/helpers.webp'),
-  mangoes: require('../../assets/lessons/2-1-2/mangoes.webp'),
-  homework: require('../../assets/lessons/2-1-2/homework.webp'),
-  tortoise: require('../../assets/lessons/2-1-2/tortoise.webp'),
+  painting: remoteArt('2-1-2/painting.webp'),
+  chef: remoteArt('2-1-2/chef.webp'),
+  cousins: remoteArt('2-1-2/cousins.webp'),
+  helpers: remoteArt('2-1-2/helpers.webp'),
+  mangoes: remoteArt('2-1-2/mangoes.webp'),
+  homework: remoteArt('2-1-2/homework.webp'),
+  tortoise: remoteArt('2-1-2/tortoise.webp'),
 } satisfies Record<string, ImageSource>;
 type Art212 = keyof typeof ART_212;
 
 const ART_213 = {
-  swing: require('../../assets/lessons/2-1-3/swing.webp'),
-  goalkeeper: require('../../assets/lessons/2-1-3/goalkeeper.webp'),
-  choir: require('../../assets/lessons/2-1-3/choir.webp'),
-  honey: require('../../assets/lessons/2-1-3/honey.webp'),
-  ghost: require('../../assets/lessons/2-1-3/ghost.webp'),
-  orchestra: require('../../assets/lessons/2-1-3/orchestra.webp'),
+  swing: remoteArt('2-1-3/swing.webp'),
+  goalkeeper: remoteArt('2-1-3/goalkeeper.webp'),
+  choir: remoteArt('2-1-3/choir.webp'),
+  honey: remoteArt('2-1-3/honey.webp'),
+  ghost: remoteArt('2-1-3/ghost.webp'),
+  orchestra: remoteArt('2-1-3/orchestra.webp'),
 } satisfies Record<string, ImageSource>;
 type Art213 = keyof typeof ART_213;
 
 const ART_214 = {
-  teacher: require('../../assets/lessons/2-1-4/teacher.webp'),
-  puppy: require('../../assets/lessons/2-1-4/puppy.webp'),
-  idea: require('../../assets/lessons/2-1-4/idea.webp'),
-  milk: require('../../assets/lessons/2-1-4/milk.webp'),
-  taller: require('../../assets/lessons/2-1-4/taller.webp'),
-  curry: require('../../assets/lessons/2-1-4/curry.webp'),
-  dad: require('../../assets/lessons/2-1-4/dad.webp'),
+  teacher: remoteArt('2-1-4/teacher.webp'),
+  puppy: remoteArt('2-1-4/puppy.webp'),
+  idea: remoteArt('2-1-4/idea.webp'),
+  milk: remoteArt('2-1-4/milk.webp'),
+  taller: remoteArt('2-1-4/taller.webp'),
+  curry: remoteArt('2-1-4/curry.webp'),
+  dad: remoteArt('2-1-4/dad.webp'),
 } satisfies Record<string, ImageSource>;
 type Art214 = keyof typeof ART_214;
 
 const ART_215 = {
-  kite: require('../../assets/lessons/2-1-5/kite.webp'),
-  cat: require('../../assets/lessons/2-1-5/cat.webp'),
-  coach: require('../../assets/lessons/2-1-5/coach.webp'),
-  train: require('../../assets/lessons/2-1-5/train.webp'),
-  hall: require('../../assets/lessons/2-1-5/hall.webp'),
-  comic: require('../../assets/lessons/2-1-5/comic.webp'),
-  room: require('../../assets/lessons/2-1-5/room.webp'),
+  kite: remoteArt('2-1-5/kite.webp'),
+  cat: remoteArt('2-1-5/cat.webp'),
+  coach: remoteArt('2-1-5/coach.webp'),
+  train: remoteArt('2-1-5/train.webp'),
+  hall: remoteArt('2-1-5/hall.webp'),
+  comic: remoteArt('2-1-5/comic.webp'),
+  room: remoteArt('2-1-5/room.webp'),
 } satisfies Record<string, ImageSource>;
 type Art215 = keyof typeof ART_215;
 
 const ART_216 = {
-  swimmer: require('../../assets/lessons/2-1-6/swimmer.webp'),
-  stones: require('../../assets/lessons/2-1-6/stones.webp'),
-  clock: require('../../assets/lessons/2-1-6/clock.webp'),
-  bus: require('../../assets/lessons/2-1-6/bus.webp'),
-  choir: require('../../assets/lessons/2-1-6/choir.webp'),
-  marigolds: require('../../assets/lessons/2-1-6/marigolds.webp'),
+  swimmer: remoteArt('2-1-6/swimmer.webp'),
+  stones: remoteArt('2-1-6/stones.webp'),
+  clock: remoteArt('2-1-6/clock.webp'),
+  bus: remoteArt('2-1-6/bus.webp'),
+  choir: remoteArt('2-1-6/choir.webp'),
+  marigolds: remoteArt('2-1-6/marigolds.webp'),
 } satisfies Record<string, ImageSource>;
 type Art216 = keyof typeof ART_216;
 
 const ART_217 = {
-  mural: require('../../assets/lessons/2-1-7/mural.webp'),
-  bike: require('../../assets/lessons/2-1-7/bike.webp'),
-  pune: require('../../assets/lessons/2-1-7/pune.webp'),
-  lake: require('../../assets/lessons/2-1-7/lake.webp'),
-  sings: require('../../assets/lessons/2-1-7/sings.webp'),
-  choir: require('../../assets/lessons/2-1-7/choir.webp'),
+  mural: remoteArt('2-1-7/mural.webp'),
+  bike: remoteArt('2-1-7/bike.webp'),
+  pune: remoteArt('2-1-7/pune.webp'),
+  lake: remoteArt('2-1-7/lake.webp'),
+  sings: remoteArt('2-1-7/sings.webp'),
+  choir: remoteArt('2-1-7/choir.webp'),
 } satisfies Record<string, ImageSource>;
 type Art217 = keyof typeof ART_217;
 
 const ART_218 = {
-  french: require('../../assets/lessons/2-1-8/french.webp'),
-  pencil: require('../../assets/lessons/2-1-8/pencil.webp'),
-  tea: require('../../assets/lessons/2-1-8/tea.webp'),
-  garden: require('../../assets/lessons/2-1-8/garden.webp'),
-  lunch: require('../../assets/lessons/2-1-8/lunch.webp'),
-  idea: require('../../assets/lessons/2-1-8/idea.webp'),
-  grandpa: require('../../assets/lessons/2-1-8/grandpa.webp'),
-  doctor: require('../../assets/lessons/2-1-8/doctor.webp'),
+  french: remoteArt('2-1-8/french.webp'),
+  pencil: remoteArt('2-1-8/pencil.webp'),
+  tea: remoteArt('2-1-8/tea.webp'),
+  garden: remoteArt('2-1-8/garden.webp'),
+  lunch: remoteArt('2-1-8/lunch.webp'),
+  idea: remoteArt('2-1-8/idea.webp'),
+  grandpa: remoteArt('2-1-8/grandpa.webp'),
+  doctor: remoteArt('2-1-8/doctor.webp'),
 } satisfies Record<string, ImageSource>;
 type Art218 = keyof typeof ART_218;
 
 const ART_219 = {
-  jogger: require('../../assets/lessons/2-1-9/jogger.webp'),
-  board: require('../../assets/lessons/2-1-9/board.webp'),
-  clocks: require('../../assets/lessons/2-1-9/clocks.webp'),
-  racket: require('../../assets/lessons/2-1-9/racket.webp'),
-  poems: require('../../assets/lessons/2-1-9/poems.webp'),
+  jogger: remoteArt('2-1-9/jogger.webp'),
+  board: remoteArt('2-1-9/board.webp'),
+  clocks: remoteArt('2-1-9/clocks.webp'),
+  racket: remoteArt('2-1-9/racket.webp'),
+  poems: remoteArt('2-1-9/poems.webp'),
 } satisfies Record<string, ImageSource>;
 type Art219 = keyof typeof ART_219;
 
 const ART_2110 = {
-  fridge: require('../../assets/lessons/2-1-10/fridge.webp'),
-  vase: require('../../assets/lessons/2-1-10/vase.webp'),
-  ferry: require('../../assets/lessons/2-1-10/ferry.webp'),
-  puppy: require('../../assets/lessons/2-1-10/puppy.webp'),
-  wonder: require('../../assets/lessons/2-1-10/wonder.webp'),
-  shelf: require('../../assets/lessons/2-1-10/shelf.webp'),
+  fridge: remoteArt('2-1-10/fridge.webp'),
+  vase: remoteArt('2-1-10/vase.webp'),
+  ferry: remoteArt('2-1-10/ferry.webp'),
+  puppy: remoteArt('2-1-10/puppy.webp'),
+  wonder: remoteArt('2-1-10/wonder.webp'),
+  shelf: remoteArt('2-1-10/shelf.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2110 = keyof typeof ART_2110;
 
 const ART_2111 = {
-  guitar: require('../../assets/lessons/2-1-11/guitar.webp'),
-  storm: require('../../assets/lessons/2-1-11/storm.webp'),
-  vet: require('../../assets/lessons/2-1-11/vet.webp'),
-  packing: require('../../assets/lessons/2-1-11/packing.webp'),
-  quiet: require('../../assets/lessons/2-1-11/quiet.webp'),
-  teacher: require('../../assets/lessons/2-1-11/teacher.webp'),
-  fireworks: require('../../assets/lessons/2-1-11/fireworks.webp'),
-  drizzle: require('../../assets/lessons/2-1-11/drizzle.webp'),
+  guitar: remoteArt('2-1-11/guitar.webp'),
+  storm: remoteArt('2-1-11/storm.webp'),
+  vet: remoteArt('2-1-11/vet.webp'),
+  packing: remoteArt('2-1-11/packing.webp'),
+  quiet: remoteArt('2-1-11/quiet.webp'),
+  teacher: remoteArt('2-1-11/teacher.webp'),
+  fireworks: remoteArt('2-1-11/fireworks.webp'),
+  drizzle: remoteArt('2-1-11/drizzle.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2111 = keyof typeof ART_2111;
 
 const ART_2112 = {
-  puzzle: require('../../assets/lessons/2-1-12/puzzle.webp'),
-  stars: require('../../assets/lessons/2-1-12/stars.webp'),
-  dictionary: require('../../assets/lessons/2-1-12/dictionary.webp'),
-  fan: require('../../assets/lessons/2-1-12/fan.webp'),
-  radio: require('../../assets/lessons/2-1-12/radio.webp'),
+  puzzle: remoteArt('2-1-12/puzzle.webp'),
+  stars: remoteArt('2-1-12/stars.webp'),
+  dictionary: remoteArt('2-1-12/dictionary.webp'),
+  fan: remoteArt('2-1-12/fan.webp'),
+  radio: remoteArt('2-1-12/radio.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2112 = keyof typeof ART_2112;
 
 const ART_2113 = {
-  umbrella: require('../../assets/lessons/2-1-13/umbrella.webp'),
-  borrow: require('../../assets/lessons/2-1-13/borrow.webp'),
-  lend: require('../../assets/lessons/2-1-13/lend.webp'),
-  bring: require('../../assets/lessons/2-1-13/bring.webp'),
-  take: require('../../assets/lessons/2-1-13/take.webp'),
-  tell: require('../../assets/lessons/2-1-13/tell.webp'),
-  said: require('../../assets/lessons/2-1-13/said.webp'),
-  makedo: require('../../assets/lessons/2-1-13/makedo.webp'),
-  thunder: require('../../assets/lessons/2-1-13/thunder.webp'),
-  rainbow: require('../../assets/lessons/2-1-13/rainbow.webp'),
-  cat: require('../../assets/lessons/2-1-13/cat.webp'),
-  plates: require('../../assets/lessons/2-1-13/plates.webp'),
+  umbrella: remoteArt('2-1-13/umbrella.webp'),
+  borrow: remoteArt('2-1-13/borrow.webp'),
+  lend: remoteArt('2-1-13/lend.webp'),
+  bring: remoteArt('2-1-13/bring.webp'),
+  take: remoteArt('2-1-13/take.webp'),
+  tell: remoteArt('2-1-13/tell.webp'),
+  said: remoteArt('2-1-13/said.webp'),
+  makedo: remoteArt('2-1-13/makedo.webp'),
+  thunder: remoteArt('2-1-13/thunder.webp'),
+  rainbow: remoteArt('2-1-13/rainbow.webp'),
+  cat: remoteArt('2-1-13/cat.webp'),
+  plates: remoteArt('2-1-13/plates.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2113 = keyof typeof ART_2113;
 
 const ART_2114 = {
-  magnifier: require('../../assets/lessons/2-1-14/magnifier.webp'),
-  tall: require('../../assets/lessons/2-1-14/tall.webp'),
-  guavas: require('../../assets/lessons/2-1-14/guavas.webp'),
-  bookfair: require('../../assets/lessons/2-1-14/bookfair.webp'),
-  riddle: require('../../assets/lessons/2-1-14/riddle.webp'),
-  laptop: require('../../assets/lessons/2-1-14/laptop.webp'),
-  trip: require('../../assets/lessons/2-1-14/trip.webp'),
-  tv: require('../../assets/lessons/2-1-14/tv.webp'),
-  reader: require('../../assets/lessons/2-1-14/reader.webp'),
+  magnifier: remoteArt('2-1-14/magnifier.webp'),
+  tall: remoteArt('2-1-14/tall.webp'),
+  guavas: remoteArt('2-1-14/guavas.webp'),
+  bookfair: remoteArt('2-1-14/bookfair.webp'),
+  riddle: remoteArt('2-1-14/riddle.webp'),
+  laptop: remoteArt('2-1-14/laptop.webp'),
+  trip: remoteArt('2-1-14/trip.webp'),
+  tv: remoteArt('2-1-14/tv.webp'),
+  reader: remoteArt('2-1-14/reader.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2114 = keyof typeof ART_2114;
 
 const ART_221 = {
-  baby: require('../../assets/lessons/2-2-1/baby.webp'),
-  rain: require('../../assets/lessons/2-2-1/rain.webp'),
-  clock: require('../../assets/lessons/2-2-1/clock.webp'),
-  meena: require('../../assets/lessons/2-2-1/meena.webp'),
-  sunday: require('../../assets/lessons/2-2-1/sunday.webp'),
-  map: require('../../assets/lessons/2-2-1/map.webp'),
+  baby: remoteArt('2-2-1/baby.webp'),
+  rain: remoteArt('2-2-1/rain.webp'),
+  clock: remoteArt('2-2-1/clock.webp'),
+  meena: remoteArt('2-2-1/meena.webp'),
+  sunday: remoteArt('2-2-1/sunday.webp'),
+  map: remoteArt('2-2-1/map.webp'),
 } satisfies Record<string, ImageSource>;
 type Art221 = keyof typeof ART_221;
 
 const ART_222 = {
-  nurse: require('../../assets/lessons/2-2-2/nurse.webp'),
-  drawings: require('../../assets/lessons/2-2-2/drawings.webp'),
-  feelings: require('../../assets/lessons/2-2-2/feelings.webp'),
-  writer: require('../../assets/lessons/2-2-2/writer.webp'),
+  nurse: remoteArt('2-2-2/nurse.webp'),
+  drawings: remoteArt('2-2-2/drawings.webp'),
+  feelings: remoteArt('2-2-2/feelings.webp'),
+  writer: remoteArt('2-2-2/writer.webp'),
 } satisfies Record<string, ImageSource>;
 type Art222 = keyof typeof ART_222;
 
 const ART_223 = {
-  plumber: require('../../assets/lessons/2-2-3/plumber.webp'),
-  cousins: require('../../assets/lessons/2-2-3/cousins.webp'),
-  seller: require('../../assets/lessons/2-2-3/seller.webp'),
-  bus: require('../../assets/lessons/2-2-3/bus.webp'),
-  job: require('../../assets/lessons/2-2-3/job.webp'),
+  plumber: remoteArt('2-2-3/plumber.webp'),
+  cousins: remoteArt('2-2-3/cousins.webp'),
+  seller: remoteArt('2-2-3/seller.webp'),
+  bus: remoteArt('2-2-3/bus.webp'),
+  job: remoteArt('2-2-3/job.webp'),
 } satisfies Record<string, ImageSource>;
 type Art223 = keyof typeof ART_223;
 
 const ART_224 = {
-  twins: require('../../assets/lessons/2-2-4/twins.webp'),
-  home: require('../../assets/lessons/2-2-4/home.webp'),
-  back: require('../../assets/lessons/2-2-4/back.webp'),
-  lift: require('../../assets/lessons/2-2-4/lift.webp'),
-  keys: require('../../assets/lessons/2-2-4/keys.webp'),
-  balloons: require('../../assets/lessons/2-2-4/balloons.webp'),
-  boxes: require('../../assets/lessons/2-2-4/boxes.webp'),
-  bus: require('../../assets/lessons/2-2-4/bus.webp'),
-  kite: require('../../assets/lessons/2-2-4/kite.webp'),
+  twins: remoteArt('2-2-4/twins.webp'),
+  home: remoteArt('2-2-4/home.webp'),
+  back: remoteArt('2-2-4/back.webp'),
+  lift: remoteArt('2-2-4/lift.webp'),
+  keys: remoteArt('2-2-4/keys.webp'),
+  balloons: remoteArt('2-2-4/balloons.webp'),
+  boxes: remoteArt('2-2-4/boxes.webp'),
+  bus: remoteArt('2-2-4/bus.webp'),
+  kite: remoteArt('2-2-4/kite.webp'),
 } satisfies Record<string, ImageSource>;
 type Art224 = keyof typeof ART_224;
 
 const ART_225 = {
-  grandma: require('../../assets/lessons/2-2-5/grandma.webp'),
-  restaurant: require('../../assets/lessons/2-2-5/restaurant.webp'),
-  dog: require('../../assets/lessons/2-2-5/dog.webp'),
-  lunchbox: require('../../assets/lessons/2-2-5/lunchbox.webp'),
-  library: require('../../assets/lessons/2-2-5/library.webp'),
-  dolphins: require('../../assets/lessons/2-2-5/dolphins.webp'),
-  newspaper: require('../../assets/lessons/2-2-5/newspaper.webp'),
-  easel: require('../../assets/lessons/2-2-5/easel.webp'),
+  grandma: remoteArt('2-2-5/grandma.webp'),
+  restaurant: remoteArt('2-2-5/restaurant.webp'),
+  dog: remoteArt('2-2-5/dog.webp'),
+  lunchbox: remoteArt('2-2-5/lunchbox.webp'),
+  library: remoteArt('2-2-5/library.webp'),
+  dolphins: remoteArt('2-2-5/dolphins.webp'),
+  newspaper: remoteArt('2-2-5/newspaper.webp'),
+  easel: remoteArt('2-2-5/easel.webp'),
 } satisfies Record<string, ImageSource>;
 type Art225 = keyof typeof ART_225;
 
 const ART_226 = {
-  tea: require('../../assets/lessons/2-2-6/tea.webp'),
-  puzzle: require('../../assets/lessons/2-2-6/puzzle.webp'),
-  fan: require('../../assets/lessons/2-2-6/fan.webp'),
-  very: require('../../assets/lessons/2-2-6/very.webp'),
-  too: require('../../assets/lessons/2-2-6/too.webp'),
-  river: require('../../assets/lessons/2-2-6/river.webp'),
-  rope: require('../../assets/lessons/2-2-6/rope.webp'),
-  sunset: require('../../assets/lessons/2-2-6/sunset.webp'),
+  tea: remoteArt('2-2-6/tea.webp'),
+  puzzle: remoteArt('2-2-6/puzzle.webp'),
+  fan: remoteArt('2-2-6/fan.webp'),
+  very: remoteArt('2-2-6/very.webp'),
+  too: remoteArt('2-2-6/too.webp'),
+  river: remoteArt('2-2-6/river.webp'),
+  rope: remoteArt('2-2-6/rope.webp'),
+  sunset: remoteArt('2-2-6/sunset.webp'),
 } satisfies Record<string, ImageSource>;
 type Art226 = keyof typeof ART_226;
 
 const ART_227 = {
-  rain: require('../../assets/lessons/2-2-7/rain.webp'),
-  cricket: require('../../assets/lessons/2-2-7/cricket.webp'),
-  puppet: require('../../assets/lessons/2-2-7/puppet.webp'),
-  chemist: require('../../assets/lessons/2-2-7/chemist.webp'),
-  raju: require('../../assets/lessons/2-2-7/raju.webp'),
-  bakery: require('../../assets/lessons/2-2-7/bakery.webp'),
+  rain: remoteArt('2-2-7/rain.webp'),
+  cricket: remoteArt('2-2-7/cricket.webp'),
+  puppet: remoteArt('2-2-7/puppet.webp'),
+  chemist: remoteArt('2-2-7/chemist.webp'),
+  raju: remoteArt('2-2-7/raju.webp'),
+  bakery: remoteArt('2-2-7/bakery.webp'),
 } satisfies Record<string, ImageSource>;
 type Art227 = keyof typeof ART_227;
 
 const ART_228 = {
-  ferry: require('../../assets/lessons/2-2-8/ferry.webp'),
-  principal: require('../../assets/lessons/2-2-8/principal.webp'),
-  bridge: require('../../assets/lessons/2-2-8/bridge.webp'),
-  asleep: require('../../assets/lessons/2-2-8/asleep.webp'),
-  grandpa: require('../../assets/lessons/2-2-8/grandpa.webp'),
-  teacher: require('../../assets/lessons/2-2-8/teacher.webp'),
-  shop: require('../../assets/lessons/2-2-8/shop.webp'),
-  chennai: require('../../assets/lessons/2-2-8/chennai.webp'),
+  ferry: remoteArt('2-2-8/ferry.webp'),
+  principal: remoteArt('2-2-8/principal.webp'),
+  bridge: remoteArt('2-2-8/bridge.webp'),
+  asleep: remoteArt('2-2-8/asleep.webp'),
+  grandpa: remoteArt('2-2-8/grandpa.webp'),
+  teacher: remoteArt('2-2-8/teacher.webp'),
+  shop: remoteArt('2-2-8/shop.webp'),
+  chennai: remoteArt('2-2-8/chennai.webp'),
 } satisfies Record<string, ImageSource>;
 type Art228 = keyof typeof ART_228;
 
 const ART_229 = {
-  flood: require('../../assets/lessons/2-2-9/flood.webp'),
-  popcorn: require('../../assets/lessons/2-2-9/popcorn.webp'),
-  ferry: require('../../assets/lessons/2-2-9/ferry.webp'),
-  savings: require('../../assets/lessons/2-2-9/savings.webp'),
-  whisper: require('../../assets/lessons/2-2-9/whisper.webp'),
-  purpose: require('../../assets/lessons/2-2-9/purpose.webp'),
-  accident: require('../../assets/lessons/2-2-9/accident.webp'),
-  goalie: require('../../assets/lessons/2-2-9/goalie.webp'),
-  deleted: require('../../assets/lessons/2-2-9/deleted.webp'),
+  flood: remoteArt('2-2-9/flood.webp'),
+  popcorn: remoteArt('2-2-9/popcorn.webp'),
+  ferry: remoteArt('2-2-9/ferry.webp'),
+  savings: remoteArt('2-2-9/savings.webp'),
+  whisper: remoteArt('2-2-9/whisper.webp'),
+  purpose: remoteArt('2-2-9/purpose.webp'),
+  accident: remoteArt('2-2-9/accident.webp'),
+  goalie: remoteArt('2-2-9/goalie.webp'),
+  deleted: remoteArt('2-2-9/deleted.webp'),
 } satisfies Record<string, ImageSource>;
 type Art229 = keyof typeof ART_229;
 
 const ART_2210 = {
-  wonder: require('../../assets/lessons/2-2-10/wonder.webp'),
-  concert: require('../../assets/lessons/2-2-10/concert.webp'),
-  glasses: require('../../assets/lessons/2-2-10/glasses.webp'),
-  pointing: require('../../assets/lessons/2-2-10/pointing.webp'),
-  calendar: require('../../assets/lessons/2-2-10/calendar.webp'),
-  hourglass: require('../../assets/lessons/2-2-10/hourglass.webp'),
+  wonder: remoteArt('2-2-10/wonder.webp'),
+  concert: remoteArt('2-2-10/concert.webp'),
+  glasses: remoteArt('2-2-10/glasses.webp'),
+  pointing: remoteArt('2-2-10/pointing.webp'),
+  calendar: remoteArt('2-2-10/calendar.webp'),
+  hourglass: remoteArt('2-2-10/hourglass.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2210 = keyof typeof ART_2210;
 
 const ART_2211 = {
-  park: require('../../assets/lessons/2-2-11/park.webp'),
-  kochi: require('../../assets/lessons/2-2-11/kochi.webp'),
-  puppy: require('../../assets/lessons/2-2-11/puppy.webp'),
-  lights: require('../../assets/lessons/2-2-11/lights.webp'),
-  asking: require('../../assets/lessons/2-2-11/asking.webp'),
-  village: require('../../assets/lessons/2-2-11/village.webp'),
-  watchshop: require('../../assets/lessons/2-2-11/watchshop.webp'),
-  tin: require('../../assets/lessons/2-2-11/tin.webp'),
-  sunday: require('../../assets/lessons/2-2-11/sunday.webp'),
+  park: remoteArt('2-2-11/park.webp'),
+  kochi: remoteArt('2-2-11/kochi.webp'),
+  puppy: remoteArt('2-2-11/puppy.webp'),
+  lights: remoteArt('2-2-11/lights.webp'),
+  asking: remoteArt('2-2-11/asking.webp'),
+  village: remoteArt('2-2-11/village.webp'),
+  watchshop: remoteArt('2-2-11/watchshop.webp'),
+  tin: remoteArt('2-2-11/tin.webp'),
+  sunday: remoteArt('2-2-11/sunday.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2211 = keyof typeof ART_2211;
 
 const ART_2212 = {
-  teacher: require('../../assets/lessons/2-2-12/teacher.webp'),
-  grandma: require('../../assets/lessons/2-2-12/grandma.webp'),
-  mangoes: require('../../assets/lessons/2-2-12/mangoes.webp'),
-  onlymina: require('../../assets/lessons/2-2-12/onlymina.webp'),
-  onlycake: require('../../assets/lessons/2-2-12/onlycake.webp'),
-  clock: require('../../assets/lessons/2-2-12/clock.webp'),
-  tabla: require('../../assets/lessons/2-2-12/tabla.webp'),
-  karan: require('../../assets/lessons/2-2-12/karan.webp'),
-  sister: require('../../assets/lessons/2-2-12/sister.webp'),
+  teacher: remoteArt('2-2-12/teacher.webp'),
+  grandma: remoteArt('2-2-12/grandma.webp'),
+  mangoes: remoteArt('2-2-12/mangoes.webp'),
+  onlymina: remoteArt('2-2-12/onlymina.webp'),
+  onlycake: remoteArt('2-2-12/onlycake.webp'),
+  clock: remoteArt('2-2-12/clock.webp'),
+  tabla: remoteArt('2-2-12/tabla.webp'),
+  karan: remoteArt('2-2-12/karan.webp'),
+  sister: remoteArt('2-2-12/sister.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2212 = keyof typeof ART_2212;
 
 const ART_2213 = {
-  train: require('../../assets/lessons/2-2-13/train.webp'),
-  fall: require('../../assets/lessons/2-2-13/fall.webp'),
-  trophy: require('../../assets/lessons/2-2-13/trophy.webp'),
-  hopeful: require('../../assets/lessons/2-2-13/hopeful.webp'),
-  puzzle: require('../../assets/lessons/2-2-13/puzzle.webp'),
-  tree: require('../../assets/lessons/2-2-13/tree.webp'),
-  bus: require('../../assets/lessons/2-2-13/bus.webp'),
-  honest: require('../../assets/lessons/2-2-13/honest.webp'),
+  train: remoteArt('2-2-13/train.webp'),
+  fall: remoteArt('2-2-13/fall.webp'),
+  trophy: remoteArt('2-2-13/trophy.webp'),
+  hopeful: remoteArt('2-2-13/hopeful.webp'),
+  puzzle: remoteArt('2-2-13/puzzle.webp'),
+  tree: remoteArt('2-2-13/tree.webp'),
+  bus: remoteArt('2-2-13/bus.webp'),
+  honest: remoteArt('2-2-13/honest.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2213 = keyof typeof ART_2213;
 
 const ART_2214 = {
-  dog: require('../../assets/lessons/2-2-14/dog.webp'),
-  sea: require('../../assets/lessons/2-2-14/sea.webp'),
-  concert: require('../../assets/lessons/2-2-14/concert.webp'),
-  zoo: require('../../assets/lessons/2-2-14/zoo.webp'),
-  anil: require('../../assets/lessons/2-2-14/anil.webp'),
-  door: require('../../assets/lessons/2-2-14/door.webp'),
+  dog: remoteArt('2-2-14/dog.webp'),
+  sea: remoteArt('2-2-14/sea.webp'),
+  concert: remoteArt('2-2-14/concert.webp'),
+  zoo: remoteArt('2-2-14/zoo.webp'),
+  anil: remoteArt('2-2-14/anil.webp'),
+  door: remoteArt('2-2-14/door.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2214 = keyof typeof ART_2214;
 
 const ART_2215 = {
-  music: require('../../assets/lessons/2-2-15/music.webp'),
-  goodplayer: require('../../assets/lessons/2-2-15/goodplayer.webp'),
-  playswell: require('../../assets/lessons/2-2-15/playswell.webp'),
-  grandpa: require('../../assets/lessons/2-2-15/grandpa.webp'),
-  dailywalk: require('../../assets/lessons/2-2-15/dailywalk.webp'),
-  walkdaily: require('../../assets/lessons/2-2-15/walkdaily.webp'),
-  wall: require('../../assets/lessons/2-2-15/wall.webp'),
-  eagle: require('../../assets/lessons/2-2-15/eagle.webp'),
-  radio: require('../../assets/lessons/2-2-15/radio.webp'),
-  shopkeeper: require('../../assets/lessons/2-2-15/shopkeeper.webp'),
+  music: remoteArt('2-2-15/music.webp'),
+  goodplayer: remoteArt('2-2-15/goodplayer.webp'),
+  playswell: remoteArt('2-2-15/playswell.webp'),
+  grandpa: remoteArt('2-2-15/grandpa.webp'),
+  dailywalk: remoteArt('2-2-15/dailywalk.webp'),
+  walkdaily: remoteArt('2-2-15/walkdaily.webp'),
+  wall: remoteArt('2-2-15/wall.webp'),
+  eagle: remoteArt('2-2-15/eagle.webp'),
+  radio: remoteArt('2-2-15/radio.webp'),
+  shopkeeper: remoteArt('2-2-15/shopkeeper.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2215 = keyof typeof ART_2215;
 
 const ART_2216 = {
-  boat: require('../../assets/lessons/2-2-16/boat.webp'),
-  puppy: require('../../assets/lessons/2-2-16/puppy.webp'),
-  car: require('../../assets/lessons/2-2-16/car.webp'),
-  fans: require('../../assets/lessons/2-2-16/fans.webp'),
-  jar: require('../../assets/lessons/2-2-16/jar.webp'),
-  guests: require('../../assets/lessons/2-2-16/guests.webp'),
+  boat: remoteArt('2-2-16/boat.webp'),
+  puppy: remoteArt('2-2-16/puppy.webp'),
+  car: remoteArt('2-2-16/car.webp'),
+  fans: remoteArt('2-2-16/fans.webp'),
+  jar: remoteArt('2-2-16/jar.webp'),
+  guests: remoteArt('2-2-16/guests.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2216 = keyof typeof ART_2216;
 
 const ART_2217 = {
-  pointing: require('../../assets/lessons/2-2-17/pointing.webp'),
-  choir: require('../../assets/lessons/2-2-17/choir.webp'),
-  driving: require('../../assets/lessons/2-2-17/driving.webp'),
-  bakery: require('../../assets/lessons/2-2-17/bakery.webp'),
-  tanvi: require('../../assets/lessons/2-2-17/tanvi.webp'),
-  library: require('../../assets/lessons/2-2-17/library.webp'),
-  sunil: require('../../assets/lessons/2-2-17/sunil.webp'),
-  party: require('../../assets/lessons/2-2-17/party.webp'),
+  pointing: remoteArt('2-2-17/pointing.webp'),
+  choir: remoteArt('2-2-17/choir.webp'),
+  driving: remoteArt('2-2-17/driving.webp'),
+  bakery: remoteArt('2-2-17/bakery.webp'),
+  tanvi: remoteArt('2-2-17/tanvi.webp'),
+  library: remoteArt('2-2-17/library.webp'),
+  sunil: remoteArt('2-2-17/sunil.webp'),
+  party: remoteArt('2-2-17/party.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2217 = keyof typeof ART_2217;
 
 const ART_231 = {
-  tomatoes: require('../../assets/lessons/2-3-1/tomatoes.webp'),
-  bell: require('../../assets/lessons/2-3-1/bell.webp'),
-  bells: require('../../assets/lessons/2-3-1/bells.webp'),
-  girl: require('../../assets/lessons/2-3-1/girl.webp'),
-  glasses: require('../../assets/lessons/2-3-1/glasses.webp'),
-  thinking: require('../../assets/lessons/2-3-1/thinking.webp'),
-  books: require('../../assets/lessons/2-3-1/books.webp'),
+  tomatoes: remoteArt('2-3-1/tomatoes.webp'),
+  bell: remoteArt('2-3-1/bell.webp'),
+  bells: remoteArt('2-3-1/bells.webp'),
+  girl: remoteArt('2-3-1/girl.webp'),
+  glasses: remoteArt('2-3-1/glasses.webp'),
+  thinking: remoteArt('2-3-1/thinking.webp'),
+  books: remoteArt('2-3-1/books.webp'),
 } satisfies Record<string, ImageSource>;
 type Art231 = keyof typeof ART_231;
 
 const ART_232 = {
-  postman: require('../../assets/lessons/2-3-2/postman.webp'),
-  kettle: require('../../assets/lessons/2-3-2/kettle.webp'),
-  kites: require('../../assets/lessons/2-3-2/kites.webp'),
-  children: require('../../assets/lessons/2-3-2/children.webp'),
-  people: require('../../assets/lessons/2-3-2/people.webp'),
-  rahul: require('../../assets/lessons/2-3-2/rahul.webp'),
-  group: require('../../assets/lessons/2-3-2/group.webp'),
-  jeans: require('../../assets/lessons/2-3-2/jeans.webp'),
-  news: require('../../assets/lessons/2-3-2/news.webp'),
-  physics: require('../../assets/lessons/2-3-2/physics.webp'),
-  thumbsup: require('../../assets/lessons/2-3-2/thumbsup.webp'),
+  postman: remoteArt('2-3-2/postman.webp'),
+  kettle: remoteArt('2-3-2/kettle.webp'),
+  kites: remoteArt('2-3-2/kites.webp'),
+  children: remoteArt('2-3-2/children.webp'),
+  people: remoteArt('2-3-2/people.webp'),
+  rahul: remoteArt('2-3-2/rahul.webp'),
+  group: remoteArt('2-3-2/group.webp'),
+  jeans: remoteArt('2-3-2/jeans.webp'),
+  news: remoteArt('2-3-2/news.webp'),
+  physics: remoteArt('2-3-2/physics.webp'),
+  thumbsup: remoteArt('2-3-2/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art232 = keyof typeof ART_232;
 
 const ART_233 = {
-  fair: require('../../assets/lessons/2-3-3/fair.webp'),
-  pets: require('../../assets/lessons/2-3-3/pets.webp'),
-  cutlery: require('../../assets/lessons/2-3-3/cutlery.webp'),
-  idli: require('../../assets/lessons/2-3-3/idli.webp'),
-  neighbour: require('../../assets/lessons/2-3-3/neighbour.webp'),
-  thumbsup: require('../../assets/lessons/2-3-3/thumbsup.webp'),
+  fair: remoteArt('2-3-3/fair.webp'),
+  pets: remoteArt('2-3-3/pets.webp'),
+  cutlery: remoteArt('2-3-3/cutlery.webp'),
+  idli: remoteArt('2-3-3/idli.webp'),
+  neighbour: remoteArt('2-3-3/neighbour.webp'),
+  thumbsup: remoteArt('2-3-3/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art233 = keyof typeof ART_233;
 
 const ART_234 = {
-  classtrip: require('../../assets/lessons/2-3-4/classtrip.webp'),
-  orchestra: require('../../assets/lessons/2-3-4/orchestra.webp'),
-  committee: require('../../assets/lessons/2-3-4/committee.webp'),
-  herd: require('../../assets/lessons/2-3-4/herd.webp'),
-  jurydecides: require('../../assets/lessons/2-3-4/jurydecides.webp'),
-  juryargues: require('../../assets/lessons/2-3-4/juryargues.webp'),
-  police: require('../../assets/lessons/2-3-4/police.webp'),
-  cattle: require('../../assets/lessons/2-3-4/cattle.webp'),
-  team: require('../../assets/lessons/2-3-4/team.webp'),
-  family: require('../../assets/lessons/2-3-4/family.webp'),
-  thumbsup: require('../../assets/lessons/2-3-4/thumbsup.webp'),
+  classtrip: remoteArt('2-3-4/classtrip.webp'),
+  orchestra: remoteArt('2-3-4/orchestra.webp'),
+  committee: remoteArt('2-3-4/committee.webp'),
+  herd: remoteArt('2-3-4/herd.webp'),
+  jurydecides: remoteArt('2-3-4/jurydecides.webp'),
+  juryargues: remoteArt('2-3-4/juryargues.webp'),
+  police: remoteArt('2-3-4/police.webp'),
+  cattle: remoteArt('2-3-4/cattle.webp'),
+  team: remoteArt('2-3-4/team.webp'),
+  family: remoteArt('2-3-4/family.webp'),
+  thumbsup: remoteArt('2-3-4/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art234 = keyof typeof ART_234;
 
 const ART_235 = {
-  pointing: require('../../assets/lessons/2-3-5/pointing.webp'),
-  pickle: require('../../assets/lessons/2-3-5/pickle.webp'),
-  lemonade: require('../../assets/lessons/2-3-5/lemonade.webp'),
-  bus: require('../../assets/lessons/2-3-5/bus.webp'),
-  sisters: require('../../assets/lessons/2-3-5/sisters.webp'),
-  gate: require('../../assets/lessons/2-3-5/gate.webp'),
-  milk: require('../../assets/lessons/2-3-5/milk.webp'),
-  guests: require('../../assets/lessons/2-3-5/guests.webp'),
-  cake: require('../../assets/lessons/2-3-5/cake.webp'),
-  slices: require('../../assets/lessons/2-3-5/slices.webp'),
-  tickets: require('../../assets/lessons/2-3-5/tickets.webp'),
-  thumbsup: require('../../assets/lessons/2-3-5/thumbsup.webp'),
+  pointing: remoteArt('2-3-5/pointing.webp'),
+  pickle: remoteArt('2-3-5/pickle.webp'),
+  lemonade: remoteArt('2-3-5/lemonade.webp'),
+  bus: remoteArt('2-3-5/bus.webp'),
+  sisters: remoteArt('2-3-5/sisters.webp'),
+  gate: remoteArt('2-3-5/gate.webp'),
+  milk: remoteArt('2-3-5/milk.webp'),
+  guests: remoteArt('2-3-5/guests.webp'),
+  cake: remoteArt('2-3-5/cake.webp'),
+  slices: remoteArt('2-3-5/slices.webp'),
+  tickets: remoteArt('2-3-5/tickets.webp'),
+  thumbsup: remoteArt('2-3-5/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art235 = keyof typeof ART_235;
 
 const ART_236 = {
-  seats: require('../../assets/lessons/2-3-6/seats.webp'),
-  medal: require('../../assets/lessons/2-3-6/medal.webp'),
-  shop: require('../../assets/lessons/2-3-6/shop.webp'),
-  library: require('../../assets/lessons/2-3-6/library.webp'),
-  fan: require('../../assets/lessons/2-3-6/fan.webp'),
-  uncles: require('../../assets/lessons/2-3-6/uncles.webp'),
-  bus: require('../../assets/lessons/2-3-6/bus.webp'),
-  twins: require('../../assets/lessons/2-3-6/twins.webp'),
-  boy: require('../../assets/lessons/2-3-6/boy.webp'),
-  children: require('../../assets/lessons/2-3-6/children.webp'),
-  thumbsup: require('../../assets/lessons/2-3-6/thumbsup.webp'),
+  seats: remoteArt('2-3-6/seats.webp'),
+  medal: remoteArt('2-3-6/medal.webp'),
+  shop: remoteArt('2-3-6/shop.webp'),
+  library: remoteArt('2-3-6/library.webp'),
+  fan: remoteArt('2-3-6/fan.webp'),
+  uncles: remoteArt('2-3-6/uncles.webp'),
+  bus: remoteArt('2-3-6/bus.webp'),
+  twins: remoteArt('2-3-6/twins.webp'),
+  boy: remoteArt('2-3-6/boy.webp'),
+  children: remoteArt('2-3-6/children.webp'),
+  thumbsup: remoteArt('2-3-6/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art236 = keyof typeof ART_236;
 
 const ART_237 = {
-  furniture: require('../../assets/lessons/2-3-7/furniture.webp'),
-  fresh: require('../../assets/lessons/2-3-7/fresh.webp'),
-  traffic: require('../../assets/lessons/2-3-7/traffic.webp'),
-  advice: require('../../assets/lessons/2-3-7/advice.webp'),
-  jigsaw: require('../../assets/lessons/2-3-7/jigsaw.webp'),
-  luggage: require('../../assets/lessons/2-3-7/luggage.webp'),
-  water: require('../../assets/lessons/2-3-7/water.webp'),
-  bread: require('../../assets/lessons/2-3-7/bread.webp'),
-  money: require('../../assets/lessons/2-3-7/money.webp'),
-  time: require('../../assets/lessons/2-3-7/time.webp'),
-  paper: require('../../assets/lessons/2-3-7/paper.webp'),
-  papers: require('../../assets/lessons/2-3-7/papers.webp'),
-  thumbsup: require('../../assets/lessons/2-3-7/thumbsup.webp'),
+  furniture: remoteArt('2-3-7/furniture.webp'),
+  fresh: remoteArt('2-3-7/fresh.webp'),
+  traffic: remoteArt('2-3-7/traffic.webp'),
+  advice: remoteArt('2-3-7/advice.webp'),
+  jigsaw: remoteArt('2-3-7/jigsaw.webp'),
+  luggage: remoteArt('2-3-7/luggage.webp'),
+  water: remoteArt('2-3-7/water.webp'),
+  bread: remoteArt('2-3-7/bread.webp'),
+  money: remoteArt('2-3-7/money.webp'),
+  time: remoteArt('2-3-7/time.webp'),
+  paper: remoteArt('2-3-7/paper.webp'),
+  papers: remoteArt('2-3-7/papers.webp'),
+  thumbsup: remoteArt('2-3-7/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art237 = keyof typeof ART_237;
 
 const ART_238 = {
-  tea: require('../../assets/lessons/2-3-8/tea.webp'),
-  pencil: require('../../assets/lessons/2-3-8/pencil.webp'),
-  apples: require('../../assets/lessons/2-3-8/apples.webp'),
-  brother: require('../../assets/lessons/2-3-8/brother.webp'),
-  cousins: require('../../assets/lessons/2-3-8/cousins.webp'),
-  sandwich: require('../../assets/lessons/2-3-8/sandwich.webp'),
-  twins: require('../../assets/lessons/2-3-8/twins.webp'),
-  grandparents: require('../../assets/lessons/2-3-8/grandparents.webp'),
-  parents: require('../../assets/lessons/2-3-8/parents.webp'),
-  thumbsup: require('../../assets/lessons/2-3-8/thumbsup.webp'),
+  tea: remoteArt('2-3-8/tea.webp'),
+  pencil: remoteArt('2-3-8/pencil.webp'),
+  apples: remoteArt('2-3-8/apples.webp'),
+  brother: remoteArt('2-3-8/brother.webp'),
+  cousins: remoteArt('2-3-8/cousins.webp'),
+  sandwich: remoteArt('2-3-8/sandwich.webp'),
+  twins: remoteArt('2-3-8/twins.webp'),
+  grandparents: remoteArt('2-3-8/grandparents.webp'),
+  parents: remoteArt('2-3-8/parents.webp'),
+  thumbsup: remoteArt('2-3-8/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art238 = keyof typeof ART_238;
 
 const ART_239 = {
-  cat: require('../../assets/lessons/2-3-9/cat.webp'),
-  train: require('../../assets/lessons/2-3-9/train.webp'),
-  closed: require('../../assets/lessons/2-3-9/closed.webp'),
-  bags: require('../../assets/lessons/2-3-9/bags.webp'),
-  she: require('../../assets/lessons/2-3-9/she.webp'),
-  theyshe: require('../../assets/lessons/2-3-9/theyshe.webp'),
-  thumbsup: require('../../assets/lessons/2-3-9/thumbsup.webp'),
-  coach: require('../../assets/lessons/2-3-9/coach.webp'),
-  mic: require('../../assets/lessons/2-3-9/mic.webp'),
-  girl: require('../../assets/lessons/2-3-9/girl.webp'),
+  cat: remoteArt('2-3-9/cat.webp'),
+  train: remoteArt('2-3-9/train.webp'),
+  closed: remoteArt('2-3-9/closed.webp'),
+  bags: remoteArt('2-3-9/bags.webp'),
+  she: remoteArt('2-3-9/she.webp'),
+  theyshe: remoteArt('2-3-9/theyshe.webp'),
+  thumbsup: remoteArt('2-3-9/thumbsup.webp'),
+  coach: remoteArt('2-3-9/coach.webp'),
+  mic: remoteArt('2-3-9/mic.webp'),
+  girl: remoteArt('2-3-9/girl.webp'),
 } satisfies Record<string, ImageSource>;
 type Art239 = keyof typeof ART_239;
 
 const ART_2310 = {
-  lizard: require('../../assets/lessons/2-3-10/lizard.webp'),
-  rice: require('../../assets/lessons/2-3-10/rice.webp'),
-  kittens: require('../../assets/lessons/2-3-10/kittens.webp'),
-  wondering: require('../../assets/lessons/2-3-10/wondering.webp'),
-  students: require('../../assets/lessons/2-3-10/students.webp'),
-  thumbsup: require('../../assets/lessons/2-3-10/thumbsup.webp'),
+  lizard: remoteArt('2-3-10/lizard.webp'),
+  rice: remoteArt('2-3-10/rice.webp'),
+  kittens: remoteArt('2-3-10/kittens.webp'),
+  wondering: remoteArt('2-3-10/wondering.webp'),
+  students: remoteArt('2-3-10/students.webp'),
+  thumbsup: remoteArt('2-3-10/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2310 = keyof typeof ART_2310;
 
 const ART_2311 = {
-  fort: require('../../assets/lessons/2-3-11/fort.webp'),
-  rain: require('../../assets/lessons/2-3-11/rain.webp'),
-  children: require('../../assets/lessons/2-3-11/children.webp'),
-  cake: require('../../assets/lessons/2-3-11/cake.webp'),
-  school: require('../../assets/lessons/2-3-11/school.webp'),
-  students: require('../../assets/lessons/2-3-11/students.webp'),
-  chart: require('../../assets/lessons/2-3-11/chart.webp'),
-  vote: require('../../assets/lessons/2-3-11/vote.webp'),
-  mysuru: require('../../assets/lessons/2-3-11/mysuru.webp'),
-  tyre: require('../../assets/lessons/2-3-11/tyre.webp'),
-  hen: require('../../assets/lessons/2-3-11/hen.webp'),
-  girl: require('../../assets/lessons/2-3-11/girl.webp'),
+  fort: remoteArt('2-3-11/fort.webp'),
+  rain: remoteArt('2-3-11/rain.webp'),
+  children: remoteArt('2-3-11/children.webp'),
+  cake: remoteArt('2-3-11/cake.webp'),
+  school: remoteArt('2-3-11/school.webp'),
+  students: remoteArt('2-3-11/students.webp'),
+  chart: remoteArt('2-3-11/chart.webp'),
+  vote: remoteArt('2-3-11/vote.webp'),
+  mysuru: remoteArt('2-3-11/mysuru.webp'),
+  tyre: remoteArt('2-3-11/tyre.webp'),
+  hen: remoteArt('2-3-11/hen.webp'),
+  girl: remoteArt('2-3-11/girl.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2311 = keyof typeof ART_2311;
 
 const ART_2312 = {
-  novel: require('../../assets/lessons/2-3-12/novel.webp'),
-  gulliver: require('../../assets/lessons/2-3-12/gulliver.webp'),
-  musketeers: require('../../assets/lessons/2-3-12/musketeers.webp'),
-  islands: require('../../assets/lessons/2-3-12/islands.webp'),
-  notes: require('../../assets/lessons/2-3-12/notes.webp'),
-  road: require('../../assets/lessons/2-3-12/road.webp'),
-  coins: require('../../assets/lessons/2-3-12/coins.webp'),
-  blackboard: require('../../assets/lessons/2-3-12/blackboard.webp'),
-  girl: require('../../assets/lessons/2-3-12/girl.webp'),
+  novel: remoteArt('2-3-12/novel.webp'),
+  gulliver: remoteArt('2-3-12/gulliver.webp'),
+  musketeers: remoteArt('2-3-12/musketeers.webp'),
+  islands: remoteArt('2-3-12/islands.webp'),
+  notes: remoteArt('2-3-12/notes.webp'),
+  road: remoteArt('2-3-12/road.webp'),
+  coins: remoteArt('2-3-12/coins.webp'),
+  blackboard: remoteArt('2-3-12/blackboard.webp'),
+  girl: remoteArt('2-3-12/girl.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2312 = keyof typeof ART_2312;
 
 const ART_2313 = {
-  languages: require('../../assets/lessons/2-3-13/languages.webp'),
-  girl: require('../../assets/lessons/2-3-13/girl.webp'),
-  kites: require('../../assets/lessons/2-3-13/kites.webp'),
-  mango: require('../../assets/lessons/2-3-13/mango.webp'),
-  bags: require('../../assets/lessons/2-3-13/bags.webp'),
-  band: require('../../assets/lessons/2-3-13/band.webp'),
-  sings: require('../../assets/lessons/2-3-13/sings.webp'),
-  meera: require('../../assets/lessons/2-3-13/meera.webp'),
-  ravi: require('../../assets/lessons/2-3-13/ravi.webp'),
-  thumbsup: require('../../assets/lessons/2-3-13/thumbsup.webp'),
+  languages: remoteArt('2-3-13/languages.webp'),
+  girl: remoteArt('2-3-13/girl.webp'),
+  kites: remoteArt('2-3-13/kites.webp'),
+  mango: remoteArt('2-3-13/mango.webp'),
+  bags: remoteArt('2-3-13/bags.webp'),
+  band: remoteArt('2-3-13/band.webp'),
+  sings: remoteArt('2-3-13/sings.webp'),
+  meera: remoteArt('2-3-13/meera.webp'),
+  ravi: remoteArt('2-3-13/ravi.webp'),
+  thumbsup: remoteArt('2-3-13/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2313 = keyof typeof ART_2313;
 
 const ART_2314 = {
-  crayons: require('../../assets/lessons/2-3-14/crayons.webp'),
-  leaves: require('../../assets/lessons/2-3-14/leaves.webp'),
-  curtains: require('../../assets/lessons/2-3-14/curtains.webp'),
-  captain: require('../../assets/lessons/2-3-14/captain.webp'),
-  keys: require('../../assets/lessons/2-3-14/keys.webp'),
-  uncle: require('../../assets/lessons/2-3-14/uncle.webp'),
-  twins: require('../../assets/lessons/2-3-14/twins.webp'),
-  ferry: require('../../assets/lessons/2-3-14/ferry.webp'),
-  swimming: require('../../assets/lessons/2-3-14/swimming.webp'),
-  eating: require('../../assets/lessons/2-3-14/eating.webp'),
-  socks: require('../../assets/lessons/2-3-14/socks.webp'),
-  thumbsup: require('../../assets/lessons/2-3-14/thumbsup.webp'),
+  crayons: remoteArt('2-3-14/crayons.webp'),
+  leaves: remoteArt('2-3-14/leaves.webp'),
+  curtains: remoteArt('2-3-14/curtains.webp'),
+  captain: remoteArt('2-3-14/captain.webp'),
+  keys: remoteArt('2-3-14/keys.webp'),
+  uncle: remoteArt('2-3-14/uncle.webp'),
+  twins: remoteArt('2-3-14/twins.webp'),
+  ferry: remoteArt('2-3-14/ferry.webp'),
+  swimming: remoteArt('2-3-14/swimming.webp'),
+  eating: remoteArt('2-3-14/eating.webp'),
+  socks: remoteArt('2-3-14/socks.webp'),
+  thumbsup: remoteArt('2-3-14/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2314 = keyof typeof ART_2314;
 
 const ART_241 = {
-  monsoon: require('../../assets/lessons/2-4-1/monsoon.webp'),
-  thunder: require('../../assets/lessons/2-4-1/thunder.webp'),
-  bell: require('../../assets/lessons/2-4-1/bell.webp'),
-  lineup: require('../../assets/lessons/2-4-1/lineup.webp'),
-  pointing: require('../../assets/lessons/2-4-1/pointing.webp'),
+  monsoon: remoteArt('2-4-1/monsoon.webp'),
+  thunder: remoteArt('2-4-1/thunder.webp'),
+  bell: remoteArt('2-4-1/bell.webp'),
+  lineup: remoteArt('2-4-1/lineup.webp'),
+  pointing: remoteArt('2-4-1/pointing.webp'),
 } satisfies Record<string, ImageSource>;
 type Art241 = keyof typeof ART_241;
 
 const ART_242 = {
-  fisherman: require('../../assets/lessons/2-4-2/fisherman.webp'),
-  brother: require('../../assets/lessons/2-4-2/brother.webp'),
-  boy: require('../../assets/lessons/2-4-2/boy.webp'),
-  parrot: require('../../assets/lessons/2-4-2/parrot.webp'),
-  teacher: require('../../assets/lessons/2-4-2/teacher.webp'),
-  puppy: require('../../assets/lessons/2-4-2/puppy.webp'),
-  gate: require('../../assets/lessons/2-4-2/gate.webp'),
-  kabaddi: require('../../assets/lessons/2-4-2/kabaddi.webp'),
-  girl: require('../../assets/lessons/2-4-2/girl.webp'),
+  fisherman: remoteArt('2-4-2/fisherman.webp'),
+  brother: remoteArt('2-4-2/brother.webp'),
+  boy: remoteArt('2-4-2/boy.webp'),
+  parrot: remoteArt('2-4-2/parrot.webp'),
+  teacher: remoteArt('2-4-2/teacher.webp'),
+  puppy: remoteArt('2-4-2/puppy.webp'),
+  gate: remoteArt('2-4-2/gate.webp'),
+  kabaddi: remoteArt('2-4-2/kabaddi.webp'),
+  girl: remoteArt('2-4-2/girl.webp'),
 } satisfies Record<string, ImageSource>;
 type Art242 = keyof typeof ART_242;
 
 const ART_243 = {
-  ducks: require('../../assets/lessons/2-4-3/ducks.webp'),
-  watermelon: require('../../assets/lessons/2-4-3/watermelon.webp'),
-  kite: require('../../assets/lessons/2-4-3/kite.webp'),
-  umbrellaboy: require('../../assets/lessons/2-4-3/umbrellaboy.webp'),
-  clock: require('../../assets/lessons/2-4-3/clock.webp'),
-  temple: require('../../assets/lessons/2-4-3/temple.webp'),
-  met: require('../../assets/lessons/2-4-3/met.webp'),
-  became: require('../../assets/lessons/2-4-3/became.webp'),
-  puppy: require('../../assets/lessons/2-4-3/puppy.webp'),
-  girl: require('../../assets/lessons/2-4-3/girl.webp'),
+  ducks: remoteArt('2-4-3/ducks.webp'),
+  watermelon: remoteArt('2-4-3/watermelon.webp'),
+  kite: remoteArt('2-4-3/kite.webp'),
+  umbrellaboy: remoteArt('2-4-3/umbrellaboy.webp'),
+  clock: remoteArt('2-4-3/clock.webp'),
+  temple: remoteArt('2-4-3/temple.webp'),
+  met: remoteArt('2-4-3/met.webp'),
+  became: remoteArt('2-4-3/became.webp'),
+  puppy: remoteArt('2-4-3/puppy.webp'),
+  girl: remoteArt('2-4-3/girl.webp'),
 } satisfies Record<string, ImageSource>;
 type Art243 = keyof typeof ART_243;
 
 const ART_244 = {
-  nani: require('../../assets/lessons/2-4-4/nani.webp'),
-  waiter: require('../../assets/lessons/2-4-4/waiter.webp'),
-  parrot: require('../../assets/lessons/2-4-4/parrot.webp'),
-  dad: require('../../assets/lessons/2-4-4/dad.webp'),
-  bicycle: require('../../assets/lessons/2-4-4/bicycle.webp'),
-  teacher: require('../../assets/lessons/2-4-4/teacher.webp'),
-  arun: require('../../assets/lessons/2-4-4/arun.webp'),
-  pointing: require('../../assets/lessons/2-4-4/pointing.webp'),
+  nani: remoteArt('2-4-4/nani.webp'),
+  waiter: remoteArt('2-4-4/waiter.webp'),
+  parrot: remoteArt('2-4-4/parrot.webp'),
+  dad: remoteArt('2-4-4/dad.webp'),
+  bicycle: remoteArt('2-4-4/bicycle.webp'),
+  teacher: remoteArt('2-4-4/teacher.webp'),
+  arun: remoteArt('2-4-4/arun.webp'),
+  pointing: remoteArt('2-4-4/pointing.webp'),
 } satisfies Record<string, ImageSource>;
 type Art244 = keyof typeof ART_244;
 
 const ART_245 = {
-  lighthouse: require('../../assets/lessons/2-4-5/lighthouse.webp'),
-  dentist: require('../../assets/lessons/2-4-5/dentist.webp'),
-  calm: require('../../assets/lessons/2-4-5/calm.webp'),
-  me: require('../../assets/lessons/2-4-5/me.webp'),
-  thumbsup: require('../../assets/lessons/2-4-5/thumbsup.webp'),
+  lighthouse: remoteArt('2-4-5/lighthouse.webp'),
+  dentist: remoteArt('2-4-5/dentist.webp'),
+  calm: remoteArt('2-4-5/calm.webp'),
+  me: remoteArt('2-4-5/me.webp'),
+  thumbsup: remoteArt('2-4-5/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art245 = keyof typeof ART_245;
 
 const ART_246 = {
-  rain: require('../../assets/lessons/2-4-6/rain.webp'),
-  asha: require('../../assets/lessons/2-4-6/asha.webp'),
-  dadu: require('../../assets/lessons/2-4-6/dadu.webp'),
-  news: require('../../assets/lessons/2-4-6/news.webp'),
-  window: require('../../assets/lessons/2-4-6/window.webp'),
-  kiran: require('../../assets/lessons/2-4-6/kiran.webp'),
-  walks: require('../../assets/lessons/2-4-6/walks.webp'),
-  painted: require('../../assets/lessons/2-4-6/painted.webp'),
-  puzzle: require('../../assets/lessons/2-4-6/puzzle.webp'),
-  bed: require('../../assets/lessons/2-4-6/bed.webp'),
-  clock: require('../../assets/lessons/2-4-6/clock.webp'),
-  pointing: require('../../assets/lessons/2-4-6/pointing.webp'),
+  rain: remoteArt('2-4-6/rain.webp'),
+  asha: remoteArt('2-4-6/asha.webp'),
+  dadu: remoteArt('2-4-6/dadu.webp'),
+  news: remoteArt('2-4-6/news.webp'),
+  window: remoteArt('2-4-6/window.webp'),
+  kiran: remoteArt('2-4-6/kiran.webp'),
+  walks: remoteArt('2-4-6/walks.webp'),
+  painted: remoteArt('2-4-6/painted.webp'),
+  puzzle: remoteArt('2-4-6/puzzle.webp'),
+  bed: remoteArt('2-4-6/bed.webp'),
+  clock: remoteArt('2-4-6/clock.webp'),
+  pointing: remoteArt('2-4-6/pointing.webp'),
 } satisfies Record<string, ImageSource>;
 type Art246 = keyof typeof ART_246;
 
 const ART_247 = {
-  kite: require('../../assets/lessons/2-4-7/kite.webp'),
-  peanuts: require('../../assets/lessons/2-4-7/peanuts.webp'),
-  pointing: require('../../assets/lessons/2-4-7/pointing.webp'),
+  kite: remoteArt('2-4-7/kite.webp'),
+  peanuts: remoteArt('2-4-7/peanuts.webp'),
+  pointing: remoteArt('2-4-7/pointing.webp'),
 } satisfies Record<string, ImageSource>;
 type Art247 = keyof typeof ART_247;
 
 const ART_248 = {
-  cooker: require('../../assets/lessons/2-4-8/cooker.webp'),
-  rahul: require('../../assets/lessons/2-4-8/rahul.webp'),
-  pram: require('../../assets/lessons/2-4-8/pram.webp'),
-  grandpa: require('../../assets/lessons/2-4-8/grandpa.webp'),
-  step4: require('../../assets/lessons/2-4-8/step4.webp'),
-  detective: require('../../assets/lessons/2-4-8/detective.webp'),
-  girl: require('../../assets/lessons/2-4-8/girl.webp'),
+  cooker: remoteArt('2-4-8/cooker.webp'),
+  rahul: remoteArt('2-4-8/rahul.webp'),
+  pram: remoteArt('2-4-8/pram.webp'),
+  grandpa: remoteArt('2-4-8/grandpa.webp'),
+  step4: remoteArt('2-4-8/step4.webp'),
+  detective: remoteArt('2-4-8/detective.webp'),
+  girl: remoteArt('2-4-8/girl.webp'),
 } satisfies Record<string, ImageSource>;
 type Art248 = keyof typeof ART_248;
 
 const ART_249 = {
-  toddler: require('../../assets/lessons/2-4-9/toddler.webp'),
-  fan: require('../../assets/lessons/2-4-9/fan.webp'),
-  car: require('../../assets/lessons/2-4-9/car.webp'),
-  udupi: require('../../assets/lessons/2-4-9/udupi.webp'),
-  barked: require('../../assets/lessons/2-4-9/barked.webp'),
-  lives: require('../../assets/lessons/2-4-9/lives.webp'),
-  volcano: require('../../assets/lessons/2-4-9/volcano.webp'),
-  visitors: require('../../assets/lessons/2-4-9/visitors.webp'),
-  bell: require('../../assets/lessons/2-4-9/bell.webp'),
-  thumbsup: require('../../assets/lessons/2-4-9/thumbsup.webp'),
+  toddler: remoteArt('2-4-9/toddler.webp'),
+  fan: remoteArt('2-4-9/fan.webp'),
+  car: remoteArt('2-4-9/car.webp'),
+  udupi: remoteArt('2-4-9/udupi.webp'),
+  barked: remoteArt('2-4-9/barked.webp'),
+  lives: remoteArt('2-4-9/lives.webp'),
+  volcano: remoteArt('2-4-9/volcano.webp'),
+  visitors: remoteArt('2-4-9/visitors.webp'),
+  bell: remoteArt('2-4-9/bell.webp'),
+  thumbsup: remoteArt('2-4-9/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art249 = keyof typeof ART_249;
 
 const ART_2410 = {
-  goat: require('../../assets/lessons/2-4-10/goat.webp'),
-  hen: require('../../assets/lessons/2-4-10/hen.webp'),
-  rooster: require('../../assets/lessons/2-4-10/rooster.webp'),
-  grandma: require('../../assets/lessons/2-4-10/grandma.webp'),
-  cap: require('../../assets/lessons/2-4-10/cap.webp'),
-  class: require('../../assets/lessons/2-4-10/class.webp'),
-  cups: require('../../assets/lessons/2-4-10/cups.webp'),
-  mum: require('../../assets/lessons/2-4-10/mum.webp'),
-  thumbsup: require('../../assets/lessons/2-4-10/thumbsup.webp'),
+  goat: remoteArt('2-4-10/goat.webp'),
+  hen: remoteArt('2-4-10/hen.webp'),
+  rooster: remoteArt('2-4-10/rooster.webp'),
+  grandma: remoteArt('2-4-10/grandma.webp'),
+  cap: remoteArt('2-4-10/cap.webp'),
+  class: remoteArt('2-4-10/class.webp'),
+  cups: remoteArt('2-4-10/cups.webp'),
+  mum: remoteArt('2-4-10/mum.webp'),
+  thumbsup: remoteArt('2-4-10/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2410 = keyof typeof ART_2410;
 
 const ART_2411 = {
-  garden: require('../../assets/lessons/2-4-11/garden.webp'),
-  library: require('../../assets/lessons/2-4-11/library.webp'),
-  puppy: require('../../assets/lessons/2-4-11/puppy.webp'),
-  sky: require('../../assets/lessons/2-4-11/sky.webp'),
-  police: require('../../assets/lessons/2-4-11/police.webp'),
-  famous: require('../../assets/lessons/2-4-11/famous.webp'),
-  girls: require('../../assets/lessons/2-4-11/girls.webp'),
-  grandma: require('../../assets/lessons/2-4-11/grandma.webp'),
-  lake: require('../../assets/lessons/2-4-11/lake.webp'),
-  thumbsup: require('../../assets/lessons/2-4-11/thumbsup.webp'),
+  garden: remoteArt('2-4-11/garden.webp'),
+  library: remoteArt('2-4-11/library.webp'),
+  puppy: remoteArt('2-4-11/puppy.webp'),
+  sky: remoteArt('2-4-11/sky.webp'),
+  police: remoteArt('2-4-11/police.webp'),
+  famous: remoteArt('2-4-11/famous.webp'),
+  girls: remoteArt('2-4-11/girls.webp'),
+  grandma: remoteArt('2-4-11/grandma.webp'),
+  lake: remoteArt('2-4-11/lake.webp'),
+  thumbsup: remoteArt('2-4-11/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2411 = keyof typeof ART_2411;
 
 const ART_2412 = {
-  nikhil: require('../../assets/lessons/2-4-12/nikhil.webp'),
-  coach: require('../../assets/lessons/2-4-12/coach.webp'),
-  ammu: require('../../assets/lessons/2-4-12/ammu.webp'),
-  papa: require('../../assets/lessons/2-4-12/papa.webp'),
-  grandpa: require('../../assets/lessons/2-4-12/grandpa.webp'),
-  bought: require('../../assets/lessons/2-4-12/bought.webp'),
-  show: require('../../assets/lessons/2-4-12/show.webp'),
-  teacher: require('../../assets/lessons/2-4-12/teacher.webp'),
-  thief: require('../../assets/lessons/2-4-12/thief.webp'),
-  thumbsup: require('../../assets/lessons/2-4-12/thumbsup.webp'),
+  nikhil: remoteArt('2-4-12/nikhil.webp'),
+  coach: remoteArt('2-4-12/coach.webp'),
+  ammu: remoteArt('2-4-12/ammu.webp'),
+  papa: remoteArt('2-4-12/papa.webp'),
+  grandpa: remoteArt('2-4-12/grandpa.webp'),
+  bought: remoteArt('2-4-12/bought.webp'),
+  show: remoteArt('2-4-12/show.webp'),
+  teacher: remoteArt('2-4-12/teacher.webp'),
+  thief: remoteArt('2-4-12/thief.webp'),
+  thumbsup: remoteArt('2-4-12/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2412 = keyof typeof ART_2412;
 
 const ART_2413 = {
-  blanket: require('../../assets/lessons/2-4-13/blanket.webp'),
-  queue: require('../../assets/lessons/2-4-13/queue.webp'),
-  gate: require('../../assets/lessons/2-4-13/gate.webp'),
-  villagers: require('../../assets/lessons/2-4-13/villagers.webp'),
-  bablu: require('../../assets/lessons/2-4-13/bablu.webp'),
-  teachers: require('../../assets/lessons/2-4-13/teachers.webp'),
-  film: require('../../assets/lessons/2-4-13/film.webp'),
-  captain: require('../../assets/lessons/2-4-13/captain.webp'),
-  cake: require('../../assets/lessons/2-4-13/cake.webp'),
-  dad: require('../../assets/lessons/2-4-13/dad.webp'),
-  sun: require('../../assets/lessons/2-4-13/sun.webp'),
-  tara: require('../../assets/lessons/2-4-13/tara.webp'),
+  blanket: remoteArt('2-4-13/blanket.webp'),
+  queue: remoteArt('2-4-13/queue.webp'),
+  gate: remoteArt('2-4-13/gate.webp'),
+  villagers: remoteArt('2-4-13/villagers.webp'),
+  bablu: remoteArt('2-4-13/bablu.webp'),
+  teachers: remoteArt('2-4-13/teachers.webp'),
+  film: remoteArt('2-4-13/film.webp'),
+  captain: remoteArt('2-4-13/captain.webp'),
+  cake: remoteArt('2-4-13/cake.webp'),
+  dad: remoteArt('2-4-13/dad.webp'),
+  sun: remoteArt('2-4-13/sun.webp'),
+  tara: remoteArt('2-4-13/tara.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2413 = keyof typeof ART_2413;
 
 const ART_2414 = {
-  kite: require('../../assets/lessons/2-4-14/kite.webp'),
-  postwoman: require('../../assets/lessons/2-4-14/postwoman.webp'),
-  bus: require('../../assets/lessons/2-4-14/bus.webp'),
-  trophy: require('../../assets/lessons/2-4-14/trophy.webp'),
-  thumbsup: require('../../assets/lessons/2-4-14/thumbsup.webp'),
+  kite: remoteArt('2-4-14/kite.webp'),
+  postwoman: remoteArt('2-4-14/postwoman.webp'),
+  bus: remoteArt('2-4-14/bus.webp'),
+  trophy: remoteArt('2-4-14/trophy.webp'),
+  thumbsup: remoteArt('2-4-14/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2414 = keyof typeof ART_2414;
 
 const ART_2415 = {
-  cousin: require('../../assets/lessons/2-4-15/cousin.webp'),
-  planetarium: require('../../assets/lessons/2-4-15/planetarium.webp'),
-  bus: require('../../assets/lessons/2-4-15/bus.webp'),
-  beach: require('../../assets/lessons/2-4-15/beach.webp'),
-  cloud: require('../../assets/lessons/2-4-15/cloud.webp'),
-  station: require('../../assets/lessons/2-4-15/station.webp'),
-  priya: require('../../assets/lessons/2-4-15/priya.webp'),
-  shop: require('../../assets/lessons/2-4-15/shop.webp'),
-  puppy: require('../../assets/lessons/2-4-15/puppy.webp'),
-  thumbsup: require('../../assets/lessons/2-4-15/thumbsup.webp'),
+  cousin: remoteArt('2-4-15/cousin.webp'),
+  planetarium: remoteArt('2-4-15/planetarium.webp'),
+  bus: remoteArt('2-4-15/bus.webp'),
+  beach: remoteArt('2-4-15/beach.webp'),
+  cloud: remoteArt('2-4-15/cloud.webp'),
+  station: remoteArt('2-4-15/station.webp'),
+  priya: remoteArt('2-4-15/priya.webp'),
+  shop: remoteArt('2-4-15/shop.webp'),
+  puppy: remoteArt('2-4-15/puppy.webp'),
+  thumbsup: remoteArt('2-4-15/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2415 = keyof typeof ART_2415;
 
 const ART_2416 = {
-  bicycle: require('../../assets/lessons/2-4-16/bicycle.webp'),
-  library: require('../../assets/lessons/2-4-16/library.webp'),
-  guests: require('../../assets/lessons/2-4-16/guests.webp'),
-  samosa: require('../../assets/lessons/2-4-16/samosa.webp'),
-  thumbsup: require('../../assets/lessons/2-4-16/thumbsup.webp'),
+  bicycle: remoteArt('2-4-16/bicycle.webp'),
+  library: remoteArt('2-4-16/library.webp'),
+  guests: remoteArt('2-4-16/guests.webp'),
+  samosa: remoteArt('2-4-16/samosa.webp'),
+  thumbsup: remoteArt('2-4-16/thumbsup.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2416 = keyof typeof ART_2416;
 
 const ART_2417 = {
-  baby: require('../../assets/lessons/2-4-17/baby.webp'),
-  project: require('../../assets/lessons/2-4-17/project.webp'),
-  tara: require('../../assets/lessons/2-4-17/tara.webp'),
-  shops: require('../../assets/lessons/2-4-17/shops.webp'),
-  okra: require('../../assets/lessons/2-4-17/okra.webp'),
-  doorbell: require('../../assets/lessons/2-4-17/doorbell.webp'),
-  shortforms: require('../../assets/lessons/2-4-17/shortforms.webp'),
-  trip: require('../../assets/lessons/2-4-17/trip.webp'),
-  busstop: require('../../assets/lessons/2-4-17/busstop.webp'),
-  tiger: require('../../assets/lessons/2-4-17/tiger.webp'),
-  cheer: require('../../assets/lessons/2-4-17/cheer.webp'),
+  baby: remoteArt('2-4-17/baby.webp'),
+  project: remoteArt('2-4-17/project.webp'),
+  tara: remoteArt('2-4-17/tara.webp'),
+  shops: remoteArt('2-4-17/shops.webp'),
+  okra: remoteArt('2-4-17/okra.webp'),
+  doorbell: remoteArt('2-4-17/doorbell.webp'),
+  shortforms: remoteArt('2-4-17/shortforms.webp'),
+  trip: remoteArt('2-4-17/trip.webp'),
+  busstop: remoteArt('2-4-17/busstop.webp'),
+  tiger: remoteArt('2-4-17/tiger.webp'),
+  cheer: remoteArt('2-4-17/cheer.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2417 = keyof typeof ART_2417;
 
 const ART_251 = {
-  pickle: require('../../assets/lessons/2-5-1/pickle.webp'),
-  guestroom: require('../../assets/lessons/2-5-1/guestroom.webp'),
-  school: require('../../assets/lessons/2-5-1/school.webp'),
-  map: require('../../assets/lessons/2-5-1/map.webp'),
+  pickle: remoteArt('2-5-1/pickle.webp'),
+  guestroom: remoteArt('2-5-1/guestroom.webp'),
+  school: remoteArt('2-5-1/school.webp'),
+  map: remoteArt('2-5-1/map.webp'),
 } satisfies Record<string, ImageSource>;
 type Art251 = keyof typeof ART_251;
 
 const ART_252 = {
-  museum: require('../../assets/lessons/2-5-2/museum.webp'),
-  grandma: require('../../assets/lessons/2-5-2/grandma.webp'),
-  water: require('../../assets/lessons/2-5-2/water.webp'),
-  chilly: require('../../assets/lessons/2-5-2/chilly.webp'),
-  party: require('../../assets/lessons/2-5-2/party.webp'),
-  calm: require('../../assets/lessons/2-5-2/calm.webp'),
-  amazed: require('../../assets/lessons/2-5-2/amazed.webp'),
+  museum: remoteArt('2-5-2/museum.webp'),
+  grandma: remoteArt('2-5-2/grandma.webp'),
+  water: remoteArt('2-5-2/water.webp'),
+  chilly: remoteArt('2-5-2/chilly.webp'),
+  party: remoteArt('2-5-2/party.webp'),
+  calm: remoteArt('2-5-2/calm.webp'),
+  amazed: remoteArt('2-5-2/amazed.webp'),
 } satisfies Record<string, ImageSource>;
 type Art252 = keyof typeof ART_252;
 
 const ART_253 = {
-  goldfish: require('../../assets/lessons/2-5-3/goldfish.webp'),
-  bus: require('../../assets/lessons/2-5-3/bus.webp'),
-  football: require('../../assets/lessons/2-5-3/football.webp'),
-  chemist: require('../../assets/lessons/2-5-3/chemist.webp'),
-  skate: require('../../assets/lessons/2-5-3/skate.webp'),
-  wonder: require('../../assets/lessons/2-5-3/wonder.webp'),
-  direct: require('../../assets/lessons/2-5-3/direct.webp'),
-  inside: require('../../assets/lessons/2-5-3/inside.webp'),
+  goldfish: remoteArt('2-5-3/goldfish.webp'),
+  bus: remoteArt('2-5-3/bus.webp'),
+  football: remoteArt('2-5-3/football.webp'),
+  chemist: remoteArt('2-5-3/chemist.webp'),
+  skate: remoteArt('2-5-3/skate.webp'),
+  wonder: remoteArt('2-5-3/wonder.webp'),
+  direct: remoteArt('2-5-3/direct.webp'),
+  inside: remoteArt('2-5-3/inside.webp'),
 } satisfies Record<string, ImageSource>;
 type Art253 = keyof typeof ART_253;
 
 const ART_254 = {
-  dal: require('../../assets/lessons/2-5-4/dal.webp'),
-  fold: require('../../assets/lessons/2-5-4/fold.webp'),
-  monkeys: require('../../assets/lessons/2-5-4/monkeys.webp'),
-  carrom: require('../../assets/lessons/2-5-4/carrom.webp'),
-  waiting: require('../../assets/lessons/2-5-4/waiting.webp'),
-  carry: require('../../assets/lessons/2-5-4/carry.webp'),
-  could: require('../../assets/lessons/2-5-4/could.webp'),
+  dal: remoteArt('2-5-4/dal.webp'),
+  fold: remoteArt('2-5-4/fold.webp'),
+  monkeys: remoteArt('2-5-4/monkeys.webp'),
+  carrom: remoteArt('2-5-4/carrom.webp'),
+  waiting: remoteArt('2-5-4/waiting.webp'),
+  carry: remoteArt('2-5-4/carry.webp'),
+  could: remoteArt('2-5-4/could.webp'),
 } satisfies Record<string, ImageSource>;
 type Art254 = keyof typeof ART_254;
 
 const ART_255 = {
-  market: require('../../assets/lessons/2-5-5/market.webp'),
-  watermelon: require('../../assets/lessons/2-5-5/watermelon.webp'),
-  mangoes: require('../../assets/lessons/2-5-5/mangoes.webp'),
-  weather: require('../../assets/lessons/2-5-5/weather.webp'),
-  holidays: require('../../assets/lessons/2-5-5/holidays.webp'),
-  escape: require('../../assets/lessons/2-5-5/escape.webp'),
+  market: remoteArt('2-5-5/market.webp'),
+  watermelon: remoteArt('2-5-5/watermelon.webp'),
+  mangoes: remoteArt('2-5-5/mangoes.webp'),
+  weather: remoteArt('2-5-5/weather.webp'),
+  holidays: remoteArt('2-5-5/holidays.webp'),
+  escape: remoteArt('2-5-5/escape.webp'),
 } satisfies Record<string, ImageSource>;
 type Art255 = keyof typeof ART_255;
 
 const ART_256 = {
-  bus: require('../../assets/lessons/2-5-6/bus.webp'),
+  bus: remoteArt('2-5-6/bus.webp'),
 } satisfies Record<string, ImageSource>;
 type Art256 = keyof typeof ART_256;
 
 const ART_257 = {
-  peacock: require('../../assets/lessons/2-5-7/peacock.webp'),
-  tractor: require('../../assets/lessons/2-5-7/tractor.webp'),
-  rooster: require('../../assets/lessons/2-5-7/rooster.webp'),
-  festival: require('../../assets/lessons/2-5-7/festival.webp'),
-  laughed: require('../../assets/lessons/2-5-7/laughed.webp'),
-  asleep: require('../../assets/lessons/2-5-7/asleep.webp'),
+  peacock: remoteArt('2-5-7/peacock.webp'),
+  tractor: remoteArt('2-5-7/tractor.webp'),
+  rooster: remoteArt('2-5-7/rooster.webp'),
+  festival: remoteArt('2-5-7/festival.webp'),
+  laughed: remoteArt('2-5-7/laughed.webp'),
+  asleep: remoteArt('2-5-7/asleep.webp'),
 } satisfies Record<string, ImageSource>;
 type Art257 = keyof typeof ART_257;
 
 const ART_258 = {
-  auto: require('../../assets/lessons/2-5-8/auto.webp'),
-  comma: require('../../assets/lessons/2-5-8/comma.webp'),
-  count: require('../../assets/lessons/2-5-8/count.webp'),
+  auto: remoteArt('2-5-8/auto.webp'),
+  comma: remoteArt('2-5-8/comma.webp'),
+  count: remoteArt('2-5-8/count.webp'),
 } satisfies Record<string, ImageSource>;
 type Art258 = keyof typeof ART_258;
 
 const ART_259 = {
-  floodlights: require('../../assets/lessons/2-5-9/floodlights.webp'),
-  picnic: require('../../assets/lessons/2-5-9/picnic.webp'),
-  guests: require('../../assets/lessons/2-5-9/guests.webp'),
-  snacks: require('../../assets/lessons/2-5-9/snacks.webp'),
-  quiz: require('../../assets/lessons/2-5-9/quiz.webp'),
+  floodlights: remoteArt('2-5-9/floodlights.webp'),
+  picnic: remoteArt('2-5-9/picnic.webp'),
+  guests: remoteArt('2-5-9/guests.webp'),
+  snacks: remoteArt('2-5-9/snacks.webp'),
+  quiz: remoteArt('2-5-9/quiz.webp'),
 } satisfies Record<string, ImageSource>;
 type Art259 = keyof typeof ART_259;
 
 const ART_2510 = {
-  school: require('../../assets/lessons/2-5-10/school.webp'),
-  pool: require('../../assets/lessons/2-5-10/pool.webp'),
-  ravi: require('../../assets/lessons/2-5-10/ravi.webp'),
-  museum: require('../../assets/lessons/2-5-10/museum.webp'),
-  storm: require('../../assets/lessons/2-5-10/storm.webp'),
-  cinema: require('../../assets/lessons/2-5-10/cinema.webp'),
+  school: remoteArt('2-5-10/school.webp'),
+  pool: remoteArt('2-5-10/pool.webp'),
+  ravi: remoteArt('2-5-10/ravi.webp'),
+  museum: remoteArt('2-5-10/museum.webp'),
+  storm: remoteArt('2-5-10/storm.webp'),
+  cinema: remoteArt('2-5-10/cinema.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2510 = keyof typeof ART_2510;
 
 const ART_2511 = {
-  elephants: require('../../assets/lessons/2-5-11/elephants.webp'),
-  key: require('../../assets/lessons/2-5-11/key.webp'),
-  prize: require('../../assets/lessons/2-5-11/prize.webp'),
-  kites: require('../../assets/lessons/2-5-11/kites.webp'),
-  fruits: require('../../assets/lessons/2-5-11/fruits.webp'),
-  market: require('../../assets/lessons/2-5-11/market.webp'),
-  talk: require('../../assets/lessons/2-5-11/talk.webp'),
-  library: require('../../assets/lessons/2-5-11/library.webp'),
+  elephants: remoteArt('2-5-11/elephants.webp'),
+  key: remoteArt('2-5-11/key.webp'),
+  prize: remoteArt('2-5-11/prize.webp'),
+  kites: remoteArt('2-5-11/kites.webp'),
+  fruits: remoteArt('2-5-11/fruits.webp'),
+  market: remoteArt('2-5-11/market.webp'),
+  talk: remoteArt('2-5-11/talk.webp'),
+  library: remoteArt('2-5-11/library.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2511 = keyof typeof ART_2511;
 
 const ART_2512 = {
-  rain: require('../../assets/lessons/2-5-12/rain.webp'),
-  cricket: require('../../assets/lessons/2-5-12/cricket.webp'),
-  bakery: require('../../assets/lessons/2-5-12/bakery.webp'),
-  milkman: require('../../assets/lessons/2-5-12/milkman.webp'),
-  library: require('../../assets/lessons/2-5-12/library.webp'),
-  flooded: require('../../assets/lessons/2-5-12/flooded.webp'),
-  alarm: require('../../assets/lessons/2-5-12/alarm.webp'),
+  rain: remoteArt('2-5-12/rain.webp'),
+  cricket: remoteArt('2-5-12/cricket.webp'),
+  bakery: remoteArt('2-5-12/bakery.webp'),
+  milkman: remoteArt('2-5-12/milkman.webp'),
+  library: remoteArt('2-5-12/library.webp'),
+  flooded: remoteArt('2-5-12/flooded.webp'),
+  alarm: remoteArt('2-5-12/alarm.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2512 = keyof typeof ART_2512;
 
 const ART_2513 = {
-  farmer: require('../../assets/lessons/2-5-13/farmer.webp'),
-  checklist: require('../../assets/lessons/2-5-13/checklist.webp'),
-  grandma: require('../../assets/lessons/2-5-13/grandma.webp'),
-  helper: require('../../assets/lessons/2-5-13/helper.webp'),
-  tryto: require('../../assets/lessons/2-5-13/tryto.webp'),
-  soup: require('../../assets/lessons/2-5-13/soup.webp'),
-  enjoys: require('../../assets/lessons/2-5-13/enjoys.webp'),
+  farmer: remoteArt('2-5-13/farmer.webp'),
+  checklist: remoteArt('2-5-13/checklist.webp'),
+  grandma: remoteArt('2-5-13/grandma.webp'),
+  helper: remoteArt('2-5-13/helper.webp'),
+  tryto: remoteArt('2-5-13/tryto.webp'),
+  soup: remoteArt('2-5-13/soup.webp'),
+  enjoys: remoteArt('2-5-13/enjoys.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2513 = keyof typeof ART_2513;
 
 const ART_2514 = {
-  museum: require('../../assets/lessons/2-5-14/museum.webp'),
-  plumber: require('../../assets/lessons/2-5-14/plumber.webp'),
-  exclaim: require('../../assets/lessons/2-5-14/exclaim.webp'),
-  tall: require('../../assets/lessons/2-5-14/tall.webp'),
-  cousin: require('../../assets/lessons/2-5-14/cousin.webp'),
-  shop: require('../../assets/lessons/2-5-14/shop.webp'),
-  rain: require('../../assets/lessons/2-5-14/rain.webp'),
-  drizzle: require('../../assets/lessons/2-5-14/drizzle.webp'),
+  museum: remoteArt('2-5-14/museum.webp'),
+  plumber: remoteArt('2-5-14/plumber.webp'),
+  exclaim: remoteArt('2-5-14/exclaim.webp'),
+  tall: remoteArt('2-5-14/tall.webp'),
+  cousin: remoteArt('2-5-14/cousin.webp'),
+  shop: remoteArt('2-5-14/shop.webp'),
+  rain: remoteArt('2-5-14/rain.webp'),
+  drizzle: remoteArt('2-5-14/drizzle.webp'),
 } satisfies Record<string, ImageSource>;
 type Art2514 = keyof typeof ART_2514;
 
 const ART_311 = {
-  bus: require('../../assets/lessons/3-1-1/bus.webp'),
-  clues: require('../../assets/lessons/3-1-1/clues.webp'),
-  signpost: require('../../assets/lessons/3-1-1/signpost.webp'),
+  bus: remoteArt('3-1-1/bus.webp'),
+  clues: remoteArt('3-1-1/clues.webp'),
+  signpost: remoteArt('3-1-1/signpost.webp'),
 } satisfies Record<string, ImageSource>;
 type Art311 = keyof typeof ART_311;
 
 const ART_312 = {
-  news: require('../../assets/lessons/3-1-2/news.webp'),
-  idli: require('../../assets/lessons/3-1-2/idli.webp'),
-  aunt: require('../../assets/lessons/3-1-2/aunt.webp'),
-  dad: require('../../assets/lessons/3-1-2/dad.webp'),
-  ice: require('../../assets/lessons/3-1-2/ice.webp'),
-  bank: require('../../assets/lessons/3-1-2/bank.webp'),
-  ananya: require('../../assets/lessons/3-1-2/ananya.webp'),
-  understand: require('../../assets/lessons/3-1-2/understand.webp'),
+  news: remoteArt('3-1-2/news.webp'),
+  idli: remoteArt('3-1-2/idli.webp'),
+  aunt: remoteArt('3-1-2/aunt.webp'),
+  dad: remoteArt('3-1-2/dad.webp'),
+  ice: remoteArt('3-1-2/ice.webp'),
+  bank: remoteArt('3-1-2/bank.webp'),
+  ananya: remoteArt('3-1-2/ananya.webp'),
+  understand: remoteArt('3-1-2/understand.webp'),
 } satisfies Record<string, ImageSource>;
 type Art312 = keyof typeof ART_312;
 
 const ART_313 = {
-  monkeys: require('../../assets/lessons/3-1-3/monkeys.webp'),
-  parrots: require('../../assets/lessons/3-1-3/parrots.webp'),
+  monkeys: remoteArt('3-1-3/monkeys.webp'),
+  parrots: remoteArt('3-1-3/parrots.webp'),
 } satisfies Record<string, ImageSource>;
 type Art313 = keyof typeof ART_313;
 
 const ART_314 = {
-  key: require('../../assets/lessons/3-1-4/key.webp'),
-  jackfruit: require('../../assets/lessons/3-1-4/jackfruit.webp'),
-  flown: require('../../assets/lessons/3-1-4/flown.webp'),
-  window: require('../../assets/lessons/3-1-4/window.webp'),
-  water: require('../../assets/lessons/3-1-4/water.webp'),
-  flat: require('../../assets/lessons/3-1-4/flat.webp'),
-  asha: require('../../assets/lessons/3-1-4/asha.webp'),
-  gone: require('../../assets/lessons/3-1-4/gone.webp'),
-  been: require('../../assets/lessons/3-1-4/been.webp'),
+  key: remoteArt('3-1-4/key.webp'),
+  jackfruit: remoteArt('3-1-4/jackfruit.webp'),
+  flown: remoteArt('3-1-4/flown.webp'),
+  window: remoteArt('3-1-4/window.webp'),
+  water: remoteArt('3-1-4/water.webp'),
+  flat: remoteArt('3-1-4/flat.webp'),
+  asha: remoteArt('3-1-4/asha.webp'),
+  gone: remoteArt('3-1-4/gone.webp'),
+  been: remoteArt('3-1-4/been.webp'),
 } satisfies Record<string, ImageSource>;
 type Art314 = keyof typeof ART_314;
 
 const ART_315 = {
-  drizzle: require('../../assets/lessons/3-1-5/drizzle.webp'),
-  guitar: require('../../assets/lessons/3-1-5/guitar.webp'),
-  bus: require('../../assets/lessons/3-1-5/bus.webp'),
-  muddy: require('../../assets/lessons/3-1-5/muddy.webp'),
-  breath: require('../../assets/lessons/3-1-5/breath.webp'),
-  reading: require('../../assets/lessons/3-1-5/reading.webp'),
-  chapters: require('../../assets/lessons/3-1-5/chapters.webp'),
-  emails: require('../../assets/lessons/3-1-5/emails.webp'),
+  drizzle: remoteArt('3-1-5/drizzle.webp'),
+  guitar: remoteArt('3-1-5/guitar.webp'),
+  bus: remoteArt('3-1-5/bus.webp'),
+  muddy: remoteArt('3-1-5/muddy.webp'),
+  breath: remoteArt('3-1-5/breath.webp'),
+  reading: remoteArt('3-1-5/reading.webp'),
+  chapters: remoteArt('3-1-5/chapters.webp'),
+  emails: remoteArt('3-1-5/emails.webp'),
 } satisfies Record<string, ImageSource>;
 type Art315 = keyof typeof ART_315;
 
 const ART_316 = {
-  diwali: require('../../assets/lessons/3-1-6/diwali.webp'),
-  mango: require('../../assets/lessons/3-1-6/mango.webp'),
-  train: require('../../assets/lessons/3-1-6/train.webp'),
-  box: require('../../assets/lessons/3-1-6/box.webp'),
-  timewords: require('../../assets/lessons/3-1-6/timewords.webp'),
-  school: require('../../assets/lessons/3-1-6/school.webp'),
+  diwali: remoteArt('3-1-6/diwali.webp'),
+  mango: remoteArt('3-1-6/mango.webp'),
+  train: remoteArt('3-1-6/train.webp'),
+  box: remoteArt('3-1-6/box.webp'),
+  timewords: remoteArt('3-1-6/timewords.webp'),
+  school: remoteArt('3-1-6/school.webp'),
 } satisfies Record<string, ImageSource>;
 type Art316 = keyof typeof ART_316;
 
 const ART_317 = {
-  homework: require('../../assets/lessons/3-1-7/homework.webp'),
-  farmers: require('../../assets/lessons/3-1-7/farmers.webp'),
-  storm: require('../../assets/lessons/3-1-7/storm.webp'),
-  bath: require('../../assets/lessons/3-1-7/bath.webp'),
-  when: require('../../assets/lessons/3-1-7/when.webp'),
-  while: require('../../assets/lessons/3-1-7/while.webp'),
-  cooking: require('../../assets/lessons/3-1-7/cooking.webp'),
+  homework: remoteArt('3-1-7/homework.webp'),
+  farmers: remoteArt('3-1-7/farmers.webp'),
+  storm: remoteArt('3-1-7/storm.webp'),
+  bath: remoteArt('3-1-7/bath.webp'),
+  when: remoteArt('3-1-7/when.webp'),
+  while: remoteArt('3-1-7/while.webp'),
+  cooking: remoteArt('3-1-7/cooking.webp'),
 } satisfies Record<string, ImageSource>;
 type Art317 = keyof typeof ART_317;
 
 const ART_318 = {
-  train: require('../../assets/lessons/3-1-8/train.webp'),
-  lunch: require('../../assets/lessons/3-1-8/lunch.webp'),
-  tv: require('../../assets/lessons/3-1-8/tv.webp'),
-  doctor: require('../../assets/lessons/3-1-8/doctor.webp'),
-  guests: require('../../assets/lessons/3-1-8/guests.webp'),
-  sea: require('../../assets/lessons/3-1-8/sea.webp'),
-  started: require('../../assets/lessons/3-1-8/started.webp'),
-  already: require('../../assets/lessons/3-1-8/already.webp'),
+  train: remoteArt('3-1-8/train.webp'),
+  lunch: remoteArt('3-1-8/lunch.webp'),
+  tv: remoteArt('3-1-8/tv.webp'),
+  doctor: remoteArt('3-1-8/doctor.webp'),
+  guests: remoteArt('3-1-8/guests.webp'),
+  sea: remoteArt('3-1-8/sea.webp'),
+  started: remoteArt('3-1-8/started.webp'),
+  already: remoteArt('3-1-8/already.webp'),
 } satisfies Record<string, ImageSource>;
 type Art318 = keyof typeof ART_318;
 
 const ART_319 = {
-  bus: require('../../assets/lessons/3-1-9/bus.webp'),
-  baby: require('../../assets/lessons/3-1-9/baby.webp'),
-  shimla: require('../../assets/lessons/3-1-9/shimla.webp'),
-  asha: require('../../assets/lessons/3-1-9/asha.webp'),
-  eyes: require('../../assets/lessons/3-1-9/eyes.webp'),
-  painting: require('../../assets/lessons/3-1-9/painting.webp'),
-  painted: require('../../assets/lessons/3-1-9/painted.webp'),
+  bus: remoteArt('3-1-9/bus.webp'),
+  baby: remoteArt('3-1-9/baby.webp'),
+  shimla: remoteArt('3-1-9/shimla.webp'),
+  asha: remoteArt('3-1-9/asha.webp'),
+  eyes: remoteArt('3-1-9/eyes.webp'),
+  painting: remoteArt('3-1-9/painting.webp'),
+  painted: remoteArt('3-1-9/painted.webp'),
 } satisfies Record<string, ImageSource>;
 type Art319 = keyof typeof ART_319;
 
 const ART_3110 = {
-  metro: require('../../assets/lessons/3-1-10/metro.webp'),
-  trophy: require('../../assets/lessons/3-1-10/trophy.webp'),
-  shawl: require('../../assets/lessons/3-1-10/shawl.webp'),
+  metro: remoteArt('3-1-10/metro.webp'),
+  trophy: remoteArt('3-1-10/trophy.webp'),
+  shawl: remoteArt('3-1-10/shawl.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3110 = keyof typeof ART_3110;
 
 const ART_3111 = {
-  goa: require('../../assets/lessons/3-1-11/goa.webp'),
-  dad: require('../../assets/lessons/3-1-11/dad.webp'),
-  arrivals: require('../../assets/lessons/3-1-11/arrivals.webp'),
-  laptop: require('../../assets/lessons/3-1-11/laptop.webp'),
-  lend: require('../../assets/lessons/3-1-11/lend.webp'),
-  using: require('../../assets/lessons/3-1-11/using.webp'),
-  call: require('../../assets/lessons/3-1-11/call.webp'),
-  cooking: require('../../assets/lessons/3-1-11/cooking.webp'),
+  goa: remoteArt('3-1-11/goa.webp'),
+  dad: remoteArt('3-1-11/dad.webp'),
+  arrivals: remoteArt('3-1-11/arrivals.webp'),
+  laptop: remoteArt('3-1-11/laptop.webp'),
+  lend: remoteArt('3-1-11/lend.webp'),
+  using: remoteArt('3-1-11/using.webp'),
+  call: remoteArt('3-1-11/call.webp'),
+  cooking: remoteArt('3-1-11/cooking.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3111 = keyof typeof ART_3111;
 
 const ART_3112 = {
-  project: require('../../assets/lessons/3-1-12/project.webp'),
-  airport: require('../../assets/lessons/3-1-12/airport.webp'),
-  forts: require('../../assets/lessons/3-1-12/forts.webp'),
+  project: remoteArt('3-1-12/project.webp'),
+  airport: remoteArt('3-1-12/airport.webp'),
+  forts: remoteArt('3-1-12/forts.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3112 = keyof typeof ART_3112;
 
 const ART_3113 = {
-  rao: require('../../assets/lessons/3-1-13/rao.webp'),
-  players: require('../../assets/lessons/3-1-13/players.webp'),
-  village: require('../../assets/lessons/3-1-13/village.webp'),
-  typing: require('../../assets/lessons/3-1-13/typing.webp'),
-  typed: require('../../assets/lessons/3-1-13/typed.webp'),
-  wedding: require('../../assets/lessons/3-1-13/wedding.webp'),
+  rao: remoteArt('3-1-13/rao.webp'),
+  players: remoteArt('3-1-13/players.webp'),
+  village: remoteArt('3-1-13/village.webp'),
+  typing: remoteArt('3-1-13/typing.webp'),
+  typed: remoteArt('3-1-13/typed.webp'),
+  wedding: remoteArt('3-1-13/wedding.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3113 = keyof typeof ART_3113;
 
 const ART_3114 = {
-  guests: require('../../assets/lessons/3-1-14/guests.webp'),
-  karate: require('../../assets/lessons/3-1-14/karate.webp'),
-  puppy: require('../../assets/lessons/3-1-14/puppy.webp'),
+  guests: remoteArt('3-1-14/guests.webp'),
+  karate: remoteArt('3-1-14/karate.webp'),
+  puppy: remoteArt('3-1-14/puppy.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3114 = keyof typeof ART_3114;
 
 const ART_3115 = {
-  beach: require('../../assets/lessons/3-1-15/beach.webp'),
-  bell: require('../../assets/lessons/3-1-15/bell.webp'),
-  village: require('../../assets/lessons/3-1-15/village.webp'),
-  chennai: require('../../assets/lessons/3-1-15/chennai.webp'),
+  beach: remoteArt('3-1-15/beach.webp'),
+  bell: remoteArt('3-1-15/bell.webp'),
+  village: remoteArt('3-1-15/village.webp'),
+  chennai: remoteArt('3-1-15/chennai.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3115 = keyof typeof ART_3115;
 
 const ART_3116 = {
-  umbrella: require('../../assets/lessons/3-1-16/umbrella.webp'),
-  shop: require('../../assets/lessons/3-1-16/shop.webp'),
-  rain: require('../../assets/lessons/3-1-16/rain.webp'),
+  umbrella: remoteArt('3-1-16/umbrella.webp'),
+  shop: remoteArt('3-1-16/shop.webp'),
+  rain: remoteArt('3-1-16/rain.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3116 = keyof typeof ART_3116;
 
 const ART_3117 = {
-  twins: require('../../assets/lessons/3-1-17/twins.webp'),
-  waiting: require('../../assets/lessons/3-1-17/waiting.webp'),
-  postman: require('../../assets/lessons/3-1-17/postman.webp'),
+  twins: remoteArt('3-1-17/twins.webp'),
+  waiting: remoteArt('3-1-17/waiting.webp'),
+  postman: remoteArt('3-1-17/postman.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3117 = keyof typeof ART_3117;
 
 const ART_3118 = {
-  cafe: require('../../assets/lessons/3-1-18/cafe.webp'),
-  cousins: require('../../assets/lessons/3-1-18/cousins.webp'),
-  train: require('../../assets/lessons/3-1-18/train.webp'),
-  exam: require('../../assets/lessons/3-1-18/exam.webp'),
-  cinema: require('../../assets/lessons/3-1-18/cinema.webp'),
-  arranged: require('../../assets/lessons/3-1-18/arranged.webp'),
-  decided: require('../../assets/lessons/3-1-18/decided.webp'),
+  cafe: remoteArt('3-1-18/cafe.webp'),
+  cousins: remoteArt('3-1-18/cousins.webp'),
+  train: remoteArt('3-1-18/train.webp'),
+  exam: remoteArt('3-1-18/exam.webp'),
+  cinema: remoteArt('3-1-18/cinema.webp'),
+  arranged: remoteArt('3-1-18/arranged.webp'),
+  decided: remoteArt('3-1-18/decided.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3118 = keyof typeof ART_3118;
 
 const ART_3119 = {
-  swim: require('../../assets/lessons/3-1-19/swim.webp'),
-  priya: require('../../assets/lessons/3-1-19/priya.webp'),
+  swim: remoteArt('3-1-19/swim.webp'),
+  priya: remoteArt('3-1-19/priya.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3119 = keyof typeof ART_3119;
 
 const ART_3120 = {
-  meena: require('../../assets/lessons/3-1-20/meena.webp'),
-  grandpa: require('../../assets/lessons/3-1-20/grandpa.webp'),
-  joke: require('../../assets/lessons/3-1-20/joke.webp'),
-  jacket: require('../../assets/lessons/3-1-20/jacket.webp'),
-  silly: require('../../assets/lessons/3-1-20/silly.webp'),
-  being: require('../../assets/lessons/3-1-20/being.webp'),
+  meena: remoteArt('3-1-20/meena.webp'),
+  grandpa: remoteArt('3-1-20/grandpa.webp'),
+  joke: remoteArt('3-1-20/joke.webp'),
+  jacket: remoteArt('3-1-20/jacket.webp'),
+  silly: remoteArt('3-1-20/silly.webp'),
+  being: remoteArt('3-1-20/being.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3120 = keyof typeof ART_3120;
 
 const ART_321 = {
-  lunch: require('../../assets/lessons/3-2-1/lunch.webp'),
+  lunch: remoteArt('3-2-1/lunch.webp'),
 } satisfies Record<string, ImageSource>;
 type Art321 = keyof typeof ART_321;
 
 const ART_322 = {
-  guests: require('../../assets/lessons/3-2-2/guests.webp'),
-  bakery: require('../../assets/lessons/3-2-2/bakery.webp'),
-  reading: require('../../assets/lessons/3-2-2/reading.webp'),
-  read: require('../../assets/lessons/3-2-2/read.webp'),
+  guests: remoteArt('3-2-2/guests.webp'),
+  bakery: remoteArt('3-2-2/bakery.webp'),
+  reading: remoteArt('3-2-2/reading.webp'),
+  read: remoteArt('3-2-2/read.webp'),
 } satisfies Record<string, ImageSource>;
 type Art322 = keyof typeof ART_322;
 
 const ART_323 = {
-  cake: require('../../assets/lessons/3-2-3/cake.webp'),
-  saplings: require('../../assets/lessons/3-2-3/saplings.webp'),
-  throat: require('../../assets/lessons/3-2-3/throat.webp'),
+  cake: remoteArt('3-2-3/cake.webp'),
+  saplings: remoteArt('3-2-3/saplings.webp'),
+  throat: remoteArt('3-2-3/throat.webp'),
 } satisfies Record<string, ImageSource>;
 type Art323 = keyof typeof ART_323;
 
 const ART_324 = {
-  uncle: require('../../assets/lessons/3-2-4/uncle.webp'),
+  uncle: remoteArt('3-2-4/uncle.webp'),
 } satisfies Record<string, ImageSource>;
 type Art324 = keyof typeof ART_324;
 
 const ART_325 = {
-  electrician: require('../../assets/lessons/3-2-5/electrician.webp'),
-  samosas: require('../../assets/lessons/3-2-5/samosas.webp'),
-  japan: require('../../assets/lessons/3-2-5/japan.webp'),
+  electrician: remoteArt('3-2-5/electrician.webp'),
+  samosas: remoteArt('3-2-5/samosas.webp'),
+  japan: remoteArt('3-2-5/japan.webp'),
 } satisfies Record<string, ImageSource>;
 type Art325 = keyof typeof ART_325;
 
 const ART_326 = {
-  team: require('../../assets/lessons/3-2-6/team.webp'),
-  sleepy: require('../../assets/lessons/3-2-6/sleepy.webp'),
-  lucky: require('../../assets/lessons/3-2-6/lucky.webp'),
-  bread: require('../../assets/lessons/3-2-6/bread.webp'),
+  team: remoteArt('3-2-6/team.webp'),
+  sleepy: remoteArt('3-2-6/sleepy.webp'),
+  lucky: remoteArt('3-2-6/lucky.webp'),
+  bread: remoteArt('3-2-6/bread.webp'),
 } satisfies Record<string, ImageSource>;
 type Art326 = keyof typeof ART_326;
 
 const ART_327 = {
-  cat: require('../../assets/lessons/3-2-7/cat.webp'),
-  ready: require('../../assets/lessons/3-2-7/ready.webp'),
-  lift: require('../../assets/lessons/3-2-7/lift.webp'),
-  meena: require('../../assets/lessons/3-2-7/meena.webp'),
-  rainy: require('../../assets/lessons/3-2-7/rainy.webp'),
+  cat: remoteArt('3-2-7/cat.webp'),
+  ready: remoteArt('3-2-7/ready.webp'),
+  lift: remoteArt('3-2-7/lift.webp'),
+  meena: remoteArt('3-2-7/meena.webp'),
+  rainy: remoteArt('3-2-7/rainy.webp'),
 } satisfies Record<string, ImageSource>;
 type Art327 = keyof typeof ART_327;
 
 const ART_328 = {
-  drawing: require('../../assets/lessons/3-2-8/drawing.webp'),
-  doubt: require('../../assets/lessons/3-2-8/doubt.webp'),
-  vase: require('../../assets/lessons/3-2-8/vase.webp'),
+  drawing: remoteArt('3-2-8/drawing.webp'),
+  doubt: remoteArt('3-2-8/doubt.webp'),
+  vase: remoteArt('3-2-8/vase.webp'),
 } satisfies Record<string, ImageSource>;
 type Art328 = keyof typeof ART_328;
 
 const ART_329 = {
-  tea: require('../../assets/lessons/3-2-9/tea.webp'),
-  uncle: require('../../assets/lessons/3-2-9/uncle.webp'),
-  ravi: require('../../assets/lessons/3-2-9/ravi.webp'),
+  tea: remoteArt('3-2-9/tea.webp'),
+  uncle: remoteArt('3-2-9/uncle.webp'),
+  ravi: remoteArt('3-2-9/ravi.webp'),
 } satisfies Record<string, ImageSource>;
 type Art329 = keyof typeof ART_329;
 
 const ART_3210 = {
-  hiking: require('../../assets/lessons/3-2-10/hiking.webp'),
+  hiking: remoteArt('3-2-10/hiking.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3210 = keyof typeof ART_3210;
 
 const ART_3211 = {
-  cold: require('../../assets/lessons/3-2-11/cold.webp'),
-  twins: require('../../assets/lessons/3-2-11/twins.webp'),
-  dishes: require('../../assets/lessons/3-2-11/dishes.webp'),
-  crossword: require('../../assets/lessons/3-2-11/crossword.webp'),
-  lunch: require('../../assets/lessons/3-2-11/lunch.webp'),
-  nurse: require('../../assets/lessons/3-2-11/nurse.webp'),
+  cold: remoteArt('3-2-11/cold.webp'),
+  twins: remoteArt('3-2-11/twins.webp'),
+  dishes: remoteArt('3-2-11/dishes.webp'),
+  crossword: remoteArt('3-2-11/crossword.webp'),
+  lunch: remoteArt('3-2-11/lunch.webp'),
+  nurse: remoteArt('3-2-11/nurse.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3211 = keyof typeof ART_3211;
 
 const ART_3212 = {
-  asha: require('../../assets/lessons/3-2-12/asha.webp'),
+  asha: remoteArt('3-2-12/asha.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3212 = keyof typeof ART_3212;
 
 const ART_3213 = {
-  whistle: require('../../assets/lessons/3-2-13/whistle.webp'),
-  project: require('../../assets/lessons/3-2-13/project.webp'),
-  cooked: require('../../assets/lessons/3-2-13/cooked.webp'),
-  casual: require('../../assets/lessons/3-2-13/casual.webp'),
-  writing: require('../../assets/lessons/3-2-13/writing.webp'),
+  whistle: remoteArt('3-2-13/whistle.webp'),
+  project: remoteArt('3-2-13/project.webp'),
+  cooked: remoteArt('3-2-13/cooked.webp'),
+  casual: remoteArt('3-2-13/casual.webp'),
+  writing: remoteArt('3-2-13/writing.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3213 = keyof typeof ART_3213;
 
 const ART_331 = {
-  visitors: require('../../assets/lessons/3-3-1/visitors.webp'),
-  count: require('../../assets/lessons/3-3-1/count.webp'),
-  wait: require('../../assets/lessons/3-3-1/wait.webp'),
+  visitors: remoteArt('3-3-1/visitors.webp'),
+  count: remoteArt('3-3-1/count.webp'),
+  wait: remoteArt('3-3-1/wait.webp'),
 } satisfies Record<string, ImageSource>;
 type Art331 = keyof typeof ART_331;
 
 const ART_332 = {
-  juggle: require('../../assets/lessons/3-3-2/juggle.webp'),
-  grandfather: require('../../assets/lessons/3-3-2/grandfather.webp'),
-  puppy: require('../../assets/lessons/3-3-2/puppy.webp'),
-  sit: require('../../assets/lessons/3-3-2/sit.webp'),
-  chutney: require('../../assets/lessons/3-3-2/chutney.webp'),
+  juggle: remoteArt('3-3-2/juggle.webp'),
+  grandfather: remoteArt('3-3-2/grandfather.webp'),
+  puppy: remoteArt('3-3-2/puppy.webp'),
+  sit: remoteArt('3-3-2/sit.webp'),
+  chutney: remoteArt('3-3-2/chutney.webp'),
 } satisfies Record<string, ImageSource>;
 type Art332 = keyof typeof ART_332;
 
 const ART_333 = {
-  read: require('../../assets/lessons/3-3-3/read.webp'),
-  grandmother: require('../../assets/lessons/3-3-3/grandmother.webp'),
-  stage: require('../../assets/lessons/3-3-3/stage.webp'),
-  gate: require('../../assets/lessons/3-3-3/gate.webp'),
-  ferry: require('../../assets/lessons/3-3-3/ferry.webp'),
-  jacket: require('../../assets/lessons/3-3-3/jacket.webp'),
-  swim: require('../../assets/lessons/3-3-3/swim.webp'),
-  pool: require('../../assets/lessons/3-3-3/pool.webp'),
+  read: remoteArt('3-3-3/read.webp'),
+  grandmother: remoteArt('3-3-3/grandmother.webp'),
+  stage: remoteArt('3-3-3/stage.webp'),
+  gate: remoteArt('3-3-3/gate.webp'),
+  ferry: remoteArt('3-3-3/ferry.webp'),
+  jacket: remoteArt('3-3-3/jacket.webp'),
+  swim: remoteArt('3-3-3/swim.webp'),
+  pool: remoteArt('3-3-3/pool.webp'),
 } satisfies Record<string, ImageSource>;
 type Art333 = keyof typeof ART_333;
 
 const ART_334 = {
-  leave: require('../../assets/lessons/3-3-4/leave.webp'),
-  manager: require('../../assets/lessons/3-3-4/manager.webp'),
-  examiner: require('../../assets/lessons/3-3-4/examiner.webp'),
-  train: require('../../assets/lessons/3-3-4/train.webp'),
-  phones: require('../../assets/lessons/3-3-4/phones.webp'),
-  ravi: require('../../assets/lessons/3-3-4/ravi.webp'),
-  join: require('../../assets/lessons/3-3-4/join.webp'),
+  leave: remoteArt('3-3-4/leave.webp'),
+  manager: remoteArt('3-3-4/manager.webp'),
+  examiner: remoteArt('3-3-4/examiner.webp'),
+  train: remoteArt('3-3-4/train.webp'),
+  phones: remoteArt('3-3-4/phones.webp'),
+  ravi: remoteArt('3-3-4/ravi.webp'),
+  join: remoteArt('3-3-4/join.webp'),
 } satisfies Record<string, ImageSource>;
 type Art334 = keyof typeof ART_334;
 
 const ART_335 = {
-  camping: require('../../assets/lessons/3-3-5/camping.webp'),
-  parcel: require('../../assets/lessons/3-3-5/parcel.webp'),
-  plan: require('../../assets/lessons/3-3-5/plan.webp'),
+  camping: remoteArt('3-3-5/camping.webp'),
+  parcel: remoteArt('3-3-5/parcel.webp'),
+  plan: remoteArt('3-3-5/plan.webp'),
 } satisfies Record<string, ImageSource>;
 type Art335 = keyof typeof ART_335;
 
 const ART_336 = {
-  painting: require('../../assets/lessons/3-3-6/painting.webp'),
-  grandma: require('../../assets/lessons/3-3-6/grandma.webp'),
-  seatbelts: require('../../assets/lessons/3-3-6/seatbelts.webp'),
-  lake: require('../../assets/lessons/3-3-6/lake.webp'),
-  tired: require('../../assets/lessons/3-3-6/tired.webp'),
-  bags: require('../../assets/lessons/3-3-6/bags.webp'),
-  car: require('../../assets/lessons/3-3-6/car.webp'),
+  painting: remoteArt('3-3-6/painting.webp'),
+  grandma: remoteArt('3-3-6/grandma.webp'),
+  seatbelts: remoteArt('3-3-6/seatbelts.webp'),
+  lake: remoteArt('3-3-6/lake.webp'),
+  tired: remoteArt('3-3-6/tired.webp'),
+  bags: remoteArt('3-3-6/bags.webp'),
+  car: remoteArt('3-3-6/car.webp'),
 } satisfies Record<string, ImageSource>;
 type Art336 = keyof typeof ART_336;
 
 const ART_337 = {
-  taxi: require('../../assets/lessons/3-3-7/taxi.webp'),
-  picnic: require('../../assets/lessons/3-3-7/picnic.webp'),
-  meet: require('../../assets/lessons/3-3-7/meet.webp'),
-  time: require('../../assets/lessons/3-3-7/time.webp'),
-  fee: require('../../assets/lessons/3-3-7/fee.webp'),
-  tenant: require('../../assets/lessons/3-3-7/tenant.webp'),
-  offer: require('../../assets/lessons/3-3-7/offer.webp'),
-  ask: require('../../assets/lessons/3-3-7/ask.webp'),
+  taxi: remoteArt('3-3-7/taxi.webp'),
+  picnic: remoteArt('3-3-7/picnic.webp'),
+  meet: remoteArt('3-3-7/meet.webp'),
+  time: remoteArt('3-3-7/time.webp'),
+  fee: remoteArt('3-3-7/fee.webp'),
+  tenant: remoteArt('3-3-7/tenant.webp'),
+  offer: remoteArt('3-3-7/offer.webp'),
+  ask: remoteArt('3-3-7/ask.webp'),
 } satisfies Record<string, ImageSource>;
 type Art337 = keyof typeof ART_337;
 
 const ART_338 = {
-  water: require('../../assets/lessons/3-3-8/water.webp'),
-  sunscreen: require('../../assets/lessons/3-3-8/sunscreen.webp'),
-  sweets: require('../../assets/lessons/3-3-8/sweets.webp'),
-  doctor: require('../../assets/lessons/3-3-8/doctor.webp'),
-  animals: require('../../assets/lessons/3-3-8/animals.webp'),
-  tomorrow: require('../../assets/lessons/3-3-8/tomorrow.webp'),
-  leave: require('../../assets/lessons/3-3-8/leave.webp'),
-  bus: require('../../assets/lessons/3-3-8/bus.webp'),
+  water: remoteArt('3-3-8/water.webp'),
+  sunscreen: remoteArt('3-3-8/sunscreen.webp'),
+  sweets: remoteArt('3-3-8/sweets.webp'),
+  doctor: remoteArt('3-3-8/doctor.webp'),
+  animals: remoteArt('3-3-8/animals.webp'),
+  tomorrow: remoteArt('3-3-8/tomorrow.webp'),
+  leave: remoteArt('3-3-8/leave.webp'),
+  bus: remoteArt('3-3-8/bus.webp'),
 } satisfies Record<string, ImageSource>;
 type Art338 = keyof typeof ART_338;
 
 const ART_339 = {
-  car: require('../../assets/lessons/3-3-9/car.webp'),
-  brother: require('../../assets/lessons/3-3-9/brother.webp'),
-  window: require('../../assets/lessons/3-3-9/window.webp'),
-  kite: require('../../assets/lessons/3-3-9/kite.webp'),
-  cat: require('../../assets/lessons/3-3-9/cat.webp'),
-  plumber: require('../../assets/lessons/3-3-9/plumber.webp'),
+  car: remoteArt('3-3-9/car.webp'),
+  brother: remoteArt('3-3-9/brother.webp'),
+  window: remoteArt('3-3-9/window.webp'),
+  kite: remoteArt('3-3-9/kite.webp'),
+  cat: remoteArt('3-3-9/cat.webp'),
+  plumber: remoteArt('3-3-9/plumber.webp'),
 } satisfies Record<string, ImageSource>;
 type Art339 = keyof typeof ART_339;
 
 const ART_3310 = {
-  rice: require('../../assets/lessons/3-3-10/rice.webp'),
-  open: require('../../assets/lessons/3-3-10/open.webp'),
-  lift: require('../../assets/lessons/3-3-10/lift.webp'),
-  seat: require('../../assets/lessons/3-3-10/seat.webp'),
-  rather: require('../../assets/lessons/3-3-10/rather.webp'),
-  river: require('../../assets/lessons/3-3-10/river.webp'),
-  travel: require('../../assets/lessons/3-3-10/travel.webp'),
+  rice: remoteArt('3-3-10/rice.webp'),
+  open: remoteArt('3-3-10/open.webp'),
+  lift: remoteArt('3-3-10/lift.webp'),
+  seat: remoteArt('3-3-10/seat.webp'),
+  rather: remoteArt('3-3-10/rather.webp'),
+  river: remoteArt('3-3-10/river.webp'),
+  travel: remoteArt('3-3-10/travel.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3310 = keyof typeof ART_3310;
 
 const ART_3311 = {
-  apologise: require('../../assets/lessons/3-3-11/apologise.webp'),
-  rain: require('../../assets/lessons/3-3-11/rain.webp'),
-  vote: require('../../assets/lessons/3-3-11/vote.webp'),
-  waste: require('../../assets/lessons/3-3-11/waste.webp'),
-  guests: require('../../assets/lessons/3-3-11/guests.webp'),
-  ought: require('../../assets/lessons/3-3-11/ought.webp'),
-  should: require('../../assets/lessons/3-3-11/should.webp'),
+  apologise: remoteArt('3-3-11/apologise.webp'),
+  rain: remoteArt('3-3-11/rain.webp'),
+  vote: remoteArt('3-3-11/vote.webp'),
+  waste: remoteArt('3-3-11/waste.webp'),
+  guests: remoteArt('3-3-11/guests.webp'),
+  ought: remoteArt('3-3-11/ought.webp'),
+  should: remoteArt('3-3-11/should.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3311 = keyof typeof ART_3311;
 
 const ART_3312 = {
-  party: require('../../assets/lessons/3-3-12/party.webp'),
-  hurry: require('../../assets/lessons/3-3-12/hurry.webp'),
-  wait: require('../../assets/lessons/3-3-12/wait.webp'),
-  notebook: require('../../assets/lessons/3-3-12/notebook.webp'),
-  match: require('../../assets/lessons/3-3-12/match.webp'),
-  message: require('../../assets/lessons/3-3-12/message.webp'),
-  passport: require('../../assets/lessons/3-3-12/passport.webp'),
+  party: remoteArt('3-3-12/party.webp'),
+  hurry: remoteArt('3-3-12/hurry.webp'),
+  wait: remoteArt('3-3-12/wait.webp'),
+  notebook: remoteArt('3-3-12/notebook.webp'),
+  match: remoteArt('3-3-12/match.webp'),
+  message: remoteArt('3-3-12/message.webp'),
+  passport: remoteArt('3-3-12/passport.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3312 = keyof typeof ART_3312;
 
 const ART_3313 = {
-  tree: require('../../assets/lessons/3-3-13/tree.webp'),
-  ask: require('../../assets/lessons/3-3-13/ask.webp'),
+  tree: remoteArt('3-3-13/tree.webp'),
+  ask: remoteArt('3-3-13/ask.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3313 = keyof typeof ART_3313;
 
 const ART_3314 = {
-  school: require('../../assets/lessons/3-3-14/school.webp'),
-  father: require('../../assets/lessons/3-3-14/father.webp'),
-  goats: require('../../assets/lessons/3-3-14/goats.webp'),
-  walk: require('../../assets/lessons/3-3-14/walk.webp'),
-  lunch: require('../../assets/lessons/3-3-14/lunch.webp'),
+  school: remoteArt('3-3-14/school.webp'),
+  father: remoteArt('3-3-14/father.webp'),
+  goats: remoteArt('3-3-14/goats.webp'),
+  walk: remoteArt('3-3-14/walk.webp'),
+  lunch: remoteArt('3-3-14/lunch.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3314 = keyof typeof ART_3314;
 
 const ART_3315 = {
-  umbrella: require('../../assets/lessons/3-3-15/umbrella.webp'),
-  train: require('../../assets/lessons/3-3-15/train.webp'),
-  hurry: require('../../assets/lessons/3-3-15/hurry.webp'),
-  passport: require('../../assets/lessons/3-3-15/passport.webp'),
-  tyres: require('../../assets/lessons/3-3-15/tyres.webp'),
-  puncture: require('../../assets/lessons/3-3-15/puncture.webp'),
-  mum: require('../../assets/lessons/3-3-15/mum.webp'),
+  umbrella: remoteArt('3-3-15/umbrella.webp'),
+  train: remoteArt('3-3-15/train.webp'),
+  hurry: remoteArt('3-3-15/hurry.webp'),
+  passport: remoteArt('3-3-15/passport.webp'),
+  tyres: remoteArt('3-3-15/tyres.webp'),
+  puncture: remoteArt('3-3-15/puncture.webp'),
+  mum: remoteArt('3-3-15/mum.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3315 = keyof typeof ART_3315;
 
 const ART_3316 = {
-  walk: require('../../assets/lessons/3-3-16/walk.webp'),
-  sleep: require('../../assets/lessons/3-3-16/sleep.webp'),
-  robot: require('../../assets/lessons/3-3-16/robot.webp'),
-  grandpa: require('../../assets/lessons/3-3-16/grandpa.webp'),
+  walk: remoteArt('3-3-16/walk.webp'),
+  sleep: remoteArt('3-3-16/sleep.webp'),
+  robot: remoteArt('3-3-16/robot.webp'),
+  grandpa: remoteArt('3-3-16/grandpa.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3316 = keyof typeof ART_3316;
 
 const ART_3317 = {
-  garden: require('../../assets/lessons/3-3-17/garden.webp'),
-  phones: require('../../assets/lessons/3-3-17/phones.webp'),
-  pool: require('../../assets/lessons/3-3-17/pool.webp'),
+  garden: remoteArt('3-3-17/garden.webp'),
+  phones: remoteArt('3-3-17/phones.webp'),
+  pool: remoteArt('3-3-17/pool.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3317 = keyof typeof ART_3317;
 
 const ART_3318 = {
-  swim: require('../../assets/lessons/3-3-18/swim.webp'),
-  riya: require('../../assets/lessons/3-3-18/riya.webp'),
-  dad: require('../../assets/lessons/3-3-18/dad.webp'),
-  cat: require('../../assets/lessons/3-3-18/cat.webp'),
-  jar: require('../../assets/lessons/3-3-18/jar.webp'),
-  hotel: require('../../assets/lessons/3-3-18/hotel.webp'),
+  swim: remoteArt('3-3-18/swim.webp'),
+  riya: remoteArt('3-3-18/riya.webp'),
+  dad: remoteArt('3-3-18/dad.webp'),
+  cat: remoteArt('3-3-18/cat.webp'),
+  jar: remoteArt('3-3-18/jar.webp'),
+  hotel: remoteArt('3-3-18/hotel.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3318 = keyof typeof ART_3318;
 
 const ART_3319 = {
-  early: require('../../assets/lessons/3-3-19/early.webp'),
-  charger: require('../../assets/lessons/3-3-19/charger.webp'),
-  doctor: require('../../assets/lessons/3-3-19/doctor.webp'),
-  deer: require('../../assets/lessons/3-3-19/deer.webp'),
+  early: remoteArt('3-3-19/early.webp'),
+  charger: remoteArt('3-3-19/charger.webp'),
+  doctor: remoteArt('3-3-19/doctor.webp'),
+  deer: remoteArt('3-3-19/deer.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3319 = keyof typeof ART_3319;
 
 const ART_3320 = {
-  lights: require('../../assets/lessons/3-3-20/lights.webp'),
-  asha: require('../../assets/lessons/3-3-20/asha.webp'),
-  thirsty: require('../../assets/lessons/3-3-20/thirsty.webp'),
-  delhi: require('../../assets/lessons/3-3-20/delhi.webp'),
-  story: require('../../assets/lessons/3-3-20/story.webp'),
-  lies: require('../../assets/lessons/3-3-20/lies.webp'),
+  lights: remoteArt('3-3-20/lights.webp'),
+  asha: remoteArt('3-3-20/asha.webp'),
+  thirsty: remoteArt('3-3-20/thirsty.webp'),
+  delhi: remoteArt('3-3-20/delhi.webp'),
+  story: remoteArt('3-3-20/story.webp'),
+  lies: remoteArt('3-3-20/lies.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3320 = keyof typeof ART_3320;
 
 const ART_3321 = {
-  birthday: require('../../assets/lessons/3-3-21/birthday.webp'),
-  sleep: require('../../assets/lessons/3-3-21/sleep.webp'),
-  school: require('../../assets/lessons/3-3-21/school.webp'),
+  birthday: remoteArt('3-3-21/birthday.webp'),
+  sleep: remoteArt('3-3-21/sleep.webp'),
+  school: remoteArt('3-3-21/school.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3321 = keyof typeof ART_3321;
 
 const ART_3322 = {
-  plaster: require('../../assets/lessons/3-3-22/plaster.webp'),
-  bakery: require('../../assets/lessons/3-3-22/bakery.webp'),
-  exercise: require('../../assets/lessons/3-3-22/exercise.webp'),
-  bus: require('../../assets/lessons/3-3-22/bus.webp'),
-  picnic: require('../../assets/lessons/3-3-22/picnic.webp'),
-  museum: require('../../assets/lessons/3-3-22/museum.webp'),
-  apologise: require('../../assets/lessons/3-3-22/apologise.webp'),
+  plaster: remoteArt('3-3-22/plaster.webp'),
+  bakery: remoteArt('3-3-22/bakery.webp'),
+  exercise: remoteArt('3-3-22/exercise.webp'),
+  bus: remoteArt('3-3-22/bus.webp'),
+  picnic: remoteArt('3-3-22/picnic.webp'),
+  museum: remoteArt('3-3-22/museum.webp'),
+  apologise: remoteArt('3-3-22/apologise.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3322 = keyof typeof ART_3322;
 
 const ART_3323 = {
-  door: require('../../assets/lessons/3-3-23/door.webp'),
-  bag: require('../../assets/lessons/3-3-23/bag.webp'),
-  boxes: require('../../assets/lessons/3-3-23/boxes.webp'),
-  bottles: require('../../assets/lessons/3-3-23/bottles.webp'),
+  door: remoteArt('3-3-23/door.webp'),
+  bag: remoteArt('3-3-23/bag.webp'),
+  boxes: remoteArt('3-3-23/boxes.webp'),
+  bottles: remoteArt('3-3-23/bottles.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3323 = keyof typeof ART_3323;
 
 const ART_3324 = {
-  rained: require('../../assets/lessons/3-3-24/rained.webp'),
-  bus: require('../../assets/lessons/3-3-24/bus.webp'),
-  noon: require('../../assets/lessons/3-3-24/noon.webp'),
-  parcel: require('../../assets/lessons/3-3-24/parcel.webp'),
-  test: require('../../assets/lessons/3-3-24/test.webp'),
-  won: require('../../assets/lessons/3-3-24/won.webp'),
-  gift: require('../../assets/lessons/3-3-24/gift.webp'),
+  rained: remoteArt('3-3-24/rained.webp'),
+  bus: remoteArt('3-3-24/bus.webp'),
+  noon: remoteArt('3-3-24/noon.webp'),
+  parcel: remoteArt('3-3-24/parcel.webp'),
+  test: remoteArt('3-3-24/test.webp'),
+  won: remoteArt('3-3-24/won.webp'),
+  gift: remoteArt('3-3-24/gift.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3324 = keyof typeof ART_3324;
 
 const ART_3325 = {
-  watch: require('../../assets/lessons/3-3-25/watch.webp'),
-  japanese: require('../../assets/lessons/3-3-25/japanese.webp'),
-  bicycle: require('../../assets/lessons/3-3-25/bicycle.webp'),
-  museum: require('../../assets/lessons/3-3-25/museum.webp'),
-  eclipse: require('../../assets/lessons/3-3-25/eclipse.webp'),
-  yesterday: require('../../assets/lessons/3-3-25/yesterday.webp'),
-  asked: require('../../assets/lessons/3-3-25/asked.webp'),
+  watch: remoteArt('3-3-25/watch.webp'),
+  japanese: remoteArt('3-3-25/japanese.webp'),
+  bicycle: remoteArt('3-3-25/bicycle.webp'),
+  museum: remoteArt('3-3-25/museum.webp'),
+  eclipse: remoteArt('3-3-25/eclipse.webp'),
+  yesterday: remoteArt('3-3-25/yesterday.webp'),
+  asked: remoteArt('3-3-25/asked.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3325 = keyof typeof ART_3325;
 
 const ART_341 = {
-  storm: require('../../assets/lessons/3-4-1/storm.webp'),
-  planting: require('../../assets/lessons/3-4-1/planting.webp'),
-  tree: require('../../assets/lessons/3-4-1/tree.webp'),
-  letters: require('../../assets/lessons/3-4-1/letters.webp'),
-  car: require('../../assets/lessons/3-4-1/car.webp'),
+  storm: remoteArt('3-4-1/storm.webp'),
+  planting: remoteArt('3-4-1/planting.webp'),
+  tree: remoteArt('3-4-1/tree.webp'),
+  letters: remoteArt('3-4-1/letters.webp'),
+  car: remoteArt('3-4-1/car.webp'),
 } satisfies Record<string, ImageSource>;
 type Art341 = keyof typeof ART_341;
 
 const ART_342 = {
-  fan: require('../../assets/lessons/3-4-2/fan.webp'),
-  puppy: require('../../assets/lessons/3-4-2/puppy.webp'),
-  mangoes: require('../../assets/lessons/3-4-2/mangoes.webp'),
-  train: require('../../assets/lessons/3-4-2/train.webp'),
+  fan: remoteArt('3-4-2/fan.webp'),
+  puppy: remoteArt('3-4-2/puppy.webp'),
+  mangoes: remoteArt('3-4-2/mangoes.webp'),
+  train: remoteArt('3-4-2/train.webp'),
 } satisfies Record<string, ImageSource>;
 type Art342 = keyof typeof ART_342;
 
 const ART_343 = {
-  trophy: require('../../assets/lessons/3-4-3/trophy.webp'),
-  door: require('../../assets/lessons/3-4-3/door.webp'),
-  grandmother: require('../../assets/lessons/3-4-3/grandmother.webp'),
-  monkey: require('../../assets/lessons/3-4-3/monkey.webp'),
-  bowl: require('../../assets/lessons/3-4-3/bowl.webp'),
-  baby: require('../../assets/lessons/3-4-3/baby.webp'),
+  trophy: remoteArt('3-4-3/trophy.webp'),
+  door: remoteArt('3-4-3/door.webp'),
+  grandmother: remoteArt('3-4-3/grandmother.webp'),
+  monkey: remoteArt('3-4-3/monkey.webp'),
+  bowl: remoteArt('3-4-3/bowl.webp'),
+  baby: remoteArt('3-4-3/baby.webp'),
 } satisfies Record<string, ImageSource>;
 type Art343 = keyof typeof ART_343;
 
 const ART_344 = {
-  parcel: require('../../assets/lessons/3-4-4/parcel.webp'),
-  windows: require('../../assets/lessons/3-4-4/windows.webp'),
-  song: require('../../assets/lessons/3-4-4/song.webp'),
-  letter: require('../../assets/lessons/3-4-4/letter.webp'),
+  parcel: remoteArt('3-4-4/parcel.webp'),
+  windows: remoteArt('3-4-4/windows.webp'),
+  song: remoteArt('3-4-4/song.webp'),
+  letter: remoteArt('3-4-4/letter.webp'),
 } satisfies Record<string, ImageSource>;
 type Art344 = keyof typeof ART_344;
 
 const ART_345 = {
-  kites: require('../../assets/lessons/3-4-5/kites.webp'),
-  kerala: require('../../assets/lessons/3-4-5/kerala.webp'),
-  post: require('../../assets/lessons/3-4-5/post.webp'),
-  toys: require('../../assets/lessons/3-4-5/toys.webp'),
-  metro: require('../../assets/lessons/3-4-5/metro.webp'),
-  tickets: require('../../assets/lessons/3-4-5/tickets.webp'),
-  scaffold: require('../../assets/lessons/3-4-5/scaffold.webp'),
-  library: require('../../assets/lessons/3-4-5/library.webp'),
+  kites: remoteArt('3-4-5/kites.webp'),
+  kerala: remoteArt('3-4-5/kerala.webp'),
+  post: remoteArt('3-4-5/post.webp'),
+  toys: remoteArt('3-4-5/toys.webp'),
+  metro: remoteArt('3-4-5/metro.webp'),
+  tickets: remoteArt('3-4-5/tickets.webp'),
+  scaffold: remoteArt('3-4-5/scaffold.webp'),
+  library: remoteArt('3-4-5/library.webp'),
 } satisfies Record<string, ImageSource>;
 type Art345 = keyof typeof ART_345;
 
 const ART_346 = {
-  fort: require('../../assets/lessons/3-4-6/fort.webp'),
-  final: require('../../assets/lessons/3-4-6/final.webp'),
-  prizes: require('../../assets/lessons/3-4-6/prizes.webp'),
-  penicillin: require('../../assets/lessons/3-4-6/penicillin.webp'),
+  fort: remoteArt('3-4-6/fort.webp'),
+  final: remoteArt('3-4-6/final.webp'),
+  prizes: remoteArt('3-4-6/prizes.webp'),
+  penicillin: remoteArt('3-4-6/penicillin.webp'),
 } satisfies Record<string, ImageSource>;
 type Art346 = keyof typeof ART_346;
 
 const ART_347 = {
-  results: require('../../assets/lessons/3-4-7/results.webp'),
-  park: require('../../assets/lessons/3-4-7/park.webp'),
-  airport: require('../../assets/lessons/3-4-7/airport.webp'),
-  cinema: require('../../assets/lessons/3-4-7/cinema.webp'),
-  bridge: require('../../assets/lessons/3-4-7/bridge.webp'),
-  painting: require('../../assets/lessons/3-4-7/painting.webp'),
-  painted: require('../../assets/lessons/3-4-7/painted.webp'),
+  results: remoteArt('3-4-7/results.webp'),
+  park: remoteArt('3-4-7/park.webp'),
+  airport: remoteArt('3-4-7/airport.webp'),
+  cinema: remoteArt('3-4-7/cinema.webp'),
+  bridge: remoteArt('3-4-7/bridge.webp'),
+  painting: remoteArt('3-4-7/painting.webp'),
+  painted: remoteArt('3-4-7/painted.webp'),
 } satisfies Record<string, ImageSource>;
 type Art347 = keyof typeof ART_347;
 
 const ART_348 = {
-  bottles: require('../../assets/lessons/3-4-8/bottles.webp'),
-  medicines: require('../../assets/lessons/3-4-8/medicines.webp'),
-  form: require('../../assets/lessons/3-4-8/form.webp'),
-  door: require('../../assets/lessons/3-4-8/door.webp'),
-  told: require('../../assets/lessons/3-4-8/told.webp'),
-  letter: require('../../assets/lessons/3-4-8/letter.webp'),
-  goats: require('../../assets/lessons/3-4-8/goats.webp'),
+  bottles: remoteArt('3-4-8/bottles.webp'),
+  medicines: remoteArt('3-4-8/medicines.webp'),
+  form: remoteArt('3-4-8/form.webp'),
+  door: remoteArt('3-4-8/door.webp'),
+  told: remoteArt('3-4-8/told.webp'),
+  letter: remoteArt('3-4-8/letter.webp'),
+  goats: remoteArt('3-4-8/goats.webp'),
 } satisfies Record<string, ImageSource>;
 type Art348 = keyof typeof ART_348;
 
 const ART_349 = {
-  window: require('../../assets/lessons/3-4-9/window.webp'),
-  shop: require('../../assets/lessons/3-4-9/shop.webp'),
-  classroom: require('../../assets/lessons/3-4-9/classroom.webp'),
-  results: require('../../assets/lessons/3-4-9/results.webp'),
-  temple: require('../../assets/lessons/3-4-9/temple.webp'),
-  carpets: require('../../assets/lessons/3-4-9/carpets.webp'),
-  concert: require('../../assets/lessons/3-4-9/concert.webp'),
-  song: require('../../assets/lessons/3-4-9/song.webp'),
+  window: remoteArt('3-4-9/window.webp'),
+  shop: remoteArt('3-4-9/shop.webp'),
+  classroom: remoteArt('3-4-9/classroom.webp'),
+  results: remoteArt('3-4-9/results.webp'),
+  temple: remoteArt('3-4-9/temple.webp'),
+  carpets: remoteArt('3-4-9/carpets.webp'),
+  concert: remoteArt('3-4-9/concert.webp'),
+  song: remoteArt('3-4-9/song.webp'),
 } satisfies Record<string, ImageSource>;
 type Art349 = keyof typeof ART_349;
 
 const ART_3410 = {
-  gate: require('../../assets/lessons/3-4-10/gate.webp'),
-  form: require('../../assets/lessons/3-4-10/form.webp'),
-  dishes: require('../../assets/lessons/3-4-10/dishes.webp'),
-  door: require('../../assets/lessons/3-4-10/door.webp'),
-  change: require('../../assets/lessons/3-4-10/change.webp'),
-  cafe: require('../../assets/lessons/3-4-10/cafe.webp'),
-  road: require('../../assets/lessons/3-4-10/road.webp'),
+  gate: remoteArt('3-4-10/gate.webp'),
+  form: remoteArt('3-4-10/form.webp'),
+  dishes: remoteArt('3-4-10/dishes.webp'),
+  door: remoteArt('3-4-10/door.webp'),
+  change: remoteArt('3-4-10/change.webp'),
+  cafe: remoteArt('3-4-10/cafe.webp'),
+  road: remoteArt('3-4-10/road.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3410 = keyof typeof ART_3410;
 
 const ART_3411 = {
-  film: require('../../assets/lessons/3-4-11/film.webp'),
-  prize: require('../../assets/lessons/3-4-11/prize.webp'),
-  gift: require('../../assets/lessons/3-4-11/gift.webp'),
-  tourists: require('../../assets/lessons/3-4-11/tourists.webp'),
-  keys: require('../../assets/lessons/3-4-11/keys.webp'),
-  meera: require('../../assets/lessons/3-4-11/meera.webp'),
-  children: require('../../assets/lessons/3-4-11/children.webp'),
+  film: remoteArt('3-4-11/film.webp'),
+  prize: remoteArt('3-4-11/prize.webp'),
+  gift: remoteArt('3-4-11/gift.webp'),
+  tourists: remoteArt('3-4-11/tourists.webp'),
+  keys: remoteArt('3-4-11/keys.webp'),
+  meera: remoteArt('3-4-11/meera.webp'),
+  children: remoteArt('3-4-11/children.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3411 = keyof typeof ART_3411;
 
 const ART_3412 = {
-  phone: require('../../assets/lessons/3-4-12/phone.webp'),
-  bins: require('../../assets/lessons/3-4-12/bins.webp'),
-  painting: require('../../assets/lessons/3-4-12/painting.webp'),
-  backpack: require('../../assets/lessons/3-4-12/backpack.webp'),
+  phone: remoteArt('3-4-12/phone.webp'),
+  bins: remoteArt('3-4-12/bins.webp'),
+  painting: remoteArt('3-4-12/painting.webp'),
+  backpack: remoteArt('3-4-12/backpack.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3412 = keyof typeof ART_3412;
 
 const ART_3413 = {
-  kite: require('../../assets/lessons/3-4-13/kite.webp'),
-  van: require('../../assets/lessons/3-4-13/van.webp'),
-  ravi: require('../../assets/lessons/3-4-13/ravi.webp'),
-  rotis: require('../../assets/lessons/3-4-13/rotis.webp'),
-  market: require('../../assets/lessons/3-4-13/market.webp'),
-  wedding: require('../../assets/lessons/3-4-13/wedding.webp'),
+  kite: remoteArt('3-4-13/kite.webp'),
+  van: remoteArt('3-4-13/van.webp'),
+  ravi: remoteArt('3-4-13/ravi.webp'),
+  rotis: remoteArt('3-4-13/rotis.webp'),
+  market: remoteArt('3-4-13/market.webp'),
+  wedding: remoteArt('3-4-13/wedding.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3413 = keyof typeof ART_3413;
 
 const ART_3414 = {
-  fort: require('../../assets/lessons/3-4-14/fort.webp'),
-  temple: require('../../assets/lessons/3-4-14/temple.webp'),
-  flood: require('../../assets/lessons/3-4-14/flood.webp'),
-  comet: require('../../assets/lessons/3-4-14/comet.webp'),
-  banyan: require('../../assets/lessons/3-4-14/banyan.webp'),
-  shop: require('../../assets/lessons/3-4-14/shop.webp'),
-  news: require('../../assets/lessons/3-4-14/news.webp'),
+  fort: remoteArt('3-4-14/fort.webp'),
+  temple: remoteArt('3-4-14/temple.webp'),
+  flood: remoteArt('3-4-14/flood.webp'),
+  comet: remoteArt('3-4-14/comet.webp'),
+  banyan: remoteArt('3-4-14/banyan.webp'),
+  shop: remoteArt('3-4-14/shop.webp'),
+  news: remoteArt('3-4-14/news.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3414 = keyof typeof ART_3414;
 
 const ART_3415 = {
-  shop: require('../../assets/lessons/3-4-15/shop.webp'),
-  gate: require('../../assets/lessons/3-4-15/gate.webp'),
-  windows: require('../../assets/lessons/3-4-15/windows.webp'),
+  shop: remoteArt('3-4-15/shop.webp'),
+  gate: remoteArt('3-4-15/gate.webp'),
+  windows: remoteArt('3-4-15/windows.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3415 = keyof typeof ART_3415;
 
 const ART_3416 = {
-  accident: require('../../assets/lessons/3-4-16/accident.webp'),
-  wedding: require('../../assets/lessons/3-4-16/wedding.webp'),
-  scooter: require('../../assets/lessons/3-4-16/scooter.webp'),
-  grandmother: require('../../assets/lessons/3-4-16/grandmother.webp'),
-  kurta: require('../../assets/lessons/3-4-16/kurta.webp'),
-  car: require('../../assets/lessons/3-4-16/car.webp'),
+  accident: remoteArt('3-4-16/accident.webp'),
+  wedding: remoteArt('3-4-16/wedding.webp'),
+  scooter: remoteArt('3-4-16/scooter.webp'),
+  grandmother: remoteArt('3-4-16/grandmother.webp'),
+  kurta: remoteArt('3-4-16/kurta.webp'),
+  car: remoteArt('3-4-16/car.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3416 = keyof typeof ART_3416;
 
 const ART_3417 = {
-  rangoli: require('../../assets/lessons/3-4-17/rangoli.webp'),
-  icecream: require('../../assets/lessons/3-4-17/icecream.webp'),
-  plants: require('../../assets/lessons/3-4-17/plants.webp'),
-  farmer: require('../../assets/lessons/3-4-17/farmer.webp'),
+  rangoli: remoteArt('3-4-17/rangoli.webp'),
+  icecream: remoteArt('3-4-17/icecream.webp'),
+  plants: remoteArt('3-4-17/plants.webp'),
+  farmer: remoteArt('3-4-17/farmer.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3417 = keyof typeof ART_3417;
 
 const ART_3418 = {
-  house: require('../../assets/lessons/3-4-18/house.webp'),
-  aunt: require('../../assets/lessons/3-4-18/aunt.webp'),
-  invitations: require('../../assets/lessons/3-4-18/invitations.webp'),
-  powercut: require('../../assets/lessons/3-4-18/powercut.webp'),
-  bicycle: require('../../assets/lessons/3-4-18/bicycle.webp'),
-  scissors: require('../../assets/lessons/3-4-18/scissors.webp'),
+  house: remoteArt('3-4-18/house.webp'),
+  aunt: remoteArt('3-4-18/aunt.webp'),
+  invitations: remoteArt('3-4-18/invitations.webp'),
+  powercut: remoteArt('3-4-18/powercut.webp'),
+  bicycle: remoteArt('3-4-18/bicycle.webp'),
+  scissors: remoteArt('3-4-18/scissors.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3418 = keyof typeof ART_3418;
 
 const ART_351 = {
-  ravi: require('../../assets/lessons/3-5-1/ravi.webp'),
-  meena: require('../../assets/lessons/3-5-1/meena.webp'),
-  grandpa: require('../../assets/lessons/3-5-1/grandpa.webp'),
-  arjun: require('../../assets/lessons/3-5-1/arjun.webp'),
+  ravi: remoteArt('3-5-1/ravi.webp'),
+  meena: remoteArt('3-5-1/meena.webp'),
+  grandpa: remoteArt('3-5-1/grandpa.webp'),
+  arjun: remoteArt('3-5-1/arjun.webp'),
 } satisfies Record<string, ImageSource>;
 type Art351 = keyof typeof ART_351;
 
 const ART_352 = {
-  teacher: require('../../assets/lessons/3-5-2/teacher.webp'),
-  ravi: require('../../assets/lessons/3-5-2/ravi.webp'),
-  asha: require('../../assets/lessons/3-5-2/asha.webp'),
-  market: require('../../assets/lessons/3-5-2/market.webp'),
-  clock: require('../../assets/lessons/3-5-2/clock.webp'),
+  teacher: remoteArt('3-5-2/teacher.webp'),
+  ravi: remoteArt('3-5-2/ravi.webp'),
+  asha: remoteArt('3-5-2/asha.webp'),
+  market: remoteArt('3-5-2/market.webp'),
+  clock: remoteArt('3-5-2/clock.webp'),
 } satisfies Record<string, ImageSource>;
 type Art352 = keyof typeof ART_352;
 
 const ART_353 = {
-  doctor: require('../../assets/lessons/3-5-3/doctor.webp'),
-  meeraSaid: require('../../assets/lessons/3-5-3/meera-said.webp'),
-  meeraTold: require('../../assets/lessons/3-5-3/meera-told.webp'),
-  guard: require('../../assets/lessons/3-5-3/guard.webp'),
-  principal: require('../../assets/lessons/3-5-3/principal.webp'),
-  asha: require('../../assets/lessons/3-5-3/asha.webp'),
-  soup: require('../../assets/lessons/3-5-3/soup.webp'),
-  vase: require('../../assets/lessons/3-5-3/vase.webp'),
+  doctor: remoteArt('3-5-3/doctor.webp'),
+  meeraSaid: remoteArt('3-5-3/meera-said.webp'),
+  meeraTold: remoteArt('3-5-3/meera-told.webp'),
+  guard: remoteArt('3-5-3/guard.webp'),
+  principal: remoteArt('3-5-3/principal.webp'),
+  asha: remoteArt('3-5-3/asha.webp'),
+  soup: remoteArt('3-5-3/soup.webp'),
+  vase: remoteArt('3-5-3/vase.webp'),
 } satisfies Record<string, ImageSource>;
 type Art353 = keyof typeof ART_353;
 
 const ART_354 = {
-  asha: require('../../assets/lessons/3-5-4/asha.webp'),
-  ravi: require('../../assets/lessons/3-5-4/ravi.webp'),
-  meena: require('../../assets/lessons/3-5-4/meena.webp'),
-  dad: require('../../assets/lessons/3-5-4/dad.webp'),
-  coach: require('../../assets/lessons/3-5-4/coach.webp'),
-  grandma: require('../../assets/lessons/3-5-4/grandma.webp'),
+  asha: remoteArt('3-5-4/asha.webp'),
+  ravi: remoteArt('3-5-4/ravi.webp'),
+  meena: remoteArt('3-5-4/meena.webp'),
+  dad: remoteArt('3-5-4/dad.webp'),
+  coach: remoteArt('3-5-4/coach.webp'),
+  grandma: remoteArt('3-5-4/grandma.webp'),
 } satisfies Record<string, ImageSource>;
 type Art354 = keyof typeof ART_354;
 
 const ART_355 = {
-  meena: require('../../assets/lessons/3-5-5/meena.webp'),
-  ravi: require('../../assets/lessons/3-5-5/ravi.webp'),
-  asha: require('../../assets/lessons/3-5-5/asha.webp'),
+  meena: remoteArt('3-5-5/meena.webp'),
+  ravi: remoteArt('3-5-5/ravi.webp'),
+  asha: remoteArt('3-5-5/asha.webp'),
 } satisfies Record<string, ImageSource>;
 type Art355 = keyof typeof ART_355;
 
 const ART_356 = {
-  ravi: require('../../assets/lessons/3-5-6/ravi.webp'),
-  meena: require('../../assets/lessons/3-5-6/meena.webp'),
-  dad: require('../../assets/lessons/3-5-6/dad.webp'),
-  asha: require('../../assets/lessons/3-5-6/asha.webp'),
-  lunch: require('../../assets/lessons/3-5-6/lunch.webp'),
+  ravi: remoteArt('3-5-6/ravi.webp'),
+  meena: remoteArt('3-5-6/meena.webp'),
+  dad: remoteArt('3-5-6/dad.webp'),
+  asha: remoteArt('3-5-6/asha.webp'),
+  lunch: remoteArt('3-5-6/lunch.webp'),
 } satisfies Record<string, ImageSource>;
 type Art356 = keyof typeof ART_356;
 
 const ART_357 = {
-  asha: require('../../assets/lessons/3-5-7/asha.webp'),
-  mum: require('../../assets/lessons/3-5-7/mum.webp'),
-  ravi: require('../../assets/lessons/3-5-7/ravi.webp'),
-  meena: require('../../assets/lessons/3-5-7/meena.webp'),
-  dad: require('../../assets/lessons/3-5-7/dad.webp'),
+  asha: remoteArt('3-5-7/asha.webp'),
+  mum: remoteArt('3-5-7/mum.webp'),
+  ravi: remoteArt('3-5-7/ravi.webp'),
+  meena: remoteArt('3-5-7/meena.webp'),
+  dad: remoteArt('3-5-7/dad.webp'),
 } satisfies Record<string, ImageSource>;
 type Art357 = keyof typeof ART_357;
 
 const ART_358 = {
-  leela: require('../../assets/lessons/3-5-8/leela.webp'),
-  ravi: require('../../assets/lessons/3-5-8/ravi.webp'),
+  leela: remoteArt('3-5-8/leela.webp'),
+  ravi: remoteArt('3-5-8/ravi.webp'),
 } satisfies Record<string, ImageSource>;
 type Art358 = keyof typeof ART_358;
 
 const ART_359 = {
-  mum: require('../../assets/lessons/3-5-9/mum.webp'),
-  teacher: require('../../assets/lessons/3-5-9/teacher.webp'),
-  ravi: require('../../assets/lessons/3-5-9/ravi.webp'),
-  asha: require('../../assets/lessons/3-5-9/asha.webp'),
+  mum: remoteArt('3-5-9/mum.webp'),
+  teacher: remoteArt('3-5-9/teacher.webp'),
+  ravi: remoteArt('3-5-9/ravi.webp'),
+  asha: remoteArt('3-5-9/asha.webp'),
 } satisfies Record<string, ImageSource>;
 type Art359 = keyof typeof ART_359;
 
 const ART_3510 = {
-  tourist: require('../../assets/lessons/3-5-10/tourist.webp'),
-  inspector: require('../../assets/lessons/3-5-10/inspector.webp'),
+  tourist: remoteArt('3-5-10/tourist.webp'),
+  inspector: remoteArt('3-5-10/inspector.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3510 = keyof typeof ART_3510;
 
 const ART_3511 = {
-  coach: require('../../assets/lessons/3-5-11/coach.webp'),
-  mum: require('../../assets/lessons/3-5-11/mum.webp'),
-  teacher: require('../../assets/lessons/3-5-11/teacher.webp'),
-  dad: require('../../assets/lessons/3-5-11/dad.webp'),
-  shout: require('../../assets/lessons/3-5-11/shout.webp'),
-  guard: require('../../assets/lessons/3-5-11/guard.webp'),
+  coach: remoteArt('3-5-11/coach.webp'),
+  mum: remoteArt('3-5-11/mum.webp'),
+  teacher: remoteArt('3-5-11/teacher.webp'),
+  dad: remoteArt('3-5-11/dad.webp'),
+  shout: remoteArt('3-5-11/shout.webp'),
+  guard: remoteArt('3-5-11/guard.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3511 = keyof typeof ART_3511;
 
 const ART_3512 = {
-  asha: require('../../assets/lessons/3-5-12/asha.webp'),
-  neighbour: require('../../assets/lessons/3-5-12/neighbour.webp'),
-  librarian: require('../../assets/lessons/3-5-12/librarian.webp'),
-  milk: require('../../assets/lessons/3-5-12/milk.webp'),
-  music: require('../../assets/lessons/3-5-12/music.webp'),
+  asha: remoteArt('3-5-12/asha.webp'),
+  neighbour: remoteArt('3-5-12/neighbour.webp'),
+  librarian: remoteArt('3-5-12/librarian.webp'),
+  milk: remoteArt('3-5-12/milk.webp'),
+  music: remoteArt('3-5-12/music.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3512 = keyof typeof ART_3512;
 
 const ART_3513 = {
-  doctor: require('../../assets/lessons/3-5-13/doctor.webp'),
-  teacher: require('../../assets/lessons/3-5-13/teacher.webp'),
-  dad: require('../../assets/lessons/3-5-13/dad.webp'),
-  beach: require('../../assets/lessons/3-5-13/beach.webp'),
-  asha: require('../../assets/lessons/3-5-13/asha.webp'),
+  doctor: remoteArt('3-5-13/doctor.webp'),
+  teacher: remoteArt('3-5-13/teacher.webp'),
+  dad: remoteArt('3-5-13/dad.webp'),
+  beach: remoteArt('3-5-13/beach.webp'),
+  asha: remoteArt('3-5-13/asha.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3513 = keyof typeof ART_3513;
 
 const ART_3514 = {
-  officer: require('../../assets/lessons/3-5-14/officer.webp'),
-  lifeguard: require('../../assets/lessons/3-5-14/lifeguard.webp'),
-  lunchbox: require('../../assets/lessons/3-5-14/lunchbox.webp'),
+  officer: remoteArt('3-5-14/officer.webp'),
+  lifeguard: remoteArt('3-5-14/lifeguard.webp'),
+  lunchbox: remoteArt('3-5-14/lunchbox.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3514 = keyof typeof ART_3514;
 
 const ART_3515 = {
-  asha: require('../../assets/lessons/3-5-15/asha.webp'),
-  ravi: require('../../assets/lessons/3-5-15/ravi.webp'),
-  leela: require('../../assets/lessons/3-5-15/leela.webp'),
-  meena: require('../../assets/lessons/3-5-15/meena.webp'),
-  dad: require('../../assets/lessons/3-5-15/dad.webp'),
-  kiran: require('../../assets/lessons/3-5-15/kiran.webp'),
+  asha: remoteArt('3-5-15/asha.webp'),
+  ravi: remoteArt('3-5-15/ravi.webp'),
+  leela: remoteArt('3-5-15/leela.webp'),
+  meena: remoteArt('3-5-15/meena.webp'),
+  dad: remoteArt('3-5-15/dad.webp'),
+  kiran: remoteArt('3-5-15/kiran.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3515 = keyof typeof ART_3515;
 
 const ART_3516 = {
-  grandpa: require('../../assets/lessons/3-5-16/grandpa.webp'),
-  friends: require('../../assets/lessons/3-5-16/friends.webp'),
-  diwali: require('../../assets/lessons/3-5-16/diwali.webp'),
-  leela: require('../../assets/lessons/3-5-16/leela.webp'),
-  ravi: require('../../assets/lessons/3-5-16/ravi.webp'),
-  principal: require('../../assets/lessons/3-5-16/principal.webp'),
-  host: require('../../assets/lessons/3-5-16/host.webp'),
+  grandpa: remoteArt('3-5-16/grandpa.webp'),
+  friends: remoteArt('3-5-16/friends.webp'),
+  diwali: remoteArt('3-5-16/diwali.webp'),
+  leela: remoteArt('3-5-16/leela.webp'),
+  ravi: remoteArt('3-5-16/ravi.webp'),
+  principal: remoteArt('3-5-16/principal.webp'),
+  host: remoteArt('3-5-16/host.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3516 = keyof typeof ART_3516;
 
 const ART_3517 = {
-  nisha: require('../../assets/lessons/3-5-17/nisha.webp'),
+  nisha: remoteArt('3-5-17/nisha.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3517 = keyof typeof ART_3517;
 
 const ART_3518 = {
-  teacher: require('../../assets/lessons/3-5-18/teacher.webp'),
-  grandpa: require('../../assets/lessons/3-5-18/grandpa.webp'),
-  heart: require('../../assets/lessons/3-5-18/heart.webp'),
-  proverb: require('../../assets/lessons/3-5-18/proverb.webp'),
+  teacher: remoteArt('3-5-18/teacher.webp'),
+  grandpa: remoteArt('3-5-18/grandpa.webp'),
+  heart: remoteArt('3-5-18/heart.webp'),
+  proverb: remoteArt('3-5-18/proverb.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3518 = keyof typeof ART_3518;
 
 const ART_3519 = {
-  bus: require('../../assets/lessons/3-5-19/bus.webp'),
-  weather: require('../../assets/lessons/3-5-19/weather.webp'),
-  phone: require('../../assets/lessons/3-5-19/phone.webp'),
-  station: require('../../assets/lessons/3-5-19/station.webp'),
-  meena: require('../../assets/lessons/3-5-19/meena.webp'),
+  bus: remoteArt('3-5-19/bus.webp'),
+  weather: remoteArt('3-5-19/weather.webp'),
+  phone: remoteArt('3-5-19/phone.webp'),
+  station: remoteArt('3-5-19/station.webp'),
+  meena: remoteArt('3-5-19/meena.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3519 = keyof typeof ART_3519;
 
 const ART_3520 = {
-  anil: require('../../assets/lessons/3-5-20/anil.webp'),
-  riya: require('../../assets/lessons/3-5-20/riya.webp'),
+  anil: remoteArt('3-5-20/anil.webp'),
+  riya: remoteArt('3-5-20/riya.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3520 = keyof typeof ART_3520;
 
 const ART_3521 = {
-  neha: require('../../assets/lessons/3-5-21/neha.webp'),
-  vikram: require('../../assets/lessons/3-5-21/vikram.webp'),
-  stranger: require('../../assets/lessons/3-5-21/stranger.webp'),
-  sunil: require('../../assets/lessons/3-5-21/sunil.webp'),
-  mira: require('../../assets/lessons/3-5-21/mira.webp'),
-  farah: require('../../assets/lessons/3-5-21/farah.webp'),
-  driver: require('../../assets/lessons/3-5-21/driver.webp'),
+  neha: remoteArt('3-5-21/neha.webp'),
+  vikram: remoteArt('3-5-21/vikram.webp'),
+  stranger: remoteArt('3-5-21/stranger.webp'),
+  sunil: remoteArt('3-5-21/sunil.webp'),
+  mira: remoteArt('3-5-21/mira.webp'),
+  farah: remoteArt('3-5-21/farah.webp'),
+  driver: remoteArt('3-5-21/driver.webp'),
 } satisfies Record<string, ImageSource>;
 type Art3521 = keyof typeof ART_3521;
 
 const ART_411 = {
-  kitten: require('../../assets/lessons/4-1-1/kitten.webp'),
-  bus: require('../../assets/lessons/4-1-1/bus.webp'),
-  temple: require('../../assets/lessons/4-1-1/temple.webp'),
-  market: require('../../assets/lessons/4-1-1/market.webp'),
-  storm: require('../../assets/lessons/4-1-1/storm.webp'),
+  kitten: remoteArt('4-1-1/kitten.webp'),
+  bus: remoteArt('4-1-1/bus.webp'),
+  temple: remoteArt('4-1-1/temple.webp'),
+  market: remoteArt('4-1-1/market.webp'),
+  storm: remoteArt('4-1-1/storm.webp'),
 } satisfies Record<string, ImageSource>;
 type Art411 = keyof typeof ART_411;
 
 const ART_412 = {
-  atstop: require('../../assets/lessons/4-1-2/atstop.webp'),
-  door: require('../../assets/lessons/4-1-2/door.webp'),
-  eggs: require('../../assets/lessons/4-1-2/eggs.webp'),
-  poster: require('../../assets/lessons/4-1-2/poster.webp'),
-  inbox: require('../../assets/lessons/4-1-2/inbox.webp'),
-  onbox: require('../../assets/lessons/4-1-2/onbox.webp'),
+  atstop: remoteArt('4-1-2/atstop.webp'),
+  door: remoteArt('4-1-2/door.webp'),
+  eggs: remoteArt('4-1-2/eggs.webp'),
+  poster: remoteArt('4-1-2/poster.webp'),
+  inbox: remoteArt('4-1-2/inbox.webp'),
+  onbox: remoteArt('4-1-2/onbox.webp'),
 } satisfies Record<string, ImageSource>;
 type Art412 = keyof typeof ART_412;
 
 const ART_413 = {
-  lamp: require('../../assets/lessons/4-1-3/lamp.webp'),
-  dog: require('../../assets/lessons/4-1-3/dog.webp'),
-  freeze: require('../../assets/lessons/4-1-3/freeze.webp'),
+  lamp: remoteArt('4-1-3/lamp.webp'),
+  dog: remoteArt('4-1-3/dog.webp'),
+  freeze: remoteArt('4-1-3/freeze.webp'),
 } satisfies Record<string, ImageSource>;
 type Art413 = keyof typeof ART_413;
 
 const ART_414 = {
-  magic: require('../../assets/lessons/4-1-4/magic.webp'),
-  dinner: require('../../assets/lessons/4-1-4/dinner.webp'),
-  dusk: require('../../assets/lessons/4-1-4/dusk.webp'),
-  birthday: require('../../assets/lessons/4-1-4/birthday.webp'),
-  built: require('../../assets/lessons/4-1-4/built.webp'),
-  yoga: require('../../assets/lessons/4-1-4/yoga.webp'),
+  magic: remoteArt('4-1-4/magic.webp'),
+  dinner: remoteArt('4-1-4/dinner.webp'),
+  dusk: remoteArt('4-1-4/dusk.webp'),
+  birthday: remoteArt('4-1-4/birthday.webp'),
+  built: remoteArt('4-1-4/built.webp'),
+  yoga: remoteArt('4-1-4/yoga.webp'),
 } satisfies Record<string, ImageSource>;
 type Art414 = keyof typeof ART_414;
 
 const ART_415 = {
-  goat: require('../../assets/lessons/4-1-5/goat.webp'),
-  wave: require('../../assets/lessons/4-1-5/wave.webp'),
-  tollto: require('../../assets/lessons/4-1-5/tollto.webp'),
-  tolltowards: require('../../assets/lessons/4-1-5/tolltowards.webp'),
-  kabir: require('../../assets/lessons/4-1-5/kabir.webp'),
-  monkey: require('../../assets/lessons/4-1-5/monkey.webp'),
-  guide: require('../../assets/lessons/4-1-5/guide.webp'),
-  puppy: require('../../assets/lessons/4-1-5/puppy.webp'),
-  road: require('../../assets/lessons/4-1-5/road.webp'),
-  birds: require('../../assets/lessons/4-1-5/birds.webp'),
+  goat: remoteArt('4-1-5/goat.webp'),
+  wave: remoteArt('4-1-5/wave.webp'),
+  tollto: remoteArt('4-1-5/tollto.webp'),
+  tolltowards: remoteArt('4-1-5/tolltowards.webp'),
+  kabir: remoteArt('4-1-5/kabir.webp'),
+  monkey: remoteArt('4-1-5/monkey.webp'),
+  guide: remoteArt('4-1-5/guide.webp'),
+  puppy: remoteArt('4-1-5/puppy.webp'),
+  road: remoteArt('4-1-5/road.webp'),
+  birds: remoteArt('4-1-5/birds.webp'),
 } satisfies Record<string, ImageSource>;
 type Art415 = keyof typeof ART_415;
 
 const ART_416 = {
-  squirrel: require('../../assets/lessons/4-1-6/squirrel.webp'),
-  rowing: require('../../assets/lessons/4-1-6/rowing.webp'),
-  cows: require('../../assets/lessons/4-1-6/cows.webp'),
-  forest: require('../../assets/lessons/4-1-6/forest.webp'),
+  squirrel: remoteArt('4-1-6/squirrel.webp'),
+  rowing: remoteArt('4-1-6/rowing.webp'),
+  cows: remoteArt('4-1-6/cows.webp'),
+  forest: remoteArt('4-1-6/forest.webp'),
 } satisfies Record<string, ImageSource>;
 type Art416 = keyof typeof ART_416;
 
 const ART_417 = {
-  oranges: require('../../assets/lessons/4-1-7/oranges.webp'),
-  shillong: require('../../assets/lessons/4-1-7/shillong.webp'),
-  letter: require('../../assets/lessons/4-1-7/letter.webp'),
-  neighbour: require('../../assets/lessons/4-1-7/neighbour.webp'),
-  teak: require('../../assets/lessons/4-1-7/teak.webp'),
-  basket: require('../../assets/lessons/4-1-7/basket.webp'),
-  paper: require('../../assets/lessons/4-1-7/paper.webp'),
-  tin: require('../../assets/lessons/4-1-7/tin.webp'),
+  oranges: remoteArt('4-1-7/oranges.webp'),
+  shillong: remoteArt('4-1-7/shillong.webp'),
+  letter: remoteArt('4-1-7/letter.webp'),
+  neighbour: remoteArt('4-1-7/neighbour.webp'),
+  teak: remoteArt('4-1-7/teak.webp'),
+  basket: remoteArt('4-1-7/basket.webp'),
+  paper: remoteArt('4-1-7/paper.webp'),
+  tin: remoteArt('4-1-7/tin.webp'),
 } satisfies Record<string, ImageSource>;
 type Art417 = keyof typeof ART_417;
 
 const ART_418 = {
-  guwahati: require('../../assets/lessons/4-1-8/guwahati.webp'),
-  ferry: require('../../assets/lessons/4-1-8/ferry.webp'),
-  frog: require('../../assets/lessons/4-1-8/frog.webp'),
-  cat: require('../../assets/lessons/4-1-8/cat.webp'),
-  station: require('../../assets/lessons/4-1-8/station.webp'),
-  jaipur: require('../../assets/lessons/4-1-8/jaipur.webp'),
-  hotel: require('../../assets/lessons/4-1-8/hotel.webp'),
-  shimla: require('../../assets/lessons/4-1-8/shimla.webp'),
-  summit: require('../../assets/lessons/4-1-8/summit.webp'),
-  delhi: require('../../assets/lessons/4-1-8/delhi.webp'),
+  guwahati: remoteArt('4-1-8/guwahati.webp'),
+  ferry: remoteArt('4-1-8/ferry.webp'),
+  frog: remoteArt('4-1-8/frog.webp'),
+  cat: remoteArt('4-1-8/cat.webp'),
+  station: remoteArt('4-1-8/station.webp'),
+  jaipur: remoteArt('4-1-8/jaipur.webp'),
+  hotel: remoteArt('4-1-8/hotel.webp'),
+  shimla: remoteArt('4-1-8/shimla.webp'),
+  summit: remoteArt('4-1-8/summit.webp'),
+  delhi: remoteArt('4-1-8/delhi.webp'),
 } satisfies Record<string, ImageSource>;
 type Art418 = keyof typeof ART_418;
 
 const ART_419 = {
-  airport: require('../../assets/lessons/4-1-9/airport.webp'),
-  hostel: require('../../assets/lessons/4-1-9/hostel.webp'),
-  metro: require('../../assets/lessons/4-1-9/metro.webp'),
-  bakery: require('../../assets/lessons/4-1-9/bakery.webp'),
-  matches: require('../../assets/lessons/4-1-9/matches.webp'),
-  within: require('../../assets/lessons/4-1-9/within.webp'),
-  drive: require('../../assets/lessons/4-1-9/drive.webp'),
-  beach: require('../../assets/lessons/4-1-9/beach.webp'),
+  airport: remoteArt('4-1-9/airport.webp'),
+  hostel: remoteArt('4-1-9/hostel.webp'),
+  metro: remoteArt('4-1-9/metro.webp'),
+  bakery: remoteArt('4-1-9/bakery.webp'),
+  matches: remoteArt('4-1-9/matches.webp'),
+  within: remoteArt('4-1-9/within.webp'),
+  drive: remoteArt('4-1-9/drive.webp'),
+  beach: remoteArt('4-1-9/beach.webp'),
 } satisfies Record<string, ImageSource>;
 type Art419 = keyof typeof ART_419;
 
 const ART_4110 = {
-  drive: require('../../assets/lessons/4-1-10/drive.webp'),
-  cricket: require('../../assets/lessons/4-1-10/cricket.webp'),
-  wedding: require('../../assets/lessons/4-1-10/wedding.webp'),
-  violin: require('../../assets/lessons/4-1-10/violin.webp'),
-  goaweek: require('../../assets/lessons/4-1-10/goaweek.webp'),
-  goaholiday: require('../../assets/lessons/4-1-10/goaholiday.webp'),
-  museum: require('../../assets/lessons/4-1-10/museum.webp'),
-  weekend: require('../../assets/lessons/4-1-10/weekend.webp'),
+  drive: remoteArt('4-1-10/drive.webp'),
+  cricket: remoteArt('4-1-10/cricket.webp'),
+  wedding: remoteArt('4-1-10/wedding.webp'),
+  violin: remoteArt('4-1-10/violin.webp'),
+  goaweek: remoteArt('4-1-10/goaweek.webp'),
+  goaholiday: remoteArt('4-1-10/goaholiday.webp'),
+  museum: remoteArt('4-1-10/museum.webp'),
+  weekend: remoteArt('4-1-10/weekend.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4110 = keyof typeof ART_4110;
 
 const ART_4111 = {
-  badlight: require('../../assets/lessons/4-1-11/badlight.webp'),
-  heatwave: require('../../assets/lessons/4-1-11/heatwave.webp'),
-  floods: require('../../assets/lessons/4-1-11/floods.webp'),
-  train: require('../../assets/lessons/4-1-11/train.webp'),
-  thanks: require('../../assets/lessons/4-1-11/thanks.webp'),
-  curiosity: require('../../assets/lessons/4-1-11/curiosity.webp'),
-  backpain: require('../../assets/lessons/4-1-11/backpain.webp'),
-  joy: require('../../assets/lessons/4-1-11/joy.webp'),
+  badlight: remoteArt('4-1-11/badlight.webp'),
+  heatwave: remoteArt('4-1-11/heatwave.webp'),
+  floods: remoteArt('4-1-11/floods.webp'),
+  train: remoteArt('4-1-11/train.webp'),
+  thanks: remoteArt('4-1-11/thanks.webp'),
+  curiosity: remoteArt('4-1-11/curiosity.webp'),
+  backpain: remoteArt('4-1-11/backpain.webp'),
+  joy: remoteArt('4-1-11/joy.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4111 = keyof typeof ART_4111;
 
 const ART_4112 = {
-  swim: require('../../assets/lessons/4-1-12/swim.webp'),
-  walk: require('../../assets/lessons/4-1-12/walk.webp'),
-  dhaba: require('../../assets/lessons/4-1-12/dhaba.webp'),
-  interview: require('../../assets/lessons/4-1-12/interview.webp'),
-  brush: require('../../assets/lessons/4-1-12/brush.webp'),
-  cake: require('../../assets/lessons/4-1-12/cake.webp'),
-  shop: require('../../assets/lessons/4-1-12/shop.webp'),
-  bread: require('../../assets/lessons/4-1-12/bread.webp'),
-  bakery: require('../../assets/lessons/4-1-12/bakery.webp'),
+  swim: remoteArt('4-1-12/swim.webp'),
+  walk: remoteArt('4-1-12/walk.webp'),
+  dhaba: remoteArt('4-1-12/dhaba.webp'),
+  interview: remoteArt('4-1-12/interview.webp'),
+  brush: remoteArt('4-1-12/brush.webp'),
+  cake: remoteArt('4-1-12/cake.webp'),
+  shop: remoteArt('4-1-12/shop.webp'),
+  bread: remoteArt('4-1-12/bread.webp'),
+  bakery: remoteArt('4-1-12/bakery.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4112 = keyof typeof ART_4112;
 
 const ART_4113 = {
-  nurse: require('../../assets/lessons/4-1-13/nurse.webp'),
-  ravi: require('../../assets/lessons/4-1-13/ravi.webp'),
-  shopkeeper: require('../../assets/lessons/4-1-13/shopkeeper.webp'),
-  ladder: require('../../assets/lessons/4-1-13/ladder.webp'),
-  hurry: require('../../assets/lessons/4-1-13/hurry.webp'),
-  silence: require('../../assets/lessons/4-1-13/silence.webp'),
-  whisper: require('../../assets/lessons/4-1-13/whisper.webp'),
-  pairs: require('../../assets/lessons/4-1-13/pairs.webp'),
+  nurse: remoteArt('4-1-13/nurse.webp'),
+  ravi: remoteArt('4-1-13/ravi.webp'),
+  shopkeeper: remoteArt('4-1-13/shopkeeper.webp'),
+  ladder: remoteArt('4-1-13/ladder.webp'),
+  hurry: remoteArt('4-1-13/hurry.webp'),
+  silence: remoteArt('4-1-13/silence.webp'),
+  whisper: remoteArt('4-1-13/whisper.webp'),
+  pairs: remoteArt('4-1-13/pairs.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4113 = keyof typeof ART_4113;
 
 const ART_4114 = {
-  bus: require('../../assets/lessons/4-1-14/bus.webp'),
-  train: require('../../assets/lessons/4-1-14/train.webp'),
-  email: require('../../assets/lessons/4-1-14/email.webp'),
-  post: require('../../assets/lessons/4-1-14/post.webp'),
-  village: require('../../assets/lessons/4-1-14/village.webp'),
-  scissors: require('../../assets/lessons/4-1-14/scissors.webp'),
-  coconut: require('../../assets/lessons/4-1-14/coconut.webp'),
-  ink: require('../../assets/lessons/4-1-14/ink.webp'),
-  tamil: require('../../assets/lessons/4-1-14/tamil.webp'),
+  bus: remoteArt('4-1-14/bus.webp'),
+  train: remoteArt('4-1-14/train.webp'),
+  email: remoteArt('4-1-14/email.webp'),
+  post: remoteArt('4-1-14/post.webp'),
+  village: remoteArt('4-1-14/village.webp'),
+  scissors: remoteArt('4-1-14/scissors.webp'),
+  coconut: remoteArt('4-1-14/coconut.webp'),
+  ink: remoteArt('4-1-14/ink.webp'),
+  tamil: remoteArt('4-1-14/tamil.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4114 = keyof typeof ART_4114;
 
 const ART_4115 = {
-  mural: require('../../assets/lessons/4-1-15/mural.webp'),
-  bird: require('../../assets/lessons/4-1-15/bird.webp'),
-  mayor: require('../../assets/lessons/4-1-15/mayor.webp'),
-  cyclone: require('../../assets/lessons/4-1-15/cyclone.webp'),
-  guide: require('../../assets/lessons/4-1-15/guide.webp'),
-  song: require('../../assets/lessons/4-1-15/song.webp'),
-  painting: require('../../assets/lessons/4-1-15/painting.webp'),
-  priya: require('../../assets/lessons/4-1-15/priya.webp'),
+  mural: remoteArt('4-1-15/mural.webp'),
+  bird: remoteArt('4-1-15/bird.webp'),
+  mayor: remoteArt('4-1-15/mayor.webp'),
+  cyclone: remoteArt('4-1-15/cyclone.webp'),
+  guide: remoteArt('4-1-15/guide.webp'),
+  song: remoteArt('4-1-15/song.webp'),
+  painting: remoteArt('4-1-15/painting.webp'),
+  priya: remoteArt('4-1-15/priya.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4115 = keyof typeof ART_4115;
 
 const ART_4116 = {
-  suitcase: require('../../assets/lessons/4-1-16/suitcase.webp'),
-  jetty: require('../../assets/lessons/4-1-16/jetty.webp'),
-  shelter: require('../../assets/lessons/4-1-16/shelter.webp'),
-  page: require('../../assets/lessons/4-1-16/page.webp'),
-  captain: require('../../assets/lessons/4-1-16/captain.webp'),
-  principal: require('../../assets/lessons/4-1-16/principal.webp'),
-  choir: require('../../assets/lessons/4-1-16/choir.webp'),
-  balcony: require('../../assets/lessons/4-1-16/balcony.webp'),
-  coffee: require('../../assets/lessons/4-1-16/coffee.webp'),
+  suitcase: remoteArt('4-1-16/suitcase.webp'),
+  jetty: remoteArt('4-1-16/jetty.webp'),
+  shelter: remoteArt('4-1-16/shelter.webp'),
+  page: remoteArt('4-1-16/page.webp'),
+  captain: remoteArt('4-1-16/captain.webp'),
+  principal: remoteArt('4-1-16/principal.webp'),
+  choir: remoteArt('4-1-16/choir.webp'),
+  balcony: remoteArt('4-1-16/balcony.webp'),
+  coffee: remoteArt('4-1-16/coffee.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4116 = keyof typeof ART_4116;
 
 const ART_4117 = {
-  laugh: require('../../assets/lessons/4-1-17/laugh.webp'),
-  pear: require('../../assets/lessons/4-1-17/pear.webp'),
-  brothers: require('../../assets/lessons/4-1-17/brothers.webp'),
-  pilot: require('../../assets/lessons/4-1-17/pilot.webp'),
-  waiter: require('../../assets/lessons/4-1-17/waiter.webp'),
-  plates: require('../../assets/lessons/4-1-17/plates.webp'),
-  mountains: require('../../assets/lessons/4-1-17/mountains.webp'),
+  laugh: remoteArt('4-1-17/laugh.webp'),
+  pear: remoteArt('4-1-17/pear.webp'),
+  brothers: remoteArt('4-1-17/brothers.webp'),
+  pilot: remoteArt('4-1-17/pilot.webp'),
+  waiter: remoteArt('4-1-17/waiter.webp'),
+  plates: remoteArt('4-1-17/plates.webp'),
+  mountains: remoteArt('4-1-17/mountains.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4117 = keyof typeof ART_4117;
 
 const ART_4118 = {
-  party: require('../../assets/lessons/4-1-18/party.webp'),
-  shop: require('../../assets/lessons/4-1-18/shop.webp'),
-  password: require('../../assets/lessons/4-1-18/password.webp'),
-  rain: require('../../assets/lessons/4-1-18/rain.webp'),
-  sitar: require('../../assets/lessons/4-1-18/sitar.webp'),
-  languages: require('../../assets/lessons/4-1-18/languages.webp'),
-  rafting: require('../../assets/lessons/4-1-18/rafting.webp'),
-  ticket: require('../../assets/lessons/4-1-18/ticket.webp'),
+  party: remoteArt('4-1-18/party.webp'),
+  shop: remoteArt('4-1-18/shop.webp'),
+  password: remoteArt('4-1-18/password.webp'),
+  rain: remoteArt('4-1-18/rain.webp'),
+  sitar: remoteArt('4-1-18/sitar.webp'),
+  languages: remoteArt('4-1-18/languages.webp'),
+  rafting: remoteArt('4-1-18/rafting.webp'),
+  ticket: remoteArt('4-1-18/ticket.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4118 = keyof typeof ART_4118;
 
 const ART_4119 = {
-  vote: require('../../assets/lessons/4-1-19/vote.webp'),
-  protest: require('../../assets/lessons/4-1-19/protest.webp'),
-  for: require('../../assets/lessons/4-1-19/for.webp'),
-  against: require('../../assets/lessons/4-1-19/against.webp'),
-  judges: require('../../assets/lessons/4-1-19/judges.webp'),
-  family: require('../../assets/lessons/4-1-19/family.webp'),
-  drizzle: require('../../assets/lessons/4-1-19/drizzle.webp'),
-  race: require('../../assets/lessons/4-1-19/race.webp'),
+  vote: remoteArt('4-1-19/vote.webp'),
+  protest: remoteArt('4-1-19/protest.webp'),
+  for: remoteArt('4-1-19/for.webp'),
+  against: remoteArt('4-1-19/against.webp'),
+  judges: remoteArt('4-1-19/judges.webp'),
+  family: remoteArt('4-1-19/family.webp'),
+  drizzle: remoteArt('4-1-19/drizzle.webp'),
+  race: remoteArt('4-1-19/race.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4119 = keyof typeof ART_4119;
 
 const ART_4120 = {
-  film: require('../../assets/lessons/4-1-20/film.webp'),
-  bicycle: require('../../assets/lessons/4-1-20/bicycle.webp'),
-  poem: require('../../assets/lessons/4-1-20/poem.webp'),
-  lecture: require('../../assets/lessons/4-1-20/lecture.webp'),
-  school: require('../../assets/lessons/4-1-20/school.webp'),
-  fees: require('../../assets/lessons/4-1-20/fees.webp'),
-  samosas: require('../../assets/lessons/4-1-20/samosas.webp'),
-  forecast: require('../../assets/lessons/4-1-20/forecast.webp'),
+  film: remoteArt('4-1-20/film.webp'),
+  bicycle: remoteArt('4-1-20/bicycle.webp'),
+  poem: remoteArt('4-1-20/poem.webp'),
+  lecture: remoteArt('4-1-20/lecture.webp'),
+  school: remoteArt('4-1-20/school.webp'),
+  fees: remoteArt('4-1-20/fees.webp'),
+  samosas: remoteArt('4-1-20/samosas.webp'),
+  forecast: remoteArt('4-1-20/forecast.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4120 = keyof typeof ART_4120;
 
 const ART_4121 = {
-  letter: require('../../assets/lessons/4-1-21/letter.webp'),
-  cat: require('../../assets/lessons/4-1-21/cat.webp'),
-  balcony: require('../../assets/lessons/4-1-21/balcony.webp'),
+  letter: remoteArt('4-1-21/letter.webp'),
+  cat: remoteArt('4-1-21/cat.webp'),
+  balcony: remoteArt('4-1-21/balcony.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4121 = keyof typeof ART_4121;
 
 const ART_4122 = {
-  ducklings: require('../../assets/lessons/4-1-22/ducklings.webp'),
-  lizard: require('../../assets/lessons/4-1-22/lizard.webp'),
-  reply: require('../../assets/lessons/4-1-22/reply.webp'),
-  car: require('../../assets/lessons/4-1-22/car.webp'),
-  altar: require('../../assets/lessons/4-1-22/altar.webp'),
-  basket: require('../../assets/lessons/4-1-22/basket.webp'),
+  ducklings: remoteArt('4-1-22/ducklings.webp'),
+  lizard: remoteArt('4-1-22/lizard.webp'),
+  reply: remoteArt('4-1-22/reply.webp'),
+  car: remoteArt('4-1-22/car.webp'),
+  altar: remoteArt('4-1-22/altar.webp'),
+  basket: remoteArt('4-1-22/basket.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4122 = keyof typeof ART_4122;
 
 const ART_4123 = {
-  cinema: require('../../assets/lessons/4-1-23/cinema.webp'),
-  rice: require('../../assets/lessons/4-1-23/rice.webp'),
-  busstop: require('../../assets/lessons/4-1-23/busstop.webp'),
-  goats: require('../../assets/lessons/4-1-23/goats.webp'),
-  fridge: require('../../assets/lessons/4-1-23/fridge.webp'),
-  medal: require('../../assets/lessons/4-1-23/medal.webp'),
-  crane: require('../../assets/lessons/4-1-23/crane.webp'),
-  traffic: require('../../assets/lessons/4-1-23/traffic.webp'),
+  cinema: remoteArt('4-1-23/cinema.webp'),
+  rice: remoteArt('4-1-23/rice.webp'),
+  busstop: remoteArt('4-1-23/busstop.webp'),
+  goats: remoteArt('4-1-23/goats.webp'),
+  fridge: remoteArt('4-1-23/fridge.webp'),
+  medal: remoteArt('4-1-23/medal.webp'),
+  crane: remoteArt('4-1-23/crane.webp'),
+  traffic: remoteArt('4-1-23/traffic.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4123 = keyof typeof ART_4123;
 
 const ART_4124 = {
-  parrot: require('../../assets/lessons/4-1-24/parrot.webp'),
-  swim: require('../../assets/lessons/4-1-24/swim.webp'),
-  bench: require('../../assets/lessons/4-1-24/bench.webp'),
-  hill: require('../../assets/lessons/4-1-24/hill.webp'),
+  parrot: remoteArt('4-1-24/parrot.webp'),
+  swim: remoteArt('4-1-24/swim.webp'),
+  bench: remoteArt('4-1-24/bench.webp'),
+  hill: remoteArt('4-1-24/hill.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4124 = keyof typeof ART_4124;
 
 const ART_4125 = {
-  flat: require('../../assets/lessons/4-1-25/flat.webp'),
-  bench: require('../../assets/lessons/4-1-25/bench.webp'),
-  dog: require('../../assets/lessons/4-1-25/dog.webp'),
-  idea: require('../../assets/lessons/4-1-25/idea.webp'),
-  pens: require('../../assets/lessons/4-1-25/pens.webp'),
-  chair: require('../../assets/lessons/4-1-25/chair.webp'),
-  house: require('../../assets/lessons/4-1-25/house.webp'),
+  flat: remoteArt('4-1-25/flat.webp'),
+  bench: remoteArt('4-1-25/bench.webp'),
+  dog: remoteArt('4-1-25/dog.webp'),
+  idea: remoteArt('4-1-25/idea.webp'),
+  pens: remoteArt('4-1-25/pens.webp'),
+  chair: remoteArt('4-1-25/chair.webp'),
+  house: remoteArt('4-1-25/house.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4125 = keyof typeof ART_4125;
 
 const ART_4126 = {
-  market: require('../../assets/lessons/4-1-26/market.webp'),
-  jam: require('../../assets/lessons/4-1-26/jam.webp'),
-  teacher: require('../../assets/lessons/4-1-26/teacher.webp'),
-  hook: require('../../assets/lessons/4-1-26/hook.webp'),
-  report: require('../../assets/lessons/4-1-26/report.webp'),
-  school: require('../../assets/lessons/4-1-26/school.webp'),
+  market: remoteArt('4-1-26/market.webp'),
+  jam: remoteArt('4-1-26/jam.webp'),
+  teacher: remoteArt('4-1-26/teacher.webp'),
+  hook: remoteArt('4-1-26/hook.webp'),
+  report: remoteArt('4-1-26/report.webp'),
+  school: remoteArt('4-1-26/school.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4126 = keyof typeof ART_4126;
 
 const ART_4127 = {
-  rocking: require('../../assets/lessons/4-1-27/rocking.webp'),
-  plain: require('../../assets/lessons/4-1-27/plain.webp'),
-  curtain: require('../../assets/lessons/4-1-27/curtain.webp'),
-  puppy: require('../../assets/lessons/4-1-27/puppy.webp'),
-  model: require('../../assets/lessons/4-1-27/model.webp'),
-  sofa: require('../../assets/lessons/4-1-27/sofa.webp'),
+  rocking: remoteArt('4-1-27/rocking.webp'),
+  plain: remoteArt('4-1-27/plain.webp'),
+  curtain: remoteArt('4-1-27/curtain.webp'),
+  puppy: remoteArt('4-1-27/puppy.webp'),
+  model: remoteArt('4-1-27/model.webp'),
+  sofa: remoteArt('4-1-27/sofa.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4127 = keyof typeof ART_4127;
 
 const ART_4128 = {
-  boxes: require('../../assets/lessons/4-1-28/boxes.webp'),
-  drama: require('../../assets/lessons/4-1-28/drama.webp'),
-  zoo: require('../../assets/lessons/4-1-28/zoo.webp'),
-  cousins: require('../../assets/lessons/4-1-28/cousins.webp'),
-  alarm: require('../../assets/lessons/4-1-28/alarm.webp'),
-  sharing: require('../../assets/lessons/4-1-28/sharing.webp'),
-  party: require('../../assets/lessons/4-1-28/party.webp'),
-  bus: require('../../assets/lessons/4-1-28/bus.webp'),
+  boxes: remoteArt('4-1-28/boxes.webp'),
+  drama: remoteArt('4-1-28/drama.webp'),
+  zoo: remoteArt('4-1-28/zoo.webp'),
+  cousins: remoteArt('4-1-28/cousins.webp'),
+  alarm: remoteArt('4-1-28/alarm.webp'),
+  sharing: remoteArt('4-1-28/sharing.webp'),
+  party: remoteArt('4-1-28/party.webp'),
+  bus: remoteArt('4-1-28/bus.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4128 = keyof typeof ART_4128;
 
 const ART_4129 = {
-  milk: require('../../assets/lessons/4-1-29/milk.webp'),
-  library: require('../../assets/lessons/4-1-29/library.webp'),
-  volcano: require('../../assets/lessons/4-1-29/volcano.webp'),
-  bags: require('../../assets/lessons/4-1-29/bags.webp'),
-  taj: require('../../assets/lessons/4-1-29/taj.webp'),
-  puzzles: require('../../assets/lessons/4-1-29/puzzles.webp'),
+  milk: remoteArt('4-1-29/milk.webp'),
+  library: remoteArt('4-1-29/library.webp'),
+  volcano: remoteArt('4-1-29/volcano.webp'),
+  bags: remoteArt('4-1-29/bags.webp'),
+  taj: remoteArt('4-1-29/taj.webp'),
+  puzzles: remoteArt('4-1-29/puzzles.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4129 = keyof typeof ART_4129;
 
 const ART_4130 = {
-  umbrella: require('../../assets/lessons/4-1-30/umbrella.webp'),
-  job: require('../../assets/lessons/4-1-30/job.webp'),
-  meena: require('../../assets/lessons/4-1-30/meena.webp'),
-  grandma: require('../../assets/lessons/4-1-30/grandma.webp'),
-  kavya: require('../../assets/lessons/4-1-30/kavya.webp'),
-  puppy: require('../../assets/lessons/4-1-30/puppy.webp'),
-  thinkof: require('../../assets/lessons/4-1-30/thinkof.webp'),
-  thinkabout: require('../../assets/lessons/4-1-30/thinkabout.webp'),
+  umbrella: remoteArt('4-1-30/umbrella.webp'),
+  job: remoteArt('4-1-30/job.webp'),
+  meena: remoteArt('4-1-30/meena.webp'),
+  grandma: remoteArt('4-1-30/grandma.webp'),
+  kavya: remoteArt('4-1-30/kavya.webp'),
+  puppy: remoteArt('4-1-30/puppy.webp'),
+  thinkof: remoteArt('4-1-30/thinkof.webp'),
+  thinkabout: remoteArt('4-1-30/thinkabout.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4130 = keyof typeof ART_4130;
 
 const ART_4131 = {
-  powercut: require('../../assets/lessons/4-1-31/powercut.webp'),
-  mangoes: require('../../assets/lessons/4-1-31/mangoes.webp'),
-  riya: require('../../assets/lessons/4-1-31/riya.webp'),
-  shed: require('../../assets/lessons/4-1-31/shed.webp'),
-  neighbours: require('../../assets/lessons/4-1-31/neighbours.webp'),
+  powercut: remoteArt('4-1-31/powercut.webp'),
+  mangoes: remoteArt('4-1-31/mangoes.webp'),
+  riya: remoteArt('4-1-31/riya.webp'),
+  shed: remoteArt('4-1-31/shed.webp'),
+  neighbours: remoteArt('4-1-31/neighbours.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4131 = keyof typeof ART_4131;
 
 const ART_4132 = {
-  bridge: require('../../assets/lessons/4-1-32/bridge.webp'),
-  kitten: require('../../assets/lessons/4-1-32/kitten.webp'),
-  canal: require('../../assets/lessons/4-1-32/canal.webp'),
+  bridge: remoteArt('4-1-32/bridge.webp'),
+  kitten: remoteArt('4-1-32/kitten.webp'),
+  canal: remoteArt('4-1-32/canal.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4132 = keyof typeof ART_4132;
 
 const ART_4133 = {
-  fireworks: require('../../assets/lessons/4-1-33/fireworks.webp'),
-  cricket: require('../../assets/lessons/4-1-33/cricket.webp'),
-  library: require('../../assets/lessons/4-1-33/library.webp'),
-  queue: require('../../assets/lessons/4-1-33/queue.webp'),
-  asleep: require('../../assets/lessons/4-1-33/asleep.webp'),
-  film: require('../../assets/lessons/4-1-33/film.webp'),
-  cold: require('../../assets/lessons/4-1-33/cold.webp'),
+  fireworks: remoteArt('4-1-33/fireworks.webp'),
+  cricket: remoteArt('4-1-33/cricket.webp'),
+  library: remoteArt('4-1-33/library.webp'),
+  queue: remoteArt('4-1-33/queue.webp'),
+  asleep: remoteArt('4-1-33/asleep.webp'),
+  film: remoteArt('4-1-33/film.webp'),
+  cold: remoteArt('4-1-33/cold.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4133 = keyof typeof ART_4133;
 
 const ART_4134 = {
-  dinner: require('../../assets/lessons/4-1-34/dinner.webp'),
-  twins: require('../../assets/lessons/4-1-34/twins.webp'),
-  group: require('../../assets/lessons/4-1-34/group.webp'),
-  car: require('../../assets/lessons/4-1-34/car.webp'),
-  bus: require('../../assets/lessons/4-1-34/bus.webp'),
-  train: require('../../assets/lessons/4-1-34/train.webp'),
-  snacks: require('../../assets/lessons/4-1-34/snacks.webp'),
-  theend: require('../../assets/lessons/4-1-34/theend.webp'),
-  bookboy: require('../../assets/lessons/4-1-34/bookboy.webp'),
-  bookgirl: require('../../assets/lessons/4-1-34/bookgirl.webp'),
+  dinner: remoteArt('4-1-34/dinner.webp'),
+  twins: remoteArt('4-1-34/twins.webp'),
+  group: remoteArt('4-1-34/group.webp'),
+  car: remoteArt('4-1-34/car.webp'),
+  bus: remoteArt('4-1-34/bus.webp'),
+  train: remoteArt('4-1-34/train.webp'),
+  snacks: remoteArt('4-1-34/snacks.webp'),
+  theend: remoteArt('4-1-34/theend.webp'),
+  bookboy: remoteArt('4-1-34/bookboy.webp'),
+  bookgirl: remoteArt('4-1-34/bookgirl.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4134 = keyof typeof ART_4134;
 
 const ART_4135 = {
-  toolkit: require('../../assets/lessons/4-1-35/toolkit.webp'),
-  house: require('../../assets/lessons/4-1-35/house.webp'),
-  heat: require('../../assets/lessons/4-1-35/heat.webp'),
-  senior: require('../../assets/lessons/4-1-35/senior.webp'),
-  walking: require('../../assets/lessons/4-1-35/walking.webp'),
-  married: require('../../assets/lessons/4-1-35/married.webp'),
-  opinion: require('../../assets/lessons/4-1-35/opinion.webp'),
+  toolkit: remoteArt('4-1-35/toolkit.webp'),
+  house: remoteArt('4-1-35/house.webp'),
+  heat: remoteArt('4-1-35/heat.webp'),
+  senior: remoteArt('4-1-35/senior.webp'),
+  walking: remoteArt('4-1-35/walking.webp'),
+  married: remoteArt('4-1-35/married.webp'),
+  opinion: remoteArt('4-1-35/opinion.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4135 = keyof typeof ART_4135;
 
 const ART_421 = {
-  trek: require('../../assets/lessons/4-2-1/trek.webp'),
-  dosa: require('../../assets/lessons/4-2-1/dosa.webp'),
-  results: require('../../assets/lessons/4-2-1/results.webp'),
+  trek: remoteArt('4-2-1/trek.webp'),
+  dosa: remoteArt('4-2-1/dosa.webp'),
+  results: remoteArt('4-2-1/results.webp'),
 } satisfies Record<string, ImageSource>;
 type Art421 = keyof typeof ART_421;
 
 const ART_422 = {
-  fan: require('../../assets/lessons/4-2-2/fan.webp'),
-  grandpa: require('../../assets/lessons/4-2-2/grandpa.webp'),
+  fan: remoteArt('4-2-2/fan.webp'),
+  grandpa: remoteArt('4-2-2/grandpa.webp'),
 } satisfies Record<string, ImageSource>;
 type Art422 = keyof typeof ART_422;
 
 const ART_423 = {
-  veena: require('../../assets/lessons/4-2-3/veena.webp'),
-  flat: require('../../assets/lessons/4-2-3/flat.webp'),
-  monsoon: require('../../assets/lessons/4-2-3/monsoon.webp'),
-  door: require('../../assets/lessons/4-2-3/door.webp'),
-  packing: require('../../assets/lessons/4-2-3/packing.webp'),
+  veena: remoteArt('4-2-3/veena.webp'),
+  flat: remoteArt('4-2-3/flat.webp'),
+  monsoon: remoteArt('4-2-3/monsoon.webp'),
+  door: remoteArt('4-2-3/door.webp'),
+  packing: remoteArt('4-2-3/packing.webp'),
 } satisfies Record<string, ImageSource>;
 type Art423 = keyof typeof ART_423;
 
 const ART_424 = {
-  test: require('../../assets/lessons/4-2-4/test.webp'),
-  spicy: require('../../assets/lessons/4-2-4/spicy.webp'),
-  spelling: require('../../assets/lessons/4-2-4/spelling.webp'),
-  station: require('../../assets/lessons/4-2-4/station.webp'),
-  parcel: require('../../assets/lessons/4-2-4/parcel.webp'),
+  test: remoteArt('4-2-4/test.webp'),
+  spicy: remoteArt('4-2-4/spicy.webp'),
+  spelling: remoteArt('4-2-4/spelling.webp'),
+  station: remoteArt('4-2-4/station.webp'),
+  parcel: remoteArt('4-2-4/parcel.webp'),
 } satisfies Record<string, ImageSource>;
 type Art424 = keyof typeof ART_424;
 
 const ART_425 = {
-  juice: require('../../assets/lessons/4-2-5/juice.webp'),
-  ferry: require('../../assets/lessons/4-2-5/ferry.webp'),
-  paint: require('../../assets/lessons/4-2-5/paint.webp'),
+  juice: remoteArt('4-2-5/juice.webp'),
+  ferry: remoteArt('4-2-5/ferry.webp'),
+  paint: remoteArt('4-2-5/paint.webp'),
 } satisfies Record<string, ImageSource>;
 type Art425 = keyof typeof ART_425;
 
 const ART_426 = {
-  film: require('../../assets/lessons/4-2-6/film.webp'),
-  kiosk: require('../../assets/lessons/4-2-6/kiosk.webp'),
-  meena: require('../../assets/lessons/4-2-6/meena.webp'),
+  film: remoteArt('4-2-6/film.webp'),
+  kiosk: remoteArt('4-2-6/kiosk.webp'),
+  meena: remoteArt('4-2-6/meena.webp'),
 } satisfies Record<string, ImageSource>;
 type Art426 = keyof typeof ART_426;
 
 const ART_427 = {
-  farmer: require('../../assets/lessons/4-2-7/farmer.webp'),
-  travellers: require('../../assets/lessons/4-2-7/travellers.webp'),
-  letters: require('../../assets/lessons/4-2-7/letters.webp'),
-  lake: require('../../assets/lessons/4-2-7/lake.webp'),
+  farmer: remoteArt('4-2-7/farmer.webp'),
+  travellers: remoteArt('4-2-7/travellers.webp'),
+  letters: remoteArt('4-2-7/letters.webp'),
+  lake: remoteArt('4-2-7/lake.webp'),
 } satisfies Record<string, ImageSource>;
 type Art427 = keyof typeof ART_427;
 
 const ART_428 = {
-  lassi: require('../../assets/lessons/4-2-8/lassi.webp'),
-  detour: require('../../assets/lessons/4-2-8/detour.webp'),
-  umbrella: require('../../assets/lessons/4-2-8/umbrella.webp'),
-  lamps: require('../../assets/lessons/4-2-8/lamps.webp'),
-  fever: require('../../assets/lessons/4-2-8/fever.webp'),
+  lassi: remoteArt('4-2-8/lassi.webp'),
+  detour: remoteArt('4-2-8/detour.webp'),
+  umbrella: remoteArt('4-2-8/umbrella.webp'),
+  lamps: remoteArt('4-2-8/lamps.webp'),
+  fever: remoteArt('4-2-8/fever.webp'),
 } satisfies Record<string, ImageSource>;
 type Art428 = keyof typeof ART_428;
 
 const ART_429 = {
-  puzzle: require('../../assets/lessons/4-2-9/puzzle.webp'),
-  chess: require('../../assets/lessons/4-2-9/chess.webp'),
-  shop: require('../../assets/lessons/4-2-9/shop.webp'),
-  biryani: require('../../assets/lessons/4-2-9/biryani.webp'),
-  icy: require('../../assets/lessons/4-2-9/icy.webp'),
+  puzzle: remoteArt('4-2-9/puzzle.webp'),
+  chess: remoteArt('4-2-9/chess.webp'),
+  shop: remoteArt('4-2-9/shop.webp'),
+  biryani: remoteArt('4-2-9/biryani.webp'),
+  icy: remoteArt('4-2-9/icy.webp'),
 } satisfies Record<string, ImageSource>;
 type Art429 = keyof typeof ART_429;
 
 const ART_4210 = {
-  game: require('../../assets/lessons/4-2-10/game.webp'),
-  hurry: require('../../assets/lessons/4-2-10/hurry.webp'),
-  cold: require('../../assets/lessons/4-2-10/cold.webp'),
-  escalator: require('../../assets/lessons/4-2-10/escalator.webp'),
+  game: remoteArt('4-2-10/game.webp'),
+  hurry: remoteArt('4-2-10/hurry.webp'),
+  cold: remoteArt('4-2-10/cold.webp'),
+  escalator: remoteArt('4-2-10/escalator.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4210 = keyof typeof ART_4210;
 
 const ART_4211 = {
-  baby: require('../../assets/lessons/4-2-11/baby.webp'),
-  gloves: require('../../assets/lessons/4-2-11/gloves.webp'),
-  ferry: require('../../assets/lessons/4-2-11/ferry.webp'),
-  late: require('../../assets/lessons/4-2-11/late.webp'),
+  baby: remoteArt('4-2-11/baby.webp'),
+  gloves: remoteArt('4-2-11/gloves.webp'),
+  ferry: remoteArt('4-2-11/ferry.webp'),
+  late: remoteArt('4-2-11/late.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4211 = keyof typeof ART_4211;
 
 const ART_4212 = {
-  shop: require('../../assets/lessons/4-2-12/shop.webp'),
-  rain: require('../../assets/lessons/4-2-12/rain.webp'),
-  nani: require('../../assets/lessons/4-2-12/nani.webp'),
-  tea: require('../../assets/lessons/4-2-12/tea.webp'),
-  film: require('../../assets/lessons/4-2-12/film.webp'),
+  shop: remoteArt('4-2-12/shop.webp'),
+  rain: remoteArt('4-2-12/rain.webp'),
+  nani: remoteArt('4-2-12/nani.webp'),
+  tea: remoteArt('4-2-12/tea.webp'),
+  film: remoteArt('4-2-12/film.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4212 = keyof typeof ART_4212;
 
 const ART_4213 = {
-  midnight: require('../../assets/lessons/4-2-13/midnight.webp'),
-  cold: require('../../assets/lessons/4-2-13/cold.webp'),
-  ferry: require('../../assets/lessons/4-2-13/ferry.webp'),
-  cycling: require('../../assets/lessons/4-2-13/cycling.webp'),
+  midnight: remoteArt('4-2-13/midnight.webp'),
+  cold: remoteArt('4-2-13/cold.webp'),
+  ferry: remoteArt('4-2-13/ferry.webp'),
+  cycling: remoteArt('4-2-13/cycling.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4213 = keyof typeof ART_4213;
 
 const ART_4214 = {
-  gate: require('../../assets/lessons/4-2-14/gate.webp'),
-  ladder: require('../../assets/lessons/4-2-14/ladder.webp'),
-  books: require('../../assets/lessons/4-2-14/books.webp'),
-  cooking: require('../../assets/lessons/4-2-14/cooking.webp'),
-  rice: require('../../assets/lessons/4-2-14/rice.webp'),
-  drinks: require('../../assets/lessons/4-2-14/drinks.webp'),
+  gate: remoteArt('4-2-14/gate.webp'),
+  ladder: remoteArt('4-2-14/ladder.webp'),
+  books: remoteArt('4-2-14/books.webp'),
+  cooking: remoteArt('4-2-14/cooking.webp'),
+  rice: remoteArt('4-2-14/rice.webp'),
+  drinks: remoteArt('4-2-14/drinks.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4214 = keyof typeof ART_4214;
 
 const ART_4215 = {
-  chemist: require('../../assets/lessons/4-2-15/chemist.webp'),
-  kite: require('../../assets/lessons/4-2-15/kite.webp'),
-  paint: require('../../assets/lessons/4-2-15/paint.webp'),
+  chemist: remoteArt('4-2-15/chemist.webp'),
+  kite: remoteArt('4-2-15/kite.webp'),
+  paint: remoteArt('4-2-15/paint.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4215 = keyof typeof ART_4215;
 
 const ART_4216 = {
-  goldfish: require('../../assets/lessons/4-2-16/goldfish.webp'),
-  station: require('../../assets/lessons/4-2-16/station.webp'),
-  birthday: require('../../assets/lessons/4-2-16/birthday.webp'),
-  house: require('../../assets/lessons/4-2-16/house.webp'),
-  met: require('../../assets/lessons/4-2-16/met.webp'),
-  walk: require('../../assets/lessons/4-2-16/walk.webp'),
-  bus: require('../../assets/lessons/4-2-16/bus.webp'),
+  goldfish: remoteArt('4-2-16/goldfish.webp'),
+  station: remoteArt('4-2-16/station.webp'),
+  birthday: remoteArt('4-2-16/birthday.webp'),
+  house: remoteArt('4-2-16/house.webp'),
+  met: remoteArt('4-2-16/met.webp'),
+  walk: remoteArt('4-2-16/walk.webp'),
+  bus: remoteArt('4-2-16/bus.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4216 = keyof typeof ART_4216;
 
 const ART_4217 = {
-  hall: require('../../assets/lessons/4-2-17/hall.webp'),
-  dark: require('../../assets/lessons/4-2-17/dark.webp'),
-  keys: require('../../assets/lessons/4-2-17/keys.webp'),
-  phone: require('../../assets/lessons/4-2-17/phone.webp'),
-  curtain: require('../../assets/lessons/4-2-17/curtain.webp'),
-  fold: require('../../assets/lessons/4-2-17/fold.webp'),
-  coach: require('../../assets/lessons/4-2-17/coach.webp'),
+  hall: remoteArt('4-2-17/hall.webp'),
+  dark: remoteArt('4-2-17/dark.webp'),
+  keys: remoteArt('4-2-17/keys.webp'),
+  phone: remoteArt('4-2-17/phone.webp'),
+  curtain: remoteArt('4-2-17/curtain.webp'),
+  fold: remoteArt('4-2-17/fold.webp'),
+  coach: remoteArt('4-2-17/coach.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4217 = keyof typeof ART_4217;
 
 const ART_4218 = {
-  spinach: require('../../assets/lessons/4-2-18/spinach.webp'),
-  geyser: require('../../assets/lessons/4-2-18/geyser.webp'),
-  diyas: require('../../assets/lessons/4-2-18/diyas.webp'),
-  walk: require('../../assets/lessons/4-2-18/walk.webp'),
-  homework: require('../../assets/lessons/4-2-18/homework.webp'),
-  ate: require('../../assets/lessons/4-2-18/ate.webp'),
-  left: require('../../assets/lessons/4-2-18/left.webp'),
+  spinach: remoteArt('4-2-18/spinach.webp'),
+  geyser: remoteArt('4-2-18/geyser.webp'),
+  diyas: remoteArt('4-2-18/diyas.webp'),
+  walk: remoteArt('4-2-18/walk.webp'),
+  homework: remoteArt('4-2-18/homework.webp'),
+  ate: remoteArt('4-2-18/ate.webp'),
+  left: remoteArt('4-2-18/left.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4218 = keyof typeof ART_4218;
 
 const ART_4219 = {
-  milk: require('../../assets/lessons/4-2-19/milk.webp'),
-  bridge: require('../../assets/lessons/4-2-19/bridge.webp'),
-  waiting: require('../../assets/lessons/4-2-19/waiting.webp'),
-  baby: require('../../assets/lessons/4-2-19/baby.webp'),
-  joke: require('../../assets/lessons/4-2-19/joke.webp'),
-  badminton: require('../../assets/lessons/4-2-19/badminton.webp'),
+  milk: remoteArt('4-2-19/milk.webp'),
+  bridge: remoteArt('4-2-19/bridge.webp'),
+  waiting: remoteArt('4-2-19/waiting.webp'),
+  baby: remoteArt('4-2-19/baby.webp'),
+  joke: remoteArt('4-2-19/joke.webp'),
+  badminton: remoteArt('4-2-19/badminton.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4219 = keyof typeof ART_4219;
 
 const ART_4220 = {
-  station: require('../../assets/lessons/4-2-20/station.webp'),
-  captain: require('../../assets/lessons/4-2-20/captain.webp'),
-  parcel: require('../../assets/lessons/4-2-20/parcel.webp'),
-  roof: require('../../assets/lessons/4-2-20/roof.webp'),
-  once: require('../../assets/lessons/4-2-20/once.webp'),
-  every: require('../../assets/lessons/4-2-20/every.webp'),
-  anytime: require('../../assets/lessons/4-2-20/anytime.webp'),
+  station: remoteArt('4-2-20/station.webp'),
+  captain: remoteArt('4-2-20/captain.webp'),
+  parcel: remoteArt('4-2-20/parcel.webp'),
+  roof: remoteArt('4-2-20/roof.webp'),
+  once: remoteArt('4-2-20/once.webp'),
+  every: remoteArt('4-2-20/every.webp'),
+  anytime: remoteArt('4-2-20/anytime.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4220 = keyof typeof ART_4220;
 
 const ART_4221 = {
-  bell: require('../../assets/lessons/4-2-21/bell.webp'),
-  plumber: require('../../assets/lessons/4-2-21/plumber.webp'),
-  cat: require('../../assets/lessons/4-2-21/cat.webp'),
-  car: require('../../assets/lessons/4-2-21/car.webp'),
-  when: require('../../assets/lessons/4-2-21/when.webp'),
-  soon: require('../../assets/lessons/4-2-21/soon.webp'),
+  bell: remoteArt('4-2-21/bell.webp'),
+  plumber: remoteArt('4-2-21/plumber.webp'),
+  cat: remoteArt('4-2-21/cat.webp'),
+  car: remoteArt('4-2-21/car.webp'),
+  when: remoteArt('4-2-21/when.webp'),
+  soon: remoteArt('4-2-21/soon.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4221 = keyof typeof ART_4221;
 
 const ART_4222 = {
-  paint: require('../../assets/lessons/4-2-22/paint.webp'),
-  guests: require('../../assets/lessons/4-2-22/guests.webp'),
-  puppy: require('../../assets/lessons/4-2-22/puppy.webp'),
-  office: require('../../assets/lessons/4-2-22/office.webp'),
-  dessert: require('../../assets/lessons/4-2-22/dessert.webp'),
-  ferry: require('../../assets/lessons/4-2-22/ferry.webp'),
+  paint: remoteArt('4-2-22/paint.webp'),
+  guests: remoteArt('4-2-22/guests.webp'),
+  puppy: remoteArt('4-2-22/puppy.webp'),
+  office: remoteArt('4-2-22/office.webp'),
+  dessert: remoteArt('4-2-22/dessert.webp'),
+  ferry: remoteArt('4-2-22/ferry.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4222 = keyof typeof ART_4222;
 
 const ART_4223 = {
-  museum: require('../../assets/lessons/4-2-23/museum.webp'),
-  parcel: require('../../assets/lessons/4-2-23/parcel.webp'),
-  kitchen: require('../../assets/lessons/4-2-23/kitchen.webp'),
-  delivery: require('../../assets/lessons/4-2-23/delivery.webp'),
-  bus: require('../../assets/lessons/4-2-23/bus.webp'),
-  match: require('../../assets/lessons/4-2-23/match.webp'),
+  museum: remoteArt('4-2-23/museum.webp'),
+  parcel: remoteArt('4-2-23/parcel.webp'),
+  kitchen: remoteArt('4-2-23/kitchen.webp'),
+  delivery: remoteArt('4-2-23/delivery.webp'),
+  bus: remoteArt('4-2-23/bus.webp'),
+  match: remoteArt('4-2-23/match.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4223 = keyof typeof ART_4223;
 
 const ART_4224 = {
-  speak: require('../../assets/lessons/4-2-24/speak.webp'),
-  gate: require('../../assets/lessons/4-2-24/gate.webp'),
-  hand: require('../../assets/lessons/4-2-24/hand.webp'),
-  cinema: require('../../assets/lessons/4-2-24/cinema.webp'),
+  speak: remoteArt('4-2-24/speak.webp'),
+  gate: remoteArt('4-2-24/gate.webp'),
+  hand: remoteArt('4-2-24/hand.webp'),
+  cinema: remoteArt('4-2-24/cinema.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4224 = keyof typeof ART_4224;
 
 const ART_4225 = {
-  road: require('../../assets/lessons/4-2-25/road.webp'),
-  letters: require('../../assets/lessons/4-2-25/letters.webp'),
-  exit: require('../../assets/lessons/4-2-25/exit.webp'),
-  seats: require('../../assets/lessons/4-2-25/seats.webp'),
-  meeting: require('../../assets/lessons/4-2-25/meeting.webp'),
-  clause: require('../../assets/lessons/4-2-25/clause.webp'),
-  verb: require('../../assets/lessons/4-2-25/verb.webp'),
+  road: remoteArt('4-2-25/road.webp'),
+  letters: remoteArt('4-2-25/letters.webp'),
+  exit: remoteArt('4-2-25/exit.webp'),
+  seats: remoteArt('4-2-25/seats.webp'),
+  meeting: remoteArt('4-2-25/meeting.webp'),
+  clause: remoteArt('4-2-25/clause.webp'),
+  verb: remoteArt('4-2-25/verb.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4225 = keyof typeof ART_4225;
 
 const ART_4226 = {
-  bike: require('../../assets/lessons/4-2-26/bike.webp'),
-  trip: require('../../assets/lessons/4-2-26/trip.webp'),
-  camping: require('../../assets/lessons/4-2-26/camping.webp'),
-  plant: require('../../assets/lessons/4-2-26/plant.webp'),
-  hall: require('../../assets/lessons/4-2-26/hall.webp'),
-  shop: require('../../assets/lessons/4-2-26/shop.webp'),
+  bike: remoteArt('4-2-26/bike.webp'),
+  trip: remoteArt('4-2-26/trip.webp'),
+  camping: remoteArt('4-2-26/camping.webp'),
+  plant: remoteArt('4-2-26/plant.webp'),
+  hall: remoteArt('4-2-26/hall.webp'),
+  shop: remoteArt('4-2-26/shop.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4226 = keyof typeof ART_4226;
 
 const ART_4227 = {
-  late: require('../../assets/lessons/4-2-27/late.webp'),
-  park: require('../../assets/lessons/4-2-27/park.webp'),
-  traffic: require('../../assets/lessons/4-2-27/traffic.webp'),
-  sunset: require('../../assets/lessons/4-2-27/sunset.webp'),
-  puppy: require('../../assets/lessons/4-2-27/puppy.webp'),
-  long: require('../../assets/lessons/4-2-27/long.webp'),
-  soon: require('../../assets/lessons/4-2-27/soon.webp'),
+  late: remoteArt('4-2-27/late.webp'),
+  park: remoteArt('4-2-27/park.webp'),
+  traffic: remoteArt('4-2-27/traffic.webp'),
+  sunset: remoteArt('4-2-27/sunset.webp'),
+  puppy: remoteArt('4-2-27/puppy.webp'),
+  long: remoteArt('4-2-27/long.webp'),
+  soon: remoteArt('4-2-27/soon.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4227 = keyof typeof ART_4227;
 
 const ART_4228 = {
-  parade: require('../../assets/lessons/4-2-28/parade.webp'),
-  painting: require('../../assets/lessons/4-2-28/painting.webp'),
-  bus: require('../../assets/lessons/4-2-28/bus.webp'),
-  lottery: require('../../assets/lessons/4-2-28/lottery.webp'),
-  maybe: require('../../assets/lessons/4-2-28/maybe.webp'),
-  fact: require('../../assets/lessons/4-2-28/fact.webp'),
-  fire: require('../../assets/lessons/4-2-28/fire.webp'),
-  swim: require('../../assets/lessons/4-2-28/swim.webp'),
+  parade: remoteArt('4-2-28/parade.webp'),
+  painting: remoteArt('4-2-28/painting.webp'),
+  bus: remoteArt('4-2-28/bus.webp'),
+  lottery: remoteArt('4-2-28/lottery.webp'),
+  maybe: remoteArt('4-2-28/maybe.webp'),
+  fact: remoteArt('4-2-28/fact.webp'),
+  fire: remoteArt('4-2-28/fire.webp'),
+  swim: remoteArt('4-2-28/swim.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4228 = keyof typeof ART_4228;
 
 const ART_4229 = {
-  lake: require('../../assets/lessons/4-2-29/lake.webp'),
-  show: require('../../assets/lessons/4-2-29/show.webp'),
-  board: require('../../assets/lessons/4-2-29/board.webp'),
+  lake: remoteArt('4-2-29/lake.webp'),
+  show: remoteArt('4-2-29/show.webp'),
+  board: remoteArt('4-2-29/board.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4229 = keyof typeof ART_4229;
 
 const ART_4230 = {
-  sitar: require('../../assets/lessons/4-2-30/sitar.webp'),
-  crops: require('../../assets/lessons/4-2-30/crops.webp'),
-  movie: require('../../assets/lessons/4-2-30/movie.webp'),
-  raincoat: require('../../assets/lessons/4-2-30/raincoat.webp'),
-  grandpa: require('../../assets/lessons/4-2-30/grandpa.webp'),
+  sitar: remoteArt('4-2-30/sitar.webp'),
+  crops: remoteArt('4-2-30/crops.webp'),
+  movie: remoteArt('4-2-30/movie.webp'),
+  raincoat: remoteArt('4-2-30/raincoat.webp'),
+  grandpa: remoteArt('4-2-30/grandpa.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4230 = keyof typeof ART_4230;
 
 const ART_4231 = {
-  breakfast: require('../../assets/lessons/4-2-31/breakfast.webp'),
-  meet: require('../../assets/lessons/4-2-31/meet.webp'),
-  poem: require('../../assets/lessons/4-2-31/poem.webp'),
-  calltext: require('../../assets/lessons/4-2-31/calltext.webp'),
-  shop: require('../../assets/lessons/4-2-31/shop.webp'),
-  warning: require('../../assets/lessons/4-2-31/warning.webp'),
+  breakfast: remoteArt('4-2-31/breakfast.webp'),
+  meet: remoteArt('4-2-31/meet.webp'),
+  poem: remoteArt('4-2-31/poem.webp'),
+  calltext: remoteArt('4-2-31/calltext.webp'),
+  shop: remoteArt('4-2-31/shop.webp'),
+  warning: remoteArt('4-2-31/warning.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4231 = keyof typeof ART_4231;
 
 const ART_4232 = {
-  kitchen: require('../../assets/lessons/4-2-32/kitchen.webp'),
-  answer: require('../../assets/lessons/4-2-32/answer.webp'),
-  keys: require('../../assets/lessons/4-2-32/keys.webp'),
-  kiosk: require('../../assets/lessons/4-2-32/kiosk.webp'),
-  farmer: require('../../assets/lessons/4-2-32/farmer.webp'),
-  room: require('../../assets/lessons/4-2-32/room.webp'),
+  kitchen: remoteArt('4-2-32/kitchen.webp'),
+  answer: remoteArt('4-2-32/answer.webp'),
+  keys: remoteArt('4-2-32/keys.webp'),
+  kiosk: remoteArt('4-2-32/kiosk.webp'),
+  farmer: remoteArt('4-2-32/farmer.webp'),
+  room: remoteArt('4-2-32/room.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4232 = keyof typeof ART_4232;
 
 const ART_4233 = {
-  painter: require('../../assets/lessons/4-2-33/painter.webp'),
-  library: require('../../assets/lessons/4-2-33/library.webp'),
-  team: require('../../assets/lessons/4-2-33/team.webp'),
-  bike: require('../../assets/lessons/4-2-33/bike.webp'),
+  painter: remoteArt('4-2-33/painter.webp'),
+  library: remoteArt('4-2-33/library.webp'),
+  team: remoteArt('4-2-33/team.webp'),
+  bike: remoteArt('4-2-33/bike.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4233 = keyof typeof ART_4233;
 
 const ART_4234 = {
-  staygo: require('../../assets/lessons/4-2-34/staygo.webp'),
-  teacoffee: require('../../assets/lessons/4-2-34/teacoffee.webp'),
-  drivetrain: require('../../assets/lessons/4-2-34/drivetrain.webp'),
-  winlose: require('../../assets/lessons/4-2-34/winlose.webp'),
-  weather: require('../../assets/lessons/4-2-34/weather.webp'),
+  staygo: remoteArt('4-2-34/staygo.webp'),
+  teacoffee: remoteArt('4-2-34/teacoffee.webp'),
+  drivetrain: remoteArt('4-2-34/drivetrain.webp'),
+  winlose: remoteArt('4-2-34/winlose.webp'),
+  weather: remoteArt('4-2-34/weather.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4234 = keyof typeof ART_4234;
 
 const ART_4235 = {
-  walk: require('../../assets/lessons/4-2-35/walk.webp'),
-  cook: require('../../assets/lessons/4-2-35/cook.webp'),
-  comic: require('../../assets/lessons/4-2-35/comic.webp'),
-  juice: require('../../assets/lessons/4-2-35/juice.webp'),
-  cycle: require('../../assets/lessons/4-2-35/cycle.webp'),
+  walk: remoteArt('4-2-35/walk.webp'),
+  cook: remoteArt('4-2-35/cook.webp'),
+  comic: remoteArt('4-2-35/comic.webp'),
+  juice: remoteArt('4-2-35/juice.webp'),
+  cycle: remoteArt('4-2-35/cycle.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4235 = keyof typeof ART_4235;
 
 const ART_4236 = {
-  lights: require('../../assets/lessons/4-2-36/lights.webp'),
-  bus: require('../../assets/lessons/4-2-36/bus.webp'),
-  phone: require('../../assets/lessons/4-2-36/phone.webp'),
-  rain: require('../../assets/lessons/4-2-36/rain.webp'),
-  sparrow: require('../../assets/lessons/4-2-36/sparrow.webp'),
+  lights: remoteArt('4-2-36/lights.webp'),
+  bus: remoteArt('4-2-36/bus.webp'),
+  phone: remoteArt('4-2-36/phone.webp'),
+  rain: remoteArt('4-2-36/rain.webp'),
+  sparrow: remoteArt('4-2-36/sparrow.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4236 = keyof typeof ART_4236;
 
 const ART_4237 = {
-  guests: require('../../assets/lessons/4-2-37/guests.webp'),
-  alarm: require('../../assets/lessons/4-2-37/alarm.webp'),
-  farmer: require('../../assets/lessons/4-2-37/farmer.webp'),
-  match: require('../../assets/lessons/4-2-37/match.webp'),
-  snow: require('../../assets/lessons/4-2-37/snow.webp'),
+  guests: remoteArt('4-2-37/guests.webp'),
+  alarm: remoteArt('4-2-37/alarm.webp'),
+  farmer: remoteArt('4-2-37/farmer.webp'),
+  match: remoteArt('4-2-37/match.webp'),
+  snow: remoteArt('4-2-37/snow.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4237 = keyof typeof ART_4237;
 
 const ART_4238 = {
-  sweater: require('../../assets/lessons/4-2-38/sweater.webp'),
-  dolphin: require('../../assets/lessons/4-2-38/dolphin.webp'),
-  fire: require('../../assets/lessons/4-2-38/fire.webp'),
+  sweater: remoteArt('4-2-38/sweater.webp'),
+  dolphin: remoteArt('4-2-38/dolphin.webp'),
+  fire: remoteArt('4-2-38/fire.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4238 = keyof typeof ART_4238;
 
 const ART_4239 = {
-  chemist: require('../../assets/lessons/4-2-39/chemist.webp'),
-  bus: require('../../assets/lessons/4-2-39/bus.webp'),
-  kite: require('../../assets/lessons/4-2-39/kite.webp'),
-  kitebubble: require('../../assets/lessons/4-2-39/kitebubble.webp'),
+  chemist: remoteArt('4-2-39/chemist.webp'),
+  bus: remoteArt('4-2-39/bus.webp'),
+  kite: remoteArt('4-2-39/kite.webp'),
+  kitebubble: remoteArt('4-2-39/kitebubble.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4239 = keyof typeof ART_4239;
 
 const ART_4240 = {
-  ring: require('../../assets/lessons/4-2-40/ring.webp'),
-  cave: require('../../assets/lessons/4-2-40/cave.webp'),
-  plan: require('../../assets/lessons/4-2-40/plan.webp'),
-  icy: require('../../assets/lessons/4-2-40/icy.webp'),
+  ring: remoteArt('4-2-40/ring.webp'),
+  cave: remoteArt('4-2-40/cave.webp'),
+  plan: remoteArt('4-2-40/plan.webp'),
+  icy: remoteArt('4-2-40/icy.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4240 = keyof typeof ART_4240;
 
 const ART_4241 = {
-  fixed: require('../../assets/lessons/4-2-41/fixed.webp'),
-  umbrella: require('../../assets/lessons/4-2-41/umbrella.webp'),
-  rich: require('../../assets/lessons/4-2-41/rich.webp'),
-  cinema: require('../../assets/lessons/4-2-41/cinema.webp'),
-  breakdown: require('../../assets/lessons/4-2-41/breakdown.webp'),
-  raincloud: require('../../assets/lessons/4-2-41/raincloud.webp'),
-  calendar: require('../../assets/lessons/4-2-41/calendar.webp'),
+  fixed: remoteArt('4-2-41/fixed.webp'),
+  umbrella: remoteArt('4-2-41/umbrella.webp'),
+  rich: remoteArt('4-2-41/rich.webp'),
+  cinema: remoteArt('4-2-41/cinema.webp'),
+  breakdown: remoteArt('4-2-41/breakdown.webp'),
+  raincloud: remoteArt('4-2-41/raincloud.webp'),
+  calendar: remoteArt('4-2-41/calendar.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4241 = keyof typeof ART_4241;
 
 const ART_432 = {
-  sewing: require('../../assets/lessons/4-3-2/sewing.webp'),
-  bookshelf: require('../../assets/lessons/4-3-2/bookshelf.webp'),
-  cyclist: require('../../assets/lessons/4-3-2/cyclist.webp'),
-  bells: require('../../assets/lessons/4-3-2/bells.webp'),
-  biscuits: require('../../assets/lessons/4-3-2/biscuits.webp'),
-  teacher: require('../../assets/lessons/4-3-2/teacher.webp'),
+  sewing: remoteArt('4-3-2/sewing.webp'),
+  bookshelf: remoteArt('4-3-2/bookshelf.webp'),
+  cyclist: remoteArt('4-3-2/cyclist.webp'),
+  bells: remoteArt('4-3-2/bells.webp'),
+  biscuits: remoteArt('4-3-2/biscuits.webp'),
+  teacher: remoteArt('4-3-2/teacher.webp'),
 } satisfies Record<string, ImageSource>;
 type Art432 = keyof typeof ART_432;
 
 const ART_431 = {
-  sparrow: require('../../assets/lessons/4-3-1/sparrow.webp'),
-  banyan: require('../../assets/lessons/4-3-1/banyan.webp'),
-  kitten: require('../../assets/lessons/4-3-1/kitten.webp'),
+  sparrow: remoteArt('4-3-1/sparrow.webp'),
+  banyan: remoteArt('4-3-1/banyan.webp'),
+  kitten: remoteArt('4-3-1/kitten.webp'),
 } satisfies Record<string, ImageSource>;
 type Art431 = keyof typeof ART_431;
 
 const ART_434 = {
-  bucket: require('../../assets/lessons/4-3-4/bucket.webp'),
-  puppy: require('../../assets/lessons/4-3-4/puppy.webp'),
-  test: require('../../assets/lessons/4-3-4/test.webp'),
-  cricket: require('../../assets/lessons/4-3-4/cricket.webp'),
-  presents: require('../../assets/lessons/4-3-4/presents.webp'),
+  bucket: remoteArt('4-3-4/bucket.webp'),
+  puppy: remoteArt('4-3-4/puppy.webp'),
+  test: remoteArt('4-3-4/test.webp'),
+  cricket: remoteArt('4-3-4/cricket.webp'),
+  presents: remoteArt('4-3-4/presents.webp'),
 } satisfies Record<string, ImageSource>;
 type Art434 = keyof typeof ART_434;
 
 const ART_435 = {
-  bus: require('../../assets/lessons/4-3-5/bus.webp'),
-  puzzle: require('../../assets/lessons/4-3-5/puzzle.webp'),
-  farm: require('../../assets/lessons/4-3-5/farm.webp'),
-  speaker: require('../../assets/lessons/4-3-5/speaker.webp'),
-  ferry: require('../../assets/lessons/4-3-5/ferry.webp'),
-  writing: require('../../assets/lessons/4-3-5/writing.webp'),
+  bus: remoteArt('4-3-5/bus.webp'),
+  puzzle: remoteArt('4-3-5/puzzle.webp'),
+  farm: remoteArt('4-3-5/farm.webp'),
+  speaker: remoteArt('4-3-5/speaker.webp'),
+  ferry: remoteArt('4-3-5/ferry.webp'),
+  writing: remoteArt('4-3-5/writing.webp'),
 } satisfies Record<string, ImageSource>;
 type Art435 = keyof typeof ART_435;
 
 const ART_436 = {
-  flowerpot: require('../../assets/lessons/4-3-6/flowerpot.webp'),
-  trip: require('../../assets/lessons/4-3-6/trip.webp'),
-  mood: require('../../assets/lessons/4-3-6/mood.webp'),
-  hotel: require('../../assets/lessons/4-3-6/hotel.webp'),
-  lane: require('../../assets/lessons/4-3-6/lane.webp'),
-  night: require('../../assets/lessons/4-3-6/night.webp'),
+  flowerpot: remoteArt('4-3-6/flowerpot.webp'),
+  trip: remoteArt('4-3-6/trip.webp'),
+  mood: remoteArt('4-3-6/mood.webp'),
+  hotel: remoteArt('4-3-6/hotel.webp'),
+  lane: remoteArt('4-3-6/lane.webp'),
+  night: remoteArt('4-3-6/night.webp'),
 } satisfies Record<string, ImageSource>;
 type Art436 = keyof typeof ART_436;
 
 const ART_437 = {
-  sail: require('../../assets/lessons/4-3-7/sail.webp'),
-  bakery: require('../../assets/lessons/4-3-7/bakery.webp'),
-  poster: require('../../assets/lessons/4-3-7/poster.webp'),
-  camp: require('../../assets/lessons/4-3-7/camp.webp'),
-  train: require('../../assets/lessons/4-3-7/train.webp'),
+  sail: remoteArt('4-3-7/sail.webp'),
+  bakery: remoteArt('4-3-7/bakery.webp'),
+  poster: remoteArt('4-3-7/poster.webp'),
+  camp: remoteArt('4-3-7/camp.webp'),
+  train: remoteArt('4-3-7/train.webp'),
 } satisfies Record<string, ImageSource>;
 type Art437 = keyof typeof ART_437;
 
 const ART_438 = {
-  tomatoes: require('../../assets/lessons/4-3-8/tomatoes.webp'),
-  language: require('../../assets/lessons/4-3-8/language.webp'),
-  cats: require('../../assets/lessons/4-3-8/cats.webp'),
-  boats: require('../../assets/lessons/4-3-8/boats.webp'),
-  results: require('../../assets/lessons/4-3-8/results.webp'),
+  tomatoes: remoteArt('4-3-8/tomatoes.webp'),
+  language: remoteArt('4-3-8/language.webp'),
+  cats: remoteArt('4-3-8/cats.webp'),
+  boats: remoteArt('4-3-8/boats.webp'),
+  results: remoteArt('4-3-8/results.webp'),
 } satisfies Record<string, ImageSource>;
 type Art438 = keyof typeof ART_438;
 
 const ART_439 = {
-  classmate: require('../../assets/lessons/4-3-9/classmate.webp'),
-  flowers: require('../../assets/lessons/4-3-9/flowers.webp'),
-  bridge: require('../../assets/lessons/4-3-9/bridge.webp'),
-  letter: require('../../assets/lessons/4-3-9/letter.webp'),
-  lunch: require('../../assets/lessons/4-3-9/lunch.webp'),
+  classmate: remoteArt('4-3-9/classmate.webp'),
+  flowers: remoteArt('4-3-9/flowers.webp'),
+  bridge: remoteArt('4-3-9/bridge.webp'),
+  letter: remoteArt('4-3-9/letter.webp'),
+  lunch: remoteArt('4-3-9/lunch.webp'),
 } satisfies Record<string, ImageSource>;
 type Art439 = keyof typeof ART_439;
 
 const ART_4310 = {
-  shop: require('../../assets/lessons/4-3-10/shop.webp'),
-  hampi: require('../../assets/lessons/4-3-10/hampi.webp'),
-  pilot: require('../../assets/lessons/4-3-10/pilot.webp'),
-  gardener: require('../../assets/lessons/4-3-10/gardener.webp'),
+  shop: remoteArt('4-3-10/shop.webp'),
+  hampi: remoteArt('4-3-10/hampi.webp'),
+  pilot: remoteArt('4-3-10/pilot.webp'),
+  gardener: remoteArt('4-3-10/gardener.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4310 = keyof typeof ART_4310;
 
 const ART_4311 = {
-  cycle: require('../../assets/lessons/4-3-11/cycle.webp'),
-  sunset: require('../../assets/lessons/4-3-11/sunset.webp'),
-  grandpa: require('../../assets/lessons/4-3-11/grandpa.webp'),
-  work: require('../../assets/lessons/4-3-11/work.webp'),
-  radio: require('../../assets/lessons/4-3-11/radio.webp'),
+  cycle: remoteArt('4-3-11/cycle.webp'),
+  sunset: remoteArt('4-3-11/sunset.webp'),
+  grandpa: remoteArt('4-3-11/grandpa.webp'),
+  work: remoteArt('4-3-11/work.webp'),
+  radio: remoteArt('4-3-11/radio.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4311 = keyof typeof ART_4311;
 
 const ART_4312 = {
-  shelf: require('../../assets/lessons/4-3-12/shelf.webp'),
-  trophy: require('../../assets/lessons/4-3-12/trophy.webp'),
-  scooter: require('../../assets/lessons/4-3-12/scooter.webp'),
-  pigeons: require('../../assets/lessons/4-3-12/pigeons.webp'),
+  shelf: remoteArt('4-3-12/shelf.webp'),
+  trophy: remoteArt('4-3-12/trophy.webp'),
+  scooter: remoteArt('4-3-12/scooter.webp'),
+  pigeons: remoteArt('4-3-12/pigeons.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4312 = keyof typeof ART_4312;
 
 const ART_4313 = {
-  pond: require('../../assets/lessons/4-3-13/pond.webp'),
-  bakery: require('../../assets/lessons/4-3-13/bakery.webp'),
-  hill: require('../../assets/lessons/4-3-13/hill.webp'),
-  pool: require('../../assets/lessons/4-3-13/pool.webp'),
-  road: require('../../assets/lessons/4-3-13/road.webp'),
-  summit: require('../../assets/lessons/4-3-13/summit.webp'),
+  pond: remoteArt('4-3-13/pond.webp'),
+  bakery: remoteArt('4-3-13/bakery.webp'),
+  hill: remoteArt('4-3-13/hill.webp'),
+  pool: remoteArt('4-3-13/pool.webp'),
+  road: remoteArt('4-3-13/road.webp'),
+  summit: remoteArt('4-3-13/summit.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4313 = keyof typeof ART_4313;
 
 const ART_4314 = {
-  postman: require('../../assets/lessons/4-3-14/postman.webp'),
-  boat: require('../../assets/lessons/4-3-14/boat.webp'),
-  kite: require('../../assets/lessons/4-3-14/kite.webp'),
-  hammock: require('../../assets/lessons/4-3-14/hammock.webp'),
-  net: require('../../assets/lessons/4-3-14/net.webp'),
+  postman: remoteArt('4-3-14/postman.webp'),
+  boat: remoteArt('4-3-14/boat.webp'),
+  kite: remoteArt('4-3-14/kite.webp'),
+  hammock: remoteArt('4-3-14/hammock.webp'),
+  net: remoteArt('4-3-14/net.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4314 = keyof typeof ART_4314;
 
 const ART_4315 = {
-  station: require('../../assets/lessons/4-3-15/station.webp'),
-  puppy: require('../../assets/lessons/4-3-15/puppy.webp'),
-  shortcut: require('../../assets/lessons/4-3-15/shortcut.webp'),
-  storm: require('../../assets/lessons/4-3-15/storm.webp'),
+  station: remoteArt('4-3-15/station.webp'),
+  puppy: remoteArt('4-3-15/puppy.webp'),
+  shortcut: remoteArt('4-3-15/shortcut.webp'),
+  storm: remoteArt('4-3-15/storm.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4315 = keyof typeof ART_4315;
 
 const ART_4316 = {
-  fisherman: require('../../assets/lessons/4-3-16/fisherman.webp'),
-  temple: require('../../assets/lessons/4-3-16/temple.webp'),
-  zoo: require('../../assets/lessons/4-3-16/zoo.webp'),
+  fisherman: remoteArt('4-3-16/fisherman.webp'),
+  temple: remoteArt('4-3-16/temple.webp'),
+  zoo: remoteArt('4-3-16/zoo.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4316 = keyof typeof ART_4316;
 
 const ART_4317 = {
-  slips: require('../../assets/lessons/4-3-17/slips.webp'),
-  uncle: require('../../assets/lessons/4-3-17/uncle.webp'),
-  veena: require('../../assets/lessons/4-3-17/veena.webp'),
-  holiday: require('../../assets/lessons/4-3-17/holiday.webp'),
-  laptop: require('../../assets/lessons/4-3-17/laptop.webp'),
-  note: require('../../assets/lessons/4-3-17/note.webp'),
-  market: require('../../assets/lessons/4-3-17/market.webp'),
+  slips: remoteArt('4-3-17/slips.webp'),
+  uncle: remoteArt('4-3-17/uncle.webp'),
+  veena: remoteArt('4-3-17/veena.webp'),
+  holiday: remoteArt('4-3-17/holiday.webp'),
+  laptop: remoteArt('4-3-17/laptop.webp'),
+  note: remoteArt('4-3-17/note.webp'),
+  market: remoteArt('4-3-17/market.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4317 = keyof typeof ART_4317;
 
 const ART_441 = {
-  kettle: require('../../assets/lessons/4-4-1/kettle.webp'),
-  monkeys: require('../../assets/lessons/4-4-1/monkeys.webp'),
-  frogs: require('../../assets/lessons/4-4-1/frogs.webp'),
-  duststorm: require('../../assets/lessons/4-4-1/duststorm.webp'),
-  train: require('../../assets/lessons/4-4-1/train.webp'),
+  kettle: remoteArt('4-4-1/kettle.webp'),
+  monkeys: remoteArt('4-4-1/monkeys.webp'),
+  frogs: remoteArt('4-4-1/frogs.webp'),
+  duststorm: remoteArt('4-4-1/duststorm.webp'),
+  train: remoteArt('4-4-1/train.webp'),
 } satisfies Record<string, ImageSource>;
 type Art441 = keyof typeof ART_441;
 
 const ART_442 = {
-  ferry: require('../../assets/lessons/4-4-2/ferry.webp'),
-  kite: require('../../assets/lessons/4-4-2/kite.webp'),
-  giggle: require('../../assets/lessons/4-4-2/giggle.webp'),
-  question: require('../../assets/lessons/4-4-2/question.webp'),
+  ferry: remoteArt('4-4-2/ferry.webp'),
+  kite: remoteArt('4-4-2/kite.webp'),
+  giggle: remoteArt('4-4-2/giggle.webp'),
+  question: remoteArt('4-4-2/question.webp'),
 } satisfies Record<string, ImageSource>;
 type Art442 = keyof typeof ART_442;
 
 const ART_443 = {
-  parcel: require('../../assets/lessons/4-4-3/parcel.webp'),
-  rain: require('../../assets/lessons/4-4-3/rain.webp'),
-  film: require('../../assets/lessons/4-4-3/film.webp'),
+  parcel: remoteArt('4-4-3/parcel.webp'),
+  rain: remoteArt('4-4-3/rain.webp'),
+  film: remoteArt('4-4-3/film.webp'),
 } satisfies Record<string, ImageSource>;
 type Art443 = keyof typeof ART_443;
 
 const ART_444 = {
-  dairy: require('../../assets/lessons/4-4-4/dairy.webp'),
-  hikers: require('../../assets/lessons/4-4-4/hikers.webp'),
-  fort: require('../../assets/lessons/4-4-4/fort.webp'),
-  bus: require('../../assets/lessons/4-4-4/bus.webp'),
+  dairy: remoteArt('4-4-4/dairy.webp'),
+  hikers: remoteArt('4-4-4/hikers.webp'),
+  fort: remoteArt('4-4-4/fort.webp'),
+  bus: remoteArt('4-4-4/bus.webp'),
 } satisfies Record<string, ImageSource>;
 type Art444 = keyof typeof ART_444;
 
 const ART_445 = {
-  coach: require('../../assets/lessons/4-4-5/coach.webp'),
-  treasure: require('../../assets/lessons/4-4-5/treasure.webp'),
-  lines: require('../../assets/lessons/4-4-5/lines.webp'),
-  bridge: require('../../assets/lessons/4-4-5/bridge.webp'),
-  shop: require('../../assets/lessons/4-4-5/shop.webp'),
+  coach: remoteArt('4-4-5/coach.webp'),
+  treasure: remoteArt('4-4-5/treasure.webp'),
+  lines: remoteArt('4-4-5/lines.webp'),
+  bridge: remoteArt('4-4-5/bridge.webp'),
+  shop: remoteArt('4-4-5/shop.webp'),
 } satisfies Record<string, ImageSource>;
 type Art445 = keyof typeof ART_445;
 
 const ART_446 = {
-  tailor: require('../../assets/lessons/4-4-6/tailor.webp'),
-  cottage: require('../../assets/lessons/4-4-6/cottage.webp'),
-  puppy: require('../../assets/lessons/4-4-6/puppy.webp'),
-  homework: require('../../assets/lessons/4-4-6/homework.webp'),
-  tickets: require('../../assets/lessons/4-4-6/tickets.webp'),
+  tailor: remoteArt('4-4-6/tailor.webp'),
+  cottage: remoteArt('4-4-6/cottage.webp'),
+  puppy: remoteArt('4-4-6/puppy.webp'),
+  homework: remoteArt('4-4-6/homework.webp'),
+  tickets: remoteArt('4-4-6/tickets.webp'),
 } satisfies Record<string, ImageSource>;
 type Art446 = keyof typeof ART_446;
 
 const ART_447 = {
-  mechanic: require('../../assets/lessons/4-4-7/mechanic.webp'),
-  cat: require('../../assets/lessons/4-4-7/cat.webp'),
-  sandals: require('../../assets/lessons/4-4-7/sandals.webp'),
-  umbrella: require('../../assets/lessons/4-4-7/umbrella.webp'),
+  mechanic: remoteArt('4-4-7/mechanic.webp'),
+  cat: remoteArt('4-4-7/cat.webp'),
+  sandals: remoteArt('4-4-7/sandals.webp'),
+  umbrella: remoteArt('4-4-7/umbrella.webp'),
 } satisfies Record<string, ImageSource>;
 type Art447 = keyof typeof ART_447;
 
 const ART_448 = {
-  medal: require('../../assets/lessons/4-4-8/medal.webp'),
-  road: require('../../assets/lessons/4-4-8/road.webp'),
-  library: require('../../assets/lessons/4-4-8/library.webp'),
-  knife: require('../../assets/lessons/4-4-8/knife.webp'),
-  delhi: require('../../assets/lessons/4-4-8/delhi.webp'),
-  joggers: require('../../assets/lessons/4-4-8/joggers.webp'),
+  medal: remoteArt('4-4-8/medal.webp'),
+  road: remoteArt('4-4-8/road.webp'),
+  library: remoteArt('4-4-8/library.webp'),
+  knife: remoteArt('4-4-8/knife.webp'),
+  delhi: remoteArt('4-4-8/delhi.webp'),
+  joggers: remoteArt('4-4-8/joggers.webp'),
 } satisfies Record<string, ImageSource>;
 type Art448 = keyof typeof ART_448;
 
 const ART_449 = {
-  swimmer: require('../../assets/lessons/4-4-9/swimmer.webp'),
-  taj: require('../../assets/lessons/4-4-9/taj.webp'),
-  teacher: require('../../assets/lessons/4-4-9/teacher.webp'),
-  bicycle: require('../../assets/lessons/4-4-9/bicycle.webp'),
-  driving: require('../../assets/lessons/4-4-9/driving.webp'),
+  swimmer: remoteArt('4-4-9/swimmer.webp'),
+  taj: remoteArt('4-4-9/taj.webp'),
+  teacher: remoteArt('4-4-9/teacher.webp'),
+  bicycle: remoteArt('4-4-9/bicycle.webp'),
+  driving: remoteArt('4-4-9/driving.webp'),
 } satisfies Record<string, ImageSource>;
 type Art449 = keyof typeof ART_449;
 
 const ART_4410 = {
-  curtain: require('../../assets/lessons/4-4-10/curtain.webp'),
-  phone: require('../../assets/lessons/4-4-10/phone.webp'),
-  news: require('../../assets/lessons/4-4-10/news.webp'),
-  sneeze: require('../../assets/lessons/4-4-10/sneeze.webp'),
-  ooty: require('../../assets/lessons/4-4-10/ooty.webp'),
-  swim: require('../../assets/lessons/4-4-10/swim.webp'),
+  curtain: remoteArt('4-4-10/curtain.webp'),
+  phone: remoteArt('4-4-10/phone.webp'),
+  news: remoteArt('4-4-10/news.webp'),
+  sneeze: remoteArt('4-4-10/sneeze.webp'),
+  ooty: remoteArt('4-4-10/ooty.webp'),
+  swim: remoteArt('4-4-10/swim.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4410 = keyof typeof ART_4410;
 
 const ART_4411 = {
-  plant: require('../../assets/lessons/4-4-11/plant.webp'),
-  tent: require('../../assets/lessons/4-4-11/tent.webp'),
-  stage: require('../../assets/lessons/4-4-11/stage.webp'),
-  hiker: require('../../assets/lessons/4-4-11/hiker.webp'),
-  rain: require('../../assets/lessons/4-4-11/rain.webp'),
+  plant: remoteArt('4-4-11/plant.webp'),
+  tent: remoteArt('4-4-11/tent.webp'),
+  stage: remoteArt('4-4-11/stage.webp'),
+  hiker: remoteArt('4-4-11/hiker.webp'),
+  rain: remoteArt('4-4-11/rain.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4411 = keyof typeof ART_4411;
 
 const ART_4412 = {
-  exams: require('../../assets/lessons/4-4-12/exams.webp'),
-  bike: require('../../assets/lessons/4-4-12/bike.webp'),
-  football: require('../../assets/lessons/4-4-12/football.webp'),
-  photos: require('../../assets/lessons/4-4-12/photos.webp'),
-  bus: require('../../assets/lessons/4-4-12/bus.webp'),
-  climber: require('../../assets/lessons/4-4-12/climber.webp'),
+  exams: remoteArt('4-4-12/exams.webp'),
+  bike: remoteArt('4-4-12/bike.webp'),
+  football: remoteArt('4-4-12/football.webp'),
+  photos: remoteArt('4-4-12/photos.webp'),
+  bus: remoteArt('4-4-12/bus.webp'),
+  climber: remoteArt('4-4-12/climber.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4412 = keyof typeof ART_4412;
 
 const ART_4413 = {
-  baby: require('../../assets/lessons/4-4-13/baby.webp'),
-  jar: require('../../assets/lessons/4-4-13/jar.webp'),
-  jars: require('../../assets/lessons/4-4-13/jars.webp'),
-  stairs: require('../../assets/lessons/4-4-13/stairs.webp'),
-  soldiers: require('../../assets/lessons/4-4-13/soldiers.webp'),
-  letter: require('../../assets/lessons/4-4-13/letter.webp'),
+  baby: remoteArt('4-4-13/baby.webp'),
+  jar: remoteArt('4-4-13/jar.webp'),
+  jars: remoteArt('4-4-13/jars.webp'),
+  stairs: remoteArt('4-4-13/stairs.webp'),
+  soldiers: remoteArt('4-4-13/soldiers.webp'),
+  letter: remoteArt('4-4-13/letter.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4413 = keyof typeof ART_4413;
 
 const ART_4414 = {
-  soup: require('../../assets/lessons/4-4-14/soup.webp'),
-  tent: require('../../assets/lessons/4-4-14/tent.webp'),
-  runner: require('../../assets/lessons/4-4-14/runner.webp'),
-  film: require('../../assets/lessons/4-4-14/film.webp'),
-  crowd: require('../../assets/lessons/4-4-14/crowd.webp'),
+  soup: remoteArt('4-4-14/soup.webp'),
+  tent: remoteArt('4-4-14/tent.webp'),
+  runner: remoteArt('4-4-14/runner.webp'),
+  film: remoteArt('4-4-14/film.webp'),
+  crowd: remoteArt('4-4-14/crowd.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4414 = keyof typeof ART_4414;
 
 const ART_4415 = {
-  river: require('../../assets/lessons/4-4-15/river.webp'),
-  ferry: require('../../assets/lessons/4-4-15/ferry.webp'),
-  alarm: require('../../assets/lessons/4-4-15/alarm.webp'),
-  cinema: require('../../assets/lessons/4-4-15/cinema.webp'),
-  fruit: require('../../assets/lessons/4-4-15/fruit.webp'),
+  river: remoteArt('4-4-15/river.webp'),
+  ferry: remoteArt('4-4-15/ferry.webp'),
+  alarm: remoteArt('4-4-15/alarm.webp'),
+  cinema: remoteArt('4-4-15/cinema.webp'),
+  fruit: remoteArt('4-4-15/fruit.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4415 = keyof typeof ART_4415;
 
 const ART_4416 = {
-  jar: require('../../assets/lessons/4-4-16/jar.webp'),
-  nani: require('../../assets/lessons/4-4-16/nani.webp'),
-  map: require('../../assets/lessons/4-4-16/map.webp'),
-  mind: require('../../assets/lessons/4-4-16/mind.webp'),
-  singer: require('../../assets/lessons/4-4-16/singer.webp'),
-  trophy: require('../../assets/lessons/4-4-16/trophy.webp'),
+  jar: remoteArt('4-4-16/jar.webp'),
+  nani: remoteArt('4-4-16/nani.webp'),
+  map: remoteArt('4-4-16/map.webp'),
+  mind: remoteArt('4-4-16/mind.webp'),
+  singer: remoteArt('4-4-16/singer.webp'),
+  trophy: remoteArt('4-4-16/trophy.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4416 = keyof typeof ART_4416;
 
 const ART_4417 = {
-  exam: require('../../assets/lessons/4-4-17/exam.webp'),
-  river: require('../../assets/lessons/4-4-17/river.webp'),
-  singer: require('../../assets/lessons/4-4-17/singer.webp'),
-  bus: require('../../assets/lessons/4-4-17/bus.webp'),
-  repairs: require('../../assets/lessons/4-4-17/repairs.webp'),
-  team: require('../../assets/lessons/4-4-17/team.webp'),
-  practise: require('../../assets/lessons/4-4-17/practise.webp'),
-  dad: require('../../assets/lessons/4-4-17/dad.webp'),
+  exam: remoteArt('4-4-17/exam.webp'),
+  river: remoteArt('4-4-17/river.webp'),
+  singer: remoteArt('4-4-17/singer.webp'),
+  bus: remoteArt('4-4-17/bus.webp'),
+  repairs: remoteArt('4-4-17/repairs.webp'),
+  team: remoteArt('4-4-17/team.webp'),
+  practise: remoteArt('4-4-17/practise.webp'),
+  dad: remoteArt('4-4-17/dad.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4417 = keyof typeof ART_4417;
 
 const ART_4418 = {
-  dad: require('../../assets/lessons/4-4-18/dad.webp'),
-  clouds: require('../../assets/lessons/4-4-18/clouds.webp'),
-  guests: require('../../assets/lessons/4-4-18/guests.webp'),
-  boss: require('../../assets/lessons/4-4-18/boss.webp'),
-  napkins: require('../../assets/lessons/4-4-18/napkins.webp'),
+  dad: remoteArt('4-4-18/dad.webp'),
+  clouds: remoteArt('4-4-18/clouds.webp'),
+  guests: remoteArt('4-4-18/guests.webp'),
+  boss: remoteArt('4-4-18/boss.webp'),
+  napkins: remoteArt('4-4-18/napkins.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4418 = keyof typeof ART_4418;
 
 const ART_4419 = {
-  hotel: require('../../assets/lessons/4-4-19/hotel.webp'),
-  village: require('../../assets/lessons/4-4-19/village.webp'),
-  bird: require('../../assets/lessons/4-4-19/bird.webp'),
-  friends: require('../../assets/lessons/4-4-19/friends.webp'),
+  hotel: remoteArt('4-4-19/hotel.webp'),
+  village: remoteArt('4-4-19/village.webp'),
+  bird: remoteArt('4-4-19/bird.webp'),
+  friends: remoteArt('4-4-19/friends.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4419 = keyof typeof ART_4419;
 
 const ART_4420 = {
-  principal: require('../../assets/lessons/4-4-20/principal.webp'),
-  children: require('../../assets/lessons/4-4-20/children.webp'),
-  hand: require('../../assets/lessons/4-4-20/hand.webp'),
-  cakes: require('../../assets/lessons/4-4-20/cakes.webp'),
-  shelf: require('../../assets/lessons/4-4-20/shelf.webp'),
+  principal: remoteArt('4-4-20/principal.webp'),
+  children: remoteArt('4-4-20/children.webp'),
+  hand: remoteArt('4-4-20/hand.webp'),
+  cakes: remoteArt('4-4-20/cakes.webp'),
+  shelf: remoteArt('4-4-20/shelf.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4420 = keyof typeof ART_4420;
 
 const ART_4421 = {
-  busstop: require('../../assets/lessons/4-4-21/busstop.webp'),
-  crossing: require('../../assets/lessons/4-4-21/crossing.webp'),
-  dishes: require('../../assets/lessons/4-4-21/dishes.webp'),
-  jar: require('../../assets/lessons/4-4-21/jar.webp'),
-  notice: require('../../assets/lessons/4-4-21/notice.webp'),
+  busstop: remoteArt('4-4-21/busstop.webp'),
+  crossing: remoteArt('4-4-21/crossing.webp'),
+  dishes: remoteArt('4-4-21/dishes.webp'),
+  jar: remoteArt('4-4-21/jar.webp'),
+  notice: remoteArt('4-4-21/notice.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4421 = keyof typeof ART_4421;
 
 const ART_4422 = {
-  clipboard: require('../../assets/lessons/4-4-22/clipboard.webp'),
-  news: require('../../assets/lessons/4-4-22/news.webp'),
-  bridge: require('../../assets/lessons/4-4-22/bridge.webp'),
-  nani: require('../../assets/lessons/4-4-22/nani.webp'),
-  station: require('../../assets/lessons/4-4-22/station.webp'),
+  clipboard: remoteArt('4-4-22/clipboard.webp'),
+  news: remoteArt('4-4-22/news.webp'),
+  bridge: remoteArt('4-4-22/bridge.webp'),
+  nani: remoteArt('4-4-22/nani.webp'),
+  station: remoteArt('4-4-22/station.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4422 = keyof typeof ART_4422;
 
 const ART_4423 = {
-  languages: require('../../assets/lessons/4-4-23/languages.webp'),
-  temple: require('../../assets/lessons/4-4-23/temple.webp'),
-  kite: require('../../assets/lessons/4-4-23/kite.webp'),
-  wonder: require('../../assets/lessons/4-4-23/wonder.webp'),
-  shop: require('../../assets/lessons/4-4-23/shop.webp'),
-  tickets: require('../../assets/lessons/4-4-23/tickets.webp'),
+  languages: remoteArt('4-4-23/languages.webp'),
+  temple: remoteArt('4-4-23/temple.webp'),
+  kite: remoteArt('4-4-23/kite.webp'),
+  wonder: remoteArt('4-4-23/wonder.webp'),
+  shop: remoteArt('4-4-23/shop.webp'),
+  tickets: remoteArt('4-4-23/tickets.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4423 = keyof typeof ART_4423;
 
 const ART_4424 = {
-  traffic: require('../../assets/lessons/4-4-24/traffic.webp'),
-  tears: require('../../assets/lessons/4-4-24/tears.webp'),
-  exhibition: require('../../assets/lessons/4-4-24/exhibition.webp'),
-  bridge: require('../../assets/lessons/4-4-24/bridge.webp'),
-  umbrella: require('../../assets/lessons/4-4-24/umbrella.webp'),
-  shop: require('../../assets/lessons/4-4-24/shop.webp'),
+  traffic: remoteArt('4-4-24/traffic.webp'),
+  tears: remoteArt('4-4-24/tears.webp'),
+  exhibition: remoteArt('4-4-24/exhibition.webp'),
+  bridge: remoteArt('4-4-24/bridge.webp'),
+  umbrella: remoteArt('4-4-24/umbrella.webp'),
+  shop: remoteArt('4-4-24/shop.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4424 = keyof typeof ART_4424;
 
 const ART_4425 = {
-  clauses: require('../../assets/lessons/4-4-25/clauses.webp'),
-  mangoes: require('../../assets/lessons/4-4-25/mangoes.webp'),
-  wallet: require('../../assets/lessons/4-4-25/wallet.webp'),
-  books: require('../../assets/lessons/4-4-25/books.webp'),
-  backpack: require('../../assets/lessons/4-4-25/backpack.webp'),
+  clauses: remoteArt('4-4-25/clauses.webp'),
+  mangoes: remoteArt('4-4-25/mangoes.webp'),
+  wallet: remoteArt('4-4-25/wallet.webp'),
+  books: remoteArt('4-4-25/books.webp'),
+  backpack: remoteArt('4-4-25/backpack.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4425 = keyof typeof ART_4425;
 
 const ART_451 = {
-  monsoon: require('../../assets/lessons/4-5-1/monsoon.webp'),
-  chocolate: require('../../assets/lessons/4-5-1/chocolate.webp'),
-  terrace: require('../../assets/lessons/4-5-1/terrace.webp'),
-  wings: require('../../assets/lessons/4-5-1/wings.webp'),
-  snowman: require('../../assets/lessons/4-5-1/snowman.webp'),
-  chennai: require('../../assets/lessons/4-5-1/chennai.webp'),
+  monsoon: remoteArt('4-5-1/monsoon.webp'),
+  chocolate: remoteArt('4-5-1/chocolate.webp'),
+  terrace: remoteArt('4-5-1/terrace.webp'),
+  wings: remoteArt('4-5-1/wings.webp'),
+  snowman: remoteArt('4-5-1/snowman.webp'),
+  chennai: remoteArt('4-5-1/chennai.webp'),
 } satisfies Record<string, ImageSource>;
 type Art451 = keyof typeof ART_451;
 
 const ART_452 = {
-  film: require('../../assets/lessons/4-5-2/film.webp'),
-  bridge: require('../../assets/lessons/4-5-2/bridge.webp'),
-  heater: require('../../assets/lessons/4-5-2/heater.webp'),
-  flat: require('../../assets/lessons/4-5-2/flat.webp'),
+  film: remoteArt('4-5-2/film.webp'),
+  bridge: remoteArt('4-5-2/bridge.webp'),
+  heater: remoteArt('4-5-2/heater.webp'),
+  flat: remoteArt('4-5-2/flat.webp'),
 } satisfies Record<string, ImageSource>;
 type Art452 = keyof typeof ART_452;
 
 const ART_453 = {
-  fan: require('../../assets/lessons/4-5-3/fan.webp'),
-  lemon: require('../../assets/lessons/4-5-3/lemon.webp'),
-  plants: require('../../assets/lessons/4-5-3/plants.webp'),
+  fan: remoteArt('4-5-3/fan.webp'),
+  lemon: remoteArt('4-5-3/lemon.webp'),
+  plants: remoteArt('4-5-3/plants.webp'),
 } satisfies Record<string, ImageSource>;
 type Art453 = keyof typeof ART_453;
 
 const ART_454 = {
-  train: require('../../assets/lessons/4-5-4/train.webp'),
-  contest: require('../../assets/lessons/4-5-4/contest.webp'),
-  umbrella: require('../../assets/lessons/4-5-4/umbrella.webp'),
-  fair: require('../../assets/lessons/4-5-4/fair.webp'),
-  wire: require('../../assets/lessons/4-5-4/wire.webp'),
+  train: remoteArt('4-5-4/train.webp'),
+  contest: remoteArt('4-5-4/contest.webp'),
+  umbrella: remoteArt('4-5-4/umbrella.webp'),
+  fair: remoteArt('4-5-4/fair.webp'),
+  wire: remoteArt('4-5-4/wire.webp'),
 } satisfies Record<string, ImageSource>;
 type Art454 = keyof typeof ART_454;
 
 const ART_455 = {
-  garden: require('../../assets/lessons/4-5-5/garden.webp'),
-  ravi: require('../../assets/lessons/4-5-5/ravi.webp'),
-  lakh: require('../../assets/lessons/4-5-5/lakh.webp'),
-  cats: require('../../assets/lessons/4-5-5/cats.webp'),
-  sister: require('../../assets/lessons/4-5-5/sister.webp'),
+  garden: remoteArt('4-5-5/garden.webp'),
+  ravi: remoteArt('4-5-5/ravi.webp'),
+  lakh: remoteArt('4-5-5/lakh.webp'),
+  cats: remoteArt('4-5-5/cats.webp'),
+  sister: remoteArt('4-5-5/sister.webp'),
 } satisfies Record<string, ImageSource>;
 type Art455 = keyof typeof ART_455;
 
 const ART_456 = {
-  train: require('../../assets/lessons/4-5-6/train.webp'),
-  exam: require('../../assets/lessons/4-5-6/exam.webp'),
-  cake: require('../../assets/lessons/4-5-6/cake.webp'),
-  bike: require('../../assets/lessons/4-5-6/bike.webp'),
-  umbrellas: require('../../assets/lessons/4-5-6/umbrellas.webp'),
-  alarm: require('../../assets/lessons/4-5-6/alarm.webp'),
+  train: remoteArt('4-5-6/train.webp'),
+  exam: remoteArt('4-5-6/exam.webp'),
+  cake: remoteArt('4-5-6/cake.webp'),
+  bike: remoteArt('4-5-6/bike.webp'),
+  umbrellas: remoteArt('4-5-6/umbrellas.webp'),
+  alarm: remoteArt('4-5-6/alarm.webp'),
 } satisfies Record<string, ImageSource>;
 type Art456 = keyof typeof ART_456;
 
 const ART_457 = {
-  mumbai: require('../../assets/lessons/4-5-7/mumbai.webp'),
-  bus: require('../../assets/lessons/4-5-7/bus.webp'),
-  garden: require('../../assets/lessons/4-5-7/garden.webp'),
-  meeting: require('../../assets/lessons/4-5-7/meeting.webp'),
-  drama: require('../../assets/lessons/4-5-7/drama.webp'),
+  mumbai: remoteArt('4-5-7/mumbai.webp'),
+  bus: remoteArt('4-5-7/bus.webp'),
+  garden: remoteArt('4-5-7/garden.webp'),
+  meeting: remoteArt('4-5-7/meeting.webp'),
+  drama: remoteArt('4-5-7/drama.webp'),
 } satisfies Record<string, ImageSource>;
 type Art457 = keyof typeof ART_457;
 
 const ART_458 = {
-  groups: require('../../assets/lessons/4-5-8/groups.webp'),
-  board: require('../../assets/lessons/4-5-8/board.webp'),
-  dinosaurs: require('../../assets/lessons/4-5-8/dinosaurs.webp'),
-  signpost: require('../../assets/lessons/4-5-8/signpost.webp'),
-  number: require('../../assets/lessons/4-5-8/number.webp'),
+  groups: remoteArt('4-5-8/groups.webp'),
+  board: remoteArt('4-5-8/board.webp'),
+  dinosaurs: remoteArt('4-5-8/dinosaurs.webp'),
+  signpost: remoteArt('4-5-8/signpost.webp'),
+  number: remoteArt('4-5-8/number.webp'),
 } satisfies Record<string, ImageSource>;
 type Art458 = keyof typeof ART_458;
 
 const ART_459 = {
-  bakery: require('../../assets/lessons/4-5-9/bakery.webp'),
-  seeds: require('../../assets/lessons/4-5-9/seeds.webp'),
-  seats: require('../../assets/lessons/4-5-9/seats.webp'),
-  match: require('../../assets/lessons/4-5-9/match.webp'),
-  grandpa: require('../../assets/lessons/4-5-9/grandpa.webp'),
+  bakery: remoteArt('4-5-9/bakery.webp'),
+  seeds: remoteArt('4-5-9/seeds.webp'),
+  seats: remoteArt('4-5-9/seats.webp'),
+  match: remoteArt('4-5-9/match.webp'),
+  grandpa: remoteArt('4-5-9/grandpa.webp'),
 } satisfies Record<string, ImageSource>;
 type Art459 = keyof typeof ART_459;
 
 const ART_4510 = {
-  camera: require('../../assets/lessons/4-5-10/camera.webp'),
-  agreement: require('../../assets/lessons/4-5-10/agreement.webp'),
-  trip: require('../../assets/lessons/4-5-10/trip.webp'),
-  trains: require('../../assets/lessons/4-5-10/trains.webp'),
-  fair: require('../../assets/lessons/4-5-10/fair.webp'),
-  museum: require('../../assets/lessons/4-5-10/museum.webp'),
+  camera: remoteArt('4-5-10/camera.webp'),
+  agreement: remoteArt('4-5-10/agreement.webp'),
+  trip: remoteArt('4-5-10/trip.webp'),
+  trains: remoteArt('4-5-10/trains.webp'),
+  fair: remoteArt('4-5-10/fair.webp'),
+  museum: remoteArt('4-5-10/museum.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4510 = keyof typeof ART_4510;
 
 const ART_4511 = {
-  oven: require('../../assets/lessons/4-5-11/oven.webp'),
-  bridge: require('../../assets/lessons/4-5-11/bridge.webp'),
-  deal: require('../../assets/lessons/4-5-11/deal.webp'),
-  laptop: require('../../assets/lessons/4-5-11/laptop.webp'),
-  hall: require('../../assets/lessons/4-5-11/hall.webp'),
+  oven: remoteArt('4-5-11/oven.webp'),
+  bridge: remoteArt('4-5-11/bridge.webp'),
+  deal: remoteArt('4-5-11/deal.webp'),
+  laptop: remoteArt('4-5-11/laptop.webp'),
+  hall: remoteArt('4-5-11/hall.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4511 = keyof typeof ART_4511;
 
 const ART_4512 = {
-  car: require('../../assets/lessons/4-5-12/car.webp'),
-  sorry: require('../../assets/lessons/4-5-12/sorry.webp'),
-  curry: require('../../assets/lessons/4-5-12/curry.webp'),
+  car: remoteArt('4-5-12/car.webp'),
+  sorry: remoteArt('4-5-12/sorry.webp'),
+  curry: remoteArt('4-5-12/curry.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4512 = keyof typeof ART_4512;
 
 const ART_4513 = {
-  gate: require('../../assets/lessons/4-5-13/gate.webp'),
-  plant: require('../../assets/lessons/4-5-13/plant.webp'),
-  event: require('../../assets/lessons/4-5-13/event.webp'),
-  refund: require('../../assets/lessons/4-5-13/refund.webp'),
+  gate: remoteArt('4-5-13/gate.webp'),
+  plant: remoteArt('4-5-13/plant.webp'),
+  event: remoteArt('4-5-13/event.webp'),
+  refund: remoteArt('4-5-13/refund.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4513 = keyof typeof ART_4513;
 
 const ART_4514 = {
-  boat: require('../../assets/lessons/4-5-14/boat.webp'),
-  fee: require('../../assets/lessons/4-5-14/fee.webp'),
-  coach: require('../../assets/lessons/4-5-14/coach.webp'),
-  fair: require('../../assets/lessons/4-5-14/fair.webp'),
-  mural: require('../../assets/lessons/4-5-14/mural.webp'),
+  boat: remoteArt('4-5-14/boat.webp'),
+  fee: remoteArt('4-5-14/fee.webp'),
+  coach: remoteArt('4-5-14/coach.webp'),
+  fair: remoteArt('4-5-14/fair.webp'),
+  mural: remoteArt('4-5-14/mural.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4514 = keyof typeof ART_4514;
 
 const ART_4515 = {
-  torch: require('../../assets/lessons/4-5-15/torch.webp'),
-  card: require('../../assets/lessons/4-5-15/card.webp'),
-  taxi: require('../../assets/lessons/4-5-15/taxi.webp'),
-  pakoras: require('../../assets/lessons/4-5-15/pakoras.webp'),
+  torch: remoteArt('4-5-15/torch.webp'),
+  card: remoteArt('4-5-15/card.webp'),
+  taxi: remoteArt('4-5-15/taxi.webp'),
+  pakoras: remoteArt('4-5-15/pakoras.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4515 = keyof typeof ART_4515;
 
 const ART_4516 = {
-  bus: require('../../assets/lessons/4-5-16/bus.webp'),
-  shop: require('../../assets/lessons/4-5-16/shop.webp'),
-  sports: require('../../assets/lessons/4-5-16/sports.webp'),
-  wallet: require('../../assets/lessons/4-5-16/wallet.webp'),
-  hills: require('../../assets/lessons/4-5-16/hills.webp'),
+  bus: remoteArt('4-5-16/bus.webp'),
+  shop: remoteArt('4-5-16/shop.webp'),
+  sports: remoteArt('4-5-16/sports.webp'),
+  wallet: remoteArt('4-5-16/wallet.webp'),
+  hills: remoteArt('4-5-16/hills.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4516 = keyof typeof ART_4516;
 
 const ART_4517 = {
-  ferry: require('../../assets/lessons/4-5-17/ferry.webp'),
-  party: require('../../assets/lessons/4-5-17/party.webp'),
-  bridge: require('../../assets/lessons/4-5-17/bridge.webp'),
-  paint: require('../../assets/lessons/4-5-17/paint.webp'),
-  diver: require('../../assets/lessons/4-5-17/diver.webp'),
-  train: require('../../assets/lessons/4-5-17/train.webp'),
+  ferry: remoteArt('4-5-17/ferry.webp'),
+  party: remoteArt('4-5-17/party.webp'),
+  bridge: remoteArt('4-5-17/bridge.webp'),
+  paint: remoteArt('4-5-17/paint.webp'),
+  diver: remoteArt('4-5-17/diver.webp'),
+  train: remoteArt('4-5-17/train.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4517 = keyof typeof ART_4517;
 
 const ART_4518 = {
-  exam: require('../../assets/lessons/4-5-18/exam.webp'),
-  kitchen: require('../../assets/lessons/4-5-18/kitchen.webp'),
-  grandma: require('../../assets/lessons/4-5-18/grandma.webp'),
-  camera: require('../../assets/lessons/4-5-18/camera.webp'),
-  bus: require('../../assets/lessons/4-5-18/bus.webp'),
+  exam: remoteArt('4-5-18/exam.webp'),
+  kitchen: remoteArt('4-5-18/kitchen.webp'),
+  grandma: remoteArt('4-5-18/grandma.webp'),
+  camera: remoteArt('4-5-18/camera.webp'),
+  bus: remoteArt('4-5-18/bus.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4518 = keyof typeof ART_4518;
 
 const ART_4519 = {
-  rabbit: require('../../assets/lessons/4-5-19/rabbit.webp'),
-  sea: require('../../assets/lessons/4-5-19/sea.webp'),
-  music: require('../../assets/lessons/4-5-19/music.webp'),
-  revise: require('../../assets/lessons/4-5-19/revise.webp'),
-  samosa: require('../../assets/lessons/4-5-19/samosa.webp'),
+  rabbit: remoteArt('4-5-19/rabbit.webp'),
+  sea: remoteArt('4-5-19/sea.webp'),
+  music: remoteArt('4-5-19/music.webp'),
+  revise: remoteArt('4-5-19/revise.webp'),
+  samosa: remoteArt('4-5-19/samosa.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4519 = keyof typeof ART_4519;
 
 const ART_4520 = {
-  bell: require('../../assets/lessons/4-5-20/bell.webp'),
-  flight: require('../../assets/lessons/4-5-20/flight.webp'),
-  phone: require('../../assets/lessons/4-5-20/phone.webp'),
-  captain: require('../../assets/lessons/4-5-20/captain.webp'),
-  shop: require('../../assets/lessons/4-5-20/shop.webp'),
+  bell: remoteArt('4-5-20/bell.webp'),
+  flight: remoteArt('4-5-20/flight.webp'),
+  phone: remoteArt('4-5-20/phone.webp'),
+  captain: remoteArt('4-5-20/captain.webp'),
+  shop: remoteArt('4-5-20/shop.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4520 = keyof typeof ART_4520;
 
 const ART_4521 = {
-  helmet: require('../../assets/lessons/4-5-21/helmet.webp'),
-  bus: require('../../assets/lessons/4-5-21/bus.webp'),
-  reminder: require('../../assets/lessons/4-5-21/reminder.webp'),
-  laptop: require('../../assets/lessons/4-5-21/laptop.webp'),
-  rain: require('../../assets/lessons/4-5-21/rain.webp'),
+  helmet: remoteArt('4-5-21/helmet.webp'),
+  bus: remoteArt('4-5-21/bus.webp'),
+  reminder: remoteArt('4-5-21/reminder.webp'),
+  laptop: remoteArt('4-5-21/laptop.webp'),
+  rain: remoteArt('4-5-21/rain.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4521 = keyof typeof ART_4521;
 
 const ART_4522 = {
-  stars: require('../../assets/lessons/4-5-22/stars.webp'),
-  guard: require('../../assets/lessons/4-5-22/guard.webp'),
-  cinema: require('../../assets/lessons/4-5-22/cinema.webp'),
-  ladder: require('../../assets/lessons/4-5-22/ladder.webp'),
-  help: require('../../assets/lessons/4-5-22/help.webp'),
+  stars: remoteArt('4-5-22/stars.webp'),
+  guard: remoteArt('4-5-22/guard.webp'),
+  cinema: remoteArt('4-5-22/cinema.webp'),
+  ladder: remoteArt('4-5-22/ladder.webp'),
+  help: remoteArt('4-5-22/help.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4522 = keyof typeof ART_4522;
 
 const ART_4523 = {
-  slips: require('../../assets/lessons/4-5-23/slips.webp'),
-  help: require('../../assets/lessons/4-5-23/help.webp'),
-  bike: require('../../assets/lessons/4-5-23/bike.webp'),
-  salt: require('../../assets/lessons/4-5-23/salt.webp'),
-  train: require('../../assets/lessons/4-5-23/train.webp'),
-  beach: require('../../assets/lessons/4-5-23/beach.webp'),
-  jacket: require('../../assets/lessons/4-5-23/jacket.webp'),
+  slips: remoteArt('4-5-23/slips.webp'),
+  help: remoteArt('4-5-23/help.webp'),
+  bike: remoteArt('4-5-23/bike.webp'),
+  salt: remoteArt('4-5-23/salt.webp'),
+  train: remoteArt('4-5-23/train.webp'),
+  beach: remoteArt('4-5-23/beach.webp'),
+  jacket: remoteArt('4-5-23/jacket.webp'),
 } satisfies Record<string, ImageSource>;
 type Art4523 = keyof typeof ART_4523;
 
 const ART_511 = {
-  kite: require('../../assets/lessons/5-1-1/kite.webp'),
-  grandma: require('../../assets/lessons/5-1-1/grandma.webp'),
-  baker: require('../../assets/lessons/5-1-1/baker.webp'),
-  ananya: require('../../assets/lessons/5-1-1/ananya.webp'),
-  boy: require('../../assets/lessons/5-1-1/boy.webp'),
+  kite: remoteArt('5-1-1/kite.webp'),
+  grandma: remoteArt('5-1-1/grandma.webp'),
+  baker: remoteArt('5-1-1/baker.webp'),
+  ananya: remoteArt('5-1-1/ananya.webp'),
+  boy: remoteArt('5-1-1/boy.webp'),
 } satisfies Record<string, ImageSource>;
 type Art511 = keyof typeof ART_511;
 
 const ART_512 = {
-  leela: require('../../assets/lessons/5-1-2/leela.webp'),
-  guests: require('../../assets/lessons/5-1-2/guests.webp'),
-  builders: require('../../assets/lessons/5-1-2/builders.webp'),
-  omar: require('../../assets/lessons/5-1-2/omar.webp'),
-  grandpa: require('../../assets/lessons/5-1-2/grandpa.webp'),
-  gate: require('../../assets/lessons/5-1-2/gate.webp'),
+  leela: remoteArt('5-1-2/leela.webp'),
+  guests: remoteArt('5-1-2/guests.webp'),
+  builders: remoteArt('5-1-2/builders.webp'),
+  omar: remoteArt('5-1-2/omar.webp'),
+  grandpa: remoteArt('5-1-2/grandpa.webp'),
+  gate: remoteArt('5-1-2/gate.webp'),
 } satisfies Record<string, ImageSource>;
 type Art512 = keyof typeof ART_512;
 
 const ART_513 = {
-  fishermen: require('../../assets/lessons/5-1-3/fishermen.webp'),
-  gate: require('../../assets/lessons/5-1-3/gate.webp'),
-  thief: require('../../assets/lessons/5-1-3/thief.webp'),
-  bridge: require('../../assets/lessons/5-1-3/bridge.webp'),
-  library: require('../../assets/lessons/5-1-3/library.webp'),
-  ferry: require('../../assets/lessons/5-1-3/ferry.webp'),
-  shopping: require('../../assets/lessons/5-1-3/shopping.webp'),
+  fishermen: remoteArt('5-1-3/fishermen.webp'),
+  gate: remoteArt('5-1-3/gate.webp'),
+  thief: remoteArt('5-1-3/thief.webp'),
+  bridge: remoteArt('5-1-3/bridge.webp'),
+  library: remoteArt('5-1-3/library.webp'),
+  ferry: remoteArt('5-1-3/ferry.webp'),
+  shopping: remoteArt('5-1-3/shopping.webp'),
 } satisfies Record<string, ImageSource>;
 type Art513 = keyof typeof ART_513;
 
 const ART_514 = {
-  nadia: require('../../assets/lessons/5-1-4/nadia.webp'),
-  fair: require('../../assets/lessons/5-1-4/fair.webp'),
-  grandma: require('../../assets/lessons/5-1-4/grandma.webp'),
-  bike: require('../../assets/lessons/5-1-4/bike.webp'),
-  detective: require('../../assets/lessons/5-1-4/detective.webp'),
-  team: require('../../assets/lessons/5-1-4/team.webp'),
-  arun: require('../../assets/lessons/5-1-4/arun.webp'),
-  grandpa: require('../../assets/lessons/5-1-4/grandpa.webp'),
-  kids: require('../../assets/lessons/5-1-4/kids.webp'),
+  nadia: remoteArt('5-1-4/nadia.webp'),
+  fair: remoteArt('5-1-4/fair.webp'),
+  grandma: remoteArt('5-1-4/grandma.webp'),
+  bike: remoteArt('5-1-4/bike.webp'),
+  detective: remoteArt('5-1-4/detective.webp'),
+  team: remoteArt('5-1-4/team.webp'),
+  arun: remoteArt('5-1-4/arun.webp'),
+  grandpa: remoteArt('5-1-4/grandpa.webp'),
+  kids: remoteArt('5-1-4/kids.webp'),
 } satisfies Record<string, ImageSource>;
 type Art514 = keyof typeof ART_514;
 
 const ART_515 = {
-  school: require('../../assets/lessons/5-1-5/school.webp'),
-  baby: require('../../assets/lessons/5-1-5/baby.webp'),
-  clocktower: require('../../assets/lessons/5-1-5/clocktower.webp'),
-  crane: require('../../assets/lessons/5-1-5/crane.webp'),
-  storm: require('../../assets/lessons/5-1-5/storm.webp'),
-  drilling: require('../../assets/lessons/5-1-5/drilling.webp'),
-  trunk: require('../../assets/lessons/5-1-5/trunk.webp'),
-  staygo: require('../../assets/lessons/5-1-5/staygo.webp'),
+  school: remoteArt('5-1-5/school.webp'),
+  baby: remoteArt('5-1-5/baby.webp'),
+  clocktower: remoteArt('5-1-5/clocktower.webp'),
+  crane: remoteArt('5-1-5/crane.webp'),
+  storm: remoteArt('5-1-5/storm.webp'),
+  drilling: remoteArt('5-1-5/drilling.webp'),
+  trunk: remoteArt('5-1-5/trunk.webp'),
+  staygo: remoteArt('5-1-5/staygo.webp'),
 } satisfies Record<string, ImageSource>;
 type Art515 = keyof typeof ART_515;
 
 const ART_516 = {
-  essay: require('../../assets/lessons/5-1-6/essay.webp'),
-  summit: require('../../assets/lessons/5-1-6/summit.webp'),
-  caretaker: require('../../assets/lessons/5-1-6/caretaker.webp'),
-  speaker: require('../../assets/lessons/5-1-6/speaker.webp'),
-  headphones: require('../../assets/lessons/5-1-6/headphones.webp'),
-  timetable: require('../../assets/lessons/5-1-6/timetable.webp'),
-  cafe: require('../../assets/lessons/5-1-6/cafe.webp'),
-  forms: require('../../assets/lessons/5-1-6/forms.webp'),
-  room: require('../../assets/lessons/5-1-6/room.webp'),
+  essay: remoteArt('5-1-6/essay.webp'),
+  summit: remoteArt('5-1-6/summit.webp'),
+  caretaker: remoteArt('5-1-6/caretaker.webp'),
+  speaker: remoteArt('5-1-6/speaker.webp'),
+  headphones: remoteArt('5-1-6/headphones.webp'),
+  timetable: remoteArt('5-1-6/timetable.webp'),
+  cafe: remoteArt('5-1-6/cafe.webp'),
+  forms: remoteArt('5-1-6/forms.webp'),
+  room: remoteArt('5-1-6/room.webp'),
 } satisfies Record<string, ImageSource>;
 type Art516 = keyof typeof ART_516;
 
 const ART_517 = {
-  stage: require('../../assets/lessons/5-1-7/stage.webp'),
-  news: require('../../assets/lessons/5-1-7/news.webp'),
-  snow: require('../../assets/lessons/5-1-7/snow.webp'),
-  welcome: require('../../assets/lessons/5-1-7/welcome.webp'),
-  pickle: require('../../assets/lessons/5-1-7/pickle.webp'),
-  handwriting: require('../../assets/lessons/5-1-7/handwriting.webp'),
-  train: require('../../assets/lessons/5-1-7/train.webp'),
+  stage: remoteArt('5-1-7/stage.webp'),
+  news: remoteArt('5-1-7/news.webp'),
+  snow: remoteArt('5-1-7/snow.webp'),
+  welcome: remoteArt('5-1-7/welcome.webp'),
+  pickle: remoteArt('5-1-7/pickle.webp'),
+  handwriting: remoteArt('5-1-7/handwriting.webp'),
+  train: remoteArt('5-1-7/train.webp'),
 } satisfies Record<string, ImageSource>;
 type Art517 = keyof typeof ART_517;
 
 const ART_518 = {
-  chores: require('../../assets/lessons/5-1-8/chores.webp'),
-  dishes: require('../../assets/lessons/5-1-8/dishes.webp'),
-  film: require('../../assets/lessons/5-1-8/film.webp'),
-  donations: require('../../assets/lessons/5-1-8/donations.webp'),
-  honest: require('../../assets/lessons/5-1-8/honest.webp'),
-  table: require('../../assets/lessons/5-1-8/table.webp'),
-  birthday: require('../../assets/lessons/5-1-8/birthday.webp'),
+  chores: remoteArt('5-1-8/chores.webp'),
+  dishes: remoteArt('5-1-8/dishes.webp'),
+  film: remoteArt('5-1-8/film.webp'),
+  donations: remoteArt('5-1-8/donations.webp'),
+  honest: remoteArt('5-1-8/honest.webp'),
+  table: remoteArt('5-1-8/table.webp'),
+  birthday: remoteArt('5-1-8/birthday.webp'),
 } satisfies Record<string, ImageSource>;
 type Art518 = keyof typeof ART_518;
 
 const ART_519 = {
-  diving: require('../../assets/lessons/5-1-9/diving.webp'),
-  skateboarding: require('../../assets/lessons/5-1-9/skateboarding.webp'),
-  exam: require('../../assets/lessons/5-1-9/exam.webp'),
-  fishing: require('../../assets/lessons/5-1-9/fishing.webp'),
-  teased: require('../../assets/lessons/5-1-9/teased.webp'),
-  kriti: require('../../assets/lessons/5-1-9/kriti.webp'),
-  waiting: require('../../assets/lessons/5-1-9/waiting.webp'),
+  diving: remoteArt('5-1-9/diving.webp'),
+  skateboarding: remoteArt('5-1-9/skateboarding.webp'),
+  exam: remoteArt('5-1-9/exam.webp'),
+  fishing: remoteArt('5-1-9/fishing.webp'),
+  teased: remoteArt('5-1-9/teased.webp'),
+  kriti: remoteArt('5-1-9/kriti.webp'),
+  waiting: remoteArt('5-1-9/waiting.webp'),
 } satisfies Record<string, ImageSource>;
 type Art519 = keyof typeof ART_519;
 
 const ART_5111 = {
-  gardening: require('../../assets/lessons/5-1-11/gardening.webp'),
-  jogging: require('../../assets/lessons/5-1-11/jogging.webp'),
-  kites: require('../../assets/lessons/5-1-11/kites.webp'),
-  glasses: require('../../assets/lessons/5-1-11/glasses.webp'),
-  newspaper: require('../../assets/lessons/5-1-11/newspaper.webp'),
-  fence: require('../../assets/lessons/5-1-11/fence.webp'),
-  lawn: require('../../assets/lessons/5-1-11/lawn.webp'),
+  gardening: remoteArt('5-1-11/gardening.webp'),
+  jogging: remoteArt('5-1-11/jogging.webp'),
+  kites: remoteArt('5-1-11/kites.webp'),
+  glasses: remoteArt('5-1-11/glasses.webp'),
+  newspaper: remoteArt('5-1-11/newspaper.webp'),
+  fence: remoteArt('5-1-11/fence.webp'),
+  lawn: remoteArt('5-1-11/lawn.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5111 = keyof typeof ART_5111;
 
 const ART_5112 = {
-  riddle: require('../../assets/lessons/5-1-12/riddle.webp'),
-  fans: require('../../assets/lessons/5-1-12/fans.webp'),
-  cycling: require('../../assets/lessons/5-1-12/cycling.webp'),
-  goats: require('../../assets/lessons/5-1-12/goats.webp'),
-  thunder: require('../../assets/lessons/5-1-12/thunder.webp'),
-  stove: require('../../assets/lessons/5-1-12/stove.webp'),
-  cat: require('../../assets/lessons/5-1-12/cat.webp'),
-  sky: require('../../assets/lessons/5-1-12/sky.webp'),
+  riddle: remoteArt('5-1-12/riddle.webp'),
+  fans: remoteArt('5-1-12/fans.webp'),
+  cycling: remoteArt('5-1-12/cycling.webp'),
+  goats: remoteArt('5-1-12/goats.webp'),
+  thunder: remoteArt('5-1-12/thunder.webp'),
+  stove: remoteArt('5-1-12/stove.webp'),
+  cat: remoteArt('5-1-12/cat.webp'),
+  sky: remoteArt('5-1-12/sky.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5112 = keyof typeof ART_5112;
 
 const ART_5114 = {
-  walking: require('../../assets/lessons/5-1-14/walking.webp'),
-  laughing: require('../../assets/lessons/5-1-14/laughing.webp'),
-  cross: require('../../assets/lessons/5-1-14/cross.webp'),
-  crossing: require('../../assets/lessons/5-1-14/crossing.webp'),
-  skiing: require('../../assets/lessons/5-1-14/skiing.webp'),
-  whistle: require('../../assets/lessons/5-1-14/whistle.webp'),
-  camping: require('../../assets/lessons/5-1-14/camping.webp'),
-  veranda: require('../../assets/lessons/5-1-14/veranda.webp'),
-  cheering: require('../../assets/lessons/5-1-14/cheering.webp'),
+  walking: remoteArt('5-1-14/walking.webp'),
+  laughing: remoteArt('5-1-14/laughing.webp'),
+  cross: remoteArt('5-1-14/cross.webp'),
+  crossing: remoteArt('5-1-14/crossing.webp'),
+  skiing: remoteArt('5-1-14/skiing.webp'),
+  whistle: remoteArt('5-1-14/whistle.webp'),
+  camping: remoteArt('5-1-14/camping.webp'),
+  veranda: remoteArt('5-1-14/veranda.webp'),
+  cheering: remoteArt('5-1-14/cheering.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5114 = keyof typeof ART_5114;
 
 const ART_5115 = {
-  sofa: require('../../assets/lessons/5-1-15/sofa.webp'),
-  bike: require('../../assets/lessons/5-1-15/bike.webp'),
-  eyes: require('../../assets/lessons/5-1-15/eyes.webp'),
-  kitchen: require('../../assets/lessons/5-1-15/kitchen.webp'),
-  gate: require('../../assets/lessons/5-1-15/gate.webp'),
-  storm: require('../../assets/lessons/5-1-15/storm.webp'),
-  tap: require('../../assets/lessons/5-1-15/tap.webp'),
-  room: require('../../assets/lessons/5-1-15/room.webp'),
-  report: require('../../assets/lessons/5-1-15/report.webp'),
+  sofa: remoteArt('5-1-15/sofa.webp'),
+  bike: remoteArt('5-1-15/bike.webp'),
+  eyes: remoteArt('5-1-15/eyes.webp'),
+  kitchen: remoteArt('5-1-15/kitchen.webp'),
+  gate: remoteArt('5-1-15/gate.webp'),
+  storm: remoteArt('5-1-15/storm.webp'),
+  tap: remoteArt('5-1-15/tap.webp'),
+  room: remoteArt('5-1-15/room.webp'),
+  report: remoteArt('5-1-15/report.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5115 = keyof typeof ART_5115;
 
 const ART_5116 = {
-  icecream: require('../../assets/lessons/5-1-16/icecream.webp'),
-  rocks: require('../../assets/lessons/5-1-16/rocks.webp'),
-  falling: require('../../assets/lessons/5-1-16/falling.webp'),
-  fallen: require('../../assets/lessons/5-1-16/fallen.webp'),
-  school: require('../../assets/lessons/5-1-16/school.webp'),
-  seats: require('../../assets/lessons/5-1-16/seats.webp'),
-  trip: require('../../assets/lessons/5-1-16/trip.webp'),
-  bakery: require('../../assets/lessons/5-1-16/bakery.webp'),
-  note: require('../../assets/lessons/5-1-16/note.webp'),
+  icecream: remoteArt('5-1-16/icecream.webp'),
+  rocks: remoteArt('5-1-16/rocks.webp'),
+  falling: remoteArt('5-1-16/falling.webp'),
+  fallen: remoteArt('5-1-16/fallen.webp'),
+  school: remoteArt('5-1-16/school.webp'),
+  seats: remoteArt('5-1-16/seats.webp'),
+  trip: remoteArt('5-1-16/trip.webp'),
+  bakery: remoteArt('5-1-16/bakery.webp'),
+  note: remoteArt('5-1-16/note.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5116 = keyof typeof ART_5116;
 
 const ART_5117 = {
-  dhaba: require('../../assets/lessons/5-1-17/dhaba.webp'),
-  trail: require('../../assets/lessons/5-1-17/trail.webp'),
-  tired: require('../../assets/lessons/5-1-17/tired.webp'),
-  smiled: require('../../assets/lessons/5-1-17/smiled.webp'),
-  pipe: require('../../assets/lessons/5-1-17/pipe.webp'),
-  dinner: require('../../assets/lessons/5-1-17/dinner.webp'),
-  tower: require('../../assets/lessons/5-1-17/tower.webp'),
-  scarf: require('../../assets/lessons/5-1-17/scarf.webp'),
-  stage: require('../../assets/lessons/5-1-17/stage.webp'),
+  dhaba: remoteArt('5-1-17/dhaba.webp'),
+  trail: remoteArt('5-1-17/trail.webp'),
+  tired: remoteArt('5-1-17/tired.webp'),
+  smiled: remoteArt('5-1-17/smiled.webp'),
+  pipe: remoteArt('5-1-17/pipe.webp'),
+  dinner: remoteArt('5-1-17/dinner.webp'),
+  tower: remoteArt('5-1-17/tower.webp'),
+  scarf: remoteArt('5-1-17/scarf.webp'),
+  stage: remoteArt('5-1-17/stage.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5117 = keyof typeof ART_5117;
 
 const ART_5118 = {
-  dizzy: require('../../assets/lessons/5-1-18/dizzy.webp'),
-  bell: require('../../assets/lessons/5-1-18/bell.webp'),
-  film: require('../../assets/lessons/5-1-18/film.webp'),
-  yawn: require('../../assets/lessons/5-1-18/yawn.webp'),
-  postman: require('../../assets/lessons/5-1-18/postman.webp'),
-  picked: require('../../assets/lessons/5-1-18/picked.webp'),
-  opening: require('../../assets/lessons/5-1-18/opening.webp'),
-  opened: require('../../assets/lessons/5-1-18/opened.webp'),
+  dizzy: remoteArt('5-1-18/dizzy.webp'),
+  bell: remoteArt('5-1-18/bell.webp'),
+  film: remoteArt('5-1-18/film.webp'),
+  yawn: remoteArt('5-1-18/yawn.webp'),
+  postman: remoteArt('5-1-18/postman.webp'),
+  picked: remoteArt('5-1-18/picked.webp'),
+  opening: remoteArt('5-1-18/opening.webp'),
+  opened: remoteArt('5-1-18/opened.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5118 = keyof typeof ART_5118;
 
 const ART_5119 = {
-  cake: require('../../assets/lessons/5-1-19/cake.webp'),
-  paint: require('../../assets/lessons/5-1-19/paint.webp'),
-  lunchbox: require('../../assets/lessons/5-1-19/lunchbox.webp'),
-  eating: require('../../assets/lessons/5-1-19/eating.webp'),
-  bell: require('../../assets/lessons/5-1-19/bell.webp'),
-  waiter: require('../../assets/lessons/5-1-19/waiter.webp'),
+  cake: remoteArt('5-1-19/cake.webp'),
+  paint: remoteArt('5-1-19/paint.webp'),
+  lunchbox: remoteArt('5-1-19/lunchbox.webp'),
+  eating: remoteArt('5-1-19/eating.webp'),
+  bell: remoteArt('5-1-19/bell.webp'),
+  waiter: remoteArt('5-1-19/waiter.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5119 = keyof typeof ART_5119;
 
 const ART_5120 = {
-  station: require('../../assets/lessons/5-1-20/station.webp'),
-  shop: require('../../assets/lessons/5-1-20/shop.webp'),
-  players: require('../../assets/lessons/5-1-20/players.webp'),
-  phone: require('../../assets/lessons/5-1-20/phone.webp'),
-  car: require('../../assets/lessons/5-1-20/car.webp'),
-  neighbours: require('../../assets/lessons/5-1-20/neighbours.webp'),
-  choir: require('../../assets/lessons/5-1-20/choir.webp'),
-  coach: require('../../assets/lessons/5-1-20/coach.webp'),
-  jazz: require('../../assets/lessons/5-1-20/jazz.webp'),
-  sleep: require('../../assets/lessons/5-1-20/sleep.webp'),
+  station: remoteArt('5-1-20/station.webp'),
+  shop: remoteArt('5-1-20/shop.webp'),
+  players: remoteArt('5-1-20/players.webp'),
+  phone: remoteArt('5-1-20/phone.webp'),
+  car: remoteArt('5-1-20/car.webp'),
+  neighbours: remoteArt('5-1-20/neighbours.webp'),
+  choir: remoteArt('5-1-20/choir.webp'),
+  coach: remoteArt('5-1-20/coach.webp'),
+  jazz: remoteArt('5-1-20/jazz.webp'),
+  sleep: remoteArt('5-1-20/sleep.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5120 = keyof typeof ART_5120;
 
 const ART_5121 = {
-  shortcut: require('../../assets/lessons/5-1-21/shortcut.webp'),
-  ticket: require('../../assets/lessons/5-1-21/ticket.webp'),
-  window: require('../../assets/lessons/5-1-21/window.webp'),
-  plan: require('../../assets/lessons/5-1-21/plan.webp'),
-  laughing: require('../../assets/lessons/5-1-21/laughing.webp'),
+  shortcut: remoteArt('5-1-21/shortcut.webp'),
+  ticket: remoteArt('5-1-21/ticket.webp'),
+  window: remoteArt('5-1-21/window.webp'),
+  plan: remoteArt('5-1-21/plan.webp'),
+  laughing: remoteArt('5-1-21/laughing.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5121 = keyof typeof ART_5121;
 
 const ART_5122 = {
-  bakery: require('../../assets/lessons/5-1-22/bakery.webp'),
-  goldfish: require('../../assets/lessons/5-1-22/goldfish.webp'),
-  grandma: require('../../assets/lessons/5-1-22/grandma.webp'),
-  forgot: require('../../assets/lessons/5-1-22/forgot.webp'),
-  tajmahal: require('../../assets/lessons/5-1-22/tajmahal.webp'),
-  map: require('../../assets/lessons/5-1-22/map.webp'),
-  driving: require('../../assets/lessons/5-1-22/driving.webp'),
-  jar: require('../../assets/lessons/5-1-22/jar.webp'),
-  spoon: require('../../assets/lessons/5-1-22/spoon.webp'),
-  regret: require('../../assets/lessons/5-1-22/regret.webp'),
-  shouting: require('../../assets/lessons/5-1-22/shouting.webp'),
-  lawschool: require('../../assets/lessons/5-1-22/lawschool.webp'),
-  nexttrain: require('../../assets/lessons/5-1-22/nexttrain.webp'),
+  bakery: remoteArt('5-1-22/bakery.webp'),
+  goldfish: remoteArt('5-1-22/goldfish.webp'),
+  grandma: remoteArt('5-1-22/grandma.webp'),
+  forgot: remoteArt('5-1-22/forgot.webp'),
+  tajmahal: remoteArt('5-1-22/tajmahal.webp'),
+  map: remoteArt('5-1-22/map.webp'),
+  driving: remoteArt('5-1-22/driving.webp'),
+  jar: remoteArt('5-1-22/jar.webp'),
+  spoon: remoteArt('5-1-22/spoon.webp'),
+  regret: remoteArt('5-1-22/regret.webp'),
+  shouting: remoteArt('5-1-22/shouting.webp'),
+  lawschool: remoteArt('5-1-22/lawschool.webp'),
+  nexttrain: remoteArt('5-1-22/nexttrain.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5122 = keyof typeof ART_5122;
 
 const ART_5123 = {
-  pool: require('../../assets/lessons/5-1-23/pool.webp'),
-  garden: require('../../assets/lessons/5-1-23/garden.webp'),
-  chess: require('../../assets/lessons/5-1-23/chess.webp'),
-  debate: require('../../assets/lessons/5-1-23/debate.webp'),
-  sea: require('../../assets/lessons/5-1-23/sea.webp'),
-  weather: require('../../assets/lessons/5-1-23/weather.webp'),
-  myweek: require('../../assets/lessons/5-1-23/myweek.webp'),
-  grandpa: require('../../assets/lessons/5-1-23/grandpa.webp'),
-  fort: require('../../assets/lessons/5-1-23/fort.webp'),
-  arguing: require('../../assets/lessons/5-1-23/arguing.webp'),
-  lights: require('../../assets/lessons/5-1-23/lights.webp'),
+  pool: remoteArt('5-1-23/pool.webp'),
+  garden: remoteArt('5-1-23/garden.webp'),
+  chess: remoteArt('5-1-23/chess.webp'),
+  debate: remoteArt('5-1-23/debate.webp'),
+  sea: remoteArt('5-1-23/sea.webp'),
+  weather: remoteArt('5-1-23/weather.webp'),
+  myweek: remoteArt('5-1-23/myweek.webp'),
+  grandpa: remoteArt('5-1-23/grandpa.webp'),
+  fort: remoteArt('5-1-23/fort.webp'),
+  arguing: remoteArt('5-1-23/arguing.webp'),
+  lights: remoteArt('5-1-23/lights.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5123 = keyof typeof ART_5123;
 
 const ART_5124 = {
-  sleeping: require('../../assets/lessons/5-1-24/sleeping.webp'),
-  pool: require('../../assets/lessons/5-1-24/pool.webp'),
-  goggles: require('../../assets/lessons/5-1-24/goggles.webp'),
-  children: require('../../assets/lessons/5-1-24/children.webp'),
-  hobby: require('../../assets/lessons/5-1-24/hobby.webp'),
-  painting: require('../../assets/lessons/5-1-24/painting.webp'),
+  sleeping: remoteArt('5-1-24/sleeping.webp'),
+  pool: remoteArt('5-1-24/pool.webp'),
+  goggles: remoteArt('5-1-24/goggles.webp'),
+  children: remoteArt('5-1-24/children.webp'),
+  hobby: remoteArt('5-1-24/hobby.webp'),
+  painting: remoteArt('5-1-24/painting.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5124 = keyof typeof ART_5124;
 
 const ART_5125 = {
-  guests: require('../../assets/lessons/5-1-25/guests.webp'),
-  prices: require('../../assets/lessons/5-1-25/prices.webp'),
-  bills: require('../../assets/lessons/5-1-25/bills.webp'),
-  watching: require('../../assets/lessons/5-1-25/watching.webp'),
-  theatre: require('../../assets/lessons/5-1-25/theatre.webp'),
-  expressway: require('../../assets/lessons/5-1-25/expressway.webp'),
-  fruit: require('../../assets/lessons/5-1-25/fruit.webp'),
-  gladthat: require('../../assets/lessons/5-1-25/gladthat.webp'),
-  gladto: require('../../assets/lessons/5-1-25/gladto.webp'),
+  guests: remoteArt('5-1-25/guests.webp'),
+  prices: remoteArt('5-1-25/prices.webp'),
+  bills: remoteArt('5-1-25/bills.webp'),
+  watching: remoteArt('5-1-25/watching.webp'),
+  theatre: remoteArt('5-1-25/theatre.webp'),
+  expressway: remoteArt('5-1-25/expressway.webp'),
+  fruit: remoteArt('5-1-25/fruit.webp'),
+  gladthat: remoteArt('5-1-25/gladthat.webp'),
+  gladto: remoteArt('5-1-25/gladto.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5125 = keyof typeof ART_5125;
 
 const ART_5126 = {
-  queue: require('../../assets/lessons/5-1-26/queue.webp'),
-  gate: require('../../assets/lessons/5-1-26/gate.webp'),
-  shop: require('../../assets/lessons/5-1-26/shop.webp'),
-  car: require('../../assets/lessons/5-1-26/car.webp'),
-  museum: require('../../assets/lessons/5-1-26/museum.webp'),
-  lock: require('../../assets/lessons/5-1-26/lock.webp'),
-  climb: require('../../assets/lessons/5-1-26/climb.webp'),
+  queue: remoteArt('5-1-26/queue.webp'),
+  gate: remoteArt('5-1-26/gate.webp'),
+  shop: remoteArt('5-1-26/shop.webp'),
+  car: remoteArt('5-1-26/car.webp'),
+  museum: remoteArt('5-1-26/museum.webp'),
+  lock: remoteArt('5-1-26/lock.webp'),
+  climb: remoteArt('5-1-26/climb.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5126 = keyof typeof ART_5126;
 
 const ART_521 = {
-  trees: require('../../assets/lessons/5-2-1/trees.webp'),
-  calendars: require('../../assets/lessons/5-2-1/calendars.webp'),
-  kitten: require('../../assets/lessons/5-2-1/kitten.webp'),
-  twocats: require('../../assets/lessons/5-2-1/twocats.webp'),
-  threecats: require('../../assets/lessons/5-2-1/threecats.webp'),
-  siblings: require('../../assets/lessons/5-2-1/siblings.webp'),
-  four: require('../../assets/lessons/5-2-1/four.webp'),
+  trees: remoteArt('5-2-1/trees.webp'),
+  calendars: remoteArt('5-2-1/calendars.webp'),
+  kitten: remoteArt('5-2-1/kitten.webp'),
+  twocats: remoteArt('5-2-1/twocats.webp'),
+  threecats: remoteArt('5-2-1/threecats.webp'),
+  siblings: remoteArt('5-2-1/siblings.webp'),
+  four: remoteArt('5-2-1/four.webp'),
 } satisfies Record<string, ImageSource>;
 type Art521 = keyof typeof ART_521;
 
 const ART_522 = {
-  bridge: require('../../assets/lessons/5-2-2/bridge.webp'),
-  garden: require('../../assets/lessons/5-2-2/garden.webp'),
-  goat: require('../../assets/lessons/5-2-2/goat.webp'),
-  priya: require('../../assets/lessons/5-2-2/priya.webp'),
-  december: require('../../assets/lessons/5-2-2/december.webp'),
-  tea: require('../../assets/lessons/5-2-2/tea.webp'),
-  table: require('../../assets/lessons/5-2-2/table.webp'),
+  bridge: remoteArt('5-2-2/bridge.webp'),
+  garden: remoteArt('5-2-2/garden.webp'),
+  goat: remoteArt('5-2-2/goat.webp'),
+  priya: remoteArt('5-2-2/priya.webp'),
+  december: remoteArt('5-2-2/december.webp'),
+  tea: remoteArt('5-2-2/tea.webp'),
+  table: remoteArt('5-2-2/table.webp'),
 } satisfies Record<string, ImageSource>;
 type Art522 = keyof typeof ART_522;
 
 const ART_523 = {
-  scooters: require('../../assets/lessons/5-2-3/scooters.webp'),
-  river: require('../../assets/lessons/5-2-3/river.webp'),
-  fruit: require('../../assets/lessons/5-2-3/fruit.webp'),
-  essays: require('../../assets/lessons/5-2-3/essays.webp'),
-  taller: require('../../assets/lessons/5-2-3/taller.webp'),
-  swimbubble: require('../../assets/lessons/5-2-3/swimbubble.webp'),
-  swimmer: require('../../assets/lessons/5-2-3/swimmer.webp'),
-  shirts: require('../../assets/lessons/5-2-3/shirts.webp'),
+  scooters: remoteArt('5-2-3/scooters.webp'),
+  river: remoteArt('5-2-3/river.webp'),
+  fruit: remoteArt('5-2-3/fruit.webp'),
+  essays: remoteArt('5-2-3/essays.webp'),
+  taller: remoteArt('5-2-3/taller.webp'),
+  swimbubble: remoteArt('5-2-3/swimbubble.webp'),
+  swimmer: remoteArt('5-2-3/swimmer.webp'),
+  shirts: remoteArt('5-2-3/shirts.webp'),
 } satisfies Record<string, ImageSource>;
 type Art523 = keyof typeof ART_523;
 
 const ART_524 = {
-  squad: require('../../assets/lessons/5-2-4/squad.webp'),
-  waterfall: require('../../assets/lessons/5-2-4/waterfall.webp'),
-  temple: require('../../assets/lessons/5-2-4/temple.webp'),
-  choir: require('../../assets/lessons/5-2-4/choir.webp'),
-  cold: require('../../assets/lessons/5-2-4/cold.webp'),
-  puppies: require('../../assets/lessons/5-2-4/puppies.webp'),
-  cinema: require('../../assets/lessons/5-2-4/cinema.webp'),
+  squad: remoteArt('5-2-4/squad.webp'),
+  waterfall: remoteArt('5-2-4/waterfall.webp'),
+  temple: remoteArt('5-2-4/temple.webp'),
+  choir: remoteArt('5-2-4/choir.webp'),
+  cold: remoteArt('5-2-4/cold.webp'),
+  puppies: remoteArt('5-2-4/puppies.webp'),
+  cinema: remoteArt('5-2-4/cinema.webp'),
 } satisfies Record<string, ImageSource>;
 type Art524 = keyof typeof ART_524;
 
 const ART_525 = {
-  puppies: require('../../assets/lessons/5-2-5/puppies.webp'),
-  night: require('../../assets/lessons/5-2-5/night.webp'),
-  road: require('../../assets/lessons/5-2-5/road.webp'),
-  puddles: require('../../assets/lessons/5-2-5/puddles.webp'),
-  cucumber: require('../../assets/lessons/5-2-5/cucumber.webp'),
-  rain: require('../../assets/lessons/5-2-5/rain.webp'),
-  kitten: require('../../assets/lessons/5-2-5/kitten.webp'),
+  puppies: remoteArt('5-2-5/puppies.webp'),
+  night: remoteArt('5-2-5/night.webp'),
+  road: remoteArt('5-2-5/road.webp'),
+  puddles: remoteArt('5-2-5/puddles.webp'),
+  cucumber: remoteArt('5-2-5/cucumber.webp'),
+  rain: remoteArt('5-2-5/rain.webp'),
+  kitten: remoteArt('5-2-5/kitten.webp'),
 } satisfies Record<string, ImageSource>;
 type Art525 = keyof typeof ART_525;
 
 const ART_526 = {
-  sick: require('../../assets/lessons/5-2-6/sick.webp'),
-  drawings: require('../../assets/lessons/5-2-6/drawings.webp'),
-  traffic: require('../../assets/lessons/5-2-6/traffic.webp'),
-  plan: require('../../assets/lessons/5-2-6/plan.webp'),
-  brothers: require('../../assets/lessons/5-2-6/brothers.webp'),
+  sick: remoteArt('5-2-6/sick.webp'),
+  drawings: remoteArt('5-2-6/drawings.webp'),
+  traffic: remoteArt('5-2-6/traffic.webp'),
+  plan: remoteArt('5-2-6/plan.webp'),
+  brothers: remoteArt('5-2-6/brothers.webp'),
 } satisfies Record<string, ImageSource>;
 type Art526 = keyof typeof ART_526;
 
 const ART_527 = {
-  cave: require('../../assets/lessons/5-2-7/cave.webp'),
-  village: require('../../assets/lessons/5-2-7/village.webp'),
-  well: require('../../assets/lessons/5-2-7/well.webp'),
-  hike: require('../../assets/lessons/5-2-7/hike.webp'),
-  cubs: require('../../assets/lessons/5-2-7/cubs.webp'),
-  game: require('../../assets/lessons/5-2-7/game.webp'),
+  cave: remoteArt('5-2-7/cave.webp'),
+  village: remoteArt('5-2-7/village.webp'),
+  well: remoteArt('5-2-7/well.webp'),
+  hike: remoteArt('5-2-7/hike.webp'),
+  cubs: remoteArt('5-2-7/cubs.webp'),
+  game: remoteArt('5-2-7/game.webp'),
 } satisfies Record<string, ImageSource>;
 type Art527 = keyof typeof ART_527;
 
 const ART_528 = {
-  chair: require('../../assets/lessons/5-2-8/chair.webp'),
-  puzzle: require('../../assets/lessons/5-2-8/puzzle.webp'),
-  dosas: require('../../assets/lessons/5-2-8/dosas.webp'),
-  quiz: require('../../assets/lessons/5-2-8/quiz.webp'),
-  room: require('../../assets/lessons/5-2-8/room.webp'),
-  lane: require('../../assets/lessons/5-2-8/lane.webp'),
+  chair: remoteArt('5-2-8/chair.webp'),
+  puzzle: remoteArt('5-2-8/puzzle.webp'),
+  dosas: remoteArt('5-2-8/dosas.webp'),
+  quiz: remoteArt('5-2-8/quiz.webp'),
+  room: remoteArt('5-2-8/room.webp'),
+  lane: remoteArt('5-2-8/lane.webp'),
 } satisfies Record<string, ImageSource>;
 type Art528 = keyof typeof ART_528;
 
 const ART_529 = {
-  sisters: require('../../assets/lessons/5-2-9/sisters.webp'),
-  teacher: require('../../assets/lessons/5-2-9/teacher.webp'),
-  kiran: require('../../assets/lessons/5-2-9/kiran.webp'),
-  busstop: require('../../assets/lessons/5-2-9/busstop.webp'),
-  photo: require('../../assets/lessons/5-2-9/photo.webp'),
-  singer: require('../../assets/lessons/5-2-9/singer.webp'),
-  goalie: require('../../assets/lessons/5-2-9/goalie.webp'),
+  sisters: remoteArt('5-2-9/sisters.webp'),
+  teacher: remoteArt('5-2-9/teacher.webp'),
+  kiran: remoteArt('5-2-9/kiran.webp'),
+  busstop: remoteArt('5-2-9/busstop.webp'),
+  photo: remoteArt('5-2-9/photo.webp'),
+  singer: remoteArt('5-2-9/singer.webp'),
+  goalie: remoteArt('5-2-9/goalie.webp'),
 } satisfies Record<string, ImageSource>;
 type Art529 = keyof typeof ART_529;
 
 const ART_5210 = {
-  father: require('../../assets/lessons/5-2-10/father.webp'),
-  brick: require('../../assets/lessons/5-2-10/brick.webp'),
-  cars: require('../../assets/lessons/5-2-10/cars.webp'),
-  flats: require('../../assets/lessons/5-2-10/flats.webp'),
-  route: require('../../assets/lessons/5-2-10/route.webp'),
-  tiger: require('../../assets/lessons/5-2-10/tiger.webp'),
-  stamps: require('../../assets/lessons/5-2-10/stamps.webp'),
-  lamp: require('../../assets/lessons/5-2-10/lamp.webp'),
+  father: remoteArt('5-2-10/father.webp'),
+  brick: remoteArt('5-2-10/brick.webp'),
+  cars: remoteArt('5-2-10/cars.webp'),
+  flats: remoteArt('5-2-10/flats.webp'),
+  route: remoteArt('5-2-10/route.webp'),
+  tiger: remoteArt('5-2-10/tiger.webp'),
+  stamps: remoteArt('5-2-10/stamps.webp'),
+  lamp: remoteArt('5-2-10/lamp.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5210 = keyof typeof ART_5210;
 
 const ART_5211 = {
-  films: require('../../assets/lessons/5-2-11/films.webp'),
-  phones: require('../../assets/lessons/5-2-11/phones.webp'),
-  market: require('../../assets/lessons/5-2-11/market.webp'),
-  meena: require('../../assets/lessons/5-2-11/meena.webp'),
-  shimla: require('../../assets/lessons/5-2-11/shimla.webp'),
-  notwarm: require('../../assets/lessons/5-2-11/notwarm.webp'),
-  colder: require('../../assets/lessons/5-2-11/colder.webp'),
+  films: remoteArt('5-2-11/films.webp'),
+  phones: remoteArt('5-2-11/phones.webp'),
+  market: remoteArt('5-2-11/market.webp'),
+  meena: remoteArt('5-2-11/meena.webp'),
+  shimla: remoteArt('5-2-11/shimla.webp'),
+  notwarm: remoteArt('5-2-11/notwarm.webp'),
+  colder: remoteArt('5-2-11/colder.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5211 = keyof typeof ART_5211;
 
 const ART_5212 = {
-  exam: require('../../assets/lessons/5-2-12/exam.webp'),
-  castle: require('../../assets/lessons/5-2-12/castle.webp'),
-  winter: require('../../assets/lessons/5-2-12/winter.webp'),
-  sister: require('../../assets/lessons/5-2-12/sister.webp'),
-  museum: require('../../assets/lessons/5-2-12/museum.webp'),
-  priya: require('../../assets/lessons/5-2-12/priya.webp'),
+  exam: remoteArt('5-2-12/exam.webp'),
+  castle: remoteArt('5-2-12/castle.webp'),
+  winter: remoteArt('5-2-12/winter.webp'),
+  sister: remoteArt('5-2-12/sister.webp'),
+  museum: remoteArt('5-2-12/museum.webp'),
+  priya: remoteArt('5-2-12/priya.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5212 = keyof typeof ART_5212;
 
 const ART_5213 = {
-  final: require('../../assets/lessons/5-2-13/final.webp'),
-  books: require('../../assets/lessons/5-2-13/books.webp'),
-  rohit: require('../../assets/lessons/5-2-13/rohit.webp'),
-  wedding: require('../../assets/lessons/5-2-13/wedding.webp'),
-  talk: require('../../assets/lessons/5-2-13/talk.webp'),
-  trek: require('../../assets/lessons/5-2-13/trek.webp'),
-  puppy: require('../../assets/lessons/5-2-13/puppy.webp'),
+  final: remoteArt('5-2-13/final.webp'),
+  books: remoteArt('5-2-13/books.webp'),
+  rohit: remoteArt('5-2-13/rohit.webp'),
+  wedding: remoteArt('5-2-13/wedding.webp'),
+  talk: remoteArt('5-2-13/talk.webp'),
+  trek: remoteArt('5-2-13/trek.webp'),
+  puppy: remoteArt('5-2-13/puppy.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5213 = keyof typeof ART_5213;
 
 const ART_5214 = {
-  sofas: require('../../assets/lessons/5-2-14/sofas.webp'),
-  route: require('../../assets/lessons/5-2-14/route.webp'),
-  eatout: require('../../assets/lessons/5-2-14/eatout.webp'),
-  phones: require('../../assets/lessons/5-2-14/phones.webp'),
-  votes: require('../../assets/lessons/5-2-14/votes.webp'),
+  sofas: remoteArt('5-2-14/sofas.webp'),
+  route: remoteArt('5-2-14/route.webp'),
+  eatout: remoteArt('5-2-14/eatout.webp'),
+  phones: remoteArt('5-2-14/phones.webp'),
+  votes: remoteArt('5-2-14/votes.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5214 = keyof typeof ART_5214;
 
 const ART_5215 = {
-  practise: require('../../assets/lessons/5-2-15/practise.webp'),
-  sooner: require('../../assets/lessons/5-2-15/sooner.webp'),
-  cake: require('../../assets/lessons/5-2-15/cake.webp'),
-  hurry: require('../../assets/lessons/5-2-15/hurry.webp'),
-  funday: require('../../assets/lessons/5-2-15/funday.webp'),
+  practise: remoteArt('5-2-15/practise.webp'),
+  sooner: remoteArt('5-2-15/sooner.webp'),
+  cake: remoteArt('5-2-15/cake.webp'),
+  hurry: remoteArt('5-2-15/hurry.webp'),
+  funday: remoteArt('5-2-15/funday.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5215 = keyof typeof ART_5215;
 
 const ART_5216 = {
-  trainbus: require('../../assets/lessons/5-2-16/trainbus.webp'),
-  hill: require('../../assets/lessons/5-2-16/hill.webp'),
-  puzzles: require('../../assets/lessons/5-2-16/puzzles.webp'),
-  batches: require('../../assets/lessons/5-2-16/batches.webp'),
+  trainbus: remoteArt('5-2-16/trainbus.webp'),
+  hill: remoteArt('5-2-16/hill.webp'),
+  puzzles: remoteArt('5-2-16/puzzles.webp'),
+  batches: remoteArt('5-2-16/batches.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5216 = keyof typeof ART_5216;
 
 const ART_5217 = {
-  sunset: require('../../assets/lessons/5-2-17/sunset.webp'),
-  winter: require('../../assets/lessons/5-2-17/winter.webp'),
-  puppy: require('../../assets/lessons/5-2-17/puppy.webp'),
-  queue: require('../../assets/lessons/5-2-17/queue.webp'),
-  tickets: require('../../assets/lessons/5-2-17/tickets.webp'),
-  cafe: require('../../assets/lessons/5-2-17/cafe.webp'),
+  sunset: remoteArt('5-2-17/sunset.webp'),
+  winter: remoteArt('5-2-17/winter.webp'),
+  puppy: remoteArt('5-2-17/puppy.webp'),
+  queue: remoteArt('5-2-17/queue.webp'),
+  tickets: remoteArt('5-2-17/tickets.webp'),
+  cafe: remoteArt('5-2-17/cafe.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5217 = keyof typeof ART_5217;
 
 const ART_5218 = {
-  biryani: require('../../assets/lessons/5-2-18/biryani.webp'),
-  kabir: require('../../assets/lessons/5-2-18/kabir.webp'),
-  mango: require('../../assets/lessons/5-2-18/mango.webp'),
-  mumbai: require('../../assets/lessons/5-2-18/mumbai.webp'),
-  mountains: require('../../assets/lessons/5-2-18/mountains.webp'),
+  biryani: remoteArt('5-2-18/biryani.webp'),
+  kabir: remoteArt('5-2-18/kabir.webp'),
+  mango: remoteArt('5-2-18/mango.webp'),
+  mumbai: remoteArt('5-2-18/mumbai.webp'),
+  mountains: remoteArt('5-2-18/mountains.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5218 = keyof typeof ART_5218;
 
 const ART_5219 = {
-  shirts: require('../../assets/lessons/5-2-19/shirts.webp'),
-  tea: require('../../assets/lessons/5-2-19/tea.webp'),
-  door: require('../../assets/lessons/5-2-19/door.webp'),
-  nap: require('../../assets/lessons/5-2-19/nap.webp'),
-  houses: require('../../assets/lessons/5-2-19/houses.webp'),
-  spider: require('../../assets/lessons/5-2-19/spider.webp'),
-  knee: require('../../assets/lessons/5-2-19/knee.webp'),
+  shirts: remoteArt('5-2-19/shirts.webp'),
+  tea: remoteArt('5-2-19/tea.webp'),
+  door: remoteArt('5-2-19/door.webp'),
+  nap: remoteArt('5-2-19/nap.webp'),
+  houses: remoteArt('5-2-19/houses.webp'),
+  spider: remoteArt('5-2-19/spider.webp'),
+  knee: remoteArt('5-2-19/knee.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5219 = keyof typeof ART_5219;
 
 const ART_5220 = {
-  twins: require('../../assets/lessons/5-2-20/twins.webp'),
-  tickets: require('../../assets/lessons/5-2-20/tickets.webp'),
-  anu: require('../../assets/lessons/5-2-20/anu.webp'),
-  cousins: require('../../assets/lessons/5-2-20/cousins.webp'),
-  gardens: require('../../assets/lessons/5-2-20/gardens.webp'),
-  jacket: require('../../assets/lessons/5-2-20/jacket.webp'),
+  twins: remoteArt('5-2-20/twins.webp'),
+  tickets: remoteArt('5-2-20/tickets.webp'),
+  anu: remoteArt('5-2-20/anu.webp'),
+  cousins: remoteArt('5-2-20/cousins.webp'),
+  gardens: remoteArt('5-2-20/gardens.webp'),
+  jacket: remoteArt('5-2-20/jacket.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5220 = keyof typeof ART_5220;
 
 const ART_5221 = {
-  tickets: require('../../assets/lessons/5-2-21/tickets.webp'),
-  chairs: require('../../assets/lessons/5-2-21/chairs.webp'),
-  rice: require('../../assets/lessons/5-2-21/rice.webp'),
-  thinking: require('../../assets/lessons/5-2-21/thinking.webp'),
-  people: require('../../assets/lessons/5-2-21/people.webp'),
-  paper: require('../../assets/lessons/5-2-21/paper.webp'),
-  road: require('../../assets/lessons/5-2-21/road.webp'),
-  goals: require('../../assets/lessons/5-2-21/goals.webp'),
-  test: require('../../assets/lessons/5-2-21/test.webp'),
-  bulb: require('../../assets/lessons/5-2-21/bulb.webp'),
+  tickets: remoteArt('5-2-21/tickets.webp'),
+  chairs: remoteArt('5-2-21/chairs.webp'),
+  rice: remoteArt('5-2-21/rice.webp'),
+  thinking: remoteArt('5-2-21/thinking.webp'),
+  people: remoteArt('5-2-21/people.webp'),
+  paper: remoteArt('5-2-21/paper.webp'),
+  road: remoteArt('5-2-21/road.webp'),
+  goals: remoteArt('5-2-21/goals.webp'),
+  test: remoteArt('5-2-21/test.webp'),
+  bulb: remoteArt('5-2-21/bulb.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5221 = keyof typeof ART_5221;
 
 const ART_5222 = {
-  brothers: require('../../assets/lessons/5-2-22/brothers.webp'),
-  degrees: require('../../assets/lessons/5-2-22/degrees.webp'),
-  lemon: require('../../assets/lessons/5-2-22/lemon.webp'),
-  houses: require('../../assets/lessons/5-2-22/houses.webp'),
-  sisters: require('../../assets/lessons/5-2-22/sisters.webp'),
-  speech: require('../../assets/lessons/5-2-22/speech.webp'),
-  writing: require('../../assets/lessons/5-2-22/writing.webp'),
+  brothers: remoteArt('5-2-22/brothers.webp'),
+  degrees: remoteArt('5-2-22/degrees.webp'),
+  lemon: remoteArt('5-2-22/lemon.webp'),
+  houses: remoteArt('5-2-22/houses.webp'),
+  sisters: remoteArt('5-2-22/sisters.webp'),
+  speech: remoteArt('5-2-22/speech.webp'),
+  writing: remoteArt('5-2-22/writing.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5222 = keyof typeof ART_5222;
 
 const ART_5223 = {
-  readers: require('../../assets/lessons/5-2-23/readers.webp'),
-  dog: require('../../assets/lessons/5-2-23/dog.webp'),
-  travel: require('../../assets/lessons/5-2-23/travel.webp'),
-  singer: require('../../assets/lessons/5-2-23/singer.webp'),
-  bags: require('../../assets/lessons/5-2-23/bags.webp'),
+  readers: remoteArt('5-2-23/readers.webp'),
+  dog: remoteArt('5-2-23/dog.webp'),
+  travel: remoteArt('5-2-23/travel.webp'),
+  singer: remoteArt('5-2-23/singer.webp'),
+  bags: remoteArt('5-2-23/bags.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5223 = keyof typeof ART_5223;
 
 const ART_5224 = {
-  slips: require('../../assets/lessons/5-2-24/slips.webp'),
-  heights: require('../../assets/lessons/5-2-24/heights.webp'),
-  halls: require('../../assets/lessons/5-2-24/halls.webp'),
-  students: require('../../assets/lessons/5-2-24/students.webp'),
+  slips: remoteArt('5-2-24/slips.webp'),
+  heights: remoteArt('5-2-24/heights.webp'),
+  halls: remoteArt('5-2-24/halls.webp'),
+  students: remoteArt('5-2-24/students.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5224 = keyof typeof ART_5224;
 
 const ART_531 = {
-  kitten: require('../../assets/lessons/5-3-1/kitten.webp'),
-  parrot: require('../../assets/lessons/5-3-1/parrot.webp'),
-  woke: require('../../assets/lessons/5-3-1/woke.webp'),
-  pen: require('../../assets/lessons/5-3-1/pen.webp'),
-  shiny: require('../../assets/lessons/5-3-1/shiny.webp'),
-  gears: require('../../assets/lessons/5-3-1/gears.webp'),
-  folds: require('../../assets/lessons/5-3-1/folds.webp'),
-  tap: require('../../assets/lessons/5-3-1/tap.webp'),
+  kitten: remoteArt('5-3-1/kitten.webp'),
+  parrot: remoteArt('5-3-1/parrot.webp'),
+  woke: remoteArt('5-3-1/woke.webp'),
+  pen: remoteArt('5-3-1/pen.webp'),
+  shiny: remoteArt('5-3-1/shiny.webp'),
+  gears: remoteArt('5-3-1/gears.webp'),
+  folds: remoteArt('5-3-1/folds.webp'),
+  tap: remoteArt('5-3-1/tap.webp'),
 } satisfies Record<string, ImageSource>;
 type Art531 = keyof typeof ART_531;
 
 const ART_532 = {
-  market: require('../../assets/lessons/5-3-2/market.webp'),
-  toyshop: require('../../assets/lessons/5-3-2/toyshop.webp'),
-  shoerack: require('../../assets/lessons/5-3-2/shoerack.webp'),
-  bangle: require('../../assets/lessons/5-3-2/bangle.webp'),
-  sunlight: require('../../assets/lessons/5-3-2/sunlight.webp'),
-  spoon: require('../../assets/lessons/5-3-2/spoon.webp'),
-  cups: require('../../assets/lessons/5-3-2/cups.webp'),
-  bucket: require('../../assets/lessons/5-3-2/bucket.webp'),
-  bench: require('../../assets/lessons/5-3-2/bench.webp'),
+  market: remoteArt('5-3-2/market.webp'),
+  toyshop: remoteArt('5-3-2/toyshop.webp'),
+  shoerack: remoteArt('5-3-2/shoerack.webp'),
+  bangle: remoteArt('5-3-2/bangle.webp'),
+  sunlight: remoteArt('5-3-2/sunlight.webp'),
+  spoon: remoteArt('5-3-2/spoon.webp'),
+  cups: remoteArt('5-3-2/cups.webp'),
+  bucket: remoteArt('5-3-2/bucket.webp'),
+  bench: remoteArt('5-3-2/bench.webp'),
 } satisfies Record<string, ImageSource>;
 type Art532 = keyof typeof ART_532;
 
 const ART_533 = {
-  crowd: require('../../assets/lessons/5-3-3/crowd.webp'),
-  journey: require('../../assets/lessons/5-3-3/journey.webp'),
-  stadium: require('../../assets/lessons/5-3-3/stadium.webp'),
-  party: require('../../assets/lessons/5-3-3/party.webp'),
-  baker: require('../../assets/lessons/5-3-3/baker.webp'),
-  midnight: require('../../assets/lessons/5-3-3/midnight.webp'),
+  crowd: remoteArt('5-3-3/crowd.webp'),
+  journey: remoteArt('5-3-3/journey.webp'),
+  stadium: remoteArt('5-3-3/stadium.webp'),
+  party: remoteArt('5-3-3/party.webp'),
+  baker: remoteArt('5-3-3/baker.webp'),
+  midnight: remoteArt('5-3-3/midnight.webp'),
 } satisfies Record<string, ImageSource>;
 type Art533 = keyof typeof ART_533;
 
 const ART_534 = {
-  bags: require('../../assets/lessons/5-3-4/bags.webp'),
-  schoolbag: require('../../assets/lessons/5-3-4/schoolbag.webp'),
-  walk: require('../../assets/lessons/5-3-4/walk.webp'),
-  temple: require('../../assets/lessons/5-3-4/temple.webp'),
-  depot: require('../../assets/lessons/5-3-4/depot.webp'),
-  house: require('../../assets/lessons/5-3-4/house.webp'),
-  drums: require('../../assets/lessons/5-3-4/drums.webp'),
+  bags: remoteArt('5-3-4/bags.webp'),
+  schoolbag: remoteArt('5-3-4/schoolbag.webp'),
+  walk: remoteArt('5-3-4/walk.webp'),
+  temple: remoteArt('5-3-4/temple.webp'),
+  depot: remoteArt('5-3-4/depot.webp'),
+  house: remoteArt('5-3-4/house.webp'),
+  drums: remoteArt('5-3-4/drums.webp'),
 } satisfies Record<string, ImageSource>;
 type Art534 = keyof typeof ART_534;
 
 const ART_535 = {
-  lake: require('../../assets/lessons/5-3-5/lake.webp'),
-  starving: require('../../assets/lessons/5-3-5/starving.webp'),
-  trek: require('../../assets/lessons/5-3-5/trek.webp'),
-  awake: require('../../assets/lessons/5-3-5/awake.webp'),
-  forecast: require('../../assets/lessons/5-3-5/forecast.webp'),
-  gift: require('../../assets/lessons/5-3-5/gift.webp'),
-  stranger: require('../../assets/lessons/5-3-5/stranger.webp'),
-  picnic: require('../../assets/lessons/5-3-5/picnic.webp'),
+  lake: remoteArt('5-3-5/lake.webp'),
+  starving: remoteArt('5-3-5/starving.webp'),
+  trek: remoteArt('5-3-5/trek.webp'),
+  awake: remoteArt('5-3-5/awake.webp'),
+  forecast: remoteArt('5-3-5/forecast.webp'),
+  gift: remoteArt('5-3-5/gift.webp'),
+  stranger: remoteArt('5-3-5/stranger.webp'),
+  picnic: remoteArt('5-3-5/picnic.webp'),
 } satisfies Record<string, ImageSource>;
 type Art535 = keyof typeof ART_535;
 
 const ART_536 = {
-  cinema: require('../../assets/lessons/5-3-6/cinema.webp'),
-  deadline: require('../../assets/lessons/5-3-6/deadline.webp'),
-  quiz: require('../../assets/lessons/5-3-6/quiz.webp'),
-  swim: require('../../assets/lessons/5-3-6/swim.webp'),
-  cafe: require('../../assets/lessons/5-3-6/cafe.webp'),
-  speech: require('../../assets/lessons/5-3-6/speech.webp'),
-  writing: require('../../assets/lessons/5-3-6/writing.webp'),
+  cinema: remoteArt('5-3-6/cinema.webp'),
+  deadline: remoteArt('5-3-6/deadline.webp'),
+  quiz: remoteArt('5-3-6/quiz.webp'),
+  swim: remoteArt('5-3-6/swim.webp'),
+  cafe: remoteArt('5-3-6/cafe.webp'),
+  speech: remoteArt('5-3-6/speech.webp'),
+  writing: remoteArt('5-3-6/writing.webp'),
 } satisfies Record<string, ImageSource>;
 type Art536 = keyof typeof ART_536;
 
 const ART_537 = {
-  birthday: require('../../assets/lessons/5-3-7/birthday.webp'),
-  teacoffee: require('../../assets/lessons/5-3-7/teacoffee.webp'),
-  train: require('../../assets/lessons/5-3-7/train.webp'),
-  agree: require('../../assets/lessons/5-3-7/agree.webp'),
-  temple: require('../../assets/lessons/5-3-7/temple.webp'),
-  clinic: require('../../assets/lessons/5-3-7/clinic.webp'),
-  fair: require('../../assets/lessons/5-3-7/fair.webp'),
-  travel: require('../../assets/lessons/5-3-7/travel.webp'),
+  birthday: remoteArt('5-3-7/birthday.webp'),
+  teacoffee: remoteArt('5-3-7/teacoffee.webp'),
+  train: remoteArt('5-3-7/train.webp'),
+  agree: remoteArt('5-3-7/agree.webp'),
+  temple: remoteArt('5-3-7/temple.webp'),
+  clinic: remoteArt('5-3-7/clinic.webp'),
+  fair: remoteArt('5-3-7/fair.webp'),
+  travel: remoteArt('5-3-7/travel.webp'),
 } satisfies Record<string, ImageSource>;
 type Art537 = keyof typeof ART_537;
 
 const ART_538 = {
-  scratch: require('../../assets/lessons/5-3-8/scratch.webp'),
-  bus: require('../../assets/lessons/5-3-8/bus.webp'),
-  knee: require('../../assets/lessons/5-3-8/knee.webp'),
-  mistake: require('../../assets/lessons/5-3-8/mistake.webp'),
-  photos: require('../../assets/lessons/5-3-8/photos.webp'),
-  lift: require('../../assets/lessons/5-3-8/lift.webp'),
+  scratch: remoteArt('5-3-8/scratch.webp'),
+  bus: remoteArt('5-3-8/bus.webp'),
+  knee: remoteArt('5-3-8/knee.webp'),
+  mistake: remoteArt('5-3-8/mistake.webp'),
+  photos: remoteArt('5-3-8/photos.webp'),
+  lift: remoteArt('5-3-8/lift.webp'),
 } satisfies Record<string, ImageSource>;
 type Art538 = keyof typeof ART_538;
 
 const ART_5310 = {
-  choice: require('../../assets/lessons/5-3-10/choice.webp'),
-  taj: require('../../assets/lessons/5-3-10/taj.webp'),
-  hockey: require('../../assets/lessons/5-3-10/hockey.webp'),
-  girl: require('../../assets/lessons/5-3-10/girl.webp'),
-  grandpa: require('../../assets/lessons/5-3-10/grandpa.webp'),
+  choice: remoteArt('5-3-10/choice.webp'),
+  taj: remoteArt('5-3-10/taj.webp'),
+  hockey: remoteArt('5-3-10/hockey.webp'),
+  girl: remoteArt('5-3-10/girl.webp'),
+  grandpa: remoteArt('5-3-10/grandpa.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5310 = keyof typeof ART_5310;
 
 const ART_5311 = {
-  laddoos: require('../../assets/lessons/5-3-11/laddoos.webp'),
-  driving: require('../../assets/lessons/5-3-11/driving.webp'),
-  elephant: require('../../assets/lessons/5-3-11/elephant.webp'),
-  wedding: require('../../assets/lessons/5-3-11/wedding.webp'),
-  cake: require('../../assets/lessons/5-3-11/cake.webp'),
-  door: require('../../assets/lessons/5-3-11/door.webp'),
+  laddoos: remoteArt('5-3-11/laddoos.webp'),
+  driving: remoteArt('5-3-11/driving.webp'),
+  elephant: remoteArt('5-3-11/elephant.webp'),
+  wedding: remoteArt('5-3-11/wedding.webp'),
+  cake: remoteArt('5-3-11/cake.webp'),
+  door: remoteArt('5-3-11/door.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5311 = keyof typeof ART_5311;
 
 const ART_5312 = {
-  alarms: require('../../assets/lessons/5-3-12/alarms.webp'),
-  race: require('../../assets/lessons/5-3-12/race.webp'),
-  training: require('../../assets/lessons/5-3-12/training.webp'),
-  business: require('../../assets/lessons/5-3-12/business.webp'),
-  swim: require('../../assets/lessons/5-3-12/swim.webp'),
-  plates: require('../../assets/lessons/5-3-12/plates.webp'),
+  alarms: remoteArt('5-3-12/alarms.webp'),
+  race: remoteArt('5-3-12/race.webp'),
+  training: remoteArt('5-3-12/training.webp'),
+  business: remoteArt('5-3-12/business.webp'),
+  swim: remoteArt('5-3-12/swim.webp'),
+  plates: remoteArt('5-3-12/plates.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5312 = keyof typeof ART_5312;
 
 const ART_5313 = {
-  exercise: require('../../assets/lessons/5-3-13/exercise.webp'),
-  sweets: require('../../assets/lessons/5-3-13/sweets.webp'),
-  revise: require('../../assets/lessons/5-3-13/revise.webp'),
-  jogging: require('../../assets/lessons/5-3-13/jogging.webp'),
-  sick: require('../../assets/lessons/5-3-13/sick.webp'),
-  monday: require('../../assets/lessons/5-3-13/monday.webp'),
+  exercise: remoteArt('5-3-13/exercise.webp'),
+  sweets: remoteArt('5-3-13/sweets.webp'),
+  revise: remoteArt('5-3-13/revise.webp'),
+  jogging: remoteArt('5-3-13/jogging.webp'),
+  sick: remoteArt('5-3-13/sick.webp'),
+  monday: remoteArt('5-3-13/monday.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5313 = keyof typeof ART_5313;
 
 const ART_5314 = {
-  shop: require('../../assets/lessons/5-3-14/shop.webp'),
-  bus: require('../../assets/lessons/5-3-14/bus.webp'),
-  bothold: require('../../assets/lessons/5-3-14/bothold.webp'),
-  menold: require('../../assets/lessons/5-3-14/menold.webp'),
-  students: require('../../assets/lessons/5-3-14/students.webp'),
-  notall: require('../../assets/lessons/5-3-14/notall.webp'),
-  none: require('../../assets/lessons/5-3-14/none.webp'),
+  shop: remoteArt('5-3-14/shop.webp'),
+  bus: remoteArt('5-3-14/bus.webp'),
+  bothold: remoteArt('5-3-14/bothold.webp'),
+  menold: remoteArt('5-3-14/menold.webp'),
+  students: remoteArt('5-3-14/students.webp'),
+  notall: remoteArt('5-3-14/notall.webp'),
+  none: remoteArt('5-3-14/none.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5314 = keyof typeof ART_5314;
 
 const ART_5315 = {
-  agreed: require('../../assets/lessons/5-3-15/agreed.webp'),
-  owner: require('../../assets/lessons/5-3-15/owner.webp'),
-  plan: require('../../assets/lessons/5-3-15/plan.webp'),
-  studious: require('../../assets/lessons/5-3-15/studious.webp'),
-  culprit: require('../../assets/lessons/5-3-15/culprit.webp'),
-  tabla: require('../../assets/lessons/5-3-15/tabla.webp'),
-  movers: require('../../assets/lessons/5-3-15/movers.webp'),
-  ready: require('../../assets/lessons/5-3-15/ready.webp'),
-  mangoes: require('../../assets/lessons/5-3-15/mangoes.webp'),
-  balloon: require('../../assets/lessons/5-3-15/balloon.webp'),
+  agreed: remoteArt('5-3-15/agreed.webp'),
+  owner: remoteArt('5-3-15/owner.webp'),
+  plan: remoteArt('5-3-15/plan.webp'),
+  studious: remoteArt('5-3-15/studious.webp'),
+  culprit: remoteArt('5-3-15/culprit.webp'),
+  tabla: remoteArt('5-3-15/tabla.webp'),
+  movers: remoteArt('5-3-15/movers.webp'),
+  ready: remoteArt('5-3-15/ready.webp'),
+  mangoes: remoteArt('5-3-15/mangoes.webp'),
+  balloon: remoteArt('5-3-15/balloon.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5315 = keyof typeof ART_5315;
 
 const ART_5316 = {
-  painting: require('../../assets/lessons/5-3-16/painting.webp'),
-  quiz: require('../../assets/lessons/5-3-16/quiz.webp'),
-  puppy: require('../../assets/lessons/5-3-16/puppy.webp'),
-  photos: require('../../assets/lessons/5-3-16/photos.webp'),
-  closing: require('../../assets/lessons/5-3-16/closing.webp'),
-  bridge: require('../../assets/lessons/5-3-16/bridge.webp'),
-  guitar: require('../../assets/lessons/5-3-16/guitar.webp'),
+  painting: remoteArt('5-3-16/painting.webp'),
+  quiz: remoteArt('5-3-16/quiz.webp'),
+  puppy: remoteArt('5-3-16/puppy.webp'),
+  photos: remoteArt('5-3-16/photos.webp'),
+  closing: remoteArt('5-3-16/closing.webp'),
+  bridge: remoteArt('5-3-16/bridge.webp'),
+  guitar: remoteArt('5-3-16/guitar.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5316 = keyof typeof ART_5316;
 
 const ART_5317 = {
-  visit: require('../../assets/lessons/5-3-17/visit.webp'),
-  wedding: require('../../assets/lessons/5-3-17/wedding.webp'),
-  goodbye: require('../../assets/lessons/5-3-17/goodbye.webp'),
-  desert: require('../../assets/lessons/5-3-17/desert.webp'),
-  cat: require('../../assets/lessons/5-3-17/cat.webp'),
+  visit: remoteArt('5-3-17/visit.webp'),
+  wedding: remoteArt('5-3-17/wedding.webp'),
+  goodbye: remoteArt('5-3-17/goodbye.webp'),
+  desert: remoteArt('5-3-17/desert.webp'),
+  cat: remoteArt('5-3-17/cat.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5317 = keyof typeof ART_5317;
 
 const ART_5318 = {
-  chat: require('../../assets/lessons/5-3-18/chat.webp'),
-  singing: require('../../assets/lessons/5-3-18/singing.webp'),
-  milk: require('../../assets/lessons/5-3-18/milk.webp'),
-  moving: require('../../assets/lessons/5-3-18/moving.webp'),
-  station: require('../../assets/lessons/5-3-18/station.webp'),
+  chat: remoteArt('5-3-18/chat.webp'),
+  singing: remoteArt('5-3-18/singing.webp'),
+  milk: remoteArt('5-3-18/milk.webp'),
+  moving: remoteArt('5-3-18/moving.webp'),
+  station: remoteArt('5-3-18/station.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5318 = keyof typeof ART_5318;
 
 const ART_5319 = {
-  sleep: require('../../assets/lessons/5-3-19/sleep.webp'),
-  price: require('../../assets/lessons/5-3-19/price.webp'),
-  goalkeeper: require('../../assets/lessons/5-3-19/goalkeeper.webp'),
-  openers: require('../../assets/lessons/5-3-19/openers.webp'),
+  sleep: remoteArt('5-3-19/sleep.webp'),
+  price: remoteArt('5-3-19/price.webp'),
+  goalkeeper: remoteArt('5-3-19/goalkeeper.webp'),
+  openers: remoteArt('5-3-19/openers.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5319 = keyof typeof ART_5319;
 
 const ART_5320 = {
-  apples: require('../../assets/lessons/5-3-20/apples.webp'),
-  mangoes: require('../../assets/lessons/5-3-20/mangoes.webp'),
-  tea: require('../../assets/lessons/5-3-20/tea.webp'),
-  mountain: require('../../assets/lessons/5-3-20/mountain.webp'),
-  suitcase: require('../../assets/lessons/5-3-20/suitcase.webp'),
-  finish: require('../../assets/lessons/5-3-20/finish.webp'),
+  apples: remoteArt('5-3-20/apples.webp'),
+  mangoes: remoteArt('5-3-20/mangoes.webp'),
+  tea: remoteArt('5-3-20/tea.webp'),
+  mountain: remoteArt('5-3-20/mountain.webp'),
+  suitcase: remoteArt('5-3-20/suitcase.webp'),
+  finish: remoteArt('5-3-20/finish.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5320 = keyof typeof ART_5320;
 
 const ART_5321 = {
-  temple: require('../../assets/lessons/5-3-21/temple.webp'),
-  cat: require('../../assets/lessons/5-3-21/cat.webp'),
-  otters: require('../../assets/lessons/5-3-21/otters.webp'),
-  frog: require('../../assets/lessons/5-3-21/frog.webp'),
-  kite: require('../../assets/lessons/5-3-21/kite.webp'),
-  concert: require('../../assets/lessons/5-3-21/concert.webp'),
+  temple: remoteArt('5-3-21/temple.webp'),
+  cat: remoteArt('5-3-21/cat.webp'),
+  otters: remoteArt('5-3-21/otters.webp'),
+  frog: remoteArt('5-3-21/frog.webp'),
+  kite: remoteArt('5-3-21/kite.webp'),
+  concert: remoteArt('5-3-21/concert.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5321 = keyof typeof ART_5321;
 
 const ART_5322 = {
-  dawn: require('../../assets/lessons/5-3-22/dawn.webp'),
-  rain: require('../../assets/lessons/5-3-22/rain.webp'),
-  letter: require('../../assets/lessons/5-3-22/letter.webp'),
-  door: require('../../assets/lessons/5-3-22/door.webp'),
-  swim: require('../../assets/lessons/5-3-22/swim.webp'),
-  gift: require('../../assets/lessons/5-3-22/gift.webp'),
+  dawn: remoteArt('5-3-22/dawn.webp'),
+  rain: remoteArt('5-3-22/rain.webp'),
+  letter: remoteArt('5-3-22/letter.webp'),
+  door: remoteArt('5-3-22/door.webp'),
+  swim: remoteArt('5-3-22/swim.webp'),
+  gift: remoteArt('5-3-22/gift.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5322 = keyof typeof ART_5322;
 
 const ART_5323 = {
-  bench: require('../../assets/lessons/5-3-23/bench.webp'),
-  phrases: require('../../assets/lessons/5-3-23/phrases.webp'),
-  proud: require('../../assets/lessons/5-3-23/proud.webp'),
-  notever: require('../../assets/lessons/5-3-23/notever.webp'),
-  practice: require('../../assets/lessons/5-3-23/practice.webp'),
-  trophy: require('../../assets/lessons/5-3-23/trophy.webp'),
+  bench: remoteArt('5-3-23/bench.webp'),
+  phrases: remoteArt('5-3-23/phrases.webp'),
+  proud: remoteArt('5-3-23/proud.webp'),
+  notever: remoteArt('5-3-23/notever.webp'),
+  practice: remoteArt('5-3-23/practice.webp'),
+  trophy: remoteArt('5-3-23/trophy.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5323 = keyof typeof ART_5323;
 
 const ART_541 = {
-  trek: require('../../assets/lessons/5-4-1/trek.webp'),
-  pitch: require('../../assets/lessons/5-4-1/pitch.webp'),
-  order: require('../../assets/lessons/5-4-1/order.webp'),
-  museum: require('../../assets/lessons/5-4-1/museum.webp'),
-  concert: require('../../assets/lessons/5-4-1/concert.webp'),
-  speech: require('../../assets/lessons/5-4-1/speech.webp'),
+  trek: remoteArt('5-4-1/trek.webp'),
+  pitch: remoteArt('5-4-1/pitch.webp'),
+  order: remoteArt('5-4-1/order.webp'),
+  museum: remoteArt('5-4-1/museum.webp'),
+  concert: remoteArt('5-4-1/concert.webp'),
+  speech: remoteArt('5-4-1/speech.webp'),
 } satisfies Record<string, ImageSource>;
 type Art541 = keyof typeof ART_541;
 
 const ART_542 = {
-  flat: require('../../assets/lessons/5-4-2/flat.webp'),
-  plan: require('../../assets/lessons/5-4-2/plan.webp'),
-  course: require('../../assets/lessons/5-4-2/course.webp'),
-  pizza: require('../../assets/lessons/5-4-2/pizza.webp'),
-  bus: require('../../assets/lessons/5-4-2/bus.webp'),
-  cafe: require('../../assets/lessons/5-4-2/cafe.webp'),
+  flat: remoteArt('5-4-2/flat.webp'),
+  plan: remoteArt('5-4-2/plan.webp'),
+  course: remoteArt('5-4-2/course.webp'),
+  pizza: remoteArt('5-4-2/pizza.webp'),
+  bus: remoteArt('5-4-2/bus.webp'),
+  cafe: remoteArt('5-4-2/cafe.webp'),
 } satisfies Record<string, ImageSource>;
 type Art542 = keyof typeof ART_542;
 
 const ART_543 = {
-  hotel: require('../../assets/lessons/5-4-3/hotel.webp'),
-  walk: require('../../assets/lessons/5-4-3/walk.webp'),
-  pair: require('../../assets/lessons/5-4-3/pair.webp'),
-  test: require('../../assets/lessons/5-4-3/test.webp'),
+  hotel: remoteArt('5-4-3/hotel.webp'),
+  walk: remoteArt('5-4-3/walk.webp'),
+  pair: remoteArt('5-4-3/pair.webp'),
+  test: remoteArt('5-4-3/test.webp'),
 } satisfies Record<string, ImageSource>;
 type Art543 = keyof typeof ART_543;
 
 const ART_544 = {
-  tickets: require('../../assets/lessons/5-4-4/tickets.webp'),
-  icy: require('../../assets/lessons/5-4-4/icy.webp'),
-  final: require('../../assets/lessons/5-4-4/final.webp'),
-  flat: require('../../assets/lessons/5-4-4/flat.webp'),
-  picnic: require('../../assets/lessons/5-4-4/picnic.webp'),
-  beach: require('../../assets/lessons/5-4-4/beach.webp'),
+  tickets: remoteArt('5-4-4/tickets.webp'),
+  icy: remoteArt('5-4-4/icy.webp'),
+  final: remoteArt('5-4-4/final.webp'),
+  flat: remoteArt('5-4-4/flat.webp'),
+  picnic: remoteArt('5-4-4/picnic.webp'),
+  beach: remoteArt('5-4-4/beach.webp'),
 } satisfies Record<string, ImageSource>;
 type Art544 = keyof typeof ART_544;
 
 const ART_545 = {
-  streets: require('../../assets/lessons/5-4-5/streets.webp'),
-  milk: require('../../assets/lessons/5-4-5/milk.webp'),
-  bakery: require('../../assets/lessons/5-4-5/bakery.webp'),
-  bridge: require('../../assets/lessons/5-4-5/bridge.webp'),
-  sweets: require('../../assets/lessons/5-4-5/sweets.webp'),
-  storm: require('../../assets/lessons/5-4-5/storm.webp'),
-  school: require('../../assets/lessons/5-4-5/school.webp'),
+  streets: remoteArt('5-4-5/streets.webp'),
+  milk: remoteArt('5-4-5/milk.webp'),
+  bakery: remoteArt('5-4-5/bakery.webp'),
+  bridge: remoteArt('5-4-5/bridge.webp'),
+  sweets: remoteArt('5-4-5/sweets.webp'),
+  storm: remoteArt('5-4-5/storm.webp'),
+  school: remoteArt('5-4-5/school.webp'),
 } satisfies Record<string, ImageSource>;
 type Art545 = keyof typeof ART_545;
 
 const ART_546 = {
-  flood: require('../../assets/lessons/5-4-6/flood.webp'),
-  class: require('../../assets/lessons/5-4-6/class.webp'),
-  hills: require('../../assets/lessons/5-4-6/hills.webp'),
-  brakes: require('../../assets/lessons/5-4-6/brakes.webp'),
-  printer: require('../../assets/lessons/5-4-6/printer.webp'),
+  flood: remoteArt('5-4-6/flood.webp'),
+  class: remoteArt('5-4-6/class.webp'),
+  hills: remoteArt('5-4-6/hills.webp'),
+  brakes: remoteArt('5-4-6/brakes.webp'),
+  printer: remoteArt('5-4-6/printer.webp'),
 } satisfies Record<string, ImageSource>;
 type Art546 = keyof typeof ART_546;
 
 const ART_547 = {
-  dawn: require('../../assets/lessons/5-4-7/dawn.webp'),
-  gate: require('../../assets/lessons/5-4-7/gate.webp'),
-  booking: require('../../assets/lessons/5-4-7/booking.webp'),
-  club: require('../../assets/lessons/5-4-7/club.webp'),
-  flat: require('../../assets/lessons/5-4-7/flat.webp'),
-  event: require('../../assets/lessons/5-4-7/event.webp'),
+  dawn: remoteArt('5-4-7/dawn.webp'),
+  gate: remoteArt('5-4-7/gate.webp'),
+  booking: remoteArt('5-4-7/booking.webp'),
+  club: remoteArt('5-4-7/club.webp'),
+  flat: remoteArt('5-4-7/flat.webp'),
+  event: remoteArt('5-4-7/event.webp'),
 } satisfies Record<string, ImageSource>;
 type Art547 = keyof typeof ART_547;
 
 const ART_548 = {
-  penguin: require('../../assets/lessons/5-4-8/penguin.webp'),
-  fruit: require('../../assets/lessons/5-4-8/fruit.webp'),
-  cobra: require('../../assets/lessons/5-4-8/cobra.webp'),
-  mumbai: require('../../assets/lessons/5-4-8/mumbai.webp'),
-  number: require('../../assets/lessons/5-4-8/number.webp'),
-  cafe: require('../../assets/lessons/5-4-8/cafe.webp'),
+  penguin: remoteArt('5-4-8/penguin.webp'),
+  fruit: remoteArt('5-4-8/fruit.webp'),
+  cobra: remoteArt('5-4-8/cobra.webp'),
+  mumbai: remoteArt('5-4-8/mumbai.webp'),
+  number: remoteArt('5-4-8/number.webp'),
+  cafe: remoteArt('5-4-8/cafe.webp'),
 } satisfies Record<string, ImageSource>;
 type Art548 = keyof typeof ART_548;
 
 const ART_549 = {
-  marks: require('../../assets/lessons/5-4-9/marks.webp'),
-  ladder: require('../../assets/lessons/5-4-9/ladder.webp'),
-  cities: require('../../assets/lessons/5-4-9/cities.webp'),
-  shop: require('../../assets/lessons/5-4-9/shop.webp'),
+  marks: remoteArt('5-4-9/marks.webp'),
+  ladder: remoteArt('5-4-9/ladder.webp'),
+  cities: remoteArt('5-4-9/cities.webp'),
+  shop: remoteArt('5-4-9/shop.webp'),
 } satisfies Record<string, ImageSource>;
 type Art549 = keyof typeof ART_549;
 
 const ART_5410 = {
-  plan: require('../../assets/lessons/5-4-10/plan.webp'),
-  nightowl: require('../../assets/lessons/5-4-10/nightowl.webp'),
-  budget: require('../../assets/lessons/5-4-10/budget.webp'),
-  vaccine: require('../../assets/lessons/5-4-10/vaccine.webp'),
-  battery: require('../../assets/lessons/5-4-10/battery.webp'),
+  plan: remoteArt('5-4-10/plan.webp'),
+  nightowl: remoteArt('5-4-10/nightowl.webp'),
+  budget: remoteArt('5-4-10/budget.webp'),
+  vaccine: remoteArt('5-4-10/vaccine.webp'),
+  battery: remoteArt('5-4-10/battery.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5410 = keyof typeof ART_5410;
 
 const ART_5411 = {
-  pets: require('../../assets/lessons/5-4-11/pets.webp'),
-  running: require('../../assets/lessons/5-4-11/running.webp'),
-  recycle: require('../../assets/lessons/5-4-11/recycle.webp'),
-  calm: require('../../assets/lessons/5-4-11/calm.webp'),
-  meet: require('../../assets/lessons/5-4-11/meet.webp'),
-  garden: require('../../assets/lessons/5-4-11/garden.webp'),
-  earth: require('../../assets/lessons/5-4-11/earth.webp'),
+  pets: remoteArt('5-4-11/pets.webp'),
+  running: remoteArt('5-4-11/running.webp'),
+  recycle: remoteArt('5-4-11/recycle.webp'),
+  calm: remoteArt('5-4-11/calm.webp'),
+  meet: remoteArt('5-4-11/meet.webp'),
+  garden: remoteArt('5-4-11/garden.webp'),
+  earth: remoteArt('5-4-11/earth.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5411 = keyof typeof ART_5411;
 
 const ART_5412 = {
-  tea: require('../../assets/lessons/5-4-12/tea.webp'),
-  park: require('../../assets/lessons/5-4-12/park.webp'),
-  train: require('../../assets/lessons/5-4-12/train.webp'),
-  spices: require('../../assets/lessons/5-4-12/spices.webp'),
+  tea: remoteArt('5-4-12/tea.webp'),
+  park: remoteArt('5-4-12/park.webp'),
+  train: remoteArt('5-4-12/train.webp'),
+  spices: remoteArt('5-4-12/spices.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5412 = keyof typeof ART_5412;
 
 const ART_5413 = {
-  dinner: require('../../assets/lessons/5-4-13/dinner.webp'),
-  plumber: require('../../assets/lessons/5-4-13/plumber.webp'),
-  exam: require('../../assets/lessons/5-4-13/exam.webp'),
-  party: require('../../assets/lessons/5-4-13/party.webp'),
-  bank: require('../../assets/lessons/5-4-13/bank.webp'),
-  pune: require('../../assets/lessons/5-4-13/pune.webp'),
-  breakfast: require('../../assets/lessons/5-4-13/breakfast.webp'),
-  choir: require('../../assets/lessons/5-4-13/choir.webp'),
+  dinner: remoteArt('5-4-13/dinner.webp'),
+  plumber: remoteArt('5-4-13/plumber.webp'),
+  exam: remoteArt('5-4-13/exam.webp'),
+  party: remoteArt('5-4-13/party.webp'),
+  bank: remoteArt('5-4-13/bank.webp'),
+  pune: remoteArt('5-4-13/pune.webp'),
+  breakfast: remoteArt('5-4-13/breakfast.webp'),
+  choir: remoteArt('5-4-13/choir.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5413 = keyof typeof ART_5413;
 
 const ART_5414 = {
-  hotel: require('../../assets/lessons/5-4-14/hotel.webp'),
-  film: require('../../assets/lessons/5-4-14/film.webp'),
-  report: require('../../assets/lessons/5-4-14/report.webp'),
-  talk: require('../../assets/lessons/5-4-14/talk.webp'),
-  ourtalk: require('../../assets/lessons/5-4-14/ourtalk.webp'),
-  park: require('../../assets/lessons/5-4-14/park.webp'),
+  hotel: remoteArt('5-4-14/hotel.webp'),
+  film: remoteArt('5-4-14/film.webp'),
+  report: remoteArt('5-4-14/report.webp'),
+  talk: remoteArt('5-4-14/talk.webp'),
+  ourtalk: remoteArt('5-4-14/ourtalk.webp'),
+  park: remoteArt('5-4-14/park.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5414 = keyof typeof ART_5414;
 
 const ART_5415 = {
-  points: require('../../assets/lessons/5-4-15/points.webp'),
-  essay: require('../../assets/lessons/5-4-15/essay.webp'),
-  speech: require('../../assets/lessons/5-4-15/speech.webp'),
-  scales: require('../../assets/lessons/5-4-15/scales.webp'),
-  year: require('../../assets/lessons/5-4-15/year.webp'),
+  points: remoteArt('5-4-15/points.webp'),
+  essay: remoteArt('5-4-15/essay.webp'),
+  speech: remoteArt('5-4-15/speech.webp'),
+  scales: remoteArt('5-4-15/scales.webp'),
+  year: remoteArt('5-4-15/year.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5415 = keyof typeof ART_5415;
 
 const ART_5416 = {
-  view: require('../../assets/lessons/5-4-16/view.webp'),
-  climb: require('../../assets/lessons/5-4-16/climb.webp'),
-  wedding: require('../../assets/lessons/5-4-16/wedding.webp'),
-  uncle: require('../../assets/lessons/5-4-16/uncle.webp'),
-  hat: require('../../assets/lessons/5-4-16/hat.webp'),
+  view: remoteArt('5-4-16/view.webp'),
+  climb: remoteArt('5-4-16/climb.webp'),
+  wedding: remoteArt('5-4-16/wedding.webp'),
+  uncle: remoteArt('5-4-16/uncle.webp'),
+  hat: remoteArt('5-4-16/hat.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5416 = keyof typeof ART_5416;
 
 const ART_5417 = {
-  cricket: require('../../assets/lessons/5-4-17/cricket.webp'),
-  garden: require('../../assets/lessons/5-4-17/garden.webp'),
-  maths: require('../../assets/lessons/5-4-17/maths.webp'),
-  money: require('../../assets/lessons/5-4-17/money.webp'),
-  plan: require('../../assets/lessons/5-4-17/plan.webp'),
-  flat: require('../../assets/lessons/5-4-17/flat.webp'),
+  cricket: remoteArt('5-4-17/cricket.webp'),
+  garden: remoteArt('5-4-17/garden.webp'),
+  maths: remoteArt('5-4-17/maths.webp'),
+  money: remoteArt('5-4-17/money.webp'),
+  plan: remoteArt('5-4-17/plan.webp'),
+  flat: remoteArt('5-4-17/flat.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5417 = keyof typeof ART_5417;
 
 const ART_5418 = {
-  umbrella: require('../../assets/lessons/5-4-18/umbrella.webp'),
-  parcel: require('../../assets/lessons/5-4-18/parcel.webp'),
-  calculator: require('../../assets/lessons/5-4-18/calculator.webp'),
-  pizza: require('../../assets/lessons/5-4-18/pizza.webp'),
-  goa: require('../../assets/lessons/5-4-18/goa.webp'),
+  umbrella: remoteArt('5-4-18/umbrella.webp'),
+  parcel: remoteArt('5-4-18/parcel.webp'),
+  calculator: remoteArt('5-4-18/calculator.webp'),
+  pizza: remoteArt('5-4-18/pizza.webp'),
+  goa: remoteArt('5-4-18/goa.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5418 = keyof typeof ART_5418;
 
 const ART_5419 = {
-  longday: require('../../assets/lessons/5-4-19/longday.webp'),
-  table: require('../../assets/lessons/5-4-19/table.webp'),
-  cafe: require('../../assets/lessons/5-4-19/cafe.webp'),
-  party: require('../../assets/lessons/5-4-19/party.webp'),
-  noway: require('../../assets/lessons/5-4-19/noway.webp'),
+  longday: remoteArt('5-4-19/longday.webp'),
+  table: remoteArt('5-4-19/table.webp'),
+  cafe: remoteArt('5-4-19/cafe.webp'),
+  party: remoteArt('5-4-19/party.webp'),
+  noway: remoteArt('5-4-19/noway.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5419 = keyof typeof ART_5419;
 
 const ART_5420 = {
-  calendar: require('../../assets/lessons/5-4-20/calendar.webp'),
-  um: require('../../assets/lessons/5-4-20/um.webp'),
-  busstop: require('../../assets/lessons/5-4-20/busstop.webp'),
-  drawer: require('../../assets/lessons/5-4-20/drawer.webp'),
-  diary: require('../../assets/lessons/5-4-20/diary.webp'),
+  calendar: remoteArt('5-4-20/calendar.webp'),
+  um: remoteArt('5-4-20/um.webp'),
+  busstop: remoteArt('5-4-20/busstop.webp'),
+  drawer: remoteArt('5-4-20/drawer.webp'),
+  diary: remoteArt('5-4-20/diary.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5420 = keyof typeof ART_5420;
 
 const ART_5421 = {
-  dosa: require('../../assets/lessons/5-4-21/dosa.webp'),
-  order: require('../../assets/lessons/5-4-21/order.webp'),
-  traffic: require('../../assets/lessons/5-4-21/traffic.webp'),
+  dosa: remoteArt('5-4-21/dosa.webp'),
+  order: remoteArt('5-4-21/order.webp'),
+  traffic: remoteArt('5-4-21/traffic.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5421 = keyof typeof ART_5421;
 
 const ART_5422 = {
-  bus: require('../../assets/lessons/5-4-22/bus.webp'),
-  timing: require('../../assets/lessons/5-4-22/timing.webp'),
-  phone: require('../../assets/lessons/5-4-22/phone.webp'),
-  idea: require('../../assets/lessons/5-4-22/idea.webp'),
-  arrow: require('../../assets/lessons/5-4-22/arrow.webp'),
-  finish: require('../../assets/lessons/5-4-22/finish.webp'),
+  bus: remoteArt('5-4-22/bus.webp'),
+  timing: remoteArt('5-4-22/timing.webp'),
+  phone: remoteArt('5-4-22/phone.webp'),
+  idea: remoteArt('5-4-22/idea.webp'),
+  arrow: remoteArt('5-4-22/arrow.webp'),
+  finish: remoteArt('5-4-22/finish.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5422 = keyof typeof ART_5422;
 
 const ART_5423 = {
-  meeting: require('../../assets/lessons/5-4-23/meeting.webp'),
-  bike: require('../../assets/lessons/5-4-23/bike.webp'),
-  pune: require('../../assets/lessons/5-4-23/pune.webp'),
-  plan: require('../../assets/lessons/5-4-23/plan.webp'),
-  slide: require('../../assets/lessons/5-4-23/slide.webp'),
-  shop: require('../../assets/lessons/5-4-23/shop.webp'),
+  meeting: remoteArt('5-4-23/meeting.webp'),
+  bike: remoteArt('5-4-23/bike.webp'),
+  pune: remoteArt('5-4-23/pune.webp'),
+  plan: remoteArt('5-4-23/plan.webp'),
+  slide: remoteArt('5-4-23/slide.webp'),
+  shop: remoteArt('5-4-23/shop.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5423 = keyof typeof ART_5423;
 
 const ART_5424 = {
-  essay: require('../../assets/lessons/5-4-24/essay.webp'),
-  essayplan: require('../../assets/lessons/5-4-24/essayplan.webp'),
-  parts: require('../../assets/lessons/5-4-24/parts.webp'),
-  keypoint: require('../../assets/lessons/5-4-24/keypoint.webp'),
-  report: require('../../assets/lessons/5-4-24/report.webp'),
-  tea: require('../../assets/lessons/5-4-24/tea.webp'),
+  essay: remoteArt('5-4-24/essay.webp'),
+  essayplan: remoteArt('5-4-24/essayplan.webp'),
+  parts: remoteArt('5-4-24/parts.webp'),
+  keypoint: remoteArt('5-4-24/keypoint.webp'),
+  report: remoteArt('5-4-24/report.webp'),
+  tea: remoteArt('5-4-24/tea.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5424 = keyof typeof ART_5424;
 
 const ART_5425 = {
-  checklist: require('../../assets/lessons/5-4-25/checklist.webp'),
+  checklist: remoteArt('5-4-25/checklist.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5425 = keyof typeof ART_5425;
 
 const ART_551 = {
-  bus: require('../../assets/lessons/5-5-1/bus.webp'),
-  packing: require('../../assets/lessons/5-5-1/packing.webp'),
-  panda: require('../../assets/lessons/5-5-1/panda.webp'),
+  bus: remoteArt('5-5-1/bus.webp'),
+  packing: remoteArt('5-5-1/packing.webp'),
+  panda: remoteArt('5-5-1/panda.webp'),
 } satisfies Record<string, ImageSource>;
 type Art551 = keyof typeof ART_551;
 
 const ART_552 = {
-  drmehta: require('../../assets/lessons/5-5-2/drmehta.webp'),
-  mrsiyer: require('../../assets/lessons/5-5-2/mrsiyer.webp'),
-  profsen: require('../../assets/lessons/5-5-2/profsen.webp'),
-  pens: require('../../assets/lessons/5-5-2/pens.webp'),
+  drmehta: remoteArt('5-5-2/drmehta.webp'),
+  mrsiyer: remoteArt('5-5-2/mrsiyer.webp'),
+  profsen: remoteArt('5-5-2/profsen.webp'),
+  pens: remoteArt('5-5-2/pens.webp'),
 } satisfies Record<string, ImageSource>;
 type Art552 = keyof typeof ART_552;
 
 const ART_553 = {
-  tickets: require('../../assets/lessons/5-5-3/tickets.webp'),
-  tea: require('../../assets/lessons/5-5-3/tea.webp'),
-  lift: require('../../assets/lessons/5-5-3/lift.webp'),
-  shop: require('../../assets/lessons/5-5-3/shop.webp'),
-  keys: require('../../assets/lessons/5-5-3/keys.webp'),
+  tickets: remoteArt('5-5-3/tickets.webp'),
+  tea: remoteArt('5-5-3/tea.webp'),
+  lift: remoteArt('5-5-3/lift.webp'),
+  shop: remoteArt('5-5-3/shop.webp'),
+  keys: remoteArt('5-5-3/keys.webp'),
 } satisfies Record<string, ImageSource>;
 type Art553 = keyof typeof ART_553;
 
 const ART_554 = {
-  cities: require('../../assets/lessons/5-5-4/cities.webp'),
-  winners: require('../../assets/lessons/5-5-4/winners.webp'),
-  fairs: require('../../assets/lessons/5-5-4/fairs.webp'),
+  cities: remoteArt('5-5-4/cities.webp'),
+  winners: remoteArt('5-5-4/winners.webp'),
+  fairs: remoteArt('5-5-4/fairs.webp'),
 } satisfies Record<string, ImageSource>;
 type Art554 = keyof typeof ART_554;
 
 const ART_555 = {
-  tyre: require('../../assets/lessons/5-5-5/tyre.webp'),
-  packing: require('../../assets/lessons/5-5-5/packing.webp'),
-  picnic: require('../../assets/lessons/5-5-5/picnic.webp'),
-  grandpa: require('../../assets/lessons/5-5-5/grandpa.webp'),
+  tyre: remoteArt('5-5-5/tyre.webp'),
+  packing: remoteArt('5-5-5/packing.webp'),
+  picnic: remoteArt('5-5-5/picnic.webp'),
+  grandpa: remoteArt('5-5-5/grandpa.webp'),
 } satisfies Record<string, ImageSource>;
 type Art555 = keyof typeof ART_555;
 
 const ART_556 = {
-  goldfish: require('../../assets/lessons/5-5-6/goldfish.webp'),
-  photos: require('../../assets/lessons/5-5-6/photos.webp'),
-  essay: require('../../assets/lessons/5-5-6/essay.webp'),
-  gate: require('../../assets/lessons/5-5-6/gate.webp'),
-  never: require('../../assets/lessons/5-5-6/never.webp'),
+  goldfish: remoteArt('5-5-6/goldfish.webp'),
+  photos: remoteArt('5-5-6/photos.webp'),
+  essay: remoteArt('5-5-6/essay.webp'),
+  gate: remoteArt('5-5-6/gate.webp'),
+  never: remoteArt('5-5-6/never.webp'),
 } satisfies Record<string, ImageSource>;
 type Art556 = keyof typeof ART_556;
 
 const ART_557 = {
-  pan: require('../../assets/lessons/5-5-7/pan.webp'),
-  burning: require('../../assets/lessons/5-5-7/burning.webp'),
-  ready: require('../../assets/lessons/5-5-7/ready.webp'),
-  puzzle: require('../../assets/lessons/5-5-7/puzzle.webp'),
-  catch: require('../../assets/lessons/5-5-7/catch.webp'),
+  pan: remoteArt('5-5-7/pan.webp'),
+  burning: remoteArt('5-5-7/burning.webp'),
+  ready: remoteArt('5-5-7/ready.webp'),
+  puzzle: remoteArt('5-5-7/puzzle.webp'),
+  catch: remoteArt('5-5-7/catch.webp'),
 } satisfies Record<string, ImageSource>;
 type Art557 = keyof typeof ART_557;
 
 const ART_558 = {
-  trip: require('../../assets/lessons/5-5-8/trip.webp'),
-  leave: require('../../assets/lessons/5-5-8/leave.webp'),
-  rain: require('../../assets/lessons/5-5-8/rain.webp'),
-  decades: require('../../assets/lessons/5-5-8/decades.webp'),
+  trip: remoteArt('5-5-8/trip.webp'),
+  leave: remoteArt('5-5-8/leave.webp'),
+  rain: remoteArt('5-5-8/rain.webp'),
+  decades: remoteArt('5-5-8/decades.webp'),
 } satisfies Record<string, ImageSource>;
 type Art558 = keyof typeof ART_558;
 
 const ART_559 = {
-  assembly: require('../../assets/lessons/5-5-9/assembly.webp'),
-  poem: require('../../assets/lessons/5-5-9/poem.webp'),
-  magazine: require('../../assets/lessons/5-5-9/magazine.webp'),
-  bandana: require('../../assets/lessons/5-5-9/bandana.webp'),
-  rhythm: require('../../assets/lessons/5-5-9/rhythm.webp'),
-  shortcut: require('../../assets/lessons/5-5-9/shortcut.webp'),
+  assembly: remoteArt('5-5-9/assembly.webp'),
+  poem: remoteArt('5-5-9/poem.webp'),
+  magazine: remoteArt('5-5-9/magazine.webp'),
+  bandana: remoteArt('5-5-9/bandana.webp'),
+  rhythm: remoteArt('5-5-9/rhythm.webp'),
+  shortcut: remoteArt('5-5-9/shortcut.webp'),
 } satisfies Record<string, ImageSource>;
 type Art559 = keyof typeof ART_559;
 
 const ART_5510 = {
-  kettle: require('../../assets/lessons/5-5-10/kettle.webp'),
-  gate: require('../../assets/lessons/5-5-10/gate.webp'),
-  poster: require('../../assets/lessons/5-5-10/poster.webp'),
-  coach: require('../../assets/lessons/5-5-10/coach.webp'),
-  bag: require('../../assets/lessons/5-5-10/bag.webp'),
+  kettle: remoteArt('5-5-10/kettle.webp'),
+  gate: remoteArt('5-5-10/gate.webp'),
+  poster: remoteArt('5-5-10/poster.webp'),
+  coach: remoteArt('5-5-10/coach.webp'),
+  bag: remoteArt('5-5-10/bag.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5510 = keyof typeof ART_5510;
 
 const ART_5511 = {
-  museum: require('../../assets/lessons/5-5-11/museum.webp'),
-  neighbour: require('../../assets/lessons/5-5-11/neighbour.webp'),
-  raincoat: require('../../assets/lessons/5-5-11/raincoat.webp'),
-  who: require('../../assets/lessons/5-5-11/who.webp'),
+  museum: remoteArt('5-5-11/museum.webp'),
+  neighbour: remoteArt('5-5-11/neighbour.webp'),
+  raincoat: remoteArt('5-5-11/raincoat.webp'),
+  who: remoteArt('5-5-11/who.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5511 = keyof typeof ART_5511;
 
 const ART_5512 = {
-  firefighters: require('../../assets/lessons/5-5-12/firefighters.webp'),
-  coach: require('../../assets/lessons/5-5-12/coach.webp'),
-  library: require('../../assets/lessons/5-5-12/library.webp'),
-  sign: require('../../assets/lessons/5-5-12/sign.webp'),
-  letter: require('../../assets/lessons/5-5-12/letter.webp'),
-  report: require('../../assets/lessons/5-5-12/report.webp'),
+  firefighters: remoteArt('5-5-12/firefighters.webp'),
+  coach: remoteArt('5-5-12/coach.webp'),
+  library: remoteArt('5-5-12/library.webp'),
+  sign: remoteArt('5-5-12/sign.webp'),
+  letter: remoteArt('5-5-12/letter.webp'),
+  report: remoteArt('5-5-12/report.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5512 = keyof typeof ART_5512;
 
 const ART_5513 = {
-  captain: require('../../assets/lessons/5-5-13/captain.webp'),
-  box: require('../../assets/lessons/5-5-13/box.webp'),
-  summit: require('../../assets/lessons/5-5-13/summit.webp'),
+  captain: remoteArt('5-5-13/captain.webp'),
+  box: remoteArt('5-5-13/box.webp'),
+  summit: remoteArt('5-5-13/summit.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5513 = keyof typeof ART_5513;
 
 const ART_5514 = {
-  hmm: require('../../assets/lessons/5-5-14/hmm.webp'),
-  library: require('../../assets/lessons/5-5-14/library.webp'),
-  coach: require('../../assets/lessons/5-5-14/coach.webp'),
-  bus: require('../../assets/lessons/5-5-14/bus.webp'),
-  leela: require('../../assets/lessons/5-5-14/leela.webp'),
-  note: require('../../assets/lessons/5-5-14/note.webp'),
+  hmm: remoteArt('5-5-14/hmm.webp'),
+  library: remoteArt('5-5-14/library.webp'),
+  coach: remoteArt('5-5-14/coach.webp'),
+  bus: remoteArt('5-5-14/bus.webp'),
+  leela: remoteArt('5-5-14/leela.webp'),
+  note: remoteArt('5-5-14/note.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5514 = keyof typeof ART_5514;
 
 const ART_5515 = {
-  atm: require('../../assets/lessons/5-5-15/atm.webp'),
-  quotes: require('../../assets/lessons/5-5-15/quotes.webp'),
-  shortforms: require('../../assets/lessons/5-5-15/shortforms.webp'),
+  atm: remoteArt('5-5-15/atm.webp'),
+  quotes: remoteArt('5-5-15/quotes.webp'),
+  shortforms: remoteArt('5-5-15/shortforms.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5515 = keyof typeof ART_5515;
 
 const ART_5516 = {
-  alice: require('../../assets/lessons/5-5-16/alice.webp'),
-  pyjamas: require('../../assets/lessons/5-5-16/pyjamas.webp'),
+  alice: remoteArt('5-5-16/alice.webp'),
+  pyjamas: remoteArt('5-5-16/pyjamas.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5516 = keyof typeof ART_5516;
 
 const ART_5517 = {
-  tamil: require('../../assets/lessons/5-5-17/tamil.webp'),
-  subjects: require('../../assets/lessons/5-5-17/subjects.webp'),
-  hindi: require('../../assets/lessons/5-5-17/hindi.webp'),
-  shimla: require('../../assets/lessons/5-5-17/shimla.webp'),
-  century: require('../../assets/lessons/5-5-17/century.webp'),
+  tamil: remoteArt('5-5-17/tamil.webp'),
+  subjects: remoteArt('5-5-17/subjects.webp'),
+  hindi: remoteArt('5-5-17/hindi.webp'),
+  shimla: remoteArt('5-5-17/shimla.webp'),
+  century: remoteArt('5-5-17/century.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5517 = keyof typeof ART_5517;
 
 const ART_5518 = {
-  kites: require('../../assets/lessons/5-5-18/kites.webp'),
-  waterfall: require('../../assets/lessons/5-5-18/waterfall.webp'),
-  signs: require('../../assets/lessons/5-5-18/signs.webp'),
+  kites: remoteArt('5-5-18/kites.webp'),
+  waterfall: remoteArt('5-5-18/waterfall.webp'),
+  signs: remoteArt('5-5-18/signs.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5518 = keyof typeof ART_5518;
 
 const ART_5519 = {
-  lunch: require('../../assets/lessons/5-5-19/lunch.webp'),
-  story: require('../../assets/lessons/5-5-19/story.webp'),
+  lunch: remoteArt('5-5-19/lunch.webp'),
+  story: remoteArt('5-5-19/story.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5519 = keyof typeof ART_5519;
 
 const ART_5525 = {
-  parents: require('../../assets/lessons/5-5-25/parents.webp'),
-  cricket: require('../../assets/lessons/5-5-25/cricket.webp'),
-  whose: require('../../assets/lessons/5-5-25/whose.webp'),
-  winners: require('../../assets/lessons/5-5-25/winners.webp'),
-  fever: require('../../assets/lessons/5-5-25/fever.webp'),
-  summer: require('../../assets/lessons/5-5-25/summer.webp'),
-  courier: require('../../assets/lessons/5-5-25/courier.webp'),
+  parents: remoteArt('5-5-25/parents.webp'),
+  cricket: remoteArt('5-5-25/cricket.webp'),
+  whose: remoteArt('5-5-25/whose.webp'),
+  winners: remoteArt('5-5-25/winners.webp'),
+  fever: remoteArt('5-5-25/fever.webp'),
+  summer: remoteArt('5-5-25/summer.webp'),
+  courier: remoteArt('5-5-25/courier.webp'),
 };
 type Art5525 = keyof typeof ART_5525;
 
 const ART_5524 = {
-  tone: require('../../assets/lessons/5-5-24/tone.webp'),
-  letter: require('../../assets/lessons/5-5-24/letter.webp'),
-  marks: require('../../assets/lessons/5-5-24/marks.webp'),
+  tone: remoteArt('5-5-24/tone.webp'),
+  letter: remoteArt('5-5-24/letter.webp'),
+  marks: remoteArt('5-5-24/marks.webp'),
 };
 type Art5524 = keyof typeof ART_5524;
 
 const ART_5523 = {
-  lost: require('../../assets/lessons/5-5-23/lost.webp'),
-  priya: require('../../assets/lessons/5-5-23/priya.webp'),
-  rained: require('../../assets/lessons/5-5-23/rained.webp'),
+  lost: remoteArt('5-5-23/lost.webp'),
+  priya: remoteArt('5-5-23/priya.webp'),
+  rained: remoteArt('5-5-23/rained.webp'),
 };
 type Art5523 = keyof typeof ART_5523;
 
 const ART_5522 = {
-  packed: require('../../assets/lessons/5-5-22/packed.webp'),
-  thanked: require('../../assets/lessons/5-5-22/thanked.webp'),
-  breakfast: require('../../assets/lessons/5-5-22/breakfast.webp'),
+  packed: remoteArt('5-5-22/packed.webp'),
+  thanked: remoteArt('5-5-22/thanked.webp'),
+  breakfast: remoteArt('5-5-22/breakfast.webp'),
 };
 type Art5522 = keyof typeof ART_5522;
 
 const ART_5521 = {
-  come: require('../../assets/lessons/5-5-21/come.webp'),
-  nani: require('../../assets/lessons/5-5-21/nani.webp'),
-  guard: require('../../assets/lessons/5-5-21/guard.webp'),
-  leela: require('../../assets/lessons/5-5-21/leela.webp'),
-  tired: require('../../assets/lessons/5-5-21/tired.webp'),
-  dev: require('../../assets/lessons/5-5-21/dev.webp'),
+  come: remoteArt('5-5-21/come.webp'),
+  nani: remoteArt('5-5-21/nani.webp'),
+  guard: remoteArt('5-5-21/guard.webp'),
+  leela: remoteArt('5-5-21/leela.webp'),
+  tired: remoteArt('5-5-21/tired.webp'),
+  dev: remoteArt('5-5-21/dev.webp'),
 };
 type Art5521 = keyof typeof ART_5521;
 
 const ART_5520 = {
-  late: require('../../assets/lessons/5-5-20/late.webp'),
-  bus: require('../../assets/lessons/5-5-20/bus.webp'),
-  chess: require('../../assets/lessons/5-5-20/chess.webp'),
-  trees: require('../../assets/lessons/5-5-20/trees.webp'),
+  late: remoteArt('5-5-20/late.webp'),
+  bus: remoteArt('5-5-20/bus.webp'),
+  chess: remoteArt('5-5-20/chess.webp'),
+  trees: remoteArt('5-5-20/trees.webp'),
 } satisfies Record<string, ImageSource>;
 type Art5520 = keyof typeof ART_5520;
 
@@ -5189,57 +5192,57 @@ export const LESSON_VISUALS: Record<string, LessonVisuals> = {
   '1-1-2': {
     pages: {
       PAGE001: { art: {
-          source: require('../../assets/lessons/1-1-2/thinking.webp'),
+          source: remoteArt('1-1-2/thinking.webp'),
           aspect: 640 / 224,
           label: 'A boy thinking about a school, a ball, a tree and a book',
         } },
       PAGE002: { art: {
-          source: require('../../assets/lessons/1-1-2/reading.webp'),
+          source: remoteArt('1-1-2/reading.webp'),
           aspect: 183 / 178,
           label: 'A girl happily reading a book',
         } },
       PAGE003: { art: {
-          source: require('../../assets/lessons/1-1-2/bookkid.webp'),
+          source: remoteArt('1-1-2/bookkid.webp'),
           aspect: 215 / 153,
           label: 'A boy laughing as he reads a book',
         } },
       PAGE004: { art: {
-          source: require('../../assets/lessons/1-1-2/nouns.webp'),
+          source: remoteArt('1-1-2/nouns.webp'),
           aspect: 650 / 150,
           label: 'A boy, a school, a football and a light bulb',
         } },
       PAGE005: { art: {
-          source: require('../../assets/lessons/1-1-2/pointer.webp'),
+          source: remoteArt('1-1-2/pointer.webp'),
           aspect: 158 / 143,
           label: 'A boy pointing up as he talks',
         } },
       PAGE006: { art: {
-          source: require('../../assets/lessons/1-1-2/verbs.webp'),
+          source: remoteArt('1-1-2/verbs.webp'),
           aspect: 660 / 195,
           label: 'A boy kicking a football and a girl daydreaming happily',
         } },
       PAGE007: { art: {
-          source: require('../../assets/lessons/1-1-2/apple.webp'),
+          source: remoteArt('1-1-2/apple.webp'),
           aspect: 210 / 160,
           label: 'A shiny red apple',
         } },
       PAGE008: { art: {
-          source: require('../../assets/lessons/1-1-2/runner.webp'),
+          source: remoteArt('1-1-2/runner.webp'),
           aspect: 245 / 205,
           label: 'A boy running fast',
         } },
       PAGE009: { art: {
-          source: require('../../assets/lessons/1-1-2/tablecat.webp'),
+          source: remoteArt('1-1-2/tablecat.webp'),
           aspect: 255 / 195,
           label: 'A cat sitting under a table',
         } },
       PAGE010: { art: {
-          source: require('../../assets/lessons/1-1-2/bulbgirl.webp'),
+          source: remoteArt('1-1-2/bulbgirl.webp'),
           aspect: 212 / 285,
           label: 'A girl with an idea, pointing up under a light bulb',
         } },
       PAGE016: { art: {
-          source: require('../../assets/lessons/1-1-2/cheer.webp'),
+          source: remoteArt('1-1-2/cheer.webp'),
           aspect: 233 / 320,
           label: 'A boy cheering, with a speech bubble saying Wow!',
         } },
@@ -5247,19 +5250,19 @@ export const LESSON_VISUALS: Record<string, LessonVisuals> = {
     comparisonArt: {
       BLOCK027: [
         {
-          source: require('../../assets/lessons/1-1-2/cups.webp'),
+          source: remoteArt('1-1-2/cups.webp'),
           aspect: 220 / 145,
           label: 'Two cups, one of tea and one of coffee',
         },
         {
-          source: require('../../assets/lessons/1-1-2/gift.webp'),
+          source: remoteArt('1-1-2/gift.webp'),
           aspect: 175 / 135,
           label: 'A wrapped gift box',
         },
       ],
     },
     resultArt: {
-          source: require('../../assets/lessons/1-1-2/cheer.webp'),
+          source: remoteArt('1-1-2/cheer.webp'),
           aspect: 233 / 320,
           label: 'A boy cheering, with a speech bubble saying Wow!',
         },
@@ -5307,11 +5310,11 @@ export const LESSON_VISUALS: Record<string, LessonVisuals> = {
       PAGE002: { art: art113('girlopen', 305 / 283, 'A girl reading a book with a big smile') },
       PAGE003: { art: art113('thinkboy', 295 / 315, 'A boy thinking, with a question mark in a thought bubble') },
       PAGE010: {
-        art: { source: require('../../assets/lessons/1-1-4/devices.webp'), aspect: 652 / 273, label: 'A laptop downloading a file next to a phone full of apps' },
+        art: { source: remoteArt('1-1-4/devices.webp'), aspect: 652 / 273, label: 'A laptop downloading a file next to a phone full of apps' },
       },
       PAGE011: {
         art: {
-          source: require('../../assets/lessons/1-1-4/wordblocks.webp'),
+          source: remoteArt('1-1-4/wordblocks.webp'),
           aspect: 288 / 366,
           label: 'A stack of word blocks: the, and, in, she',
         },
@@ -5380,7 +5383,7 @@ export const LESSON_VISUALS: Record<string, LessonVisuals> = {
       PAGE008: { art: art116('smallbrown', 657 / 219, 'A small dog and three brown birds on a branch') },
       PAGE009: { art: art116('friends', 564 / 318, 'A girl and a boy, friends, side by side') },
       PAGE010: {
-        art: { source: require('../../assets/lessons/1-1-4/wordblocks.webp'), aspect: 288 / 366, label: 'A stack of word blocks: the, and, in, she' },
+        art: { source: remoteArt('1-1-4/wordblocks.webp'), aspect: 288 / 366, label: 'A stack of word blocks: the, and, in, she' },
       },
       PAGE011: { art: art113('blocks', 852 / 392, 'A boy arranging word blocks while a little bird sings on a branch') },
       PAGE012: { art: art113('thinkboy', 295 / 315, 'A boy thinking, with a question mark in a thought bubble') },
@@ -5392,7 +5395,7 @@ export const LESSON_VISUALS: Record<string, LessonVisuals> = {
       PAGE020: { art: art116('cheerboy', 326 / 456, 'A boy cheering, with a tick in a speech bubble') },
     },
     exampleArt: {
-      BLOCK022: [null, { source: require('../../assets/lessons/1-1-2/cups.webp'), aspect: 220 / 145, label: 'Two cups, one of tea and one of coffee' }],
+      BLOCK022: [null, { source: remoteArt('1-1-2/cups.webp'), aspect: 220 / 145, label: 'Two cups, one of tea and one of coffee' }],
     },
     comparisonArt: {
       BLOCK037: [art115('lamp', 216 / 216, 'A desk lamp'), null],

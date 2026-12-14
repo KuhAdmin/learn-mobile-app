@@ -56,3 +56,6 @@ marketing/creatives/play-store/preview/
 # Explainer render leftovers (the two final MP4s are kept)
 marketing/creatives/explainer/out/*.raw.mp4
 marketing/creatives/explainer/out/stills/
+
+# Cloudflare R2 keys (never commit)
+cloudfare-r2-keys.md

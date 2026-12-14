@@ -1,4 +1,4 @@
-import { MaterialCommunityIcons } from '@expo/vector-icons';
+import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import { Image, type ImageSource } from 'expo-image';
 import { useId } from 'react';
 import { Platform, StyleSheet, View } from 'react-native';

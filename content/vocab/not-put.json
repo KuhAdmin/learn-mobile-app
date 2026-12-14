@@ -1,0 +1,38 @@
+{
+  "id": "not-put",
+  "order": 20,
+  "added": "2026-12-13",
+  "kind": "right_word",
+  "title": "Not ‘put’",
+  "subtitle": "Kitchen verbs that say exactly how",
+  "icon": "silverware-fork-knife",
+  "insteadOf": "put",
+  "items": [
+    {
+      "sentence": "I spread butter on the bread.",
+      "word": "spread",
+      "meaning": "cover a surface with a thin layer of something soft"
+    },
+    {
+      "sentence": "I pour juice into the glass.",
+      "word": "pour",
+      "meaning": "make a liquid flow out of a container"
+    },
+    {
+      "sentence": "I drizzle olive oil on the salad.",
+      "word": "drizzle",
+      "meaning": "let a thin stream or a few drops fall over something"
+    },
+    {
+      "sentence": "I squirt ketchup on my French fries.",
+      "word": "squirt",
+      "meaning": "squeeze out in a quick, thin jet"
+    },
+    {
+      "sentence": "I add salt to the soup.",
+      "word": "add",
+      "from": "I put salt in the soup.",
+      "meaning": "mix something in with something else"
+    }
+  ]
+}

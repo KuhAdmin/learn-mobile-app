@@ -1,4 +1,4 @@
-import { MaterialCommunityIcons } from '@expo/vector-icons';
+import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import { Image } from 'expo-image';
 import { router } from 'expo-router';
 import { useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from 'react';
@@ -20,6 +20,7 @@ import { OutlineButton, PrimaryButton } from '@/components/Buttons';
 import { STAGE_ART } from '@/components/learning-path/StageBanner';
 import type { TopicRef } from '@/learning-path/progression';
 import { grade } from '@/lessons/answers';
+import { LESSONS_AHEAD, prefetchArt, topicsFrom } from '@/lessons/art-prefetch';
 import { buildSteps, canStepBack, initialLessonFlow, lessonFlowReducer, lessonScore, nextCta } from '@/lessons/lesson-flow';
 import type { Lesson } from '@/lessons/model';
 import { randomSeed } from '@/lessons/option-order';
@@ -74,6 +75,9 @@ export function LessonPlayer({ lesson, topic }: LessonPlayerProps) {
     },
     [],
   );
+  // This lesson's pictures, then the next lessons' (from the CDN, kept on disk), so the learner never waits.
+  const topicId = topic.topic.id;
+  useEffect(() => prefetchArt(topicsFrom(topicId, LESSONS_AHEAD)), [topicId]);
   const back = () => (canStepBack(state) ? dispatch({ type: 'back' }) : exit());
 
   // Android back steps through the lesson before leaving it.

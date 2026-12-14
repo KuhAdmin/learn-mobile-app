@@ -17,6 +17,11 @@ export const STORAGE_KEYS = {
   onboarding: 'learn.onboarding.v1',
   progress: 'learn.progress.v1',
   devUnlock: 'learn.devUnlock.v2',
+  /** Last downloaded vocabulary index (`vocab-model.ts`). */
+  vocabIndex: 'learn.vocab.index.v1',
+  /** Vocabulary sets opened so far, kept for offline use. */
+  vocabSets: 'learn.vocab.sets.v1',
+  vocabProgress: 'learn.vocab.progress.v1',
 } as const;
 
 const store = (): Storage | undefined => {
