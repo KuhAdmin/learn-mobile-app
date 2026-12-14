@@ -1,0 +1,42 @@
+{
+  "id": "me-too-neither",
+  "order": 80,
+  "added": "2026-12-13",
+  "kind": "dialogue",
+  "title": "Me too or me neither?",
+  "subtitle": "Agreeing with someone",
+  "icon": "forum-outline",
+  "intro": "Agree with a positive sentence using me too. Agree with a negative sentence (don’t, can’t, isn’t…) using me neither.",
+  "items": [
+    {
+      "title": "On a podcast",
+      "lines": [
+        {
+          "speaker": "Host",
+          "text": "I don’t like spicy food."
+        },
+        {
+          "speaker": "Guest",
+          "text": "Me neither.",
+          "wrong": "Me too.",
+          "note": "The host’s sentence is negative (don’t like), so agree with me neither."
+        }
+      ]
+    },
+    {
+      "title": "Later in the show",
+      "lines": [
+        {
+          "speaker": "Host",
+          "text": "I love pasta."
+        },
+        {
+          "speaker": "Guest",
+          "text": "Me too.",
+          "wrong": "Me neither.",
+          "note": "The host’s sentence is positive, so agree with me too."
+        }
+      ]
+    }
+  ]
+}

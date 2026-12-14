@@ -1,0 +1,33 @@
+{
+  "id": "everyday-fixes",
+  "order": 70,
+  "added": "2026-12-13",
+  "kind": "upgrade",
+  "title": "Everyday fixes",
+  "subtitle": "Small changes that sound natural",
+  "icon": "auto-fix",
+  "fromLabel": "Common",
+  "toLabel": "Natural",
+  "items": [
+    {
+      "from": "I will call you after some time.",
+      "to": "I will call you later.",
+      "why": "Later is the natural way to say after some time."
+    },
+    {
+      "from": "We will meet tomorrow morning, no?",
+      "to": "Shall we meet tomorrow morning?",
+      "why": "Shall we…? is the natural way to suggest a plan."
+    },
+    {
+      "from": "I am having cold.",
+      "to": "I am feeling cold.",
+      "why": "For temperature, say I’m feeling cold or I’m cold. I have a cold means you’re ill."
+    },
+    {
+      "from": "The room needs to clean.",
+      "to": "The room needs cleaning.",
+      "why": "The room doesn’t clean anything: use needs + -ing (or needs to be cleaned)."
+    }
+  ]
+}

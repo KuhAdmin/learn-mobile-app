@@ -66,6 +66,20 @@ Schema 1.0 lessons (`1.1.1.EP001`) have no learning dimensions, only a final qui
    - A bubble or pill that only touches the scene's edge may be left out by stopping the rectangle short of it.
    - `art:cutout` refuses to write a notched picture, and `npm run art:cutout -- --check` lists any that exist (both use `notchIn` in `scripts/art-cutout.js`).
 
+## Vocabulary (Words tab)
+
+1. **Vocabulary sets are not in the app.** The Words tab downloads them from the CDN (same bucket as lesson art), so adding a set needs no app release.
+   - Sources: `content/vocab/<id>.json`, one set each. Pictures go in `content/vocab/art/<id>/` and follow the lesson-artwork rules.
+   - Never import vocabulary JSON in app code.
+2. **To add or change a set:** edit the JSON → `npm test` → `npm run vocab:publish -- --upload`.
+   - Sets and pictures upload first, then the index, so learners never see a half-published set. Phones pick up the index within 5 minutes.
+   - A published set file never changes: an edit publishes a new file (new hash), and the index points to it.
+3. **Kinds:** `right_word`, `upgrade`, `dialogue`, `scene` (`src/vocab/schema.ts`). A new kind, or a new field the app should show, needs an app release; older apps skip kinds they don't know.
+4. **`vocab-content.test.ts` must pass:** every set validates exactly as published (a misspelt field fails), and its Quick Check has unique questions.
+   - The Quick Check is built from the items (`src/vocab/quiz.ts`) unless the set has `questions`. Only build questions with a single right answer.
+   - The option-order rule applies: never write "all of the above", "option B" and the like.
+5. **Saved vocabulary state** (index, opened sets, scores) goes through `storage.ts` like all learner state (`src/state/vocab-model.ts`).
+
 ## Learner state
 
 - **Saved state goes through `src/state/storage.ts` only** (expo-sqlite `localStorage`). Never call storage from screens.

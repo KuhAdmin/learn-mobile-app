@@ -22,6 +22,8 @@ const TABS: { name: string; title: string; icon: IconName; activeIcon: IconName;
   { name: 'learn', title: 'Learn', icon: 'home-variant-outline', activeIcon: 'home-variant' },
   // Hidden: the list shows every lesson title, including lessons the learner hasn't unlocked yet.
   { name: 'topics', title: 'Topics', icon: 'layers-outline', activeIcon: 'layers', hidden: true },
+  // Vocabulary sets, downloaded from the CDN (`src/vocab`), so new sets need no app release.
+  { name: 'words', title: 'Words', icon: 'book-open-variant', activeIcon: 'book-open-page-variant' },
   { name: 'practice', title: 'Practice', icon: 'pencil-outline', activeIcon: 'pencil' },
   { name: 'profile', title: 'Profile', icon: 'account-outline', activeIcon: 'account' },
 ];

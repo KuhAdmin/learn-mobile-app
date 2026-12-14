@@ -1,0 +1,33 @@
+{
+  "id": "stronger-words",
+  "order": 60,
+  "added": "2026-12-13",
+  "kind": "upgrade",
+  "title": "Stronger words",
+  "subtitle": "One strong word instead of ‘very’ + a plain one",
+  "icon": "fire",
+  "fromLabel": "Common",
+  "toLabel": "Pro",
+  "items": [
+    {
+      "from": "I am very hungry.",
+      "to": "I am starving.",
+      "why": "Starving means extremely hungry."
+    },
+    {
+      "from": "I am very tired.",
+      "to": "I am exhausted.",
+      "why": "Exhausted means extremely tired."
+    },
+    {
+      "from": "It’s very hot.",
+      "to": "It’s scorching.",
+      "why": "Scorching means extremely hot (for weather)."
+    },
+    {
+      "from": "I am very thirsty.",
+      "to": "I am parched.",
+      "why": "Parched means extremely thirsty."
+    }
+  ]
+}

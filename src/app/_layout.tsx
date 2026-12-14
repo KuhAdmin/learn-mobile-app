@@ -15,6 +15,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { syncDailyReminder } from '@/notifications/reminder';
 import { OnboardingProvider, useOnboarding } from '@/state/onboarding-context';
 import { ProgressProvider } from '@/state/progress-context';
+import { VocabProvider } from '@/state/vocab-context';
 import { colors } from '@/theme/tokens';
 
 SplashScreen.preventAutoHideAsync();
@@ -65,23 +66,26 @@ export default function RootLayout() {
         <OnboardingProvider>
           <ReminderSync />
           <ProgressProvider>
-            <StatusBar style="dark" />
-            <Stack
-              screenOptions={{
-                headerShown: false,
-                // New screens enter from the right; Back exits to the right.
-                animation: 'slide_from_right',
-                gestureEnabled: true,
-                contentStyle: { backgroundColor: colors.bg },
-              }}
-            >
-              <Stack.Screen name="index" options={{ gestureEnabled: false }} />
-              <Stack.Screen name="intro" options={{ animation: 'fade' }} />
-              {/* Main app (Learn · Topics · Practice · Profile). No swipe back into onboarding. */}
-              <Stack.Screen name="(tabs)" options={{ gestureEnabled: false, animation: 'fade' }} />
-              <Stack.Screen name="lesson/[topicId]" />
-              <Stack.Screen name="practice/session" />
-            </Stack>
+            <VocabProvider>
+              <StatusBar style="dark" />
+              <Stack
+                screenOptions={{
+                  headerShown: false,
+                  // New screens enter from the right; Back exits to the right.
+                  animation: 'slide_from_right',
+                  gestureEnabled: true,
+                  contentStyle: { backgroundColor: colors.bg },
+                }}
+              >
+                <Stack.Screen name="index" options={{ gestureEnabled: false }} />
+                <Stack.Screen name="intro" options={{ animation: 'fade' }} />
+                {/* Main app (Learn · Words · Practice · Profile). No swipe back into onboarding. */}
+                <Stack.Screen name="(tabs)" options={{ gestureEnabled: false, animation: 'fade' }} />
+                <Stack.Screen name="lesson/[topicId]" />
+                <Stack.Screen name="practice/session" />
+                <Stack.Screen name="vocab/[setId]" />
+              </Stack>
+            </VocabProvider>
           </ProgressProvider>
         </OnboardingProvider>
       </SafeAreaProvider>

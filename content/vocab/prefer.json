@@ -1,0 +1,36 @@
+{
+  "id": "prefer",
+  "order": 100,
+  "added": "2026-12-13",
+  "kind": "upgrade",
+  "title": "I prefer or I’d prefer?",
+  "subtitle": "Saying what you like better",
+  "icon": "scale-balance",
+  "fromLabel": "Instead of",
+  "toLabel": "Say",
+  "quizPrompt": "Which is correct?",
+  "intro": "Use I prefer for what you generally like better: I prefer tea to coffee. Use I’d prefer (I would prefer) for a choice right now; it’s also more polite: I’d prefer to sit by the window.",
+  "items": [
+    {
+      "from": "I prefer tea than coffee.",
+      "to": "I prefer tea to coffee.",
+      "why": "After prefer, compare with to, not than."
+    },
+    {
+      "context": "Would you like to go out tonight?",
+      "from": "I prefer to stay home.",
+      "to": "I’d prefer to stay home.",
+      "why": "For a choice right now, use I’d prefer."
+    },
+    {
+      "from": "I would prefer staying in.",
+      "to": "I would prefer to stay in.",
+      "why": "I would prefer is followed by to + verb."
+    },
+    {
+      "from": "I prefer to walk than to drive.",
+      "to": "I prefer walking to driving.",
+      "why": "With two actions, use -ing forms: prefer walking to driving."
+    }
+  ]
+}

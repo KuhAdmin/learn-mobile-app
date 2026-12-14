@@ -51,6 +51,7 @@
     "lesson:overlap": "node scripts/lesson-overlap.js",
     "art:cutout": "node scripts/art-cutout.js",
     "art:publish": "node scripts/art-publish.js",
+    "vocab:publish": "node scripts/vocab-publish.js",
     "reels:check": "node scripts/reel-check.js",
     "reels:approve": "node scripts/reel-approve.js",
     "reels:render": "npm --prefix marketing/reels/studio run render --",

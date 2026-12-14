@@ -1,0 +1,37 @@
+{
+  "id": "not-moving",
+  "order": 10,
+  "added": "2026-12-13",
+  "kind": "right_word",
+  "title": "Not ‘moving’",
+  "subtitle": "Precise verbs for things that move",
+  "icon": "weather-windy",
+  "insteadOf": "moving",
+  "items": [
+    {
+      "sentence": "The flag is fluttering.",
+      "word": "fluttering",
+      "meaning": "moving quickly and lightly in the wind"
+    },
+    {
+      "sentence": "The clouds are drifting.",
+      "word": "drifting",
+      "meaning": "moving slowly, carried along by the wind"
+    },
+    {
+      "sentence": "The curtains are billowing.",
+      "word": "billowing",
+      "meaning": "swelling out as the wind fills them"
+    },
+    {
+      "sentence": "The balloons are floating.",
+      "word": "floating",
+      "meaning": "staying up in the air without falling"
+    },
+    {
+      "sentence": "The leaves are rustling.",
+      "word": "rustling",
+      "meaning": "moving with a soft, dry sound"
+    }
+  ]
+}

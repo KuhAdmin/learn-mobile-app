@@ -88,6 +88,15 @@ npm run art:publish -- --check     # is art-manifest.ts up to date?
 
 Keys stay in rclone's config, never in this repo.
 
+## Vocabulary on the CDN (Words tab)
+
+Word sets are downloaded by the app, not bundled, so a new set goes live without a store release.
+
+- **Sources:** `content/vocab/<id>.json` (one set each; pictures in `content/vocab/art/<id>/`).
+- **Publish:** `npm run vocab:publish` checks every set with the app's own validators and builds `dist/vocab/`; add `-- --upload` to put it live. Sets and pictures are uploaded first, then `vocab/index.v1.json` (cached 5 minutes).
+- **In the app:** the Words tab shows the last saved list at once and checks for a newer one in the background. A set is saved on the phone the first time it's opened (the next one is fetched too), and then works offline.
+- **Web:** the browser build needs a CORS rule on the bucket (allow `GET` from the dev-server origin) to read the JSON. Android and iOS don't.
+
 ## Layout
 
 ```

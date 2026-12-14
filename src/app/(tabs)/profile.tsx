@@ -11,12 +11,14 @@ import { Screen } from '@/components/Screen';
 import { chapterNumber, currentTopicId, findTopic, overallProgress } from '@/learning-path/progression';
 import { useOnboarding } from '@/state/onboarding-context';
 import { useProgress } from '@/state/progress-context';
+import { useVocab } from '@/state/vocab-context';
 import { borderWidth, colors, fonts, radii, space } from '@/theme/tokens';
 
 /** Profile tab: the learner's progress, the daily reminder, and resetting progress. */
 export default function ProfileScreen() {
   const { state, dispatch } = useOnboarding();
   const { completed, statuses, resetProgress, devUnlock, setDevUnlock } = useProgress();
+  const { resetVocab } = useVocab();
   const name = state.name.trim();
   const { done, total, fraction } = overallProgress(completed);
   const currentId = currentTopicId(statuses);
@@ -57,9 +59,16 @@ export default function ProfileScreen() {
           label="Reset learning progress"
           icon="progress-close"
           onPress={() =>
-            Alert.alert('Reset progress?', 'This clears every completed lesson.', [
+            Alert.alert('Reset progress?', 'This clears every completed lesson and your word-set scores.', [
               { text: 'Cancel', style: 'cancel' },
-              { text: 'Reset', style: 'destructive', onPress: resetProgress },
+              {
+                text: 'Reset',
+                style: 'destructive',
+                onPress: () => {
+                  resetProgress();
+                  resetVocab();
+                },
+              },
             ])
           }
         />
@@ -73,6 +82,7 @@ export default function ProfileScreen() {
               onPress={() => {
                 dispatch({ type: 'reset' });
                 resetProgress();
+                resetVocab();
                 router.replace('/intro');
               }}
             />

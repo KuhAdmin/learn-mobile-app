@@ -1,0 +1,32 @@
+{
+  "id": "short-answers",
+  "order": 30,
+  "added": "2026-12-13",
+  "kind": "upgrade",
+  "title": "Short answers",
+  "subtitle": "Answer with the question’s first word",
+  "icon": "comment-question-outline",
+  "fromLabel": "Not",
+  "toLabel": "Say",
+  "intro": "Reply with the helping word the question starts with. Do you…? → Yes, I do. Are you…? → Yes, I am. Can you…? → Yes, I can.",
+  "items": [
+    {
+      "context": "Do you have your passport?",
+      "from": "Yes, I have.",
+      "to": "Yes, I do.",
+      "why": "The question starts with do, so the short answer uses do."
+    },
+    {
+      "context": "Are you ready to fly?",
+      "from": "Yes, I do.",
+      "to": "Yes, I am.",
+      "why": "Are you…? is answered with am."
+    },
+    {
+      "context": "Can you wait?",
+      "from": "Yes, I will.",
+      "to": "Yes, I can.",
+      "why": "Can you…? is answered with can."
+    }
+  ]
+}
