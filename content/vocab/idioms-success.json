@@ -1,0 +1,197 @@
+{
+  "id": "idioms-success",
+  "order": 430,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-work",
+  "title": "Idioms: success and failure",
+  "subtitle": "IELTS Speaking: results",
+  "icon": "trophy-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "hit the jackpot",
+      "context": "Have you ever been very lucky?",
+      "from": "Yes, I found a great flat at a low price.",
+      "to": "Yes, I hit the jackpot with my flat.",
+      "why": "Hit the jackpot means have great luck or success."
+    },
+    {
+      "term": "go pear-shaped",
+      "context": "Did your birthday party go well?",
+      "from": "No, it went badly wrong when the power went off.",
+      "to": "No, it went pear-shaped when the power went off.",
+      "why": "Go pear-shaped means go badly wrong."
+    },
+    {
+      "term": "a feather in your cap",
+      "context": "What’s an achievement you’re proud of?",
+      "from": "Winning the debate prize; I’m proud of it.",
+      "to": "Winning the debate prize was a feather in my cap.",
+      "why": "A feather in your cap means an achievement to be proud of."
+    },
+    {
+      "term": "close but no cigar",
+      "context": "Did you win the competition?",
+      "from": "No, I came second; I nearly won.",
+      "to": "No, I came second; close but no cigar.",
+      "why": "Close but no cigar means nearly successful."
+    },
+    {
+      "term": "a flash in the pan",
+      "context": "Will this new app stay popular?",
+      "from": "I doubt it; it’ll be popular only for a short time.",
+      "to": "I doubt it; it’s a flash in the pan.",
+      "why": "A flash in the pan means a success that doesn’t last."
+    },
+    {
+      "term": "turn the corner",
+      "context": "How is your city’s economy doing?",
+      "from": "It was bad, but now it’s starting to get better.",
+      "to": "It was bad, but it has turned the corner.",
+      "why": "Turn the corner means start to get better."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-success:1",
+      "type": "multiple_choice",
+      "prompt": "What does “hit the jackpot” mean?",
+      "explanation": "Hit the jackpot means have great luck or success.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have great luck or success"
+        },
+        {
+          "id": "b",
+          "text": "go badly wrong"
+        },
+        {
+          "id": "c",
+          "text": "an achievement to be proud of"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-success:2",
+      "type": "multiple_choice",
+      "prompt": "What does “go pear-shaped” mean?",
+      "explanation": "Go pear-shaped means go badly wrong.",
+      "options": [
+        {
+          "id": "a",
+          "text": "go badly wrong"
+        },
+        {
+          "id": "b",
+          "text": "an achievement to be proud of"
+        },
+        {
+          "id": "c",
+          "text": "nearly successful"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-success:3",
+      "type": "multiple_choice",
+      "prompt": "What does “a feather in your cap” mean?",
+      "explanation": "A feather in your cap means an achievement to be proud of.",
+      "options": [
+        {
+          "id": "a",
+          "text": "an achievement to be proud of"
+        },
+        {
+          "id": "b",
+          "text": "nearly successful"
+        },
+        {
+          "id": "c",
+          "text": "a success that doesn’t last"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-success:4",
+      "type": "multiple_choice",
+      "prompt": "What does “close but no cigar” mean?",
+      "explanation": "Close but no cigar means nearly successful.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nearly successful"
+        },
+        {
+          "id": "b",
+          "text": "a success that doesn’t last"
+        },
+        {
+          "id": "c",
+          "text": "start to get better"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-success:5",
+      "type": "multiple_choice",
+      "prompt": "What does “a flash in the pan” mean?",
+      "explanation": "A flash in the pan means a success that doesn’t last.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a success that doesn’t last"
+        },
+        {
+          "id": "b",
+          "text": "start to get better"
+        },
+        {
+          "id": "c",
+          "text": "have great luck or success"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-success:6",
+      "type": "multiple_choice",
+      "prompt": "What does “turn the corner” mean?",
+      "explanation": "Turn the corner means start to get better.",
+      "options": [
+        {
+          "id": "a",
+          "text": "start to get better"
+        },
+        {
+          "id": "b",
+          "text": "have great luck or success"
+        },
+        {
+          "id": "c",
+          "text": "go badly wrong"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

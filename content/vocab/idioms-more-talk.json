@@ -1,0 +1,197 @@
+{
+  "id": "idioms-more-talk",
+  "order": 360,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-talk",
+  "title": "Idioms: more for conversation",
+  "subtitle": "IELTS Speaking: reactions and opinions",
+  "icon": "chat-plus-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "spill the beans",
+      "context": "Can you keep a secret?",
+      "from": "Yes, I never tell people’s secrets.",
+      "to": "Yes, I never spill the beans.",
+      "why": "Spill the beans means tell a secret."
+    },
+    {
+      "term": "barking up the wrong tree",
+      "context": "Have you ever blamed the wrong person?",
+      "from": "Yes, I blamed my brother, but I was looking in the wrong place.",
+      "to": "Yes, I blamed my brother, but I was barking up the wrong tree.",
+      "why": "Barking up the wrong tree means looking for the answer in the wrong place."
+    },
+    {
+      "term": "burn your bridges",
+      "context": "How should you leave a job?",
+      "from": "Politely; never ruin a relationship you might need later.",
+      "to": "Politely; never burn your bridges.",
+      "why": "Burn your bridges means ruin a relationship for good."
+    },
+    {
+      "term": "give someone the benefit of the doubt",
+      "context": "What do you do when a friend is late?",
+      "from": "I believe their excuse, even if I’m not sure.",
+      "to": "I give them the benefit of the doubt.",
+      "why": "Give someone the benefit of the doubt means believe someone even if you’re not sure."
+    },
+    {
+      "term": "when pigs fly",
+      "context": "Will your brother ever tidy his room?",
+      "from": "That will never happen!",
+      "to": "When pigs fly!",
+      "why": "When pigs fly means never."
+    },
+    {
+      "term": "your guess is as good as mine",
+      "context": "When will the new train line open?",
+      "from": "I don’t know any more than you do.",
+      "to": "Your guess is as good as mine.",
+      "why": "Your guess is as good as mine means I don’t know either."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-more-talk:1",
+      "type": "multiple_choice",
+      "prompt": "What does “spill the beans” mean?",
+      "explanation": "Spill the beans means tell a secret.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tell a secret"
+        },
+        {
+          "id": "b",
+          "text": "looking for the answer in the wrong place"
+        },
+        {
+          "id": "c",
+          "text": "ruin a relationship for good"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-talk:2",
+      "type": "multiple_choice",
+      "prompt": "What does “barking up the wrong tree” mean?",
+      "explanation": "Barking up the wrong tree means looking for the answer in the wrong place.",
+      "options": [
+        {
+          "id": "a",
+          "text": "looking for the answer in the wrong place"
+        },
+        {
+          "id": "b",
+          "text": "ruin a relationship for good"
+        },
+        {
+          "id": "c",
+          "text": "believe someone even if you’re not sure"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-talk:3",
+      "type": "multiple_choice",
+      "prompt": "What does “burn your bridges” mean?",
+      "explanation": "Burn your bridges means ruin a relationship for good.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ruin a relationship for good"
+        },
+        {
+          "id": "b",
+          "text": "believe someone even if you’re not sure"
+        },
+        {
+          "id": "c",
+          "text": "never"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-talk:4",
+      "type": "multiple_choice",
+      "prompt": "What does “give someone the benefit of the doubt” mean?",
+      "explanation": "Give someone the benefit of the doubt means believe someone even if you’re not sure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "believe someone even if you’re not sure"
+        },
+        {
+          "id": "b",
+          "text": "never"
+        },
+        {
+          "id": "c",
+          "text": "I don’t know either"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-talk:5",
+      "type": "multiple_choice",
+      "prompt": "What does “when pigs fly” mean?",
+      "explanation": "When pigs fly means never.",
+      "options": [
+        {
+          "id": "a",
+          "text": "never"
+        },
+        {
+          "id": "b",
+          "text": "I don’t know either"
+        },
+        {
+          "id": "c",
+          "text": "tell a secret"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-talk:6",
+      "type": "multiple_choice",
+      "prompt": "What does “your guess is as good as mine” mean?",
+      "explanation": "Your guess is as good as mine means I don’t know either.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I don’t know either"
+        },
+        {
+          "id": "b",
+          "text": "tell a secret"
+        },
+        {
+          "id": "c",
+          "text": "looking for the answer in the wrong place"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

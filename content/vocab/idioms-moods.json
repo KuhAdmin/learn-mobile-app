@@ -1,0 +1,197 @@
+{
+  "id": "idioms-moods",
+  "order": 380,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-people",
+  "title": "Idioms: moods",
+  "subtitle": "IELTS Speaking: how you feel",
+  "icon": "emoticon-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "fly off the handle",
+      "context": "How do you react when you’re stuck in traffic?",
+      "from": "I try not to get suddenly angry.",
+      "to": "I try not to fly off the handle.",
+      "why": "Fly off the handle means suddenly become very angry."
+    },
+    {
+      "term": "in high spirits",
+      "context": "How did you feel on your last day of school?",
+      "from": "Everyone was very cheerful.",
+      "to": "Everyone was in high spirits.",
+      "why": "In high spirits means very cheerful."
+    },
+    {
+      "term": "green with envy",
+      "context": "How did your friends react to your new phone?",
+      "from": "They were very jealous.",
+      "to": "They were green with envy.",
+      "why": "Green with envy means very jealous."
+    },
+    {
+      "term": "blow off steam",
+      "context": "What do you do after a stressful day?",
+      "from": "I go for a run to get rid of my stress.",
+      "to": "I go for a run to blow off steam.",
+      "why": "Blow off steam means get rid of anger or stress."
+    },
+    {
+      "term": "as cool as a cucumber",
+      "context": "Do you get nervous in exams?",
+      "from": "No, I stay very calm.",
+      "to": "No, I stay as cool as a cucumber.",
+      "why": "As cool as a cucumber means very calm."
+    },
+    {
+      "term": "at your wits’ end",
+      "context": "Have you ever had a problem you couldn’t solve?",
+      "from": "Yes, my laptop kept crashing and I didn’t know what to do.",
+      "to": "Yes, my laptop kept crashing and I was at my wits’ end.",
+      "why": "At your wits’ end means so worried you don’t know what to do."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-moods:1",
+      "type": "multiple_choice",
+      "prompt": "What does “fly off the handle” mean?",
+      "explanation": "Fly off the handle means suddenly become very angry.",
+      "options": [
+        {
+          "id": "a",
+          "text": "suddenly become very angry"
+        },
+        {
+          "id": "b",
+          "text": "very cheerful"
+        },
+        {
+          "id": "c",
+          "text": "very jealous"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-moods:2",
+      "type": "multiple_choice",
+      "prompt": "What does “in high spirits” mean?",
+      "explanation": "In high spirits means very cheerful.",
+      "options": [
+        {
+          "id": "a",
+          "text": "very cheerful"
+        },
+        {
+          "id": "b",
+          "text": "very jealous"
+        },
+        {
+          "id": "c",
+          "text": "get rid of anger or stress"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-moods:3",
+      "type": "multiple_choice",
+      "prompt": "What does “green with envy” mean?",
+      "explanation": "Green with envy means very jealous.",
+      "options": [
+        {
+          "id": "a",
+          "text": "very jealous"
+        },
+        {
+          "id": "b",
+          "text": "get rid of anger or stress"
+        },
+        {
+          "id": "c",
+          "text": "very calm"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-moods:4",
+      "type": "multiple_choice",
+      "prompt": "What does “blow off steam” mean?",
+      "explanation": "Blow off steam means get rid of anger or stress.",
+      "options": [
+        {
+          "id": "a",
+          "text": "get rid of anger or stress"
+        },
+        {
+          "id": "b",
+          "text": "very calm"
+        },
+        {
+          "id": "c",
+          "text": "so worried you don’t know what to do"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-moods:5",
+      "type": "multiple_choice",
+      "prompt": "What does “as cool as a cucumber” mean?",
+      "explanation": "As cool as a cucumber means very calm.",
+      "options": [
+        {
+          "id": "a",
+          "text": "very calm"
+        },
+        {
+          "id": "b",
+          "text": "so worried you don’t know what to do"
+        },
+        {
+          "id": "c",
+          "text": "suddenly become very angry"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-moods:6",
+      "type": "multiple_choice",
+      "prompt": "What does “at your wits’ end” mean?",
+      "explanation": "At your wits’ end means so worried you don’t know what to do.",
+      "options": [
+        {
+          "id": "a",
+          "text": "so worried you don’t know what to do"
+        },
+        {
+          "id": "b",
+          "text": "suddenly become very angry"
+        },
+        {
+          "id": "c",
+          "text": "very cheerful"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

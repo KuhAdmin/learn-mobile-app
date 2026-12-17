@@ -1,0 +1,161 @@
+{
+  "id": "sound-natural-right-now",
+  "order": 200,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "say-it-better",
+  "title": "Sound natural: right now",
+  "subtitle": "Say what you’re doing and how you feel",
+  "icon": "emoticon-neutral-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Natural",
+  "items": [
+    {
+      "term": "I’m hydrating",
+      "from": "I’m drinking water.",
+      "to": "I’m hydrating.",
+      "why": "Hydrating means drinking water so your body stays healthy."
+    },
+    {
+      "term": "assist",
+      "from": "I’m helping the head chef today.",
+      "to": "I’m assisting the head chef today.",
+      "why": "Assist is the work word for helping someone do their job."
+    },
+    {
+      "term": "stop right there",
+      "from": "That’s enough.",
+      "to": "Stop right there.",
+      "why": "Stop right there tells someone to stop talking or doing something at once."
+    },
+    {
+      "term": "feeling a bit off",
+      "from": "I don’t feel quite right today.",
+      "to": "I’m feeling a bit off today.",
+      "why": "Feeling a bit off means not quite well or not quite yourself."
+    },
+    {
+      "term": "be real with me",
+      "from": "Be honest with me.",
+      "to": "Be real with me.",
+      "why": "Be real with me is a casual way to ask someone to tell you the truth."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sound-natural-right-now:1",
+      "type": "multiple_choice",
+      "prompt": "What does “I’m hydrating” mean?",
+      "explanation": "Hydrating means drinking water so your body stays healthy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "drinking water to stay healthy"
+        },
+        {
+          "id": "b",
+          "text": "helping someone with their work"
+        },
+        {
+          "id": "c",
+          "text": "stop at once"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-right-now:2",
+      "type": "multiple_choice",
+      "prompt": "What does “assist” mean?",
+      "explanation": "Assist is the work word for helping someone do their job.",
+      "options": [
+        {
+          "id": "a",
+          "text": "helping someone with their work"
+        },
+        {
+          "id": "b",
+          "text": "stop at once"
+        },
+        {
+          "id": "c",
+          "text": "not quite well"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-right-now:3",
+      "type": "multiple_choice",
+      "prompt": "What does “stop right there” mean?",
+      "explanation": "Stop right there tells someone to stop talking or doing something at once.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stop at once"
+        },
+        {
+          "id": "b",
+          "text": "not quite well"
+        },
+        {
+          "id": "c",
+          "text": "tell me the truth"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-right-now:4",
+      "type": "multiple_choice",
+      "prompt": "What does “feeling a bit off” mean?",
+      "explanation": "Feeling a bit off means not quite well or not quite yourself.",
+      "options": [
+        {
+          "id": "a",
+          "text": "not quite well"
+        },
+        {
+          "id": "b",
+          "text": "tell me the truth"
+        },
+        {
+          "id": "c",
+          "text": "drinking water to stay healthy"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-right-now:5",
+      "type": "multiple_choice",
+      "prompt": "What does “be real with me” mean?",
+      "explanation": "Be real with me is a casual way to ask someone to tell you the truth.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tell me the truth"
+        },
+        {
+          "id": "b",
+          "text": "drinking water to stay healthy"
+        },
+        {
+          "id": "c",
+          "text": "helping someone with their work"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

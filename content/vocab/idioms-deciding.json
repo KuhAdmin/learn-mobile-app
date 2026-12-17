@@ -1,0 +1,197 @@
+{
+  "id": "idioms-deciding",
+  "order": 450,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-problems",
+  "title": "Idioms: deciding",
+  "subtitle": "IELTS Speaking: plans and choices",
+  "icon": "help-circle-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "sit on the fence",
+      "context": "Should cities ban cars?",
+      "from": "I can’t choose a side on that.",
+      "to": "I’m sitting on the fence on that one.",
+      "why": "Sit on the fence means not choose a side."
+    },
+    {
+      "term": "play it by ear",
+      "context": "What are your plans for the weekend?",
+      "from": "I haven’t planned; I’ll decide as I go.",
+      "to": "I haven’t planned; I’ll play it by ear.",
+      "why": "Play it by ear means decide as you go."
+    },
+    {
+      "term": "take a rain check",
+      "context": "Can you come to the cinema tonight?",
+      "from": "Not tonight, but can we go another time?",
+      "to": "Not tonight; can I take a rain check?",
+      "why": "Take a rain check means say no now but agree to do it later."
+    },
+    {
+      "term": "be in two minds",
+      "context": "Will you study abroad?",
+      "from": "I can’t decide yet.",
+      "to": "I’m in two minds about it.",
+      "why": "Be in two minds means be unable to decide."
+    },
+    {
+      "term": "cross that bridge when you come to it",
+      "context": "What if you don’t find a job after university?",
+      "from": "I’ll deal with that problem when it happens.",
+      "to": "I’ll cross that bridge when I come to it.",
+      "why": "Cross that bridge when you come to it means deal with a problem when it happens."
+    },
+    {
+      "term": "jump the gun",
+      "context": "Have you bought your graduation outfit yet?",
+      "from": "Yes, but I acted too soon; the date changed.",
+      "to": "Yes, but I jumped the gun; the date changed.",
+      "why": "Jump the gun means act too soon."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-deciding:1",
+      "type": "multiple_choice",
+      "prompt": "What does “sit on the fence” mean?",
+      "explanation": "Sit on the fence means not choose a side.",
+      "options": [
+        {
+          "id": "a",
+          "text": "not choose a side"
+        },
+        {
+          "id": "b",
+          "text": "decide as you go"
+        },
+        {
+          "id": "c",
+          "text": "say no now but agree to do it later"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-deciding:2",
+      "type": "multiple_choice",
+      "prompt": "What does “play it by ear” mean?",
+      "explanation": "Play it by ear means decide as you go.",
+      "options": [
+        {
+          "id": "a",
+          "text": "decide as you go"
+        },
+        {
+          "id": "b",
+          "text": "say no now but agree to do it later"
+        },
+        {
+          "id": "c",
+          "text": "be unable to decide"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-deciding:3",
+      "type": "multiple_choice",
+      "prompt": "What does “take a rain check” mean?",
+      "explanation": "Take a rain check means say no now but agree to do it later.",
+      "options": [
+        {
+          "id": "a",
+          "text": "say no now but agree to do it later"
+        },
+        {
+          "id": "b",
+          "text": "be unable to decide"
+        },
+        {
+          "id": "c",
+          "text": "deal with a problem when it happens"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-deciding:4",
+      "type": "multiple_choice",
+      "prompt": "What does “be in two minds” mean?",
+      "explanation": "Be in two minds means be unable to decide.",
+      "options": [
+        {
+          "id": "a",
+          "text": "be unable to decide"
+        },
+        {
+          "id": "b",
+          "text": "deal with a problem when it happens"
+        },
+        {
+          "id": "c",
+          "text": "act too soon"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-deciding:5",
+      "type": "multiple_choice",
+      "prompt": "What does “cross that bridge when you come to it” mean?",
+      "explanation": "Cross that bridge when you come to it means deal with a problem when it happens.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deal with a problem when it happens"
+        },
+        {
+          "id": "b",
+          "text": "act too soon"
+        },
+        {
+          "id": "c",
+          "text": "not choose a side"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-deciding:6",
+      "type": "multiple_choice",
+      "prompt": "What does “jump the gun” mean?",
+      "explanation": "Jump the gun means act too soon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "act too soon"
+        },
+        {
+          "id": "b",
+          "text": "not choose a side"
+        },
+        {
+          "id": "c",
+          "text": "decide as you go"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

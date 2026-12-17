@@ -1,0 +1,197 @@
+{
+  "id": "idioms-sayings",
+  "order": 340,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-life",
+  "title": "Idioms: sayings",
+  "subtitle": "IELTS Speaking: opinions and lessons",
+  "icon": "head-lightbulb-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "actions speak louder than words",
+      "context": "Is it important to keep promises?",
+      "from": "Yes; what you do matters more than what you say.",
+      "to": "Yes; actions speak louder than words.",
+      "why": "Actions speak louder than words means what you do matters more than what you say."
+    },
+    {
+      "term": "every cloud has a silver lining",
+      "context": "Has something bad ever turned out well for you?",
+      "from": "Yes, I lost my job but found a better one. Something good comes from most bad things.",
+      "to": "Yes, I lost my job but found a better one. Every cloud has a silver lining.",
+      "why": "Every cloud has a silver lining means something good comes from most bad situations."
+    },
+    {
+      "term": "don’t cry over spilled milk",
+      "context": "How do you deal with mistakes?",
+      "from": "I try not to get upset about things I can’t change.",
+      "to": "I try not to cry over spilled milk.",
+      "why": "Don’t cry over spilled milk means don’t get upset about what you can’t change."
+    },
+    {
+      "term": "you can’t judge a book by its cover",
+      "context": "Are first impressions important?",
+      "from": "Not always; you can’t know someone from their looks.",
+      "to": "Not always; you can’t judge a book by its cover.",
+      "why": "You can’t judge a book by its cover means don’t judge by appearance."
+    },
+    {
+      "term": "a dime a dozen",
+      "context": "Are there many coffee shops where you live?",
+      "from": "Yes, they’re very common; there’s one on every street.",
+      "to": "Yes, they’re a dime a dozen.",
+      "why": "A dime a dozen means very common."
+    },
+    {
+      "term": "let sleeping dogs lie",
+      "context": "Do you bring up old arguments?",
+      "from": "No, I prefer not to talk about old problems.",
+      "to": "No, I prefer to let sleeping dogs lie.",
+      "why": "Let sleeping dogs lie means don’t bring up an old problem."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-sayings:1",
+      "type": "multiple_choice",
+      "prompt": "What does “actions speak louder than words” mean?",
+      "explanation": "Actions speak louder than words means what you do matters more than what you say.",
+      "options": [
+        {
+          "id": "a",
+          "text": "what you do matters more than what you say"
+        },
+        {
+          "id": "b",
+          "text": "something good comes from most bad situations"
+        },
+        {
+          "id": "c",
+          "text": "don’t get upset about what you can’t change"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-sayings:2",
+      "type": "multiple_choice",
+      "prompt": "What does “every cloud has a silver lining” mean?",
+      "explanation": "Every cloud has a silver lining means something good comes from most bad situations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "something good comes from most bad situations"
+        },
+        {
+          "id": "b",
+          "text": "don’t get upset about what you can’t change"
+        },
+        {
+          "id": "c",
+          "text": "don’t judge by appearance"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-sayings:3",
+      "type": "multiple_choice",
+      "prompt": "What does “don’t cry over spilled milk” mean?",
+      "explanation": "Don’t cry over spilled milk means don’t get upset about what you can’t change.",
+      "options": [
+        {
+          "id": "a",
+          "text": "don’t get upset about what you can’t change"
+        },
+        {
+          "id": "b",
+          "text": "don’t judge by appearance"
+        },
+        {
+          "id": "c",
+          "text": "very common"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-sayings:4",
+      "type": "multiple_choice",
+      "prompt": "What does “you can’t judge a book by its cover” mean?",
+      "explanation": "You can’t judge a book by its cover means don’t judge by appearance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "don’t judge by appearance"
+        },
+        {
+          "id": "b",
+          "text": "very common"
+        },
+        {
+          "id": "c",
+          "text": "don’t bring up an old problem"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-sayings:5",
+      "type": "multiple_choice",
+      "prompt": "What does “a dime a dozen” mean?",
+      "explanation": "A dime a dozen means very common.",
+      "options": [
+        {
+          "id": "a",
+          "text": "very common"
+        },
+        {
+          "id": "b",
+          "text": "don’t bring up an old problem"
+        },
+        {
+          "id": "c",
+          "text": "what you do matters more than what you say"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-sayings:6",
+      "type": "multiple_choice",
+      "prompt": "What does “let sleeping dogs lie” mean?",
+      "explanation": "Let sleeping dogs lie means don’t bring up an old problem.",
+      "options": [
+        {
+          "id": "a",
+          "text": "don’t bring up an old problem"
+        },
+        {
+          "id": "b",
+          "text": "what you do matters more than what you say"
+        },
+        {
+          "id": "c",
+          "text": "something good comes from most bad situations"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

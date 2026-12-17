@@ -1,0 +1,197 @@
+{
+  "id": "idioms-more-time",
+  "order": 510,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-life",
+  "title": "Idioms: more about time",
+  "subtitle": "IELTS Speaking: when and how long",
+  "icon": "timer-sand",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "at the eleventh hour",
+      "context": "Do you finish your work early?",
+      "from": "No, I usually finish at the last moment.",
+      "to": "No, I usually finish at the eleventh hour.",
+      "why": "At the eleventh hour means at the last moment."
+    },
+    {
+      "term": "in a heartbeat",
+      "context": "Would you move abroad?",
+      "from": "Yes, immediately, without thinking twice.",
+      "to": "Yes, in a heartbeat.",
+      "why": "In a heartbeat means immediately, without hesitating."
+    },
+    {
+      "term": "in the long run",
+      "context": "Is learning English worth it?",
+      "from": "Yes, it helps you over a long time.",
+      "to": "Yes, it helps you in the long run.",
+      "why": "In the long run means over a long period of time."
+    },
+    {
+      "term": "down to the wire",
+      "context": "Was the football match exciting?",
+      "from": "Yes, it wasn’t decided until the very end.",
+      "to": "Yes, it went down to the wire.",
+      "why": "Down to the wire means until the very end."
+    },
+    {
+      "term": "on the back burner",
+      "context": "Are you still learning the piano?",
+      "from": "No, I’ve put it aside for later.",
+      "to": "No, I’ve put it on the back burner.",
+      "why": "On the back burner means put aside until later."
+    },
+    {
+      "term": "come rain or shine",
+      "context": "Do you exercise every day?",
+      "from": "Yes, I run every morning whatever the weather.",
+      "to": "Yes, I run every morning, come rain or shine.",
+      "why": "Come rain or shine means whatever happens."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-more-time:1",
+      "type": "multiple_choice",
+      "prompt": "What does “at the eleventh hour” mean?",
+      "explanation": "At the eleventh hour means at the last moment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "at the last moment"
+        },
+        {
+          "id": "b",
+          "text": "immediately, without hesitating"
+        },
+        {
+          "id": "c",
+          "text": "over a long period of time"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-time:2",
+      "type": "multiple_choice",
+      "prompt": "What does “in a heartbeat” mean?",
+      "explanation": "In a heartbeat means immediately, without hesitating.",
+      "options": [
+        {
+          "id": "a",
+          "text": "immediately, without hesitating"
+        },
+        {
+          "id": "b",
+          "text": "over a long period of time"
+        },
+        {
+          "id": "c",
+          "text": "until the very end"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-time:3",
+      "type": "multiple_choice",
+      "prompt": "What does “in the long run” mean?",
+      "explanation": "In the long run means over a long period of time.",
+      "options": [
+        {
+          "id": "a",
+          "text": "over a long period of time"
+        },
+        {
+          "id": "b",
+          "text": "until the very end"
+        },
+        {
+          "id": "c",
+          "text": "put aside until later"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-time:4",
+      "type": "multiple_choice",
+      "prompt": "What does “down to the wire” mean?",
+      "explanation": "Down to the wire means until the very end.",
+      "options": [
+        {
+          "id": "a",
+          "text": "until the very end"
+        },
+        {
+          "id": "b",
+          "text": "put aside until later"
+        },
+        {
+          "id": "c",
+          "text": "whatever happens"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-time:5",
+      "type": "multiple_choice",
+      "prompt": "What does “on the back burner” mean?",
+      "explanation": "On the back burner means put aside until later.",
+      "options": [
+        {
+          "id": "a",
+          "text": "put aside until later"
+        },
+        {
+          "id": "b",
+          "text": "whatever happens"
+        },
+        {
+          "id": "c",
+          "text": "at the last moment"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-time:6",
+      "type": "multiple_choice",
+      "prompt": "What does “come rain or shine” mean?",
+      "explanation": "Come rain or shine means whatever happens.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whatever happens"
+        },
+        {
+          "id": "b",
+          "text": "at the last moment"
+        },
+        {
+          "id": "c",
+          "text": "immediately, without hesitating"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

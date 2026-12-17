@@ -1,0 +1,197 @@
+{
+  "id": "idioms-people",
+  "order": 330,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-people",
+  "title": "Idioms: people",
+  "subtitle": "IELTS Speaking: family and friends",
+  "icon": "account-heart-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "the apple of my eye",
+      "context": "Who are you closest to in your family?",
+      "from": "My little brother; I love him more than anyone.",
+      "to": "My little brother; he’s the apple of my eye.",
+      "why": "The apple of my eye means the person you love most."
+    },
+    {
+      "term": "keep your chin up",
+      "context": "What do you say to a friend who failed an exam?",
+      "from": "Stay positive; you’ll pass next time.",
+      "to": "Keep your chin up; you’ll pass next time.",
+      "why": "Keep your chin up means stay positive in a hard time."
+    },
+    {
+      "term": "through thick and thin",
+      "context": "What makes a true friend?",
+      "from": "Someone who supports you in good times and bad.",
+      "to": "Someone who sticks with you through thick and thin.",
+      "why": "Through thick and thin means in good times and bad."
+    },
+    {
+      "term": "pull someone’s leg",
+      "context": "Has a friend ever tricked you?",
+      "from": "Yes, he said class was cancelled, but he was only joking.",
+      "to": "Yes, he said class was cancelled, but he was pulling my leg.",
+      "why": "Pull someone’s leg means joke by saying something untrue."
+    },
+    {
+      "term": "his bark is worse than his bite",
+      "context": "What is your teacher like?",
+      "from": "He shouts a lot, but he isn’t as fierce as he sounds.",
+      "to": "He shouts a lot, but his bark is worse than his bite.",
+      "why": "His bark is worse than his bite means someone is less fierce than they sound."
+    },
+    {
+      "term": "rain on someone’s parade",
+      "context": "Do you tell people bad news straight away?",
+      "from": "Not on their birthday; I don’t want to spoil their happy day.",
+      "to": "Not on their birthday; I don’t want to rain on their parade.",
+      "why": "Rain on someone’s parade means spoil someone’s happy moment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-people:1",
+      "type": "multiple_choice",
+      "prompt": "What does “the apple of my eye” mean?",
+      "explanation": "The apple of my eye means the person you love most.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the person you love most"
+        },
+        {
+          "id": "b",
+          "text": "stay positive in a hard time"
+        },
+        {
+          "id": "c",
+          "text": "in good times and bad"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-people:2",
+      "type": "multiple_choice",
+      "prompt": "What does “keep your chin up” mean?",
+      "explanation": "Keep your chin up means stay positive in a hard time.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stay positive in a hard time"
+        },
+        {
+          "id": "b",
+          "text": "in good times and bad"
+        },
+        {
+          "id": "c",
+          "text": "joke by saying something untrue"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-people:3",
+      "type": "multiple_choice",
+      "prompt": "What does “through thick and thin” mean?",
+      "explanation": "Through thick and thin means in good times and bad.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in good times and bad"
+        },
+        {
+          "id": "b",
+          "text": "joke by saying something untrue"
+        },
+        {
+          "id": "c",
+          "text": "someone is less fierce than they sound"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-people:4",
+      "type": "multiple_choice",
+      "prompt": "What does “pull someone’s leg” mean?",
+      "explanation": "Pull someone’s leg means joke by saying something untrue.",
+      "options": [
+        {
+          "id": "a",
+          "text": "joke by saying something untrue"
+        },
+        {
+          "id": "b",
+          "text": "someone is less fierce than they sound"
+        },
+        {
+          "id": "c",
+          "text": "spoil someone’s happy moment"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-people:5",
+      "type": "multiple_choice",
+      "prompt": "What does “his bark is worse than his bite” mean?",
+      "explanation": "His bark is worse than his bite means someone is less fierce than they sound.",
+      "options": [
+        {
+          "id": "a",
+          "text": "someone is less fierce than they sound"
+        },
+        {
+          "id": "b",
+          "text": "spoil someone’s happy moment"
+        },
+        {
+          "id": "c",
+          "text": "the person you love most"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-people:6",
+      "type": "multiple_choice",
+      "prompt": "What does “rain on someone’s parade” mean?",
+      "explanation": "Rain on someone’s parade means spoil someone’s happy moment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "spoil someone’s happy moment"
+        },
+        {
+          "id": "b",
+          "text": "the person you love most"
+        },
+        {
+          "id": "c",
+          "text": "stay positive in a hard time"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

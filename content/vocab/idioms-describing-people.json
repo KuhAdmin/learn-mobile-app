@@ -1,0 +1,197 @@
+{
+  "id": "idioms-describing-people",
+  "order": 370,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-people",
+  "title": "Idioms: describing people",
+  "subtitle": "IELTS Speaking: people you know",
+  "icon": "account-group-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "down to earth",
+      "context": "Describe a person you admire.",
+      "from": "She’s famous, but she’s practical and doesn’t act important.",
+      "to": "She’s famous, but she’s very down to earth.",
+      "why": "Down to earth means practical and not proud."
+    },
+    {
+      "term": "a chip off the old block",
+      "context": "Are you like your parents?",
+      "from": "Yes, I’m very like my dad; we even laugh the same way.",
+      "to": "Yes, I’m a chip off the old block; we even laugh the same way.",
+      "why": "A chip off the old block means very like your parent."
+    },
+    {
+      "term": "couch potato",
+      "context": "Do you do much exercise?",
+      "from": "Not really; at weekends I just lie on the sofa watching TV.",
+      "to": "Not really; at weekends I’m a real couch potato.",
+      "why": "Couch potato means someone who watches a lot of TV and doesn’t exercise."
+    },
+    {
+      "term": "a big fish in a small pond",
+      "context": "Would you rather work for a small company or a big one?",
+      "from": "A small one; I’d rather be important in a small group.",
+      "to": "A small one; I’d rather be a big fish in a small pond.",
+      "why": "A big fish in a small pond means important only in a small group."
+    },
+    {
+      "term": "an open book",
+      "context": "Are you good at hiding your feelings?",
+      "from": "No, everyone can tell what I’m thinking.",
+      "to": "No, I’m an open book.",
+      "why": "An open book means easy to understand, hiding nothing."
+    },
+    {
+      "term": "a dark horse",
+      "context": "Has anyone in your class surprised you?",
+      "from": "Yes, a quiet boy surprised us all by winning the speech contest.",
+      "to": "Yes, a quiet boy turned out to be a dark horse and won the speech contest.",
+      "why": "A dark horse means someone who surprises people by doing well."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-describing-people:1",
+      "type": "multiple_choice",
+      "prompt": "What does “down to earth” mean?",
+      "explanation": "Down to earth means practical and not proud.",
+      "options": [
+        {
+          "id": "a",
+          "text": "practical and not proud"
+        },
+        {
+          "id": "b",
+          "text": "very like your parent"
+        },
+        {
+          "id": "c",
+          "text": "someone who watches a lot of TV and doesn’t exercise"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-describing-people:2",
+      "type": "multiple_choice",
+      "prompt": "What does “a chip off the old block” mean?",
+      "explanation": "A chip off the old block means very like your parent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "very like your parent"
+        },
+        {
+          "id": "b",
+          "text": "someone who watches a lot of TV and doesn’t exercise"
+        },
+        {
+          "id": "c",
+          "text": "important only in a small group"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-describing-people:3",
+      "type": "multiple_choice",
+      "prompt": "What does “couch potato” mean?",
+      "explanation": "Couch potato means someone who watches a lot of TV and doesn’t exercise.",
+      "options": [
+        {
+          "id": "a",
+          "text": "someone who watches a lot of TV and doesn’t exercise"
+        },
+        {
+          "id": "b",
+          "text": "important only in a small group"
+        },
+        {
+          "id": "c",
+          "text": "easy to understand, hiding nothing"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-describing-people:4",
+      "type": "multiple_choice",
+      "prompt": "What does “a big fish in a small pond” mean?",
+      "explanation": "A big fish in a small pond means important only in a small group.",
+      "options": [
+        {
+          "id": "a",
+          "text": "important only in a small group"
+        },
+        {
+          "id": "b",
+          "text": "easy to understand, hiding nothing"
+        },
+        {
+          "id": "c",
+          "text": "someone who surprises people by doing well"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-describing-people:5",
+      "type": "multiple_choice",
+      "prompt": "What does “an open book” mean?",
+      "explanation": "An open book means easy to understand, hiding nothing.",
+      "options": [
+        {
+          "id": "a",
+          "text": "easy to understand, hiding nothing"
+        },
+        {
+          "id": "b",
+          "text": "someone who surprises people by doing well"
+        },
+        {
+          "id": "c",
+          "text": "practical and not proud"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-describing-people:6",
+      "type": "multiple_choice",
+      "prompt": "What does “a dark horse” mean?",
+      "explanation": "A dark horse means someone who surprises people by doing well.",
+      "options": [
+        {
+          "id": "a",
+          "text": "someone who surprises people by doing well"
+        },
+        {
+          "id": "b",
+          "text": "practical and not proud"
+        },
+        {
+          "id": "c",
+          "text": "very like your parent"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

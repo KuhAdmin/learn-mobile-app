@@ -1,0 +1,162 @@
+{
+  "id": "texting-feelings",
+  "order": 270,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "texting",
+  "title": "Texting: feelings",
+  "subtitle": "LOL, OMG, XOXO",
+  "icon": "emoticon-excited-outline",
+  "fromLabel": "Full",
+  "toLabel": "Text",
+  "intro": "For friends and chats only; write the full words at work and in exams.",
+  "items": [
+    {
+      "term": "LOL",
+      "from": "That video was so funny, I’m laughing out loud!",
+      "to": "That video was so funny, LOL!",
+      "why": "LOL stands for laughing out loud."
+    },
+    {
+      "term": "OMG",
+      "from": "Oh my God, we won!",
+      "to": "OMG, we won!",
+      "why": "OMG stands for oh my God."
+    },
+    {
+      "term": "ILY",
+      "from": "Good night, Mum. I love you!",
+      "to": "Good night, Mum. ILY!",
+      "why": "ILY stands for I love you."
+    },
+    {
+      "term": "XOXO",
+      "from": "See you soon. Hugs and kisses!",
+      "to": "See you soon. XOXO!",
+      "why": "XOXO stands for hugs and kisses."
+    },
+    {
+      "term": "IDC",
+      "from": "I don’t care where we eat, you choose.",
+      "to": "IDC where we eat, you choose.",
+      "why": "IDC stands for I don’t care."
+    }
+  ],
+  "questions": [
+    {
+      "id": "texting-feelings:1",
+      "type": "multiple_choice",
+      "prompt": "What does “LOL” mean?",
+      "explanation": "LOL stands for laughing out loud.",
+      "options": [
+        {
+          "id": "a",
+          "text": "laughing out loud"
+        },
+        {
+          "id": "b",
+          "text": "oh my God"
+        },
+        {
+          "id": "c",
+          "text": "I love you"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "texting-feelings:2",
+      "type": "multiple_choice",
+      "prompt": "What does “OMG” mean?",
+      "explanation": "OMG stands for oh my God.",
+      "options": [
+        {
+          "id": "a",
+          "text": "oh my God"
+        },
+        {
+          "id": "b",
+          "text": "I love you"
+        },
+        {
+          "id": "c",
+          "text": "hugs and kisses"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "texting-feelings:3",
+      "type": "multiple_choice",
+      "prompt": "What does “ILY” mean?",
+      "explanation": "ILY stands for I love you.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I love you"
+        },
+        {
+          "id": "b",
+          "text": "hugs and kisses"
+        },
+        {
+          "id": "c",
+          "text": "I don’t care"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "texting-feelings:4",
+      "type": "multiple_choice",
+      "prompt": "What does “XOXO” mean?",
+      "explanation": "XOXO stands for hugs and kisses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hugs and kisses"
+        },
+        {
+          "id": "b",
+          "text": "I don’t care"
+        },
+        {
+          "id": "c",
+          "text": "laughing out loud"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "texting-feelings:5",
+      "type": "multiple_choice",
+      "prompt": "What does “IDC” mean?",
+      "explanation": "IDC stands for I don’t care.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I don’t care"
+        },
+        {
+          "id": "b",
+          "text": "laughing out loud"
+        },
+        {
+          "id": "c",
+          "text": "oh my God"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "sound-natural-everyday",
+  "order": 180,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "say-it-better",
+  "title": "Sound natural: everyday",
+  "subtitle": "Phrases native speakers use every day",
+  "icon": "chat-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Natural",
+  "items": [
+    {
+      "term": "it slipped my mind",
+      "from": "Sorry, I forgot.",
+      "to": "Sorry, it slipped my mind.",
+      "why": "It slipped my mind means I forgot, and it sounds softer than “I forgot”."
+    },
+    {
+      "term": "step out",
+      "from": "Let’s go outside for a minute.",
+      "to": "Let’s step out for a minute.",
+      "why": "Step out means go outside for a short time."
+    },
+    {
+      "term": "pick up the pace",
+      "from": "We need to move faster.",
+      "to": "We need to pick up the pace.",
+      "why": "Pick up the pace means go faster."
+    },
+    {
+      "term": "take it slow",
+      "from": "Go slowly; there’s no rush.",
+      "to": "Take it slow; there’s no rush.",
+      "why": "Take it slow means do something slowly and carefully."
+    },
+    {
+      "term": "have a look",
+      "from": "Can you check this report?",
+      "to": "Can you have a look at this report?",
+      "why": "Have a look at means check something quickly."
+    },
+    {
+      "term": "keep it in mind",
+      "from": "Please remember this for later.",
+      "to": "Please keep it in mind.",
+      "why": "Keep it in mind means remember it for later."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sound-natural-everyday:1",
+      "type": "multiple_choice",
+      "prompt": "What does “it slipped my mind” mean?",
+      "explanation": "It slipped my mind means I forgot, and it sounds softer than “I forgot”.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I forgot"
+        },
+        {
+          "id": "b",
+          "text": "go outside for a short time"
+        },
+        {
+          "id": "c",
+          "text": "go faster"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-everyday:2",
+      "type": "multiple_choice",
+      "prompt": "What does “step out” mean?",
+      "explanation": "Step out means go outside for a short time.",
+      "options": [
+        {
+          "id": "a",
+          "text": "go outside for a short time"
+        },
+        {
+          "id": "b",
+          "text": "go faster"
+        },
+        {
+          "id": "c",
+          "text": "do it slowly and carefully"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-everyday:3",
+      "type": "multiple_choice",
+      "prompt": "What does “pick up the pace” mean?",
+      "explanation": "Pick up the pace means go faster.",
+      "options": [
+        {
+          "id": "a",
+          "text": "go faster"
+        },
+        {
+          "id": "b",
+          "text": "do it slowly and carefully"
+        },
+        {
+          "id": "c",
+          "text": "check something quickly"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-everyday:4",
+      "type": "multiple_choice",
+      "prompt": "What does “take it slow” mean?",
+      "explanation": "Take it slow means do something slowly and carefully.",
+      "options": [
+        {
+          "id": "a",
+          "text": "do it slowly and carefully"
+        },
+        {
+          "id": "b",
+          "text": "check something quickly"
+        },
+        {
+          "id": "c",
+          "text": "remember it for later"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-everyday:5",
+      "type": "multiple_choice",
+      "prompt": "What does “have a look” mean?",
+      "explanation": "Have a look at means check something quickly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "check something quickly"
+        },
+        {
+          "id": "b",
+          "text": "remember it for later"
+        },
+        {
+          "id": "c",
+          "text": "I forgot"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-everyday:6",
+      "type": "multiple_choice",
+      "prompt": "What does “keep it in mind” mean?",
+      "explanation": "Keep it in mind means remember it for later.",
+      "options": [
+        {
+          "id": "a",
+          "text": "remember it for later"
+        },
+        {
+          "id": "b",
+          "text": "I forgot"
+        },
+        {
+          "id": "c",
+          "text": "go outside for a short time"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

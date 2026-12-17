@@ -1,0 +1,197 @@
+{
+  "id": "idioms-animal-describing",
+  "order": 560,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-animals",
+  "title": "Animals: describing",
+  "subtitle": "IELTS Speaking: feelings and habits",
+  "icon": "rabbit",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "as quiet as a mouse",
+      "context": "What were you like as a child?",
+      "from": "I was very quiet and shy.",
+      "to": "I was as quiet as a mouse.",
+      "why": "As quiet as a mouse means very quiet."
+    },
+    {
+      "term": "as free as a bird",
+      "context": "How did you feel after your exams?",
+      "from": "I felt completely free.",
+      "to": "I felt as free as a bird.",
+      "why": "As free as a bird means completely free."
+    },
+    {
+      "term": "butterflies in your stomach",
+      "context": "How do you feel before an interview?",
+      "from": "I feel nervous.",
+      "to": "I get butterflies in my stomach.",
+      "why": "Butterflies in your stomach means a nervous feeling."
+    },
+    {
+      "term": "pig out",
+      "context": "Do you eat healthily?",
+      "from": "Mostly, but I eat far too much at parties.",
+      "to": "Mostly, but I pig out at parties.",
+      "why": "Pig out means eat far too much."
+    },
+    {
+      "term": "dog-eat-dog",
+      "context": "Is it hard to find a job in your country?",
+      "from": "Yes, it’s very competitive and people only care about themselves.",
+      "to": "Yes, it’s a dog-eat-dog world.",
+      "why": "Dog-eat-dog means fiercely competitive."
+    },
+    {
+      "term": "every dog has its day",
+      "context": "Do you think you’ll be successful one day?",
+      "from": "I hope so; everyone gets a chance at some point.",
+      "to": "I hope so; every dog has its day.",
+      "why": "Every dog has its day means everyone gets a chance of success."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-animal-describing:1",
+      "type": "multiple_choice",
+      "prompt": "What does “as quiet as a mouse” mean?",
+      "explanation": "As quiet as a mouse means very quiet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "very quiet"
+        },
+        {
+          "id": "b",
+          "text": "completely free"
+        },
+        {
+          "id": "c",
+          "text": "a nervous feeling"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-describing:2",
+      "type": "multiple_choice",
+      "prompt": "What does “as free as a bird” mean?",
+      "explanation": "As free as a bird means completely free.",
+      "options": [
+        {
+          "id": "a",
+          "text": "completely free"
+        },
+        {
+          "id": "b",
+          "text": "a nervous feeling"
+        },
+        {
+          "id": "c",
+          "text": "eat far too much"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-describing:3",
+      "type": "multiple_choice",
+      "prompt": "What does “butterflies in your stomach” mean?",
+      "explanation": "Butterflies in your stomach means a nervous feeling.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a nervous feeling"
+        },
+        {
+          "id": "b",
+          "text": "eat far too much"
+        },
+        {
+          "id": "c",
+          "text": "fiercely competitive"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-describing:4",
+      "type": "multiple_choice",
+      "prompt": "What does “pig out” mean?",
+      "explanation": "Pig out means eat far too much.",
+      "options": [
+        {
+          "id": "a",
+          "text": "eat far too much"
+        },
+        {
+          "id": "b",
+          "text": "fiercely competitive"
+        },
+        {
+          "id": "c",
+          "text": "everyone gets a chance of success"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-describing:5",
+      "type": "multiple_choice",
+      "prompt": "What does “dog-eat-dog” mean?",
+      "explanation": "Dog-eat-dog means fiercely competitive.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fiercely competitive"
+        },
+        {
+          "id": "b",
+          "text": "everyone gets a chance of success"
+        },
+        {
+          "id": "c",
+          "text": "very quiet"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-describing:6",
+      "type": "multiple_choice",
+      "prompt": "What does “every dog has its day” mean?",
+      "explanation": "Every dog has its day means everyone gets a chance of success.",
+      "options": [
+        {
+          "id": "a",
+          "text": "everyone gets a chance of success"
+        },
+        {
+          "id": "b",
+          "text": "very quiet"
+        },
+        {
+          "id": "c",
+          "text": "completely free"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

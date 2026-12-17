@@ -1,0 +1,162 @@
+{
+  "id": "texting-questions",
+  "order": 260,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "texting",
+  "title": "Texting: questions and answers",
+  "subtitle": "IDK, TBH, FYI",
+  "icon": "message-question-outline",
+  "fromLabel": "Full",
+  "toLabel": "Text",
+  "intro": "For friends and chats only; write the full words at work and in exams.",
+  "items": [
+    {
+      "term": "IDK",
+      "from": "I don’t know what time it starts.",
+      "to": "IDK what time it starts.",
+      "why": "IDK stands for I don’t know."
+    },
+    {
+      "term": "TBH",
+      "from": "To be honest, I didn’t like the film.",
+      "to": "TBH, I didn’t like the film.",
+      "why": "TBH stands for to be honest."
+    },
+    {
+      "term": "WYD",
+      "from": "Hey, what are you doing?",
+      "to": "Hey, WYD?",
+      "why": "WYD stands for what are you doing?"
+    },
+    {
+      "term": "FYI",
+      "from": "For your information, the shop closes at six.",
+      "to": "FYI, the shop closes at six.",
+      "why": "FYI stands for for your information."
+    },
+    {
+      "term": "ASAP",
+      "from": "Please call me as soon as possible.",
+      "to": "Please call me ASAP.",
+      "why": "ASAP stands for as soon as possible."
+    }
+  ],
+  "questions": [
+    {
+      "id": "texting-questions:1",
+      "type": "multiple_choice",
+      "prompt": "What does “IDK” mean?",
+      "explanation": "IDK stands for I don’t know.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I don’t know"
+        },
+        {
+          "id": "b",
+          "text": "to be honest"
+        },
+        {
+          "id": "c",
+          "text": "what are you doing?"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "texting-questions:2",
+      "type": "multiple_choice",
+      "prompt": "What does “TBH” mean?",
+      "explanation": "TBH stands for to be honest.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to be honest"
+        },
+        {
+          "id": "b",
+          "text": "what are you doing?"
+        },
+        {
+          "id": "c",
+          "text": "for your information"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "texting-questions:3",
+      "type": "multiple_choice",
+      "prompt": "What does “WYD” mean?",
+      "explanation": "WYD stands for what are you doing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "what are you doing?"
+        },
+        {
+          "id": "b",
+          "text": "for your information"
+        },
+        {
+          "id": "c",
+          "text": "as soon as possible"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "texting-questions:4",
+      "type": "multiple_choice",
+      "prompt": "What does “FYI” mean?",
+      "explanation": "FYI stands for for your information.",
+      "options": [
+        {
+          "id": "a",
+          "text": "for your information"
+        },
+        {
+          "id": "b",
+          "text": "as soon as possible"
+        },
+        {
+          "id": "c",
+          "text": "I don’t know"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "texting-questions:5",
+      "type": "multiple_choice",
+      "prompt": "What does “ASAP” mean?",
+      "explanation": "ASAP stands for as soon as possible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "as soon as possible"
+        },
+        {
+          "id": "b",
+          "text": "I don’t know"
+        },
+        {
+          "id": "c",
+          "text": "to be honest"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

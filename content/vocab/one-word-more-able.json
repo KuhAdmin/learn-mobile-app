@@ -1,0 +1,36 @@
+{
+  "id": "one-word-more-able",
+  "order": 240,
+  "added": "2026-12-17",
+  "kind": "right_word",
+  "section": "right-word",
+  "title": "One word: more -able words",
+  "subtitle": "Countable, foldable, replicable",
+  "icon": "ruler",
+  "items": [
+    {
+      "sentence": "Set quantifiable goals, like ten pages a day.",
+      "word": "quantifiable",
+      "from": "Set goals that can be measured in numbers, like ten pages a day.",
+      "meaning": "possible to measure as a number"
+    },
+    {
+      "sentence": "“Chair” is a countable noun; “water” is not.",
+      "word": "countable",
+      "from": "“Chair” is a noun you can count; “water” is not.",
+      "meaning": "possible to count one by one"
+    },
+    {
+      "sentence": "The result must be replicable in other labs.",
+      "word": "replicable",
+      "from": "Other labs must be able to get the same result.",
+      "meaning": "possible to repeat with the same result"
+    },
+    {
+      "sentence": "I bought a foldable bike for my small flat.",
+      "word": "foldable",
+      "from": "I bought a bike that folds up for my small flat.",
+      "meaning": "able to fold into a smaller shape"
+    }
+  ]
+}

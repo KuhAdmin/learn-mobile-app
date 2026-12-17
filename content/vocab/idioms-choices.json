@@ -1,0 +1,197 @@
+{
+  "id": "idioms-choices",
+  "order": 320,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-problems",
+  "title": "Idioms: choices and chances",
+  "subtitle": "IELTS Speaking: decisions",
+  "icon": "scale-balance",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "throw in the towel",
+      "context": "Have you ever given up a hobby?",
+      "from": "Yes, I gave up the guitar after a month.",
+      "to": "Yes, I threw in the towel on the guitar after a month.",
+      "why": "Throw in the towel means give up."
+    },
+    {
+      "term": "miss the boat",
+      "context": "Did you get concert tickets?",
+      "from": "No, I waited too long and lost my chance.",
+      "to": "No, I waited too long and missed the boat.",
+      "why": "Miss the boat means lose a chance by being too slow."
+    },
+    {
+      "term": "jump on the bandwagon",
+      "context": "Why are so many people buying electric cars?",
+      "from": "Many are doing it just because it’s popular.",
+      "to": "Many are just jumping on the bandwagon.",
+      "why": "Jump on the bandwagon means do something because it’s popular."
+    },
+    {
+      "term": "get cold feet",
+      "context": "Were you nervous before your speech?",
+      "from": "Yes, I almost became too nervous to do it.",
+      "to": "Yes, I almost got cold feet.",
+      "why": "Get cold feet means become too nervous to do something you planned."
+    },
+    {
+      "term": "the ball is in your court",
+      "context": "What happens after a job interview?",
+      "from": "You wait; it’s the company’s turn to decide.",
+      "to": "You wait; the ball is in their court.",
+      "why": "The ball is in your court means it’s that person’s turn to decide or act."
+    },
+    {
+      "term": "twist someone’s arm",
+      "context": "Do you like dancing?",
+      "from": "Not really, but my friends persuaded me to try a class.",
+      "to": "Not really, but my friends twisted my arm to try a class.",
+      "why": "Twist someone’s arm means persuade someone to do something."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-choices:1",
+      "type": "multiple_choice",
+      "prompt": "What does “throw in the towel” mean?",
+      "explanation": "Throw in the towel means give up.",
+      "options": [
+        {
+          "id": "a",
+          "text": "give up"
+        },
+        {
+          "id": "b",
+          "text": "lose a chance by being too slow"
+        },
+        {
+          "id": "c",
+          "text": "do something because it’s popular"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-choices:2",
+      "type": "multiple_choice",
+      "prompt": "What does “miss the boat” mean?",
+      "explanation": "Miss the boat means lose a chance by being too slow.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lose a chance by being too slow"
+        },
+        {
+          "id": "b",
+          "text": "do something because it’s popular"
+        },
+        {
+          "id": "c",
+          "text": "become too nervous to do something you planned"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-choices:3",
+      "type": "multiple_choice",
+      "prompt": "What does “jump on the bandwagon” mean?",
+      "explanation": "Jump on the bandwagon means do something because it’s popular.",
+      "options": [
+        {
+          "id": "a",
+          "text": "do something because it’s popular"
+        },
+        {
+          "id": "b",
+          "text": "become too nervous to do something you planned"
+        },
+        {
+          "id": "c",
+          "text": "it’s that person’s turn to decide or act"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-choices:4",
+      "type": "multiple_choice",
+      "prompt": "What does “get cold feet” mean?",
+      "explanation": "Get cold feet means become too nervous to do something you planned.",
+      "options": [
+        {
+          "id": "a",
+          "text": "become too nervous to do something you planned"
+        },
+        {
+          "id": "b",
+          "text": "it’s that person’s turn to decide or act"
+        },
+        {
+          "id": "c",
+          "text": "persuade someone to do something"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-choices:5",
+      "type": "multiple_choice",
+      "prompt": "What does “the ball is in your court” mean?",
+      "explanation": "The ball is in your court means it’s that person’s turn to decide or act.",
+      "options": [
+        {
+          "id": "a",
+          "text": "it’s that person’s turn to decide or act"
+        },
+        {
+          "id": "b",
+          "text": "persuade someone to do something"
+        },
+        {
+          "id": "c",
+          "text": "give up"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-choices:6",
+      "type": "multiple_choice",
+      "prompt": "What does “twist someone’s arm” mean?",
+      "explanation": "Twist someone’s arm means persuade someone to do something.",
+      "options": [
+        {
+          "id": "a",
+          "text": "persuade someone to do something"
+        },
+        {
+          "id": "b",
+          "text": "give up"
+        },
+        {
+          "id": "c",
+          "text": "lose a chance by being too slow"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

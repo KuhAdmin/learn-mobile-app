@@ -1,0 +1,197 @@
+{
+  "id": "idioms-friends-family",
+  "order": 390,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-people",
+  "title": "Idioms: friends and family",
+  "subtitle": "IELTS Speaking: relationships",
+  "icon": "account-multiple-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "see eye to eye",
+      "context": "Do you get on with your brother?",
+      "from": "Yes, we agree on most things.",
+      "to": "Yes, we see eye to eye on most things.",
+      "why": "See eye to eye means agree."
+    },
+    {
+      "term": "bury the hatchet",
+      "context": "Have you ever made up with someone after a fight?",
+      "from": "Yes, my best friend and I stopped arguing and became friends again.",
+      "to": "Yes, my best friend and I buried the hatchet.",
+      "why": "Bury the hatchet means end an argument and become friends again."
+    },
+    {
+      "term": "give someone the cold shoulder",
+      "context": "What do you do when someone is rude to you?",
+      "from": "I ignore them on purpose.",
+      "to": "I give them the cold shoulder.",
+      "why": "Give someone the cold shoulder means ignore someone on purpose."
+    },
+    {
+      "term": "on the same wavelength",
+      "context": "Why are you close to your best friend?",
+      "from": "We think in the same way.",
+      "to": "We’re on the same wavelength.",
+      "why": "On the same wavelength means think in a similar way."
+    },
+    {
+      "term": "head over heels",
+      "context": "Tell me about a love story you like.",
+      "from": "In my favourite film, two strangers fall deeply in love.",
+      "to": "In my favourite film, two strangers fall head over heels in love.",
+      "why": "Head over heels means deeply in love."
+    },
+    {
+      "term": "blood is thicker than water",
+      "context": "Is family more important than friends?",
+      "from": "For me, yes; family comes first.",
+      "to": "For me, yes; blood is thicker than water.",
+      "why": "Blood is thicker than water means family comes first."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-friends-family:1",
+      "type": "multiple_choice",
+      "prompt": "What does “see eye to eye” mean?",
+      "explanation": "See eye to eye means agree.",
+      "options": [
+        {
+          "id": "a",
+          "text": "agree"
+        },
+        {
+          "id": "b",
+          "text": "end an argument and become friends again"
+        },
+        {
+          "id": "c",
+          "text": "ignore someone on purpose"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-friends-family:2",
+      "type": "multiple_choice",
+      "prompt": "What does “bury the hatchet” mean?",
+      "explanation": "Bury the hatchet means end an argument and become friends again.",
+      "options": [
+        {
+          "id": "a",
+          "text": "end an argument and become friends again"
+        },
+        {
+          "id": "b",
+          "text": "ignore someone on purpose"
+        },
+        {
+          "id": "c",
+          "text": "think in a similar way"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-friends-family:3",
+      "type": "multiple_choice",
+      "prompt": "What does “give someone the cold shoulder” mean?",
+      "explanation": "Give someone the cold shoulder means ignore someone on purpose.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ignore someone on purpose"
+        },
+        {
+          "id": "b",
+          "text": "think in a similar way"
+        },
+        {
+          "id": "c",
+          "text": "deeply in love"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-friends-family:4",
+      "type": "multiple_choice",
+      "prompt": "What does “on the same wavelength” mean?",
+      "explanation": "On the same wavelength means think in a similar way.",
+      "options": [
+        {
+          "id": "a",
+          "text": "think in a similar way"
+        },
+        {
+          "id": "b",
+          "text": "deeply in love"
+        },
+        {
+          "id": "c",
+          "text": "family comes first"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-friends-family:5",
+      "type": "multiple_choice",
+      "prompt": "What does “head over heels” mean?",
+      "explanation": "Head over heels means deeply in love.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deeply in love"
+        },
+        {
+          "id": "b",
+          "text": "family comes first"
+        },
+        {
+          "id": "c",
+          "text": "agree"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-friends-family:6",
+      "type": "multiple_choice",
+      "prompt": "What does “blood is thicker than water” mean?",
+      "explanation": "Blood is thicker than water means family comes first.",
+      "options": [
+        {
+          "id": "a",
+          "text": "family comes first"
+        },
+        {
+          "id": "b",
+          "text": "agree"
+        },
+        {
+          "id": "c",
+          "text": "end an argument and become friends again"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

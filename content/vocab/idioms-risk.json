@@ -1,0 +1,197 @@
+{
+  "id": "idioms-risk",
+  "order": 460,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-problems",
+  "title": "Idioms: risk and caution",
+  "subtitle": "IELTS Speaking: chances",
+  "icon": "dice-multiple-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "go out on a limb",
+      "context": "Would you invest in a friend’s new business?",
+      "from": "Maybe; I’d take a risk to support a friend.",
+      "to": "Maybe; I’d go out on a limb for a friend.",
+      "why": "Go out on a limb means take a risk."
+    },
+    {
+      "term": "a long shot",
+      "context": "Do you think you’ll get the scholarship?",
+      "from": "It’s unlikely, but I’ll try.",
+      "to": "It’s a long shot, but I’ll try.",
+      "why": "A long shot means something unlikely to succeed."
+    },
+    {
+      "term": "be on the safe side",
+      "context": "Why do you leave home so early for exams?",
+      "from": "To make sure nothing goes wrong.",
+      "to": "Just to be on the safe side.",
+      "why": "Be on the safe side means take extra care."
+    },
+    {
+      "term": "put all your eggs in one basket",
+      "context": "Should you prepare for only one career?",
+      "from": "No, you shouldn’t depend on just one plan.",
+      "to": "No, you shouldn’t put all your eggs in one basket.",
+      "why": "Put all your eggs in one basket means depend on just one plan."
+    },
+    {
+      "term": "don’t count your chickens before they hatch",
+      "context": "Are you sure you got the job?",
+      "from": "Not yet; I shouldn’t celebrate before it happens.",
+      "to": "Not yet; I don’t want to count my chickens before they hatch.",
+      "why": "Don’t count your chickens before they hatch means don’t celebrate success too early."
+    },
+    {
+      "term": "the writing on the wall",
+      "context": "Did you know your old company would close?",
+      "from": "Yes, there were clear signs of trouble for months.",
+      "to": "Yes, the writing was on the wall for months.",
+      "why": "The writing on the wall means clear signs that something bad will happen."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-risk:1",
+      "type": "multiple_choice",
+      "prompt": "What does “go out on a limb” mean?",
+      "explanation": "Go out on a limb means take a risk.",
+      "options": [
+        {
+          "id": "a",
+          "text": "take a risk"
+        },
+        {
+          "id": "b",
+          "text": "something unlikely to succeed"
+        },
+        {
+          "id": "c",
+          "text": "take extra care"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-risk:2",
+      "type": "multiple_choice",
+      "prompt": "What does “a long shot” mean?",
+      "explanation": "A long shot means something unlikely to succeed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "something unlikely to succeed"
+        },
+        {
+          "id": "b",
+          "text": "take extra care"
+        },
+        {
+          "id": "c",
+          "text": "depend on just one plan"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-risk:3",
+      "type": "multiple_choice",
+      "prompt": "What does “be on the safe side” mean?",
+      "explanation": "Be on the safe side means take extra care.",
+      "options": [
+        {
+          "id": "a",
+          "text": "take extra care"
+        },
+        {
+          "id": "b",
+          "text": "depend on just one plan"
+        },
+        {
+          "id": "c",
+          "text": "don’t celebrate success too early"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-risk:4",
+      "type": "multiple_choice",
+      "prompt": "What does “put all your eggs in one basket” mean?",
+      "explanation": "Put all your eggs in one basket means depend on just one plan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "depend on just one plan"
+        },
+        {
+          "id": "b",
+          "text": "don’t celebrate success too early"
+        },
+        {
+          "id": "c",
+          "text": "clear signs that something bad will happen"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-risk:5",
+      "type": "multiple_choice",
+      "prompt": "What does “don’t count your chickens before they hatch” mean?",
+      "explanation": "Don’t count your chickens before they hatch means don’t celebrate success too early.",
+      "options": [
+        {
+          "id": "a",
+          "text": "don’t celebrate success too early"
+        },
+        {
+          "id": "b",
+          "text": "clear signs that something bad will happen"
+        },
+        {
+          "id": "c",
+          "text": "take a risk"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-risk:6",
+      "type": "multiple_choice",
+      "prompt": "What does “the writing on the wall” mean?",
+      "explanation": "The writing on the wall means clear signs that something bad will happen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "clear signs that something bad will happen"
+        },
+        {
+          "id": "b",
+          "text": "take a risk"
+        },
+        {
+          "id": "c",
+          "text": "something unlikely to succeed"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

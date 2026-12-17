@@ -1,0 +1,197 @@
+{
+  "id": "idioms-hard-situations",
+  "order": 440,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-problems",
+  "title": "Idioms: hard situations",
+  "subtitle": "IELTS Speaking: problems",
+  "icon": "weather-lightning",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "between a rock and a hard place",
+      "context": "Have you ever had to make a hard choice?",
+      "from": "Yes, both options were bad: a job far away or no job.",
+      "to": "Yes, I was between a rock and a hard place: a job far away or no job.",
+      "why": "Between a rock and a hard place means facing two bad choices."
+    },
+    {
+      "term": "in a pickle",
+      "context": "Have you ever missed a flight?",
+      "from": "Yes, and I was in a difficult situation with no hotel.",
+      "to": "Yes, and I was in a pickle with no hotel.",
+      "why": "In a pickle means in a difficult situation."
+    },
+    {
+      "term": "hit a brick wall",
+      "context": "How is your research going?",
+      "from": "I can’t make progress; I’m stuck.",
+      "to": "I’ve hit a brick wall.",
+      "why": "Hit a brick wall means be stopped by a problem you can’t get past."
+    },
+    {
+      "term": "at a crossroads",
+      "context": "Why are you thinking about changing jobs?",
+      "from": "I’m at a point where I must make a big decision.",
+      "to": "I’m at a crossroads in my career.",
+      "why": "At a crossroads means at a point where you must make a big decision."
+    },
+    {
+      "term": "back against the wall",
+      "context": "How did your team win the final?",
+      "from": "They were losing badly and under great pressure, but fought back.",
+      "to": "They had their backs against the wall but fought back.",
+      "why": "Back against the wall means under great pressure with few options."
+    },
+    {
+      "term": "a hard nut to crack",
+      "context": "Is your boss easy to please?",
+      "from": "No, she’s a difficult person to win over.",
+      "to": "No, she’s a hard nut to crack.",
+      "why": "A hard nut to crack means a person who is hard to understand or win over."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-hard-situations:1",
+      "type": "multiple_choice",
+      "prompt": "What does “between a rock and a hard place” mean?",
+      "explanation": "Between a rock and a hard place means facing two bad choices.",
+      "options": [
+        {
+          "id": "a",
+          "text": "facing two bad choices"
+        },
+        {
+          "id": "b",
+          "text": "in a difficult situation"
+        },
+        {
+          "id": "c",
+          "text": "be stopped by a problem you can’t get past"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-hard-situations:2",
+      "type": "multiple_choice",
+      "prompt": "What does “in a pickle” mean?",
+      "explanation": "In a pickle means in a difficult situation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in a difficult situation"
+        },
+        {
+          "id": "b",
+          "text": "be stopped by a problem you can’t get past"
+        },
+        {
+          "id": "c",
+          "text": "at a point where you must make a big decision"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-hard-situations:3",
+      "type": "multiple_choice",
+      "prompt": "What does “hit a brick wall” mean?",
+      "explanation": "Hit a brick wall means be stopped by a problem you can’t get past.",
+      "options": [
+        {
+          "id": "a",
+          "text": "be stopped by a problem you can’t get past"
+        },
+        {
+          "id": "b",
+          "text": "at a point where you must make a big decision"
+        },
+        {
+          "id": "c",
+          "text": "under great pressure with few options"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-hard-situations:4",
+      "type": "multiple_choice",
+      "prompt": "What does “at a crossroads” mean?",
+      "explanation": "At a crossroads means at a point where you must make a big decision.",
+      "options": [
+        {
+          "id": "a",
+          "text": "at a point where you must make a big decision"
+        },
+        {
+          "id": "b",
+          "text": "under great pressure with few options"
+        },
+        {
+          "id": "c",
+          "text": "a person who is hard to understand or win over"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-hard-situations:5",
+      "type": "multiple_choice",
+      "prompt": "What does “back against the wall” mean?",
+      "explanation": "Back against the wall means under great pressure with few options.",
+      "options": [
+        {
+          "id": "a",
+          "text": "under great pressure with few options"
+        },
+        {
+          "id": "b",
+          "text": "a person who is hard to understand or win over"
+        },
+        {
+          "id": "c",
+          "text": "facing two bad choices"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-hard-situations:6",
+      "type": "multiple_choice",
+      "prompt": "What does “a hard nut to crack” mean?",
+      "explanation": "A hard nut to crack means a person who is hard to understand or win over.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a person who is hard to understand or win over"
+        },
+        {
+          "id": "b",
+          "text": "facing two bad choices"
+        },
+        {
+          "id": "c",
+          "text": "in a difficult situation"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

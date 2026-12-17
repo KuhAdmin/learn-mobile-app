@@ -1,0 +1,197 @@
+{
+  "id": "idioms-earning-saving",
+  "order": 420,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-work",
+  "title": "Idioms: earning and saving",
+  "subtitle": "IELTS Speaking: money",
+  "icon": "piggy-bank-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "bring home the bacon",
+      "context": "Who earns the money in your family?",
+      "from": "Both my parents earn money for the family.",
+      "to": "Both my parents bring home the bacon.",
+      "why": "Bring home the bacon means earn money for the family."
+    },
+    {
+      "term": "break even",
+      "context": "Is your uncle’s shop doing well?",
+      "from": "It doesn’t make a profit yet, but it doesn’t lose money either.",
+      "to": "It doesn’t make a profit yet, but it breaks even.",
+      "why": "Break even means make no profit and no loss."
+    },
+    {
+      "term": "save for a rainy day",
+      "context": "Do you save money?",
+      "from": "Yes, I keep some for an emergency.",
+      "to": "Yes, I save for a rainy day.",
+      "why": "Save for a rainy day means save money for a time you might need it."
+    },
+    {
+      "term": "bang for your buck",
+      "context": "What do you look for when you shop?",
+      "from": "Good value for my money.",
+      "to": "The most bang for my buck.",
+      "why": "Bang for your buck means good value for money."
+    },
+    {
+      "term": "from rags to riches",
+      "context": "Tell me about a successful person.",
+      "from": "He was born very poor and became a millionaire.",
+      "to": "He went from rags to riches.",
+      "why": "From rags to riches means from very poor to very rich."
+    },
+    {
+      "term": "a cash cow",
+      "context": "What’s the most profitable part of your café?",
+      "from": "The coffee machine makes money all day, every day.",
+      "to": "The coffee machine is a cash cow.",
+      "why": "A cash cow means something that makes a lot of money steadily."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-earning-saving:1",
+      "type": "multiple_choice",
+      "prompt": "What does “bring home the bacon” mean?",
+      "explanation": "Bring home the bacon means earn money for the family.",
+      "options": [
+        {
+          "id": "a",
+          "text": "earn money for the family"
+        },
+        {
+          "id": "b",
+          "text": "make no profit and no loss"
+        },
+        {
+          "id": "c",
+          "text": "save money for a time you might need it"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-earning-saving:2",
+      "type": "multiple_choice",
+      "prompt": "What does “break even” mean?",
+      "explanation": "Break even means make no profit and no loss.",
+      "options": [
+        {
+          "id": "a",
+          "text": "make no profit and no loss"
+        },
+        {
+          "id": "b",
+          "text": "save money for a time you might need it"
+        },
+        {
+          "id": "c",
+          "text": "good value for money"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-earning-saving:3",
+      "type": "multiple_choice",
+      "prompt": "What does “save for a rainy day” mean?",
+      "explanation": "Save for a rainy day means save money for a time you might need it.",
+      "options": [
+        {
+          "id": "a",
+          "text": "save money for a time you might need it"
+        },
+        {
+          "id": "b",
+          "text": "good value for money"
+        },
+        {
+          "id": "c",
+          "text": "from very poor to very rich"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-earning-saving:4",
+      "type": "multiple_choice",
+      "prompt": "What does “bang for your buck” mean?",
+      "explanation": "Bang for your buck means good value for money.",
+      "options": [
+        {
+          "id": "a",
+          "text": "good value for money"
+        },
+        {
+          "id": "b",
+          "text": "from very poor to very rich"
+        },
+        {
+          "id": "c",
+          "text": "something that makes a lot of money steadily"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-earning-saving:5",
+      "type": "multiple_choice",
+      "prompt": "What does “from rags to riches” mean?",
+      "explanation": "From rags to riches means from very poor to very rich.",
+      "options": [
+        {
+          "id": "a",
+          "text": "from very poor to very rich"
+        },
+        {
+          "id": "b",
+          "text": "something that makes a lot of money steadily"
+        },
+        {
+          "id": "c",
+          "text": "earn money for the family"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-earning-saving:6",
+      "type": "multiple_choice",
+      "prompt": "What does “a cash cow” mean?",
+      "explanation": "A cash cow means something that makes a lot of money steadily.",
+      "options": [
+        {
+          "id": "a",
+          "text": "something that makes a lot of money steadily"
+        },
+        {
+          "id": "b",
+          "text": "earn money for the family"
+        },
+        {
+          "id": "c",
+          "text": "make no profit and no loss"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

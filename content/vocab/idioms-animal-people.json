@@ -1,0 +1,197 @@
+{
+  "id": "idioms-animal-people",
+  "order": 540,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-animals",
+  "title": "Animals: people",
+  "subtitle": "IELTS Speaking: describing people",
+  "icon": "owl",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "early bird",
+      "context": "Are you a morning person?",
+      "from": "Yes, I get up very early.",
+      "to": "Yes, I’m an early bird.",
+      "why": "Early bird means someone who gets up early."
+    },
+    {
+      "term": "night owl",
+      "context": "When do you study best?",
+      "from": "Late at night; I like staying up late.",
+      "to": "Late at night; I’m a night owl.",
+      "why": "Night owl means someone who likes staying up late."
+    },
+    {
+      "term": "eager beaver",
+      "context": "What were you like in your first job?",
+      "from": "I was very keen and worked very hard.",
+      "to": "I was a real eager beaver.",
+      "why": "Eager beaver means someone who is very keen and works hard."
+    },
+    {
+      "term": "black sheep",
+      "context": "Is everyone in your family similar?",
+      "from": "Mostly, but my uncle is the one who doesn’t fit in.",
+      "to": "Mostly, but my uncle is the black sheep of the family.",
+      "why": "Black sheep means the one who doesn’t fit in with their family or group."
+    },
+    {
+      "term": "a fish out of water",
+      "context": "How did you feel when you moved to a big city?",
+      "from": "I felt uncomfortable because everything was new.",
+      "to": "I felt like a fish out of water.",
+      "why": "A fish out of water means someone who feels uncomfortable in a new place."
+    },
+    {
+      "term": "as busy as a bee",
+      "context": "Are you busy these days?",
+      "from": "Yes, I’m very busy with work and study.",
+      "to": "Yes, I’m as busy as a bee.",
+      "why": "As busy as a bee means very busy."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-animal-people:1",
+      "type": "multiple_choice",
+      "prompt": "What does “early bird” mean?",
+      "explanation": "Early bird means someone who gets up early.",
+      "options": [
+        {
+          "id": "a",
+          "text": "someone who gets up early"
+        },
+        {
+          "id": "b",
+          "text": "someone who likes staying up late"
+        },
+        {
+          "id": "c",
+          "text": "someone who is very keen and works hard"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-people:2",
+      "type": "multiple_choice",
+      "prompt": "What does “night owl” mean?",
+      "explanation": "Night owl means someone who likes staying up late.",
+      "options": [
+        {
+          "id": "a",
+          "text": "someone who likes staying up late"
+        },
+        {
+          "id": "b",
+          "text": "someone who is very keen and works hard"
+        },
+        {
+          "id": "c",
+          "text": "the one who doesn’t fit in with their family or group"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-people:3",
+      "type": "multiple_choice",
+      "prompt": "What does “eager beaver” mean?",
+      "explanation": "Eager beaver means someone who is very keen and works hard.",
+      "options": [
+        {
+          "id": "a",
+          "text": "someone who is very keen and works hard"
+        },
+        {
+          "id": "b",
+          "text": "the one who doesn’t fit in with their family or group"
+        },
+        {
+          "id": "c",
+          "text": "someone who feels uncomfortable in a new place"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-people:4",
+      "type": "multiple_choice",
+      "prompt": "What does “black sheep” mean?",
+      "explanation": "Black sheep means the one who doesn’t fit in with their family or group.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the one who doesn’t fit in with their family or group"
+        },
+        {
+          "id": "b",
+          "text": "someone who feels uncomfortable in a new place"
+        },
+        {
+          "id": "c",
+          "text": "very busy"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-people:5",
+      "type": "multiple_choice",
+      "prompt": "What does “a fish out of water” mean?",
+      "explanation": "A fish out of water means someone who feels uncomfortable in a new place.",
+      "options": [
+        {
+          "id": "a",
+          "text": "someone who feels uncomfortable in a new place"
+        },
+        {
+          "id": "b",
+          "text": "very busy"
+        },
+        {
+          "id": "c",
+          "text": "someone who gets up early"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-people:6",
+      "type": "multiple_choice",
+      "prompt": "What does “as busy as a bee” mean?",
+      "explanation": "As busy as a bee means very busy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "very busy"
+        },
+        {
+          "id": "b",
+          "text": "someone who gets up early"
+        },
+        {
+          "id": "c",
+          "text": "someone who likes staying up late"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

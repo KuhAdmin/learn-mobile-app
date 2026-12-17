@@ -1,0 +1,197 @@
+{
+  "id": "idioms-trouble",
+  "order": 310,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-problems",
+  "title": "Idioms: trouble and risk",
+  "subtitle": "IELTS Speaking: problems and plans",
+  "icon": "alert-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "in hot water",
+      "context": "Were you ever in trouble at school?",
+      "from": "Yes, I was in trouble for being late every day.",
+      "to": "Yes, I was in hot water for being late every day.",
+      "why": "In hot water means in trouble."
+    },
+    {
+      "term": "add fuel to the fire",
+      "context": "How do you handle arguments?",
+      "from": "I stay calm; shouting only makes a bad situation worse.",
+      "to": "I stay calm; shouting only adds fuel to the fire.",
+      "why": "Add fuel to the fire means make a bad situation worse."
+    },
+    {
+      "term": "back to square one",
+      "context": "Did your plan work?",
+      "from": "No, it failed, so we had to start again from the beginning.",
+      "to": "No, it failed, so we’re back to square one.",
+      "why": "Back to square one means back at the start."
+    },
+    {
+      "term": "on thin ice",
+      "context": "Is your boss happy with your work?",
+      "from": "Not really; one more mistake and I’ll be in serious trouble.",
+      "to": "Not really; I’m on thin ice.",
+      "why": "On thin ice means close to serious trouble."
+    },
+    {
+      "term": "get out of hand",
+      "context": "What happened at the party?",
+      "from": "It went out of control when too many people came.",
+      "to": "It got out of hand when too many people came.",
+      "why": "Get out of hand means go out of control."
+    },
+    {
+      "term": "up in the air",
+      "context": "Have you booked your summer trip?",
+      "from": "Not yet; our plans aren’t decided.",
+      "to": "Not yet; our plans are still up in the air.",
+      "why": "Up in the air means not decided yet."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-trouble:1",
+      "type": "multiple_choice",
+      "prompt": "What does “in hot water” mean?",
+      "explanation": "In hot water means in trouble.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in trouble"
+        },
+        {
+          "id": "b",
+          "text": "make a bad situation worse"
+        },
+        {
+          "id": "c",
+          "text": "back at the start"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-trouble:2",
+      "type": "multiple_choice",
+      "prompt": "What does “add fuel to the fire” mean?",
+      "explanation": "Add fuel to the fire means make a bad situation worse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "make a bad situation worse"
+        },
+        {
+          "id": "b",
+          "text": "back at the start"
+        },
+        {
+          "id": "c",
+          "text": "close to serious trouble"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-trouble:3",
+      "type": "multiple_choice",
+      "prompt": "What does “back to square one” mean?",
+      "explanation": "Back to square one means back at the start.",
+      "options": [
+        {
+          "id": "a",
+          "text": "back at the start"
+        },
+        {
+          "id": "b",
+          "text": "close to serious trouble"
+        },
+        {
+          "id": "c",
+          "text": "go out of control"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-trouble:4",
+      "type": "multiple_choice",
+      "prompt": "What does “on thin ice” mean?",
+      "explanation": "On thin ice means close to serious trouble.",
+      "options": [
+        {
+          "id": "a",
+          "text": "close to serious trouble"
+        },
+        {
+          "id": "b",
+          "text": "go out of control"
+        },
+        {
+          "id": "c",
+          "text": "not decided yet"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-trouble:5",
+      "type": "multiple_choice",
+      "prompt": "What does “get out of hand” mean?",
+      "explanation": "Get out of hand means go out of control.",
+      "options": [
+        {
+          "id": "a",
+          "text": "go out of control"
+        },
+        {
+          "id": "b",
+          "text": "not decided yet"
+        },
+        {
+          "id": "c",
+          "text": "in trouble"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-trouble:6",
+      "type": "multiple_choice",
+      "prompt": "What does “up in the air” mean?",
+      "explanation": "Up in the air means not decided yet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "not decided yet"
+        },
+        {
+          "id": "b",
+          "text": "in trouble"
+        },
+        {
+          "id": "c",
+          "text": "make a bad situation worse"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

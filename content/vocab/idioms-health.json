@@ -1,0 +1,197 @@
+{
+  "id": "idioms-health",
+  "order": 530,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-life",
+  "title": "Idioms: health and habits",
+  "subtitle": "IELTS Speaking: wellbeing",
+  "icon": "heart-pulse",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "as fit as a fiddle",
+      "context": "How is your grandmother?",
+      "from": "She’s 85 and very healthy.",
+      "to": "She’s 85 and as fit as a fiddle.",
+      "why": "As fit as a fiddle means very healthy."
+    },
+    {
+      "term": "hang in there",
+      "context": "What do you say to a friend who’s struggling?",
+      "from": "Don’t give up; things will get better.",
+      "to": "Hang in there; things will get better.",
+      "why": "Hang in there means don’t give up."
+    },
+    {
+      "term": "a sight for sore eyes",
+      "context": "How did you feel when you saw your family at the airport?",
+      "from": "I was so happy to see them after a long trip.",
+      "to": "They were a sight for sore eyes after a long trip.",
+      "why": "A sight for sore eyes means someone or something you’re very happy to see."
+    },
+    {
+      "term": "alive and kicking",
+      "context": "Is the old market in your town still open?",
+      "from": "Yes, it’s still going strong.",
+      "to": "Yes, it’s alive and kicking.",
+      "why": "Alive and kicking means still active and going strong."
+    },
+    {
+      "term": "go cold turkey",
+      "context": "How did your father stop smoking?",
+      "from": "He stopped suddenly, all at once.",
+      "to": "He went cold turkey.",
+      "why": "Go cold turkey means stop a bad habit suddenly."
+    },
+    {
+      "term": "pull yourself together",
+      "context": "What do you tell yourself when you panic?",
+      "from": "Calm down and get control of your feelings.",
+      "to": "Pull yourself together.",
+      "why": "Pull yourself together means get control of your feelings."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-health:1",
+      "type": "multiple_choice",
+      "prompt": "What does “as fit as a fiddle” mean?",
+      "explanation": "As fit as a fiddle means very healthy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "very healthy"
+        },
+        {
+          "id": "b",
+          "text": "don’t give up"
+        },
+        {
+          "id": "c",
+          "text": "someone or something you’re very happy to see"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-health:2",
+      "type": "multiple_choice",
+      "prompt": "What does “hang in there” mean?",
+      "explanation": "Hang in there means don’t give up.",
+      "options": [
+        {
+          "id": "a",
+          "text": "don’t give up"
+        },
+        {
+          "id": "b",
+          "text": "someone or something you’re very happy to see"
+        },
+        {
+          "id": "c",
+          "text": "still active and going strong"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-health:3",
+      "type": "multiple_choice",
+      "prompt": "What does “a sight for sore eyes” mean?",
+      "explanation": "A sight for sore eyes means someone or something you’re very happy to see.",
+      "options": [
+        {
+          "id": "a",
+          "text": "someone or something you’re very happy to see"
+        },
+        {
+          "id": "b",
+          "text": "still active and going strong"
+        },
+        {
+          "id": "c",
+          "text": "stop a bad habit suddenly"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-health:4",
+      "type": "multiple_choice",
+      "prompt": "What does “alive and kicking” mean?",
+      "explanation": "Alive and kicking means still active and going strong.",
+      "options": [
+        {
+          "id": "a",
+          "text": "still active and going strong"
+        },
+        {
+          "id": "b",
+          "text": "stop a bad habit suddenly"
+        },
+        {
+          "id": "c",
+          "text": "get control of your feelings"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-health:5",
+      "type": "multiple_choice",
+      "prompt": "What does “go cold turkey” mean?",
+      "explanation": "Go cold turkey means stop a bad habit suddenly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stop a bad habit suddenly"
+        },
+        {
+          "id": "b",
+          "text": "get control of your feelings"
+        },
+        {
+          "id": "c",
+          "text": "very healthy"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-health:6",
+      "type": "multiple_choice",
+      "prompt": "What does “pull yourself together” mean?",
+      "explanation": "Pull yourself together means get control of your feelings.",
+      "options": [
+        {
+          "id": "a",
+          "text": "get control of your feelings"
+        },
+        {
+          "id": "b",
+          "text": "very healthy"
+        },
+        {
+          "id": "c",
+          "text": "don’t give up"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

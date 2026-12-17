@@ -1,0 +1,193 @@
+{
+  "id": "sound-natural-plans",
+  "order": 190,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "say-it-better",
+  "title": "Sound natural: plans and focus",
+  "subtitle": "Talk about work, study and plans",
+  "icon": "target",
+  "fromLabel": "Plain",
+  "toLabel": "Natural",
+  "items": [
+    {
+      "term": "lock in",
+      "from": "Let’s focus now.",
+      "to": "Let’s lock in.",
+      "why": "Lock in is a casual way to say focus fully; use it with friends and teammates."
+    },
+    {
+      "term": "brush up on",
+      "from": "I’m practising my English again.",
+      "to": "I’m brushing up on my English.",
+      "why": "Brush up on means improve a skill you already had."
+    },
+    {
+      "term": "downtime",
+      "from": "I need rest.",
+      "to": "I need some downtime.",
+      "why": "Downtime is time to relax and do nothing."
+    },
+    {
+      "term": "pick it up",
+      "context": "How’s your Spanish going?",
+      "from": "I’m learning it slowly.",
+      "to": "I’m slowly picking it up.",
+      "why": "Pick it up means learn something little by little, often without lessons."
+    },
+    {
+      "term": "another time",
+      "context": "Do you want to join us for dinner?",
+      "from": "Not today.",
+      "to": "Maybe another time.",
+      "why": "Maybe another time is a polite way to say no for now."
+    },
+    {
+      "term": "hard to say",
+      "context": "Will it rain tomorrow?",
+      "from": "I’m not sure.",
+      "to": "Hard to say.",
+      "why": "Hard to say means you can’t be sure."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sound-natural-plans:1",
+      "type": "multiple_choice",
+      "prompt": "What does “lock in” mean?",
+      "explanation": "Lock in is a casual way to say focus fully; use it with friends and teammates.",
+      "options": [
+        {
+          "id": "a",
+          "text": "focus fully on the task"
+        },
+        {
+          "id": "b",
+          "text": "improve a skill you already had"
+        },
+        {
+          "id": "c",
+          "text": "time to relax and do nothing"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-plans:2",
+      "type": "multiple_choice",
+      "prompt": "What does “brush up on” mean?",
+      "explanation": "Brush up on means improve a skill you already had.",
+      "options": [
+        {
+          "id": "a",
+          "text": "improve a skill you already had"
+        },
+        {
+          "id": "b",
+          "text": "time to relax and do nothing"
+        },
+        {
+          "id": "c",
+          "text": "learn it little by little"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-plans:3",
+      "type": "multiple_choice",
+      "prompt": "What does “downtime” mean?",
+      "explanation": "Downtime is time to relax and do nothing.",
+      "options": [
+        {
+          "id": "a",
+          "text": "time to relax and do nothing"
+        },
+        {
+          "id": "b",
+          "text": "learn it little by little"
+        },
+        {
+          "id": "c",
+          "text": "a polite “not now”"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-plans:4",
+      "type": "multiple_choice",
+      "prompt": "What does “pick it up” mean?",
+      "explanation": "Pick it up means learn something little by little, often without lessons.",
+      "options": [
+        {
+          "id": "a",
+          "text": "learn it little by little"
+        },
+        {
+          "id": "b",
+          "text": "a polite “not now”"
+        },
+        {
+          "id": "c",
+          "text": "I can’t be sure"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-plans:5",
+      "type": "multiple_choice",
+      "prompt": "What does “another time” mean?",
+      "explanation": "Maybe another time is a polite way to say no for now.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a polite “not now”"
+        },
+        {
+          "id": "b",
+          "text": "I can’t be sure"
+        },
+        {
+          "id": "c",
+          "text": "focus fully on the task"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "sound-natural-plans:6",
+      "type": "multiple_choice",
+      "prompt": "What does “hard to say” mean?",
+      "explanation": "Hard to say means you can’t be sure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I can’t be sure"
+        },
+        {
+          "id": "b",
+          "text": "focus fully on the task"
+        },
+        {
+          "id": "c",
+          "text": "improve a skill you already had"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

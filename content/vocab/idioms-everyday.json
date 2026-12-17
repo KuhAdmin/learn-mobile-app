@@ -1,0 +1,197 @@
+{
+  "id": "idioms-everyday",
+  "order": 350,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-life",
+  "title": "Idioms: everyday",
+  "subtitle": "IELTS Speaking: daily life",
+  "icon": "emoticon-happy-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "piece of cake",
+      "context": "Was the test difficult?",
+      "from": "No, it was very easy.",
+      "to": "No, it was a piece of cake.",
+      "why": "Piece of cake means very easy."
+    },
+    {
+      "term": "hit the sack",
+      "context": "What time do you go to bed?",
+      "from": "I usually go to bed around eleven.",
+      "to": "I usually hit the sack around eleven.",
+      "why": "Hit the sack means go to bed."
+    },
+    {
+      "term": "hit the road",
+      "context": "When do you leave for your trip?",
+      "from": "We start our journey at six in the morning.",
+      "to": "We hit the road at six in the morning.",
+      "why": "Hit the road means start a journey."
+    },
+    {
+      "term": "break a leg",
+      "context": "What do you say to a friend before a performance?",
+      "from": "Good luck!",
+      "to": "Break a leg!",
+      "why": "Break a leg means good luck (before a performance)."
+    },
+    {
+      "term": "saved by the bell",
+      "context": "Has a lucky interruption ever helped you?",
+      "from": "Yes, the teacher asked me a hard question, but the class ended just then.",
+      "to": "Yes, the teacher asked me a hard question, but I was saved by the bell.",
+      "why": "Saved by the bell means rescued from trouble at the last moment."
+    },
+    {
+      "term": "the best of both worlds",
+      "context": "Why do you like working from home two days a week?",
+      "from": "I get the good parts of office life and home life.",
+      "to": "I get the best of both worlds.",
+      "why": "The best of both worlds means the good parts of two different things."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-everyday:1",
+      "type": "multiple_choice",
+      "prompt": "What does “piece of cake” mean?",
+      "explanation": "Piece of cake means very easy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "very easy"
+        },
+        {
+          "id": "b",
+          "text": "go to bed"
+        },
+        {
+          "id": "c",
+          "text": "start a journey"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-everyday:2",
+      "type": "multiple_choice",
+      "prompt": "What does “hit the sack” mean?",
+      "explanation": "Hit the sack means go to bed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "go to bed"
+        },
+        {
+          "id": "b",
+          "text": "start a journey"
+        },
+        {
+          "id": "c",
+          "text": "good luck (before a performance)"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-everyday:3",
+      "type": "multiple_choice",
+      "prompt": "What does “hit the road” mean?",
+      "explanation": "Hit the road means start a journey.",
+      "options": [
+        {
+          "id": "a",
+          "text": "start a journey"
+        },
+        {
+          "id": "b",
+          "text": "good luck (before a performance)"
+        },
+        {
+          "id": "c",
+          "text": "rescued from trouble at the last moment"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-everyday:4",
+      "type": "multiple_choice",
+      "prompt": "What does “break a leg” mean?",
+      "explanation": "Break a leg means good luck (before a performance).",
+      "options": [
+        {
+          "id": "a",
+          "text": "good luck (before a performance)"
+        },
+        {
+          "id": "b",
+          "text": "rescued from trouble at the last moment"
+        },
+        {
+          "id": "c",
+          "text": "the good parts of two different things"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-everyday:5",
+      "type": "multiple_choice",
+      "prompt": "What does “saved by the bell” mean?",
+      "explanation": "Saved by the bell means rescued from trouble at the last moment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rescued from trouble at the last moment"
+        },
+        {
+          "id": "b",
+          "text": "the good parts of two different things"
+        },
+        {
+          "id": "c",
+          "text": "very easy"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-everyday:6",
+      "type": "multiple_choice",
+      "prompt": "What does “the best of both worlds” mean?",
+      "explanation": "The best of both worlds means the good parts of two different things.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the good parts of two different things"
+        },
+        {
+          "id": "b",
+          "text": "very easy"
+        },
+        {
+          "id": "c",
+          "text": "go to bed"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

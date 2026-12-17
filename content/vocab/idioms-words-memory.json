@@ -1,0 +1,197 @@
+{
+  "id": "idioms-words-memory",
+  "order": 490,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-talk",
+  "title": "Idioms: words and memory",
+  "subtitle": "IELTS Speaking: what you say",
+  "icon": "comment-alert-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "draw a blank",
+      "context": "Do you remember your first teacher’s name?",
+      "from": "No, I try, but I can’t remember it.",
+      "to": "No, I try, but I draw a blank.",
+      "why": "Draw a blank means fail to remember."
+    },
+    {
+      "term": "put your foot in your mouth",
+      "context": "Have you ever said something embarrassing?",
+      "from": "Yes, I asked a woman when her baby was due, but she wasn’t pregnant.",
+      "to": "Yes, I put my foot in my mouth: I asked a woman when her baby was due, but she wasn’t pregnant.",
+      "why": "Put your foot in your mouth means say something embarrassing by mistake."
+    },
+    {
+      "term": "not my cup of tea",
+      "context": "Do you like horror films?",
+      "from": "No, they’re not the kind of thing I like.",
+      "to": "No, they’re not my cup of tea.",
+      "why": "Not my cup of tea means not something I like."
+    },
+    {
+      "term": "on the tip of your tongue",
+      "context": "Can you remember the name of that song?",
+      "from": "I almost remember it.",
+      "to": "It’s on the tip of my tongue.",
+      "why": "On the tip of your tongue means almost remembered."
+    },
+    {
+      "term": "eat your words",
+      "context": "Has anyone ever proved you wrong?",
+      "from": "Yes, I said my team would lose, and then I had to admit I was wrong.",
+      "to": "Yes, I said my team would lose, and then I had to eat my words.",
+      "why": "Eat your words means admit you were wrong."
+    },
+    {
+      "term": "bite your tongue",
+      "context": "Do you always say what you think?",
+      "from": "No, sometimes I stop myself from saying something rude.",
+      "to": "No, sometimes I bite my tongue.",
+      "why": "Bite your tongue means stop yourself from saying something."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-words-memory:1",
+      "type": "multiple_choice",
+      "prompt": "What does “draw a blank” mean?",
+      "explanation": "Draw a blank means fail to remember.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fail to remember"
+        },
+        {
+          "id": "b",
+          "text": "say something embarrassing by mistake"
+        },
+        {
+          "id": "c",
+          "text": "not something I like"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-words-memory:2",
+      "type": "multiple_choice",
+      "prompt": "What does “put your foot in your mouth” mean?",
+      "explanation": "Put your foot in your mouth means say something embarrassing by mistake.",
+      "options": [
+        {
+          "id": "a",
+          "text": "say something embarrassing by mistake"
+        },
+        {
+          "id": "b",
+          "text": "not something I like"
+        },
+        {
+          "id": "c",
+          "text": "almost remembered"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-words-memory:3",
+      "type": "multiple_choice",
+      "prompt": "What does “not my cup of tea” mean?",
+      "explanation": "Not my cup of tea means not something I like.",
+      "options": [
+        {
+          "id": "a",
+          "text": "not something I like"
+        },
+        {
+          "id": "b",
+          "text": "almost remembered"
+        },
+        {
+          "id": "c",
+          "text": "admit you were wrong"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-words-memory:4",
+      "type": "multiple_choice",
+      "prompt": "What does “on the tip of your tongue” mean?",
+      "explanation": "On the tip of your tongue means almost remembered.",
+      "options": [
+        {
+          "id": "a",
+          "text": "almost remembered"
+        },
+        {
+          "id": "b",
+          "text": "admit you were wrong"
+        },
+        {
+          "id": "c",
+          "text": "stop yourself from saying something"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-words-memory:5",
+      "type": "multiple_choice",
+      "prompt": "What does “eat your words” mean?",
+      "explanation": "Eat your words means admit you were wrong.",
+      "options": [
+        {
+          "id": "a",
+          "text": "admit you were wrong"
+        },
+        {
+          "id": "b",
+          "text": "stop yourself from saying something"
+        },
+        {
+          "id": "c",
+          "text": "fail to remember"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-words-memory:6",
+      "type": "multiple_choice",
+      "prompt": "What does “bite your tongue” mean?",
+      "explanation": "Bite your tongue means stop yourself from saying something.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stop yourself from saying something"
+        },
+        {
+          "id": "b",
+          "text": "fail to remember"
+        },
+        {
+          "id": "c",
+          "text": "say something embarrassing by mistake"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

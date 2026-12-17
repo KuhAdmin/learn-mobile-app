@@ -1,0 +1,162 @@
+{
+  "id": "texting-everyday",
+  "order": 250,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "texting",
+  "title": "Texting: everyday",
+  "subtitle": "BTW, BRB, TTYL",
+  "icon": "chat-processing-outline",
+  "fromLabel": "Full",
+  "toLabel": "Text",
+  "intro": "For friends and chats only; write the full words at work and in exams.",
+  "items": [
+    {
+      "term": "BTW",
+      "from": "By the way, I’m running late.",
+      "to": "BTW, I’m running late.",
+      "why": "BTW stands for by the way."
+    },
+    {
+      "term": "BRB",
+      "from": "Be right back, my phone’s ringing.",
+      "to": "BRB, my phone’s ringing.",
+      "why": "BRB stands for be right back."
+    },
+    {
+      "term": "TTYL",
+      "from": "Got to go. Talk to you later!",
+      "to": "Got to go. TTYL!",
+      "why": "TTYL stands for talk to you later."
+    },
+    {
+      "term": "LMK",
+      "from": "Let me know if you’re free on Sunday.",
+      "to": "LMK if you’re free on Sunday.",
+      "why": "LMK stands for let me know."
+    },
+    {
+      "term": "NVM",
+      "from": "Never mind, I found my keys.",
+      "to": "NVM, I found my keys.",
+      "why": "NVM stands for never mind."
+    }
+  ],
+  "questions": [
+    {
+      "id": "texting-everyday:1",
+      "type": "multiple_choice",
+      "prompt": "What does “BTW” mean?",
+      "explanation": "BTW stands for by the way.",
+      "options": [
+        {
+          "id": "a",
+          "text": "by the way"
+        },
+        {
+          "id": "b",
+          "text": "be right back"
+        },
+        {
+          "id": "c",
+          "text": "talk to you later"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "texting-everyday:2",
+      "type": "multiple_choice",
+      "prompt": "What does “BRB” mean?",
+      "explanation": "BRB stands for be right back.",
+      "options": [
+        {
+          "id": "a",
+          "text": "be right back"
+        },
+        {
+          "id": "b",
+          "text": "talk to you later"
+        },
+        {
+          "id": "c",
+          "text": "let me know"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "texting-everyday:3",
+      "type": "multiple_choice",
+      "prompt": "What does “TTYL” mean?",
+      "explanation": "TTYL stands for talk to you later.",
+      "options": [
+        {
+          "id": "a",
+          "text": "talk to you later"
+        },
+        {
+          "id": "b",
+          "text": "let me know"
+        },
+        {
+          "id": "c",
+          "text": "never mind"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "texting-everyday:4",
+      "type": "multiple_choice",
+      "prompt": "What does “LMK” mean?",
+      "explanation": "LMK stands for let me know.",
+      "options": [
+        {
+          "id": "a",
+          "text": "let me know"
+        },
+        {
+          "id": "b",
+          "text": "never mind"
+        },
+        {
+          "id": "c",
+          "text": "by the way"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "texting-everyday:5",
+      "type": "multiple_choice",
+      "prompt": "What does “NVM” mean?",
+      "explanation": "NVM stands for never mind.",
+      "options": [
+        {
+          "id": "a",
+          "text": "never mind"
+        },
+        {
+          "id": "b",
+          "text": "by the way"
+        },
+        {
+          "id": "c",
+          "text": "be right back"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

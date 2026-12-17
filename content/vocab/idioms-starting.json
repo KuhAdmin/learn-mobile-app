@@ -1,0 +1,197 @@
+{
+  "id": "idioms-starting",
+  "order": 400,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-work",
+  "title": "Idioms: starting and learning",
+  "subtitle": "IELTS Speaking: new jobs and skills",
+  "icon": "school-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "get the hang of it",
+      "context": "Was it hard to learn to drive?",
+      "from": "At first, but after a few weeks I learnt how to do it.",
+      "to": "At first, but after a few weeks I got the hang of it.",
+      "why": "Get the hang of it means learn how to do something."
+    },
+    {
+      "term": "hit the ground running",
+      "context": "What do employers want from new staff?",
+      "from": "They want people who start working well straight away.",
+      "to": "They want people who hit the ground running.",
+      "why": "Hit the ground running means start quickly and well."
+    },
+    {
+      "term": "get a foot in the door",
+      "context": "Why did you take an unpaid internship?",
+      "from": "To get a first chance at a big company.",
+      "to": "To get a foot in the door at a big company.",
+      "why": "Get a foot in the door means get a first chance somewhere."
+    },
+    {
+      "term": "find your feet",
+      "context": "How was your first month at university?",
+      "from": "Hard, but slowly I became comfortable there.",
+      "to": "Hard, but slowly I found my feet.",
+      "why": "Find your feet means become comfortable in a new place."
+    },
+    {
+      "term": "get the ball rolling",
+      "context": "How do you start a group project?",
+      "from": "I suggest the first idea to start things.",
+      "to": "I suggest the first idea to get the ball rolling.",
+      "why": "Get the ball rolling means start an activity."
+    },
+    {
+      "term": "know something inside out",
+      "context": "Which subject are you best at?",
+      "from": "Maths; I know it completely.",
+      "to": "Maths; I know it inside out.",
+      "why": "Know something inside out means know something completely."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-starting:1",
+      "type": "multiple_choice",
+      "prompt": "What does “get the hang of it” mean?",
+      "explanation": "Get the hang of it means learn how to do something.",
+      "options": [
+        {
+          "id": "a",
+          "text": "learn how to do something"
+        },
+        {
+          "id": "b",
+          "text": "start quickly and well"
+        },
+        {
+          "id": "c",
+          "text": "get a first chance somewhere"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-starting:2",
+      "type": "multiple_choice",
+      "prompt": "What does “hit the ground running” mean?",
+      "explanation": "Hit the ground running means start quickly and well.",
+      "options": [
+        {
+          "id": "a",
+          "text": "start quickly and well"
+        },
+        {
+          "id": "b",
+          "text": "get a first chance somewhere"
+        },
+        {
+          "id": "c",
+          "text": "become comfortable in a new place"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-starting:3",
+      "type": "multiple_choice",
+      "prompt": "What does “get a foot in the door” mean?",
+      "explanation": "Get a foot in the door means get a first chance somewhere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "get a first chance somewhere"
+        },
+        {
+          "id": "b",
+          "text": "become comfortable in a new place"
+        },
+        {
+          "id": "c",
+          "text": "start an activity"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-starting:4",
+      "type": "multiple_choice",
+      "prompt": "What does “find your feet” mean?",
+      "explanation": "Find your feet means become comfortable in a new place.",
+      "options": [
+        {
+          "id": "a",
+          "text": "become comfortable in a new place"
+        },
+        {
+          "id": "b",
+          "text": "start an activity"
+        },
+        {
+          "id": "c",
+          "text": "know something completely"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-starting:5",
+      "type": "multiple_choice",
+      "prompt": "What does “get the ball rolling” mean?",
+      "explanation": "Get the ball rolling means start an activity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "start an activity"
+        },
+        {
+          "id": "b",
+          "text": "know something completely"
+        },
+        {
+          "id": "c",
+          "text": "learn how to do something"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-starting:6",
+      "type": "multiple_choice",
+      "prompt": "What does “know something inside out” mean?",
+      "explanation": "Know something inside out means know something completely.",
+      "options": [
+        {
+          "id": "a",
+          "text": "know something completely"
+        },
+        {
+          "id": "b",
+          "text": "learn how to do something"
+        },
+        {
+          "id": "c",
+          "text": "start quickly and well"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

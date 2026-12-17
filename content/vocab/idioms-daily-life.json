@@ -1,0 +1,197 @@
+{
+  "id": "idioms-daily-life",
+  "order": 520,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-life",
+  "title": "Idioms: daily life",
+  "subtitle": "IELTS Speaking: home and free time",
+  "icon": "home-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "let your hair down",
+      "context": "What do you do on holiday?",
+      "from": "I relax and enjoy myself.",
+      "to": "I let my hair down.",
+      "why": "Let your hair down means relax and enjoy yourself."
+    },
+    {
+      "term": "under your nose",
+      "context": "Have you ever lost something that was in front of you?",
+      "from": "Yes, my glasses were right in front of me.",
+      "to": "Yes, my glasses were right under my nose.",
+      "why": "Under your nose means right in front of you, but not seen."
+    },
+    {
+      "term": "a stone’s throw",
+      "context": "Do you live near your school?",
+      "from": "Yes, it’s very close.",
+      "to": "Yes, it’s a stone’s throw away.",
+      "why": "A stone’s throw means a very short distance."
+    },
+    {
+      "term": "chew the fat",
+      "context": "What do you do with your neighbours?",
+      "from": "We sometimes chat for a while.",
+      "to": "We sometimes chew the fat.",
+      "why": "Chew the fat means chat in a relaxed way."
+    },
+    {
+      "term": "a breath of fresh air",
+      "context": "What do you like about your new teacher?",
+      "from": "Her new ideas are a welcome change.",
+      "to": "She’s a breath of fresh air.",
+      "why": "A breath of fresh air means a welcome change."
+    },
+    {
+      "term": "give someone a hand",
+      "context": "Do you help your neighbours?",
+      "from": "Yes, I help them carry their shopping.",
+      "to": "Yes, I give them a hand with their shopping.",
+      "why": "Give someone a hand means help someone."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-daily-life:1",
+      "type": "multiple_choice",
+      "prompt": "What does “let your hair down” mean?",
+      "explanation": "Let your hair down means relax and enjoy yourself.",
+      "options": [
+        {
+          "id": "a",
+          "text": "relax and enjoy yourself"
+        },
+        {
+          "id": "b",
+          "text": "right in front of you, but not seen"
+        },
+        {
+          "id": "c",
+          "text": "a very short distance"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-daily-life:2",
+      "type": "multiple_choice",
+      "prompt": "What does “under your nose” mean?",
+      "explanation": "Under your nose means right in front of you, but not seen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "right in front of you, but not seen"
+        },
+        {
+          "id": "b",
+          "text": "a very short distance"
+        },
+        {
+          "id": "c",
+          "text": "chat in a relaxed way"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-daily-life:3",
+      "type": "multiple_choice",
+      "prompt": "What does “a stone’s throw” mean?",
+      "explanation": "A stone’s throw means a very short distance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a very short distance"
+        },
+        {
+          "id": "b",
+          "text": "chat in a relaxed way"
+        },
+        {
+          "id": "c",
+          "text": "a welcome change"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-daily-life:4",
+      "type": "multiple_choice",
+      "prompt": "What does “chew the fat” mean?",
+      "explanation": "Chew the fat means chat in a relaxed way.",
+      "options": [
+        {
+          "id": "a",
+          "text": "chat in a relaxed way"
+        },
+        {
+          "id": "b",
+          "text": "a welcome change"
+        },
+        {
+          "id": "c",
+          "text": "help someone"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-daily-life:5",
+      "type": "multiple_choice",
+      "prompt": "What does “a breath of fresh air” mean?",
+      "explanation": "A breath of fresh air means a welcome change.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a welcome change"
+        },
+        {
+          "id": "b",
+          "text": "help someone"
+        },
+        {
+          "id": "c",
+          "text": "relax and enjoy yourself"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-daily-life:6",
+      "type": "multiple_choice",
+      "prompt": "What does “give someone a hand” mean?",
+      "explanation": "Give someone a hand means help someone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "help someone"
+        },
+        {
+          "id": "b",
+          "text": "relax and enjoy yourself"
+        },
+        {
+          "id": "c",
+          "text": "right in front of you, but not seen"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

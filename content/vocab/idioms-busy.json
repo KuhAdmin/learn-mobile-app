@@ -1,0 +1,197 @@
+{
+  "id": "idioms-busy",
+  "order": 410,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-work",
+  "title": "Idioms: busy at work",
+  "subtitle": "IELTS Speaking: effort and pressure",
+  "icon": "run-fast",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "pull out all the stops",
+      "context": "How did your company prepare for its big event?",
+      "from": "We did everything we possibly could.",
+      "to": "We pulled out all the stops.",
+      "why": "Pull out all the stops means make every possible effort."
+    },
+    {
+      "term": "have your hands full",
+      "context": "Can you take on another project?",
+      "from": "Not now; I’m very busy.",
+      "to": "Not now; I have my hands full.",
+      "why": "Have your hands full means be very busy."
+    },
+    {
+      "term": "go back to the drawing board",
+      "context": "What did your team do when the plan failed?",
+      "from": "We started planning again from the beginning.",
+      "to": "We went back to the drawing board.",
+      "why": "Go back to the drawing board means start planning again."
+    },
+    {
+      "term": "drop the ball",
+      "context": "Have you ever made a mistake at work?",
+      "from": "Once I forgot to send an important email.",
+      "to": "Once I dropped the ball and forgot an important email.",
+      "why": "Drop the ball means make a careless mistake."
+    },
+    {
+      "term": "burn the candle at both ends",
+      "context": "Why do students get ill before exams?",
+      "from": "They study late and get up early for weeks.",
+      "to": "They burn the candle at both ends.",
+      "why": "Burn the candle at both ends means wear yourself out by working day and night."
+    },
+    {
+      "term": "call the shots",
+      "context": "Who makes the decisions in your family?",
+      "from": "My mother makes the decisions.",
+      "to": "My mother calls the shots.",
+      "why": "Call the shots means make the decisions."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-busy:1",
+      "type": "multiple_choice",
+      "prompt": "What does “pull out all the stops” mean?",
+      "explanation": "Pull out all the stops means make every possible effort.",
+      "options": [
+        {
+          "id": "a",
+          "text": "make every possible effort"
+        },
+        {
+          "id": "b",
+          "text": "be very busy"
+        },
+        {
+          "id": "c",
+          "text": "start planning again"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-busy:2",
+      "type": "multiple_choice",
+      "prompt": "What does “have your hands full” mean?",
+      "explanation": "Have your hands full means be very busy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "be very busy"
+        },
+        {
+          "id": "b",
+          "text": "start planning again"
+        },
+        {
+          "id": "c",
+          "text": "make a careless mistake"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-busy:3",
+      "type": "multiple_choice",
+      "prompt": "What does “go back to the drawing board” mean?",
+      "explanation": "Go back to the drawing board means start planning again.",
+      "options": [
+        {
+          "id": "a",
+          "text": "start planning again"
+        },
+        {
+          "id": "b",
+          "text": "make a careless mistake"
+        },
+        {
+          "id": "c",
+          "text": "wear yourself out by working day and night"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-busy:4",
+      "type": "multiple_choice",
+      "prompt": "What does “drop the ball” mean?",
+      "explanation": "Drop the ball means make a careless mistake.",
+      "options": [
+        {
+          "id": "a",
+          "text": "make a careless mistake"
+        },
+        {
+          "id": "b",
+          "text": "wear yourself out by working day and night"
+        },
+        {
+          "id": "c",
+          "text": "make the decisions"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-busy:5",
+      "type": "multiple_choice",
+      "prompt": "What does “burn the candle at both ends” mean?",
+      "explanation": "Burn the candle at both ends means wear yourself out by working day and night.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wear yourself out by working day and night"
+        },
+        {
+          "id": "b",
+          "text": "make the decisions"
+        },
+        {
+          "id": "c",
+          "text": "make every possible effort"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-busy:6",
+      "type": "multiple_choice",
+      "prompt": "What does “call the shots” mean?",
+      "explanation": "Call the shots means make the decisions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "make the decisions"
+        },
+        {
+          "id": "b",
+          "text": "make every possible effort"
+        },
+        {
+          "id": "c",
+          "text": "be very busy"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

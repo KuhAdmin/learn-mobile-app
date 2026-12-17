@@ -1,0 +1,197 @@
+{
+  "id": "idioms-talking",
+  "order": 280,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-talk",
+  "title": "Idioms: talking and secrets",
+  "subtitle": "IELTS Speaking: conversations and people",
+  "icon": "account-voice",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "break the ice",
+      "context": "How do you make friends in a new class?",
+      "from": "I tell a joke so people feel relaxed at first.",
+      "to": "I tell a joke to break the ice.",
+      "why": "Break the ice means make people feel relaxed when they first meet."
+    },
+    {
+      "term": "let the cat out of the bag",
+      "context": "Have you ever spoiled a surprise?",
+      "from": "Yes, I told my sister about her party by mistake.",
+      "to": "Yes, I let the cat out of the bag about my sister’s party.",
+      "why": "Let the cat out of the bag means tell a secret by mistake."
+    },
+    {
+      "term": "beat around the bush",
+      "context": "Do you like people who are direct?",
+      "from": "Yes. I don’t like it when people avoid saying what they mean.",
+      "to": "Yes. I don’t like it when people beat around the bush.",
+      "why": "Beat around the bush means avoid saying something directly."
+    },
+    {
+      "term": "hit the nail on the head",
+      "context": "What did your teacher say about your essay?",
+      "from": "She said I described the problem exactly right.",
+      "to": "She said I hit the nail on the head.",
+      "why": "Hit the nail on the head means say exactly the right thing."
+    },
+    {
+      "term": "off the cuff",
+      "context": "Do you prepare before you give a talk?",
+      "from": "Not always; sometimes I speak without preparing.",
+      "to": "Not always; sometimes I speak off the cuff.",
+      "why": "Off the cuff means without preparing."
+    },
+    {
+      "term": "play devil’s advocate",
+      "context": "Do you enjoy debates?",
+      "from": "Yes, I sometimes argue the other side just to test an idea.",
+      "to": "Yes, I sometimes play devil’s advocate to test an idea.",
+      "why": "Play devil’s advocate means argue the other side to test an idea."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-talking:1",
+      "type": "multiple_choice",
+      "prompt": "What does “break the ice” mean?",
+      "explanation": "Break the ice means make people feel relaxed when they first meet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "make people feel relaxed when they first meet"
+        },
+        {
+          "id": "b",
+          "text": "tell a secret by mistake"
+        },
+        {
+          "id": "c",
+          "text": "avoid saying something directly"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-talking:2",
+      "type": "multiple_choice",
+      "prompt": "What does “let the cat out of the bag” mean?",
+      "explanation": "Let the cat out of the bag means tell a secret by mistake.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tell a secret by mistake"
+        },
+        {
+          "id": "b",
+          "text": "avoid saying something directly"
+        },
+        {
+          "id": "c",
+          "text": "say exactly the right thing"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-talking:3",
+      "type": "multiple_choice",
+      "prompt": "What does “beat around the bush” mean?",
+      "explanation": "Beat around the bush means avoid saying something directly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avoid saying something directly"
+        },
+        {
+          "id": "b",
+          "text": "say exactly the right thing"
+        },
+        {
+          "id": "c",
+          "text": "without preparing"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-talking:4",
+      "type": "multiple_choice",
+      "prompt": "What does “hit the nail on the head” mean?",
+      "explanation": "Hit the nail on the head means say exactly the right thing.",
+      "options": [
+        {
+          "id": "a",
+          "text": "say exactly the right thing"
+        },
+        {
+          "id": "b",
+          "text": "without preparing"
+        },
+        {
+          "id": "c",
+          "text": "argue the other side to test an idea"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-talking:5",
+      "type": "multiple_choice",
+      "prompt": "What does “off the cuff” mean?",
+      "explanation": "Off the cuff means without preparing.",
+      "options": [
+        {
+          "id": "a",
+          "text": "without preparing"
+        },
+        {
+          "id": "b",
+          "text": "argue the other side to test an idea"
+        },
+        {
+          "id": "c",
+          "text": "make people feel relaxed when they first meet"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-talking:6",
+      "type": "multiple_choice",
+      "prompt": "What does “play devil’s advocate” mean?",
+      "explanation": "Play devil’s advocate means argue the other side to test an idea.",
+      "options": [
+        {
+          "id": "a",
+          "text": "argue the other side to test an idea"
+        },
+        {
+          "id": "b",
+          "text": "make people feel relaxed when they first meet"
+        },
+        {
+          "id": "c",
+          "text": "tell a secret by mistake"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "idioms-effort",
+  "order": 300,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-work",
+  "title": "Idioms: work and effort",
+  "subtitle": "IELTS Speaking: jobs and getting things done",
+  "icon": "briefcase-outline",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "cut corners",
+      "context": "What makes a good builder?",
+      "from": "Someone who never does a job badly to save time or money.",
+      "to": "Someone who never cuts corners.",
+      "why": "Cut corners means do something badly to save time or money."
+    },
+    {
+      "term": "call it a day",
+      "context": "When do you stop studying in the evening?",
+      "from": "Around ten; then I stop working for the day.",
+      "to": "Around ten; then I call it a day.",
+      "why": "Call it a day means stop working for the day."
+    },
+    {
+      "term": "by the book",
+      "context": "Is your manager strict?",
+      "from": "Yes, she does everything exactly according to the rules.",
+      "to": "Yes, she does everything by the book.",
+      "why": "By the book means exactly according to the rules."
+    },
+    {
+      "term": "kill two birds with one stone",
+      "context": "Why do you cycle to work?",
+      "from": "I get exercise and get to work at the same time.",
+      "to": "I kill two birds with one stone: I get exercise and get to work.",
+      "why": "Kill two birds with one stone means do two things with one action."
+    },
+    {
+      "term": "bite off more than you can chew",
+      "context": "Have you ever taken on too much?",
+      "from": "Yes, I took three courses at once and it was too much for me.",
+      "to": "Yes, I bit off more than I could chew with three courses at once.",
+      "why": "Bite off more than you can chew means try to do more than you can manage."
+    },
+    {
+      "term": "on the ball",
+      "context": "What is your best colleague like?",
+      "from": "She’s quick and always knows what’s happening.",
+      "to": "She’s really on the ball.",
+      "why": "On the ball means quick and alert."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-effort:1",
+      "type": "multiple_choice",
+      "prompt": "What does “cut corners” mean?",
+      "explanation": "Cut corners means do something badly to save time or money.",
+      "options": [
+        {
+          "id": "a",
+          "text": "do something badly to save time or money"
+        },
+        {
+          "id": "b",
+          "text": "stop working for the day"
+        },
+        {
+          "id": "c",
+          "text": "exactly according to the rules"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-effort:2",
+      "type": "multiple_choice",
+      "prompt": "What does “call it a day” mean?",
+      "explanation": "Call it a day means stop working for the day.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stop working for the day"
+        },
+        {
+          "id": "b",
+          "text": "exactly according to the rules"
+        },
+        {
+          "id": "c",
+          "text": "do two things with one action"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-effort:3",
+      "type": "multiple_choice",
+      "prompt": "What does “by the book” mean?",
+      "explanation": "By the book means exactly according to the rules.",
+      "options": [
+        {
+          "id": "a",
+          "text": "exactly according to the rules"
+        },
+        {
+          "id": "b",
+          "text": "do two things with one action"
+        },
+        {
+          "id": "c",
+          "text": "try to do more than you can manage"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-effort:4",
+      "type": "multiple_choice",
+      "prompt": "What does “kill two birds with one stone” mean?",
+      "explanation": "Kill two birds with one stone means do two things with one action.",
+      "options": [
+        {
+          "id": "a",
+          "text": "do two things with one action"
+        },
+        {
+          "id": "b",
+          "text": "try to do more than you can manage"
+        },
+        {
+          "id": "c",
+          "text": "quick and alert"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-effort:5",
+      "type": "multiple_choice",
+      "prompt": "What does “bite off more than you can chew” mean?",
+      "explanation": "Bite off more than you can chew means try to do more than you can manage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "try to do more than you can manage"
+        },
+        {
+          "id": "b",
+          "text": "quick and alert"
+        },
+        {
+          "id": "c",
+          "text": "do something badly to save time or money"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-effort:6",
+      "type": "multiple_choice",
+      "prompt": "What does “on the ball” mean?",
+      "explanation": "On the ball means quick and alert.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quick and alert"
+        },
+        {
+          "id": "b",
+          "text": "do something badly to save time or money"
+        },
+        {
+          "id": "c",
+          "text": "stop working for the day"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

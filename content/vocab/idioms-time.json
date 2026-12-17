@@ -1,0 +1,197 @@
+{
+  "id": "idioms-time",
+  "order": 290,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-life",
+  "title": "Idioms: time",
+  "subtitle": "IELTS Speaking: how often, how fast",
+  "icon": "clock-fast",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "once in a blue moon",
+      "context": "How often do you go to the cinema?",
+      "from": "Very rarely; I’m usually too busy.",
+      "to": "Once in a blue moon; I’m usually too busy.",
+      "why": "Once in a blue moon means very rarely."
+    },
+    {
+      "term": "in the blink of an eye",
+      "context": "Did your holiday go quickly?",
+      "from": "Yes, two weeks went by very fast.",
+      "to": "Yes, two weeks went by in the blink of an eye.",
+      "why": "In the blink of an eye means very quickly."
+    },
+    {
+      "term": "out of the blue",
+      "context": "Has anyone surprised you recently?",
+      "from": "Yes, an old friend called me without warning last week.",
+      "to": "Yes, an old friend called me out of the blue last week.",
+      "why": "Out of the blue means unexpectedly."
+    },
+    {
+      "term": "better late than never",
+      "context": "Did you start learning English as a child?",
+      "from": "No, I only started at thirty, but starting late is better than not starting.",
+      "to": "No, I only started at thirty, but better late than never.",
+      "why": "Better late than never means doing something late is better than not doing it."
+    },
+    {
+      "term": "time flies when you’re having fun",
+      "context": "How was the party?",
+      "from": "Great! The evening passed so fast because we were enjoying ourselves.",
+      "to": "Great! Time flies when you’re having fun.",
+      "why": "Time flies when you’re having fun means time seems to pass fast when you enjoy yourself."
+    },
+    {
+      "term": "Rome wasn’t built in a day",
+      "context": "Is it hard to learn a language?",
+      "from": "Yes, but big things take time.",
+      "to": "Yes, but Rome wasn’t built in a day.",
+      "why": "Rome wasn’t built in a day means big things take time."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-time:1",
+      "type": "multiple_choice",
+      "prompt": "What does “once in a blue moon” mean?",
+      "explanation": "Once in a blue moon means very rarely.",
+      "options": [
+        {
+          "id": "a",
+          "text": "very rarely"
+        },
+        {
+          "id": "b",
+          "text": "very quickly"
+        },
+        {
+          "id": "c",
+          "text": "unexpectedly"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-time:2",
+      "type": "multiple_choice",
+      "prompt": "What does “in the blink of an eye” mean?",
+      "explanation": "In the blink of an eye means very quickly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "very quickly"
+        },
+        {
+          "id": "b",
+          "text": "unexpectedly"
+        },
+        {
+          "id": "c",
+          "text": "doing something late is better than not doing it"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-time:3",
+      "type": "multiple_choice",
+      "prompt": "What does “out of the blue” mean?",
+      "explanation": "Out of the blue means unexpectedly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "unexpectedly"
+        },
+        {
+          "id": "b",
+          "text": "doing something late is better than not doing it"
+        },
+        {
+          "id": "c",
+          "text": "time seems to pass fast when you enjoy yourself"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-time:4",
+      "type": "multiple_choice",
+      "prompt": "What does “better late than never” mean?",
+      "explanation": "Better late than never means doing something late is better than not doing it.",
+      "options": [
+        {
+          "id": "a",
+          "text": "doing something late is better than not doing it"
+        },
+        {
+          "id": "b",
+          "text": "time seems to pass fast when you enjoy yourself"
+        },
+        {
+          "id": "c",
+          "text": "big things take time"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-time:5",
+      "type": "multiple_choice",
+      "prompt": "What does “time flies when you’re having fun” mean?",
+      "explanation": "Time flies when you’re having fun means time seems to pass fast when you enjoy yourself.",
+      "options": [
+        {
+          "id": "a",
+          "text": "time seems to pass fast when you enjoy yourself"
+        },
+        {
+          "id": "b",
+          "text": "big things take time"
+        },
+        {
+          "id": "c",
+          "text": "very rarely"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-time:6",
+      "type": "multiple_choice",
+      "prompt": "What does “Rome wasn’t built in a day” mean?",
+      "explanation": "Rome wasn’t built in a day means big things take time.",
+      "options": [
+        {
+          "id": "a",
+          "text": "big things take time"
+        },
+        {
+          "id": "b",
+          "text": "very rarely"
+        },
+        {
+          "id": "c",
+          "text": "very quickly"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

@@ -13,17 +13,59 @@
       "order": 20
     },
     {
-      "id": "idioms",
-      "title": "Idioms",
+      "id": "idioms-people",
+      "title": "Idioms: people and feelings",
       "subtitle": "For IELTS Speaking",
-      "icon": "comment-quote-outline",
+      "icon": "account-heart-outline",
       "order": 30
+    },
+    {
+      "id": "idioms-work",
+      "title": "Idioms: work, study and money",
+      "subtitle": "For IELTS Speaking",
+      "icon": "briefcase-outline",
+      "order": 31
+    },
+    {
+      "id": "idioms-problems",
+      "title": "Idioms: problems and decisions",
+      "subtitle": "For IELTS Speaking",
+      "icon": "scale-balance",
+      "order": 32
+    },
+    {
+      "id": "idioms-talk",
+      "title": "Idioms: talking and opinions",
+      "subtitle": "For IELTS Speaking",
+      "icon": "account-voice",
+      "order": 33
+    },
+    {
+      "id": "idioms-life",
+      "title": "Idioms: time, life and sayings",
+      "subtitle": "For IELTS Speaking",
+      "icon": "clock-outline",
+      "order": 34
+    },
+    {
+      "id": "idioms-animals",
+      "title": "Idioms: animals",
+      "subtitle": "For IELTS Speaking",
+      "icon": "paw",
+      "order": 35
     },
     {
       "id": "conversations",
       "title": "Conversations",
       "icon": "forum-outline",
       "order": 40
+    },
+    {
+      "id": "texting",
+      "title": "Texting",
+      "subtitle": "Short forms for chats with friends",
+      "icon": "message-text-outline",
+      "order": 50
     }
   ]
 }

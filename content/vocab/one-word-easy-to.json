@@ -1,0 +1,48 @@
+{
+  "id": "one-word-easy-to",
+  "order": 220,
+  "added": "2026-12-17",
+  "kind": "right_word",
+  "section": "right-word",
+  "title": "One word: easy or safe to…",
+  "subtitle": "Edible, legible, portable",
+  "icon": "check-decagram-outline",
+  "items": [
+    {
+      "sentence": "Are these mushrooms edible, or will they make us sick?",
+      "word": "edible",
+      "from": "Are these mushrooms safe to eat, or will they make us sick?",
+      "meaning": "safe to eat"
+    },
+    {
+      "sentence": "Is the tap water here potable?",
+      "word": "potable",
+      "from": "Is the tap water here safe to drink?",
+      "meaning": "safe to drink (formal; in speech, say “drinking water”)"
+    },
+    {
+      "sentence": "The island is visible from the beach on a clear day.",
+      "word": "visible",
+      "from": "The island is easy to see from the beach on a clear day.",
+      "meaning": "easy to see"
+    },
+    {
+      "sentence": "Her voice was barely audible over the music.",
+      "word": "audible",
+      "from": "We could hardly hear her voice over the music.",
+      "meaning": "loud enough to be heard"
+    },
+    {
+      "sentence": "Your handwriting is neat and legible.",
+      "word": "legible",
+      "from": "Your handwriting is neat and easy to read.",
+      "meaning": "clear enough to read"
+    },
+    {
+      "sentence": "This speaker is small and portable.",
+      "word": "portable",
+      "from": "This speaker is small and easy to carry.",
+      "meaning": "easy to carry"
+    }
+  ]
+}

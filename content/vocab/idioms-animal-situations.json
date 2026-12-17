@@ -1,0 +1,197 @@
+{
+  "id": "idioms-animal-situations",
+  "order": 550,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-animals",
+  "title": "Animals: situations",
+  "subtitle": "IELTS Speaking: problems and plans",
+  "icon": "elephant",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "the elephant in the room",
+      "context": "Are there topics people avoid at work?",
+      "from": "Yes, low pay is the big problem nobody talks about.",
+      "to": "Yes, low pay is the elephant in the room.",
+      "why": "The elephant in the room means an obvious problem nobody talks about."
+    },
+    {
+      "term": "a wild goose chase",
+      "context": "Have you ever wasted time looking for something?",
+      "from": "Yes, I searched every shop for a book that didn’t exist.",
+      "to": "Yes, looking for that book was a wild goose chase.",
+      "why": "A wild goose chase means a long, pointless search."
+    },
+    {
+      "term": "cry wolf",
+      "context": "Do you believe people who complain a lot?",
+      "from": "Not always; some people raise false alarms too often.",
+      "to": "Not always; some people cry wolf too often.",
+      "why": "Cry wolf means give a false alarm."
+    },
+    {
+      "term": "take the bull by the horns",
+      "context": "How do you deal with problems?",
+      "from": "I face them directly.",
+      "to": "I take the bull by the horns.",
+      "why": "Take the bull by the horns means face a problem directly."
+    },
+    {
+      "term": "hold your horses",
+      "context": "What do you say when a friend is rushing?",
+      "from": "Wait a moment; don’t rush.",
+      "to": "Hold your horses!",
+      "why": "Hold your horses means wait and be patient."
+    },
+    {
+      "term": "the lion’s share",
+      "context": "Who does most of the housework at home?",
+      "from": "My mum does most of it.",
+      "to": "My mum does the lion’s share.",
+      "why": "The lion’s share means the biggest part."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-animal-situations:1",
+      "type": "multiple_choice",
+      "prompt": "What does “the elephant in the room” mean?",
+      "explanation": "The elephant in the room means an obvious problem nobody talks about.",
+      "options": [
+        {
+          "id": "a",
+          "text": "an obvious problem nobody talks about"
+        },
+        {
+          "id": "b",
+          "text": "a long, pointless search"
+        },
+        {
+          "id": "c",
+          "text": "give a false alarm"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-situations:2",
+      "type": "multiple_choice",
+      "prompt": "What does “a wild goose chase” mean?",
+      "explanation": "A wild goose chase means a long, pointless search.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a long, pointless search"
+        },
+        {
+          "id": "b",
+          "text": "give a false alarm"
+        },
+        {
+          "id": "c",
+          "text": "face a problem directly"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-situations:3",
+      "type": "multiple_choice",
+      "prompt": "What does “cry wolf” mean?",
+      "explanation": "Cry wolf means give a false alarm.",
+      "options": [
+        {
+          "id": "a",
+          "text": "give a false alarm"
+        },
+        {
+          "id": "b",
+          "text": "face a problem directly"
+        },
+        {
+          "id": "c",
+          "text": "wait and be patient"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-situations:4",
+      "type": "multiple_choice",
+      "prompt": "What does “take the bull by the horns” mean?",
+      "explanation": "Take the bull by the horns means face a problem directly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "face a problem directly"
+        },
+        {
+          "id": "b",
+          "text": "wait and be patient"
+        },
+        {
+          "id": "c",
+          "text": "the biggest part"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-situations:5",
+      "type": "multiple_choice",
+      "prompt": "What does “hold your horses” mean?",
+      "explanation": "Hold your horses means wait and be patient.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wait and be patient"
+        },
+        {
+          "id": "b",
+          "text": "the biggest part"
+        },
+        {
+          "id": "c",
+          "text": "an obvious problem nobody talks about"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-animal-situations:6",
+      "type": "multiple_choice",
+      "prompt": "What does “the lion’s share” mean?",
+      "explanation": "The lion’s share means the biggest part.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the biggest part"
+        },
+        {
+          "id": "b",
+          "text": "an obvious problem nobody talks about"
+        },
+        {
+          "id": "c",
+          "text": "a long, pointless search"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "idioms-more-sayings",
+  "order": 500,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-life",
+  "title": "Idioms: more sayings",
+  "subtitle": "IELTS Speaking: opinions and lessons",
+  "icon": "book-open-variant",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "it takes two to tango",
+      "context": "Who is to blame when friends argue?",
+      "from": "Usually both people.",
+      "to": "Usually both; it takes two to tango.",
+      "why": "It takes two to tango means both people are responsible."
+    },
+    {
+      "term": "the devil is in the details",
+      "context": "Is planning a wedding easy?",
+      "from": "The big plan is easy; the small details cause problems.",
+      "to": "The big plan is easy, but the devil is in the details.",
+      "why": "The devil is in the details means small details cause problems."
+    },
+    {
+      "term": "live and learn",
+      "context": "Have you made a mistake you learnt from?",
+      "from": "Yes, I lost money online, but I learnt from it.",
+      "to": "Yes, I lost money online. Live and learn.",
+      "why": "Live and learn means learn from your mistakes."
+    },
+    {
+      "term": "birds of a feather flock together",
+      "context": "Are your friends like you?",
+      "from": "Yes, people who are alike spend time together.",
+      "to": "Yes, birds of a feather flock together.",
+      "why": "Birds of a feather flock together means similar people spend time together."
+    },
+    {
+      "term": "don’t put the cart before the horse",
+      "context": "Should you buy a car before you pass your driving test?",
+      "from": "No, do things in the right order.",
+      "to": "No, don’t put the cart before the horse.",
+      "why": "Don’t put the cart before the horse means do things in the right order."
+    },
+    {
+      "term": "a leopard can’t change its spots",
+      "context": "Can people change their character?",
+      "from": "I don’t think people change their nature.",
+      "to": "I don’t think so; a leopard can’t change its spots.",
+      "why": "A leopard can’t change its spots means people don’t change their nature."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-more-sayings:1",
+      "type": "multiple_choice",
+      "prompt": "What does “it takes two to tango” mean?",
+      "explanation": "It takes two to tango means both people are responsible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "both people are responsible"
+        },
+        {
+          "id": "b",
+          "text": "small details cause problems"
+        },
+        {
+          "id": "c",
+          "text": "learn from your mistakes"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-sayings:2",
+      "type": "multiple_choice",
+      "prompt": "What does “the devil is in the details” mean?",
+      "explanation": "The devil is in the details means small details cause problems.",
+      "options": [
+        {
+          "id": "a",
+          "text": "small details cause problems"
+        },
+        {
+          "id": "b",
+          "text": "learn from your mistakes"
+        },
+        {
+          "id": "c",
+          "text": "similar people spend time together"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-sayings:3",
+      "type": "multiple_choice",
+      "prompt": "What does “live and learn” mean?",
+      "explanation": "Live and learn means learn from your mistakes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "learn from your mistakes"
+        },
+        {
+          "id": "b",
+          "text": "similar people spend time together"
+        },
+        {
+          "id": "c",
+          "text": "do things in the right order"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-sayings:4",
+      "type": "multiple_choice",
+      "prompt": "What does “birds of a feather flock together” mean?",
+      "explanation": "Birds of a feather flock together means similar people spend time together.",
+      "options": [
+        {
+          "id": "a",
+          "text": "similar people spend time together"
+        },
+        {
+          "id": "b",
+          "text": "do things in the right order"
+        },
+        {
+          "id": "c",
+          "text": "people don’t change their nature"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-sayings:5",
+      "type": "multiple_choice",
+      "prompt": "What does “don’t put the cart before the horse” mean?",
+      "explanation": "Don’t put the cart before the horse means do things in the right order.",
+      "options": [
+        {
+          "id": "a",
+          "text": "do things in the right order"
+        },
+        {
+          "id": "b",
+          "text": "people don’t change their nature"
+        },
+        {
+          "id": "c",
+          "text": "both people are responsible"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-more-sayings:6",
+      "type": "multiple_choice",
+      "prompt": "What does “a leopard can’t change its spots” mean?",
+      "explanation": "A leopard can’t change its spots means people don’t change their nature.",
+      "options": [
+        {
+          "id": "a",
+          "text": "people don’t change their nature"
+        },
+        {
+          "id": "b",
+          "text": "both people are responsible"
+        },
+        {
+          "id": "c",
+          "text": "small details cause problems"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

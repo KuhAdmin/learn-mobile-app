@@ -1,0 +1,161 @@
+{
+  "id": "contractions-two-meanings",
+  "order": 210,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "say-it-better",
+  "title": "’d and ’s: two meanings",
+  "subtitle": "She’d, he’s, it’s: which words?",
+  "icon": "format-quote-close",
+  "fromLabel": "Full",
+  "toLabel": "Short",
+  "intro": "’d can be had or would, and ’s can be is or has. The word after it tells you which.",
+  "items": [
+    {
+      "term": "she’d",
+      "from": "She had already left. She would help if she could.",
+      "to": "She’d already left. She’d help if she could.",
+      "why": "Before a past form (left), ’d is had; before a base verb (help), it’s would."
+    },
+    {
+      "term": "he’s",
+      "from": "He is working. He has gone home.",
+      "to": "He’s working. He’s gone home.",
+      "why": "Before an -ing word, ’s is is; before a past form (gone), it’s has."
+    },
+    {
+      "term": "it’s",
+      "from": "It is raining. It has stopped now.",
+      "to": "It’s raining. It’s stopped now.",
+      "why": "Before an -ing word, ’s is is; before a past form (stopped), it’s has."
+    },
+    {
+      "term": "they’d",
+      "from": "They would come if you asked. They had never seen snow.",
+      "to": "They’d come if you asked. They’d never seen snow.",
+      "why": "Before a base verb (come), ’d is would; before a past form (seen), it’s had."
+    },
+    {
+      "term": "you’d",
+      "from": "You had better hurry. You would love this place.",
+      "to": "You’d better hurry. You’d love this place.",
+      "why": "You’d better is always you had better; before a base verb (love), ’d is would."
+    }
+  ],
+  "questions": [
+    {
+      "id": "contractions-two-meanings:1",
+      "type": "multiple_choice",
+      "prompt": "In “She’d already left when I arrived.”, what does “she’d” mean?",
+      "explanation": "Left is a past form, so ’d is had.",
+      "options": [
+        {
+          "id": "a",
+          "text": "she had"
+        },
+        {
+          "id": "b",
+          "text": "she would"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "contractions-two-meanings:2",
+      "type": "multiple_choice",
+      "prompt": "In “He’s gone to the shop.”, what does “he’s” mean?",
+      "explanation": "Gone is a past form, so ’s is has.",
+      "options": [
+        {
+          "id": "a",
+          "text": "he has"
+        },
+        {
+          "id": "b",
+          "text": "he is"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "contractions-two-meanings:3",
+      "type": "multiple_choice",
+      "prompt": "In “It’s getting late.”, what does “it’s” mean?",
+      "explanation": "Getting is an -ing word, so ’s is is.",
+      "options": [
+        {
+          "id": "a",
+          "text": "it is"
+        },
+        {
+          "id": "b",
+          "text": "it has"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "contractions-two-meanings:4",
+      "type": "multiple_choice",
+      "prompt": "In “They’d love to come.”, what does “they’d” mean?",
+      "explanation": "Love is a base verb, so ’d is would.",
+      "options": [
+        {
+          "id": "a",
+          "text": "they would"
+        },
+        {
+          "id": "b",
+          "text": "they had"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "contractions-two-meanings:5",
+      "type": "multiple_choice",
+      "prompt": "In “You’d better take an umbrella.”, what does “you’d” mean?",
+      "explanation": "You’d better always means you had better.",
+      "options": [
+        {
+          "id": "a",
+          "text": "you had"
+        },
+        {
+          "id": "b",
+          "text": "you would"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "contractions-two-meanings:6",
+      "type": "multiple_choice",
+      "prompt": "In “She’d never been abroad before.”, what does “she’d” mean?",
+      "explanation": "Been is a past form, so ’d is had.",
+      "options": [
+        {
+          "id": "a",
+          "text": "she had"
+        },
+        {
+          "id": "b",
+          "text": "she would"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}

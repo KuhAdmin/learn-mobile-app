@@ -1,0 +1,48 @@
+{
+  "id": "one-word-can-be",
+  "order": 230,
+  "added": "2026-12-17",
+  "kind": "right_word",
+  "section": "right-word",
+  "title": "One word: can be…",
+  "subtitle": "Feasible, tangible, irresistible",
+  "icon": "lightbulb-on-outline",
+  "items": [
+    {
+      "sentence": "We need tangible results, not just promises.",
+      "word": "tangible",
+      "from": "We need real results that we can see, not just promises.",
+      "meaning": "real enough to be seen or touched"
+    },
+    {
+      "sentence": "Is the plan feasible with our budget?",
+      "word": "feasible",
+      "from": "Can the plan be done with our budget?",
+      "meaning": "possible to do"
+    },
+    {
+      "sentence": "We need a sustainable way of farming.",
+      "word": "sustainable",
+      "from": "We need a way of farming that can go on for years without harm.",
+      "meaning": "able to continue for a long time without harm"
+    },
+    {
+      "sentence": "Every parcel is traceable online.",
+      "word": "traceable",
+      "from": "Every parcel can be tracked online.",
+      "meaning": "possible to track"
+    },
+    {
+      "sentence": "Use simple words so that it’s comprehensible to everyone.",
+      "word": "comprehensible",
+      "from": "Use simple words so that everyone can understand it.",
+      "meaning": "possible to understand"
+    },
+    {
+      "sentence": "The smell of fresh bread is irresistible.",
+      "word": "irresistible",
+      "from": "The smell of fresh bread is too good to say no to.",
+      "meaning": "too good to say no to"
+    }
+  ]
+}

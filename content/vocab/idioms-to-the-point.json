@@ -1,0 +1,197 @@
+{
+  "id": "idioms-to-the-point",
+  "order": 470,
+  "added": "2026-12-17",
+  "kind": "upgrade",
+  "section": "idioms-talk",
+  "title": "Idioms: getting to the point",
+  "subtitle": "IELTS Speaking: explaining",
+  "icon": "bullseye-arrow",
+  "fromLabel": "Plain",
+  "toLabel": "Idiom",
+  "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
+  "items": [
+    {
+      "term": "cut to the chase",
+      "context": "How do you give feedback at work?",
+      "from": "I get straight to the point.",
+      "to": "I cut to the chase.",
+      "why": "Cut to the chase means get straight to the point."
+    },
+    {
+      "term": "a ballpark figure",
+      "context": "How much does a wedding cost in your country?",
+      "from": "Roughly, about ten thousand dollars.",
+      "to": "As a ballpark figure, about ten thousand dollars.",
+      "why": "A ballpark figure means a rough estimate."
+    },
+    {
+      "term": "read between the lines",
+      "context": "Is it easy to understand jokes in English?",
+      "from": "Not always; you have to find the hidden meaning.",
+      "to": "Not always; you have to read between the lines.",
+      "why": "Read between the lines means find the hidden meaning."
+    },
+    {
+      "term": "in a nutshell",
+      "context": "Can you describe your job briefly?",
+      "from": "In a few words, I help people find homes.",
+      "to": "In a nutshell, I help people find homes.",
+      "why": "In a nutshell means in a few words."
+    },
+    {
+      "term": "off the top of your head",
+      "context": "How many countries have you visited?",
+      "from": "Without checking, about ten.",
+      "to": "Off the top of my head, about ten.",
+      "why": "Off the top of your head means without checking or thinking long."
+    },
+    {
+      "term": "all ears",
+      "context": "Do you like listening to people’s problems?",
+      "from": "Yes, when a friend needs to talk, I listen carefully.",
+      "to": "Yes, when a friend needs to talk, I’m all ears.",
+      "why": "All ears means listening carefully."
+    }
+  ],
+  "questions": [
+    {
+      "id": "idioms-to-the-point:1",
+      "type": "multiple_choice",
+      "prompt": "What does “cut to the chase” mean?",
+      "explanation": "Cut to the chase means get straight to the point.",
+      "options": [
+        {
+          "id": "a",
+          "text": "get straight to the point"
+        },
+        {
+          "id": "b",
+          "text": "a rough estimate"
+        },
+        {
+          "id": "c",
+          "text": "find the hidden meaning"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-to-the-point:2",
+      "type": "multiple_choice",
+      "prompt": "What does “a ballpark figure” mean?",
+      "explanation": "A ballpark figure means a rough estimate.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a rough estimate"
+        },
+        {
+          "id": "b",
+          "text": "find the hidden meaning"
+        },
+        {
+          "id": "c",
+          "text": "in a few words"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-to-the-point:3",
+      "type": "multiple_choice",
+      "prompt": "What does “read between the lines” mean?",
+      "explanation": "Read between the lines means find the hidden meaning.",
+      "options": [
+        {
+          "id": "a",
+          "text": "find the hidden meaning"
+        },
+        {
+          "id": "b",
+          "text": "in a few words"
+        },
+        {
+          "id": "c",
+          "text": "without checking or thinking long"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-to-the-point:4",
+      "type": "multiple_choice",
+      "prompt": "What does “in a nutshell” mean?",
+      "explanation": "In a nutshell means in a few words.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in a few words"
+        },
+        {
+          "id": "b",
+          "text": "without checking or thinking long"
+        },
+        {
+          "id": "c",
+          "text": "listening carefully"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-to-the-point:5",
+      "type": "multiple_choice",
+      "prompt": "What does “off the top of your head” mean?",
+      "explanation": "Off the top of your head means without checking or thinking long.",
+      "options": [
+        {
+          "id": "a",
+          "text": "without checking or thinking long"
+        },
+        {
+          "id": "b",
+          "text": "listening carefully"
+        },
+        {
+          "id": "c",
+          "text": "get straight to the point"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    {
+      "id": "idioms-to-the-point:6",
+      "type": "multiple_choice",
+      "prompt": "What does “all ears” mean?",
+      "explanation": "All ears means listening carefully.",
+      "options": [
+        {
+          "id": "a",
+          "text": "listening carefully"
+        },
+        {
+          "id": "b",
+          "text": "get straight to the point"
+        },
+        {
+          "id": "c",
+          "text": "a rough estimate"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    }
+  ]
+}
