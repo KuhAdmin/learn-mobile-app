@@ -3,7 +3,7 @@
   "order": 130,
   "added": "2026-12-14",
   "kind": "upgrade",
-  "section": "idioms",
+  "section": "idioms-work",
   "title": "Idioms: money",
   "subtitle": "IELTS Speaking: talking about money and prices",
   "icon": "cash-multiple",
@@ -12,18 +12,21 @@
   "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
   "items": [
     {
+      "term": "cost an arm and a leg",
       "context": "Is it expensive to live in your city?",
       "from": "Yes, renting a flat is very expensive.",
       "to": "Yes, renting a flat costs an arm and a leg.",
       "why": "Cost an arm and a leg means be very expensive."
     },
     {
+      "term": "break the bank",
       "context": "Do you like eating out?",
       "from": "Yes, and it doesn’t have to cost more than I can afford.",
       "to": "Yes, and it doesn’t have to break the bank.",
       "why": "Break the bank means cost more than you can afford."
     },
     {
+      "term": "make ends meet",
       "context": "Is it easy for students to live on their own?",
       "from": "Not really. Many students find it hard to earn enough to live on.",
       "to": "Not really. Many students find it hard to make ends meet.",

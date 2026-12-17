@@ -3,7 +3,7 @@
   "order": 140,
   "added": "2026-12-14",
   "kind": "upgrade",
-  "section": "idioms",
+  "section": "idioms-talk",
   "title": "Idioms: speaking naturally",
   "subtitle": "IELTS Speaking: useful phrases for any answer",
   "icon": "lightbulb-on-outline",
@@ -12,30 +12,35 @@
   "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
   "items": [
     {
+      "term": "in the nick of time",
       "context": "Tell me about a time you were almost late.",
       "from": "I got to the airport just before it was too late.",
       "to": "I got to the airport in the nick of time.",
       "why": "In the nick of time means just in time."
     },
     {
+      "term": "at the end of the day",
       "context": "Is money the most important thing in a job?",
       "from": "Money matters, but most importantly, I want to enjoy my work.",
       "to": "Money matters, but at the end of the day, I want to enjoy my work.",
       "why": "At the end of the day means most importantly."
     },
     {
+      "term": "a blessing in disguise",
       "context": "Describe a time something bad turned out well.",
       "from": "Losing that job was bad luck that turned out to be good.",
       "to": "Losing that job was a blessing in disguise.",
       "why": "A blessing in disguise is something that seems bad but turns out to be good."
     },
     {
+      "term": "bite the bullet",
       "context": "Have you ever had to make a hard decision?",
       "from": "Yes, I finally faced it and moved to a new city.",
       "to": "Yes, I finally bit the bullet and moved to a new city.",
       "why": "Bite the bullet means face something difficult."
     },
     {
+      "term": "easier said than done",
       "context": "Is it easy to learn a language quickly?",
       "from": "It sounds simple, but it’s hard to actually do.",
       "to": "It sounds simple, but it’s easier said than done.",

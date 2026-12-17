@@ -3,7 +3,7 @@
   "order": 110,
   "added": "2026-12-14",
   "kind": "upgrade",
-  "section": "idioms",
+  "section": "idioms-work",
   "title": "Idioms: study and work",
   "subtitle": "IELTS Speaking: talking about study and work",
   "icon": "school-outline",
@@ -12,36 +12,42 @@
   "intro": "Idioms make your answers sound natural in IELTS Speaking. Use one or two where they fit; don’t force them.",
   "items": [
     {
+      "term": "hit the books",
       "context": "How do you prepare for exams?",
       "from": "I study really hard the week before.",
       "to": "I hit the books the week before.",
       "why": "Hit the books means study hard."
     },
     {
+      "term": "burn the midnight oil",
       "context": "Do you ever work late?",
       "from": "Yes, I often work late into the night before a deadline.",
       "to": "Yes, I often burn the midnight oil before a deadline.",
       "why": "Burn the midnight oil means work late into the night."
     },
     {
+      "term": "a steep learning curve",
       "context": "What was your first job like?",
       "from": "It was hard to learn at first.",
       "to": "There was a steep learning curve.",
       "why": "A steep learning curve is something hard to learn at first."
     },
     {
+      "term": "learn the ropes",
       "context": "How did you start your new job?",
       "from": "I spent the first month learning the basics.",
       "to": "I spent the first month learning the ropes.",
       "why": "Learn the ropes means learn the basics."
     },
     {
+      "term": "think outside the box",
       "context": "Are you a creative person?",
       "from": "I try to be creative when I solve problems.",
       "to": "I try to think outside the box when I solve problems.",
       "why": "Think outside the box means be creative."
     },
     {
+      "term": "go the extra mile",
       "context": "What makes a good employee?",
       "from": "Someone who makes an extra effort for customers.",
       "to": "Someone who goes the extra mile for customers.",

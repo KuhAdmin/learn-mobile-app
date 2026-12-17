@@ -8,8 +8,11 @@ import { quizFor } from '../quiz';
 import { parseVocabIndex, parseVocabSet, POSITIONAL, type VocabSet } from '../schema';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
-const { build } = require('../../../scripts/vocab-publish') as {
+const { build, normalizeTerm, duplicateTerms, readSources } = require('../../../scripts/vocab-publish') as {
   build: () => { sets: Built[]; drafts: Built[]; index: unknown };
+  normalizeTerm: (t: string) => string;
+  duplicateTerms: (sources: unknown[]) => { term: string; sets: string[] }[];
+  readSources: () => unknown[];
 };
 type Built = { set: unknown; entry: { id: string; count: number } };
 
@@ -62,5 +65,31 @@ describe('vocabulary content', () => {
       JSON.stringify([q.prompt, q.type === 'multiple_choice' ? q.options.map((o) => o.text).sort() : q.type === 'match_the_pair' ? q.left.map((l) => l.text) : q.id]),
     );
     expect(new Set(keys).size).toBe(keys.length);
+  });
+});
+
+describe('each expression is taught once', () => {
+  it('has no expression in two sets', () => {
+    expect(duplicateTerms(readSources())).toEqual([]);
+  });
+
+  it('compares expressions ignoring case, quotes, punctuation and a leading article', () => {
+    expect(normalizeTerm('A blessing in disguise!')).toBe(normalizeTerm('blessing in disguise'));
+    expect(normalizeTerm('“To hit the books”')).toBe('hit the books');
+    expect(normalizeTerm('She’d')).toBe("she'd");
+  });
+
+  it('flags a repeat across sets, using term, word, to or a corrected reply', () => {
+    const sources = [
+      { id: 'a', kind: 'upgrade', items: [{ term: 'Hit the books', from: 'I study hard.', to: 'I hit the books.' }] },
+      { id: 'b', kind: 'upgrade', items: [{ term: 'hit the books!', from: 'x', to: 'y' }, { from: 'p', to: 'Me too.' }] },
+      { id: 'c', kind: 'right_word', items: [{ sentence: 'A wedge of lemon.', word: 'wedge' }, { sentence: 'A wedge of melon.', word: 'wedge' }] },
+      { id: 'd', kind: 'dialogue', items: [{ lines: [{ speaker: 'A', text: 'I love it.' }, { speaker: 'B', text: 'Me too.', wrong: 'Me neither.' }] }] },
+    ];
+    // A word repeated inside one right-word set (wedge) is fine.
+    expect(duplicateTerms(sources).map((d) => [d.term, d.sets])).toEqual([
+      ['hit the books', ['a', 'b']],
+      ['me too', ['b', 'd']],
+    ]);
   });
 });

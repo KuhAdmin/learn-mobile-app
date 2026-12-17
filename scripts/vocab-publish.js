@@ -6,6 +6,7 @@
  *
  *   npm run vocab:publish                 check every set (Jest), build dist/vocab/
  *   npm run vocab:publish -- --upload     the same, then upload: sets and pictures first, the index last
+ *   npm run vocab:publish -- --terms      list every expression already taught, with its set (to check new notes)
  *
  * Sources: content/vocab/<id>.json, one set each, plus pictures in content/vocab/art/<id>/<name>.webp
  * (lossless with transparency, made with `npm run art:cutout`). A source has two fields the app never sees:
@@ -21,6 +22,11 @@
  *   vocab/index.v1.json             the list of sets (the only file that changes; cached 5 minutes)
  *   vocab/sets/<id>.<hash8>.json    one set; named by content hash, so it never changes once published
  *   vocab/art/<id>/<name>.<hash8>.webp
+ *
+ * Every expression is taught once. An item's `term` (source only, stripped on publish) names what it teaches;
+ * without one it's the right word's `word`, the upgrade's `to`, or a dialogue line's `text` that has a `wrong`.
+ * The build fails when a term (compared by `normalizeTerm`) is in two sets. Within one right-word set a word may
+ * repeat (a wedge of lemon, a wedge of watermelon).
  *
  * Upload needs rclone with a remote named "r2" (README → "Lesson pictures on the CDN").
  */
@@ -91,6 +97,52 @@ function readSections(dir = SRC_DIR) {
   return [...raw.sections].sort((a, b) => a.order - b.order);
 }
 
+/** "A blessing in disguise!" → "blessing in disguise": case, quotes, punctuation, spacing and a leading article or "to" don't count. */
+function normalizeTerm(term) {
+  return String(term)
+    .toLowerCase()
+    .replace(/[\u2018\u2019\u02bc]/g, "'")
+    .replace(/[\u201c\u201d]/g, '"')
+    .replace(/[^\p{L}\p{N}' ]+/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/^(?:a|an|the|to) /, '');
+}
+
+/** What a source set teaches: [{ term, display }] per item (see the header comment for the defaults). */
+function termsOf(source) {
+  const out = [];
+  for (const item of source.items ?? []) {
+    if (!item) continue;
+    if (item.term !== undefined) {
+      if (typeof item.term !== 'string' || !item.term.trim()) throw new Error(`${source.id}: "term" must be text`);
+      out.push(item.term);
+    } else if (source.kind === 'right_word') out.push(item.word);
+    else if (source.kind === 'upgrade') out.push(item.to);
+    else if (source.kind === 'dialogue') for (const line of item.lines ?? []) if (line && line.wrong) out.push(line.text);
+  }
+  return out.filter((t) => typeof t === 'string').map((display) => ({ term: normalizeTerm(display), display }));
+}
+
+/** Expressions taught more than once: [{ term, display, sets: [id, …] }]. A repeat inside one right-word set is fine. */
+function duplicateTerms(sources) {
+  const seen = new Map();
+  const dupes = [];
+  for (const source of sources) {
+    for (const { term, display } of termsOf(source)) {
+      if (!term) continue;
+      const first = seen.get(term);
+      if (!first) seen.set(term, { display, sets: [source.id] });
+      else if (first.sets.includes(source.id) && source.kind === 'right_word') continue;
+      else {
+        first.sets.push(source.id);
+        if (!dupes.includes(first)) dupes.push(first);
+      }
+    }
+  }
+  return dupes.map((d) => ({ term: normalizeTerm(d.display), display: d.display, sets: d.sets }));
+}
+
 /** A source picture → its published form, plus the file to copy. */
 function publishArt(setId, art, dir) {
   if (!art || typeof art.file !== 'string' || typeof art.label !== 'string')
@@ -113,8 +165,11 @@ function publishSet(source, dir = SRC_DIR) {
   delete set.draft;
   delete set.section; // only the index needs it
   const copies = [];
-  const items = (set.items ?? []).map((item) => {
-    if (!item || !item.art) return item;
+  const items = (set.items ?? []).map((source) => {
+    if (!source || typeof source !== 'object') return source;
+    const item = { ...source };
+    delete item.term; // only the duplicate check needs it
+    if (!item.art) return item;
     const { art, copy } = publishArt(set.id, item.art, dir);
     copies.push(copy);
     return { ...item, art };
@@ -126,7 +181,14 @@ function publishSet(source, dir = SRC_DIR) {
 function build(dir = SRC_DIR) {
   const sectionList = readSections(dir);
   const sectionIds = new Set(sectionList.map((s) => s.id));
-  const all = readSources(dir).map((source) => {
+  const sources = readSources(dir);
+  const dupes = duplicateTerms(sources);
+  if (dupes.length)
+    throw new Error(
+      `taught more than once (drop the repeat, or give it a different "term"):\n` +
+        dupes.map((d) => `  "${d.display}" is in ${d.sets.join(' and ')}`).join('\n'),
+    );
+  const all = sources.map((source) => {
     if (!sectionIds.has(source.section))
       throw new Error(`${source.id}: "section" must be one of ${[...sectionIds].join(', ')} (content/vocab/${SECTIONS_FILE})`);
     const { set, copies } = publishSet(source, dir);
@@ -158,6 +220,13 @@ function build(dir = SRC_DIR) {
 }
 
 function main(args) {
+  if (args.includes('--terms')) {
+    // Everything already taught, drafts included, for checking new notes before writing them.
+    const rows = readSources().flatMap((s) => termsOf(s).map((t) => [t.display, s.id]));
+    for (const [display, id] of rows.sort((a, b) => normalizeTerm(a[0]).localeCompare(normalizeTerm(b[0])))) console.log(`${display}\t${id}`);
+    console.log(`(${rows.length} terms)`);
+    return;
+  }
   const upload = args.includes('--upload');
   // The app's own validators check every set first (src/vocab/__tests__/vocab-content.test.ts).
   execFileSync('npx', ['jest', 'src/vocab', '--silent'], { cwd: ROOT, stdio: 'inherit' });
@@ -203,7 +272,7 @@ function main(args) {
   }
 }
 
-module.exports = { readSources, readSections, publishSet, build, SRC_DIR };
+module.exports = { readSources, readSections, publishSet, build, normalizeTerm, termsOf, duplicateTerms, SRC_DIR };
 
 if (require.main === module) {
   try {

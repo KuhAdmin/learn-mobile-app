@@ -11,6 +11,22 @@ The Words tab downloads vocabulary from the CDN, so a new or changed set goes li
 - List `content/vocab/*.json`. Note each set's `id`, `kind`, `title`, `order`, and the words and lines it already teaches.
 - Read one set of each kind you'll touch, and copy its shape exactly.
 
+## 1b. Drop duplicates (always, before writing anything)
+Every expression is taught once on the Words tab.
+1. Run `npm run vocab:publish -- --terms`. It lists every expression already taught (drafts included) with its set id.
+2. Compare each pasted entry with that list **and with the rest of the paste**: lists often repeat themselves, such as the same idiom in two images.
+   - Ignore case, punctuation and a leading "a/the/to": "A blessing in disguise" is "blessing in disguise".
+   - Treat small variants as the same: "Cry over spilled milk" is the same as "Don't cry over spilled milk".
+3. Drop every match. Write each repeated item once.
+4. Keep a list of what you dropped and why ("already in *Idioms: feelings*", "twice in the paste"). You show it in step 5.
+
+Give each new item a `term`: the expression it teaches, such as "hit the books", "BTW" or "she'd".
+- It's needed whenever `to` is a whole sentence: idioms, texting, contractions.
+- It's removed on publish.
+- Without it, the check uses `word` (right word), `to` (upgrade), or a corrected dialogue line.
+
+`npm run vocab:publish` fails if any expression is in two sets, and names both. That's the safety net; don't rely on it instead of this step.
+
 ## 2. Sort the notes into kinds
 | Kind | Use for | Item |
 |---|---|---|
@@ -38,7 +54,7 @@ The Words tab downloads vocabulary from the CDN, so a new or changed set goes li
 - **`why`, `meaning`, `note`:** one short sentence each. Never start with a verdict ("Correct.").
 - **Every check question needs exactly one right answer.** Don't write two items that could swap places in a matching question, and don't use near-synonyms as a "wrong" option.
 - **Never write position words** ("all of the above", "option B"); options are shuffled.
-- **Don't repeat** a sentence or item that's already in another set.
+- **Don't repeat** a sentence or item that's already in another set (step 1b).
 - **Pictures:** put them in `content/vocab/art/<id>/<name>.webp`, made with `npm run art:cutout` (transparent background). Reference them as `"art": { "file": "<name>.webp", "label": "<what it shows>" }`.
 
 ## 4. Check
@@ -51,6 +67,7 @@ Fix anything that fails in the content. Never relax a validator or test to make 
 ## 5. Show the user, then wait
 Show the user:
 - the sets added or changed, with item counts;
+- every entry you dropped as a duplicate, and where it already is;
 - every typo you fixed;
 - every line you wrote yourself.
 

@@ -74,6 +74,7 @@ Schema 1.0 lessons (`1.1.1.EP001`) have no learning dimensions, only a final qui
 2. **To add or change a set:** edit the JSON → `npm test` → `npm run vocab:publish -- --upload`.
    - Sets and pictures upload first, then the index, so learners never see a half-published set. Phones pick up the index within 5 minutes.
    - A published set file never changes: an edit publishes a new file (new hash), and the index points to it.
+   - **Every expression is taught once.** An item's `term` (source only) names what it teaches. `vocab:publish` fails when a term is in two sets, and `-- --terms` lists everything already taught. The `/vocab` skill drops repeats before writing.
    - To hide a set without deleting it, add `"draft": true`. It's still checked but not published; a kind with no published sets has no section on the Words tab.
 3. **Sections are content too.** The Words-tab headings (title, optional subtitle, icon, order) are in `content/vocab/_sections.json`, and every set names one with `"section"`.
    - Adding, renaming, reordering or re-iconing a section is upload-only. Icons must be MaterialCommunityIcons names (`vocab-content.test.ts` checks).
