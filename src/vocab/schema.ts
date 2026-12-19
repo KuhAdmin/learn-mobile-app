@@ -169,8 +169,11 @@ function parseDialogue(v: unknown): DialogueItem | null {
   return { ...pickStr(v, ['title'] as const), lines: lines as DialogueLine[] };
 }
 
-/** Authored check questions: the choice and typed types the vocabulary player supports. */
-function parseQuestion(v: unknown): Question | null {
+/**
+ * Authored check questions from the CDN: the choice and typed types (also used by "Use it" units,
+ * `src/skills/schema.ts`). Null for anything malformed or worded by position.
+ */
+export function parseQuestion(v: unknown): Question | null {
   if (!isObj(v) || !str(v.id) || !str(v.prompt) || !str(v.explanation)) return null;
   const base = { id: v.id, prompt: v.prompt, explanation: v.explanation };
   const texts = [v.prompt, v.explanation];
@@ -185,6 +188,13 @@ function parseQuestion(v: unknown): Question | null {
     }
   } else if (v.type === 'sentence_correction' && str(v.original) && Array.isArray(v.accepted) && v.accepted.length && v.accepted.every(str)) {
     q = { ...base, type: 'sentence_correction', original: v.original, accepted: v.accepted as string[] };
+  } else if (v.type === 'fill_blank' && Array.isArray(v.blanks) && v.blanks.length) {
+    const blanks = v.blanks.filter(
+      (b): b is { id: string; accepted: string[] } =>
+        isObj(b) && str(b.id) && Array.isArray(b.accepted) && b.accepted.length > 0 && b.accepted.every(str),
+    );
+    if (blanks.length === v.blanks.length && new Set(blanks.map((b) => b.id)).size === blanks.length)
+      q = { ...base, type: 'fill_blank', blanks: blanks.map((b) => ({ id: b.id, accepted: [...b.accepted] })) };
   } else if (v.type === 'true_false' && typeof v.correct === 'boolean') {
     q = { ...base, type: 'true_false', correct: v.correct };
   }

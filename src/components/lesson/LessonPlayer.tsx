@@ -27,6 +27,7 @@ import { randomSeed } from '@/lessons/option-order';
 import { visualsFor } from '@/lessons/presentation';
 import { bodyBudget } from '@/lessons/screens';
 import { useProgress } from '@/state/progress-context';
+import { useSkills } from '@/state/skills-context';
 import { colors, fonts, sizes, space } from '@/theme/tokens';
 
 import { LessonArtImage } from './LessonBlocks';
@@ -41,11 +42,12 @@ interface LessonPlayerProps {
 
 /**
  * Plays a lesson: page screens, in-page practice, quick checks after pages, the final check, then the
- * result. "Back to path" marks the path topic complete.
+ * result. "Back to path" (or "Use it", when the lesson has a "Use it" unit) marks the path topic complete.
  */
 export function LessonPlayer({ lesson, topic }: LessonPlayerProps) {
   const insets = useSafeAreaInsets();
   const { completeTopic } = useProgress();
+  const { available: withUseIt, refresh: refreshSkills, loadUnit } = useSkills();
   const visuals = visualsFor(lesson.id);
   // Screens are packed for this phone's height, so each one fits without scrolling.
   const { height } = useWindowDimensions();
@@ -105,6 +107,17 @@ export function LessonPlayer({ lesson, topic }: LessonPlayerProps) {
   const finish = () => {
     completeTopic(topic.topic.id);
     exit();
+  };
+  // A lesson with a "Use it" unit offers it on the result screen. The unit is fetched while the
+  // lesson plays, so it opens at once.
+  const hasUseIt = withUseIt.has(topicId);
+  useEffect(() => refreshSkills(), [refreshSkills]);
+  useEffect(() => {
+    if (hasUseIt) void loadUnit(topicId);
+  }, [hasUseIt, topicId, loadUnit]);
+  const useIt = () => {
+    completeTopic(topic.topic.id);
+    router.replace({ pathname: '/use-it/[topicId]', params: { topicId } });
   };
 
   let counter: string | undefined;
@@ -202,7 +215,19 @@ export function LessonPlayer({ lesson, topic }: LessonPlayerProps) {
     );
     footer = (
       <View style={styles.footerStack}>
-        <PrimaryButton label="Back to path" trailingIcon="arrow-right" onPress={finish} />
+        {hasUseIt ? (
+          <>
+            <PrimaryButton
+              label="Use it"
+              leading={<MaterialCommunityIcons name="account-voice" size={24} color={colors.selectedFill} />}
+              trailingIcon="arrow-right"
+              onPress={useIt}
+            />
+            <OutlineButton label="Back to path" icon="map-marker-path" onPress={finish} />
+          </>
+        ) : (
+          <PrimaryButton label="Back to path" trailingIcon="arrow-right" onPress={finish} />
+        )}
         <OutlineButton label="Review lesson" icon="restart" onPress={review} />
       </View>
     );

@@ -1,5 +1,5 @@
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
-import { useFocusEffect } from 'expo-router';
+import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useMemo, useRef, useState } from 'react';
 import { FlatList, Platform, StyleSheet, View, type ListViewToken } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -16,6 +16,7 @@ import { currentTopicId, findTopic, PATH_CURRICULUM, stageProgress, stageStatus 
 import { buildPathRows, type PathRow } from '@/learning-path/rows';
 import { prefetchArt, topicsFrom } from '@/lessons/art-prefetch';
 import { useProgress } from '@/state/progress-context';
+import { useSkills } from '@/state/skills-context';
 import { colors, space } from '@/theme/tokens';
 
 const VIEWABILITY = { itemVisiblePercentThreshold: 30 };
@@ -25,6 +26,7 @@ export default function LearningPathScreen() {
   const insets = useSafeAreaInsets();
   const centerX = usePathCenterX();
   const { completed, statuses } = useProgress();
+  const { available: withUseIt, progress: useItDone, refresh: refreshSkills } = useSkills();
   const rows = useMemo(() => buildPathRows(statuses), [statuses]);
   const currentId = currentTopicId(statuses);
   const learnerStage = currentId ? findTopic(currentId)!.stage.number : PATH_CURRICULUM.length;
@@ -33,7 +35,8 @@ export default function LearningPathScreen() {
   useFocusEffect(
     useCallback(() => {
       if (currentId) prefetchArt(topicsFrom(currentId, 1));
-    }, [currentId]),
+      refreshSkills();
+    }, [currentId, refreshSkills]),
   );
 
   // Header follows the stage in view; starts at the learner's current stage.
@@ -70,7 +73,15 @@ export default function LearningPathScreen() {
       case 'sub':
         return <SubStageHeading row={item} centerX={centerX} />;
       case 'topic':
-        return <TopicNode row={item} centerX={centerX} onPress={() => openTopic(item.ref.topic.id, item.status)} />;
+      {
+        const id = item.ref.topic.id;
+        // "Use it" opens from the path once its lesson is done.
+        const useIt =
+          item.status === 'completed' && withUseIt.has(id)
+            ? { done: !!useItDone[id], onPress: () => router.push({ pathname: '/use-it/[topicId]', params: { topicId: id } }) }
+            : undefined;
+        return <TopicNode row={item} centerX={centerX} useIt={useIt} onPress={() => openTopic(id, item.status)} />;
+      }
       case 'more':
         return (
           <View style={styles.more}>

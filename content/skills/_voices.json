@@ -1,0 +1,9 @@
+{
+  "model": "eleven_multilingual_v2",
+  "stability": 0.6,
+  "voices": {
+    "female": "kvQSb3naDTi3sgHwwBC1",
+    "male": "P1bg08DkjqiVEzOn76yG"
+  },
+  "narrator": "female"
+}

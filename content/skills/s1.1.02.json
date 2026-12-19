@@ -1,0 +1,293 @@
+{
+  "id": "s1.1.02",
+  "added": "2026-12-19",
+  "title": "Use it: parts of speech",
+  "scene": "Maya’s class plans a picnic in the park.",
+  "cast": {
+    "Maya": "female",
+    "Ravi": "male"
+  },
+  "read": {
+    "title": "Maya’s note to the class",
+    "text": "Hi everyone! On Saturday, our class is having a picnic in Green Park. We will meet at the big gate at ten o’clock. Please bring a small snack and a bottle of water.\n\nRavi is bringing his old football, and Mina will carry a bright red blanket. If it rains, we will go to the library instead.\n\nWow, I can’t wait! The park is beautiful in spring, and the lake is very calm in the morning. See you there!",
+    "questions": [
+      {
+        "id": "read-1",
+        "type": "multiple_choice",
+        "prompt": "Where will the class meet?",
+        "explanation": "Maya writes: “We will meet at the big gate at ten o’clock.”",
+        "options": [
+          {
+            "id": "a",
+            "text": "At the big gate"
+          },
+          {
+            "id": "b",
+            "text": "At the library"
+          },
+          {
+            "id": "c",
+            "text": "By the lake"
+          }
+        ],
+        "correctIds": [
+          "a"
+        ]
+      },
+      {
+        "id": "read-2",
+        "type": "multiple_choice",
+        "prompt": "What will the class do if it rains?",
+        "explanation": "Maya writes: “If it rains, we will go to the library instead.”",
+        "options": [
+          {
+            "id": "a",
+            "text": "Go to the library"
+          },
+          {
+            "id": "b",
+            "text": "Wait by the lake"
+          },
+          {
+            "id": "c",
+            "text": "Play football in the rain"
+          }
+        ],
+        "correctIds": [
+          "a"
+        ]
+      },
+      {
+        "id": "read-3",
+        "type": "multiple_choice",
+        "prompt": "In “Mina will carry a bright red blanket”, which of these words is an adjective?",
+        "explanation": "Bright describes the blanket, so it’s an adjective. Carry is a verb, and Mina is a noun.",
+        "options": [
+          {
+            "id": "a",
+            "text": "bright"
+          },
+          {
+            "id": "b",
+            "text": "carry"
+          },
+          {
+            "id": "c",
+            "text": "Mina"
+          }
+        ],
+        "correctIds": [
+          "a"
+        ]
+      },
+      {
+        "id": "read-4",
+        "type": "multiple_choice",
+        "prompt": "Which word in Maya’s note is an interjection?",
+        "explanation": "Wow shows a sudden feeling, so it’s an interjection. Instead is an adverb, and calm is an adjective.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Wow"
+          },
+          {
+            "id": "b",
+            "text": "instead"
+          },
+          {
+            "id": "c",
+            "text": "calm"
+          }
+        ],
+        "correctIds": [
+          "a"
+        ]
+      }
+    ]
+  },
+  "listen": {
+    "title": "Ravi calls Maya",
+    "lines": [
+      {
+        "speaker": "Ravi",
+        "text": "Maya, are you at the park yet?"
+      },
+      {
+        "speaker": "Maya",
+        "text": "Yes! I’m sitting under the big tree near the lake."
+      },
+      {
+        "speaker": "Ravi",
+        "text": "Great. I’m running a bit late, but I’ll be there soon."
+      },
+      {
+        "speaker": "Maya",
+        "text": "No problem. Mina is here, and she brought sandwiches."
+      },
+      {
+        "speaker": "Ravi",
+        "text": "Oh no, I forgot my football at home!"
+      },
+      {
+        "speaker": "Maya",
+        "text": "Don’t worry. We can play cards instead."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-1",
+        "type": "multiple_choice",
+        "prompt": "Where is Maya sitting?",
+        "explanation": "Maya says: “I’m sitting under the big tree near the lake.”",
+        "options": [
+          {
+            "id": "a",
+            "text": "Under the big tree"
+          },
+          {
+            "id": "b",
+            "text": "At the big gate"
+          },
+          {
+            "id": "c",
+            "text": "In the library"
+          }
+        ],
+        "correctIds": [
+          "a"
+        ]
+      },
+      {
+        "id": "listen-2",
+        "type": "multiple_choice",
+        "prompt": "What did Ravi forget?",
+        "explanation": "Ravi says: “Oh no, I forgot my football at home!”",
+        "options": [
+          {
+            "id": "a",
+            "text": "His football"
+          },
+          {
+            "id": "b",
+            "text": "The sandwiches"
+          },
+          {
+            "id": "c",
+            "text": "The blanket"
+          }
+        ],
+        "correctIds": [
+          "a"
+        ]
+      },
+      {
+        "id": "listen-3",
+        "type": "multiple_choice",
+        "prompt": "Maya says, “I’m sitting ___ the big tree.” Which preposition did you hear?",
+        "explanation": "Under shows where Maya is: below the branches of the tree.",
+        "options": [
+          {
+            "id": "a",
+            "text": "under"
+          },
+          {
+            "id": "b",
+            "text": "behind"
+          },
+          {
+            "id": "c",
+            "text": "beside"
+          }
+        ],
+        "correctIds": [
+          "a"
+        ]
+      }
+    ]
+  },
+  "speak": {
+    "prompts": [
+      {
+        "prompt": "Describe your favourite place in your town. Use one adjective and one preposition.",
+        "model": "My favourite place is a quiet café near my house. I often sit by the window and read.",
+        "requirements": [
+          {
+            "label": "an adjective",
+            "match": "#Adjective"
+          },
+          {
+            "label": "a preposition",
+            "match": "#Preposition"
+          }
+        ]
+      },
+      {
+        "prompt": "Tell a friend what you will bring to a picnic, and why. Use an adjective and the word because.",
+        "model": "I will bring some fresh fruit and cold juice, because it will be hot in the afternoon.",
+        "requirements": [
+          {
+            "label": "an adjective",
+            "match": "#Adjective"
+          },
+          {
+            "label": "because, to give a reason",
+            "words": [
+              "because"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "write": {
+    "questions": [
+      {
+        "id": "write-1",
+        "type": "fill_blank",
+        "prompt": "Complete Ravi’s message with a conjunction: “I forgot my football, ___ we played cards instead.”",
+        "explanation": "So joins the two ideas and shows the result: no football, so cards.",
+        "blanks": [
+          {
+            "id": "b1",
+            "accepted": [
+              "so",
+              "and"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "write-2",
+        "type": "sentence_correction",
+        "prompt": "Correct the sentence: the word that tells how Ravi runs should be an adverb.",
+        "explanation": "Quickly is an adverb; it tells how Ravi runs. Quick is an adjective.",
+        "original": "Ravi runs quick to the gate.",
+        "accepted": [
+          "Ravi runs quickly to the gate."
+        ]
+      }
+    ],
+    "task": {
+      "prompt": "Write 2–3 sentences about a day out with friends. Use at least one adjective, one adverb and one preposition.",
+      "model": "Last Sunday, my friends and I went to a busy market. We walked slowly between the colourful stalls and ate hot samosas by the river.",
+      "requirements": [
+        {
+          "label": "an adjective",
+          "match": "#Adjective"
+        },
+        {
+          "label": "an adverb",
+          "match": "#Adverb"
+        },
+        {
+          "label": "a preposition",
+          "match": "#Preposition"
+        }
+      ],
+      "sentences": [
+        2,
+        3
+      ]
+    }
+  }
+}

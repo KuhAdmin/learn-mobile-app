@@ -86,6 +86,37 @@ Schema 1.0 lessons (`1.1.1.EP001`) have no learning dimensions, only a final qui
    - The option-order rule applies: never write "all of the above", "option B" and the like.
 6. **Saved vocabulary state** (index, opened sets, scores) goes through `storage.ts` like all learner state (`src/state/vocab-model.ts`).
 
+## "Use it" (four skills after a lesson)
+
+1. **A lesson can have a "Use it" unit:** read → listen → speak → write, in the lesson's own context. Units are not in the app: they download from the CDN (`skills/`, same bucket as lesson art), so adding one needs no app release.
+   - Sources: `content/skills/<path topic id>.json` (e.g. `s1.1.02.json`; the id in `src/lessons/registry.ts`). Format: `src/skills/schema.ts`.
+   - Never import unit JSON in app code. The `/use-it` skill writes units.
+2. **Content rules:**
+   - Same names and setting as the lesson, and only grammar taught up to that lesson.
+   - Never copy a lesson sentence. `skills-content.test.ts` fails on one.
+   - Every question is asked once (unique ids and prompts across the unit), and explanations never open with a verdict.
+   - The option-order rule applies: never write "all of the above", "option B" and the like.
+   - Every speaker is in the unit's `cast` ("female" or "male").
+3. **To add or change a unit:** edit the JSON → `npm test` → `npm run skills:publish -- --audio --dry-run` (shows what will be paid for) → `-- --audio` → `-- --upload`.
+   - Audio is made **only with the paid ElevenLabs key** (`ELEVENLABS_API_KEY_PLAYSTORE` in `marketing/reels/studio/.env.local`), in the brand voices in `content/skills/_voices.json`.
+   - Recordings are named by a hash of the voice and text, so an unchanged line is never paid for twice. Ones already on R2 are downloaded, not remade. `content/skills/audio/` is not committed.
+   - The upload refuses a unit with a line that has no recording. Units and audio upload first, then the index.
+   - `"draft": true` keeps a unit checked but unpublished.
+4. **"Use it" never blocks unlocking.** It's offered on the lesson's result screen and as a badge beside completed lessons on the path. Results are saved through `storage.ts` (`src/state/skills-model.ts`).
+5. **Open tasks are marked, with highlighted feedback.** Every speaking prompt and the writing task list `requirements` (1–4).
+   - Each requirement is a compromise pattern (`"match": "#Adjective"`) or a word list (`"words": ["because"]`).
+   - `src/skills/check.ts` ticks or crosses each one, and highlights the words that count in the learner's answer and in the model, one colour per requirement.
+   - The model answer must meet all its own requirements; `skills-content.test.ts` checks it.
+6. **Speaking is speech to text, then the same check** (`src/skills/speech.ts`, expo-speech-recognition).
+   - The answer ends with a ✓/✗ verdict, the heard text highlighted, and what to fix, with the model answer's word as an example (`advice` in `src/skills/check.ts`).
+   - The native module isn't in Expo Go, so a new native build is needed. There, or without a recogniser or permission, the learner types what they said and it's checked the same way. The learner never marks their own answer.
+   - The microphone is asked for on the first tap, never earlier.
+   - The learner's recordings are never saved or uploaded.
+7. **Speak starts with "Read aloud"** (`src/components/skills/ReadAloud.tsx`, alignment in `src/skills/reading.ts`).
+   - The learner reads the unit's Read passage aloud. Each word is highlighted as it's heard. Skipped or unclear words are passed over, never blocking the highlight.
+   - A 3-second pause ends the reading. The learner then gets a ✓/✗ (90% of words read right) and "Words to practise": what was missed or misheard, with the right pronunciation in the phone's voice (expo-speech) and the learner's own clip where the recogniser gives word timings.
+   - Without speech to text, the step says so and isn't scored.
+
 ## Learner state
 
 - **Saved state goes through `src/state/storage.ts` only** (expo-sqlite `localStorage`). Never call storage from screens.

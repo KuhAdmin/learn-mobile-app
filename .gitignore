@@ -59,3 +59,6 @@ marketing/creatives/explainer/out/stills/
 
 # Cloudflare R2 keys (never commit)
 cloudfare-r2-keys.md
+
+# "Use it" recordings: made by skills:publish -- --audio, published copies live on R2
+content/skills/audio/

@@ -22,6 +22,11 @@ export const STORAGE_KEYS = {
   /** Vocabulary sets opened so far, kept for offline use. */
   vocabSets: 'learn.vocab.sets.v1',
   vocabProgress: 'learn.vocab.progress.v1',
+  /** Last downloaded "Use it" index (`skills-model.ts`). */
+  skillsIndex: 'learn.skills.index.v1',
+  /** "Use it" units opened so far, kept for offline use. */
+  skillsUnits: 'learn.skills.units.v1',
+  skillsProgress: 'learn.skills.progress.v1',
 } as const;
 
 const store = (): Storage | undefined => {

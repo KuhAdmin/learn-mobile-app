@@ -36,13 +36,15 @@ interface TopicNodeProps {
   row: Extract<PathRow, { kind: 'topic' }>;
   centerX: number;
   onPress: () => void;
+  /** The lesson's "Use it" unit, on completed lessons that have one: open it, filled once it's done. */
+  useIt?: { done: boolean; onPress: () => void };
 }
 
 /**
  * One topic as a big round icon button on the winding path (no title on the path, Duolingo-style).
  * The title is still the accessibility label and the heading of the lesson screen it opens.
  */
-export function TopicNode({ row, centerX, onPress }: TopicNodeProps) {
+export function TopicNode({ row, centerX, onPress, useIt }: TopicNodeProps) {
   const { status, path } = row;
   const size = status === 'current' ? CURRENT_NODE_SIZE : NODE_SIZE;
   const look = LOOK[status];
@@ -93,9 +95,32 @@ export function TopicNode({ row, centerX, onPress }: TopicNodeProps) {
           </>
         )}
       </Pressable>
+      {useIt ? (
+        <Pressable
+          onPress={useIt.onPress}
+          hitSlop={sizes.hitSlop}
+          accessibilityRole="button"
+          accessibilityLabel={`Use it: ${row.ref.topic.title}${useIt.done ? ', done' : ''}`}
+          accessibilityHint="Opens reading, listening, speaking and writing practice for this lesson"
+          style={({ pressed }) => [
+            styles.useIt,
+            useIt.done && styles.useItDone,
+            {
+              // On the side facing the middle of the screen, so it never runs off the edge.
+              left: path.x > 0 ? centerX + path.x - size / 2 - USE_IT - 10 : centerX + path.x + size / 2 + 10,
+              top: (TOPIC_ROW_HEIGHT - USE_IT) / 2,
+            },
+            pressed && styles.useItPressed,
+          ]}
+        >
+          <MaterialCommunityIcons name="account-voice" size={20} color={useIt.done ? colors.onInk : colors.pathTeal} />
+        </Pressable>
+      ) : null}
     </View>
   );
 }
+
+const USE_IT = 36;
 
 const round = (size: number) => ({ width: size, height: size, borderRadius: size / 2 });
 
@@ -164,4 +189,17 @@ const styles = StyleSheet.create({
   // The play glyph looks off-centre to the left without a small optical nudge.
   playNudge: { marginLeft: 4 },
   pulse: { position: 'absolute', top: 0, left: 0, backgroundColor: colors.accentTeal },
+  useIt: {
+    position: 'absolute',
+    width: USE_IT,
+    height: USE_IT,
+    borderRadius: USE_IT / 2,
+    borderWidth: 2,
+    borderColor: colors.pathTeal,
+    backgroundColor: colors.surface,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  useItDone: { backgroundColor: colors.pathTeal },
+  useItPressed: { opacity: 0.85, transform: [{ scale: 0.95 }] },
 });

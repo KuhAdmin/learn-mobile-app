@@ -2,7 +2,7 @@
   "expo": {
     "name": "English",
     "slug": "learn",
-    "version": "2.1",
+    "version": "2.2",
     "orientation": "portrait",
     "icon": "./assets/brand/learn-icon.png",
     "scheme": "learn",
@@ -49,6 +49,22 @@
         }
       ],
       "expo-image",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Record yourself in speaking practice and compare it with the model answer. Recordings stay on your phone.",
+          "recordAudioAndroid": true,
+          "enableBackgroundPlayback": false,
+          "enableBackgroundRecording": false
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Record yourself in speaking practice and compare it with the model answer. Recordings stay on your phone.",
+          "speechRecognitionPermission": "Turn your spoken answer into text, so the app can check it. Your phone’s speech service does this."
+        }
+      ],
       [
         "expo-build-properties",
         {
