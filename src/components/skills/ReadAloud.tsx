@@ -80,7 +80,7 @@ function Reader({ title, text, onOutcome, onUnavailable }: ReadAloudProps & { on
     if (score) onOutcome({ auto: true, met: score.met });
   }, [done, transcript]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
-    if (status === 'denied' || status === 'error') onUnavailable();
+    if (status === 'denied' || status === 'unavailable') onUnavailable();
   }, [status]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => () => void Speech.stop(), []);
 
@@ -105,6 +105,7 @@ function Reader({ title, text, onOutcome, onUnavailable }: ReadAloudProps & { on
           {heard.length ? 'Keep reading. Stop for 3 seconds when you’ve finished.' : 'Listening… start reading.'}
         </AppText>
       ) : null}
+      {status === 'error' ? <AppText variant="caption">Listening stopped. Tap and read again.</AppText> : null}
       {done && !heard.length ? <AppText variant="caption">We didn’t hear anything. Tap and read again, a little louder.</AppText> : null}
       {score ? (
         <ReadingFeedback words={words} results={results} heardCount={heard.length} score={score} uri={speech.uri} segments={speech.segments} />

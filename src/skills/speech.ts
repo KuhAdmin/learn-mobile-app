@@ -28,7 +28,33 @@ export function speechAvailable(): boolean {
   }
 }
 
-export type SpeechStatus = 'idle' | 'listening' | 'done' | 'denied' | 'error';
+/**
+ * - `denied`: no microphone or speech permission; `unavailable`: no recogniser for English on this phone. Both
+ *   are lasting, so the step switches to typing.
+ * - `error`: this attempt failed (busy, network, audio); the learner can tap and try again.
+ */
+export type SpeechStatus = 'idle' | 'listening' | 'done' | 'denied' | 'unavailable' | 'error';
+
+/**
+ * What a recogniser error means for the attempt, or null to ignore it. `aborted` is ours: it's sent when a step
+ * closes and cancels listening, and must never reach the next step as a failure.
+ */
+export function speechErrorStatus(code: string): SpeechStatus | null {
+  switch (code) {
+    case 'aborted':
+      return null;
+    case 'not-allowed':
+      return 'denied';
+    case 'service-not-allowed':
+    case 'language-not-supported':
+      return 'unavailable';
+    case 'no-speech':
+    case 'speech-timeout':
+      return 'done';
+    default:
+      return 'error';
+  }
+}
 
 export interface SpeechState {
   status: SpeechStatus;
@@ -67,6 +93,8 @@ export function useSpeech(contextualStrings: string[] = [], { continuous = false
   }, [contextualStrings]);
   // Continuous Android results arrive in chunks, each final in turn; iOS repeats the whole text so far.
   const finals = useRef('');
+  // The recogniser's events go to every listener in the app: only the attempt this hook started may use them.
+  const active = useRef(false);
   const pause = useRef<ReturnType<typeof setTimeout> | null>(null);
   const opts = useRef({ continuous, pauseMs });
   const clearPause = () => {
@@ -81,6 +109,7 @@ export function useSpeech(contextualStrings: string[] = [], { continuous = false
     const set = (patch: Partial<SpeechState>) => live.current && setState((s) => ({ ...s, ...patch }));
     const subs = [
       mod.addListener('result', (e) => {
+        if (!active.current) return;
         const best = e.results[0];
         const text = best?.transcript ?? '';
         if (!opts.current.continuous) return set({ transcript: text });
@@ -104,19 +133,24 @@ export function useSpeech(contextualStrings: string[] = [], { continuous = false
           }
         }, opts.current.pauseMs);
       }),
-      mod.addListener('audioend', (e) => set({ uri: e.uri })),
+      mod.addListener('audioend', (e) => active.current && set({ uri: e.uri })),
       mod.addListener('end', () => {
+        if (!active.current) return;
+        active.current = false;
         clearPause();
         if (live.current) setState((s) => ({ ...s, status: s.status === 'listening' ? 'done' : s.status }));
       }),
-      mod.addListener('error', (e) =>
-        set({ status: e.error === 'not-allowed' ? 'denied' : e.error === 'no-speech' || e.error === 'speech-timeout' ? 'done' : 'error' }),
-      ),
+      mod.addListener('error', (e) => {
+        const status = active.current ? speechErrorStatus(e.error) : null;
+        if (status) set({ status });
+      }),
     ];
     return () => {
       live.current = false;
       clearPause();
       subs.forEach((s) => s.remove());
+      if (!active.current) return; // nothing of ours is running
+      active.current = false;
       try {
         mod.abort();
       } catch {
@@ -127,11 +161,12 @@ export function useSpeech(contextualStrings: string[] = [], { continuous = false
 
   const start = useCallback(async () => {
     const mod = speech?.ExpoSpeechRecognitionModule;
-    if (!mod) return setState({ ...IDLE, status: 'error' });
+    if (!mod) return setState({ ...IDLE, status: 'unavailable' });
     const perm = await mod.requestPermissionsAsync().catch(() => null);
     if (!perm?.granted) return setState({ ...IDLE, status: 'denied' });
     setState({ ...IDLE, status: 'listening' });
     finals.current = '';
+    active.current = true;
     const { continuous: keepGoing, pauseMs: wait } = opts.current;
     mod.start({
       lang: 'en-US',

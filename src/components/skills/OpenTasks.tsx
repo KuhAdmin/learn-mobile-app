@@ -86,7 +86,7 @@ function AutoSpeak({ prompt, modelAudioUrl, onOutcome, onUnavailable }: SpeakTas
   }, [result]); // eslint-disable-line react-hooks/exhaustive-deps
   // No permission or no recogniser after all: say it aloud and type it instead.
   useEffect(() => {
-    if (status === 'denied' || status === 'error') onUnavailable();
+    if (status === 'denied' || status === 'unavailable') onUnavailable();
   }, [status]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const listening = speech.status === 'listening';
@@ -103,6 +103,7 @@ function AutoSpeak({ prompt, modelAudioUrl, onOutcome, onUnavailable }: SpeakTas
         <AppText variant="caption">{speech.transcript ? `Hearing: ${speech.transcript}` : 'Listening… speak now.'}</AppText>
       ) : null}
       {speech.status === 'done' && !speech.transcript ? <AppText variant="caption">We didn’t catch that. Try again, a little louder.</AppText> : null}
+      {speech.status === 'error' ? <AppText variant="caption">Listening stopped. Tap and speak again.</AppText> : null}
       {result && !listening ? (
         <>
           <RequirementList result={result} mode="speak" model={modelResult} />
