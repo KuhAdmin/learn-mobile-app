@@ -135,6 +135,12 @@ Schema 1.0 lessons (`1.1.1.EP001`) have no learning dimensions, only a final qui
 - **Lessons load on demand.** The registry lists a loader per lesson, and `lessonForTopic` keeps only the last few in memory. Never import lesson JSON statically in app code.
 - `LessonPlayer` clears expo-image's memory cache when a lesson closes. Keep that, so memory doesn't grow lesson after lesson.
 
+## Sharing
+
+- **One "Share the app" entry, on the Profile tab, through `src/share/app-share.ts`.**
+  - It opens the phone's own share sheet (React Native `Share`), so WhatsApp, Gmail and the rest need no code of their own.
+  - The message is the invite plus the Play Store link (with its `app_share` referrer tag). It never carries learner data, and nothing is saved.
+
 ## Reminders
 
 - **One daily local notification, scheduled only through `src/notifications/reminder.ts`.**

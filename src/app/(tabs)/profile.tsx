@@ -9,13 +9,14 @@ import { ReminderSettings } from '@/components/ReminderSettings';
 import { ToggleRow } from '@/components/Rows';
 import { Screen } from '@/components/Screen';
 import { chapterNumber, currentTopicId, findTopic, overallProgress } from '@/learning-path/progression';
+import { shareApp } from '@/share/app-share';
 import { useOnboarding } from '@/state/onboarding-context';
 import { useProgress } from '@/state/progress-context';
 import { useSkills } from '@/state/skills-context';
 import { useVocab } from '@/state/vocab-context';
 import { borderWidth, colors, fonts, radii, space } from '@/theme/tokens';
 
-/** Profile tab: the learner's progress, the daily reminder, and resetting progress. */
+/** Profile tab: the learner's progress, sharing the app, the daily reminder, and resetting progress. */
 export default function ProfileScreen() {
   const { state, dispatch } = useOnboarding();
   const { completed, statuses, resetProgress, devUnlock, setDevUnlock } = useProgress();
@@ -46,6 +47,18 @@ export default function ProfileScreen() {
             ? `Up next: Chapter ${chapterNumber(current.subStage.id)} · ${current.topic.title}`
             : 'You’ve completed every lesson so far. More are on the way.'}
         </AppText>
+      </View>
+
+      <View style={[styles.card, styles.shareCard]}>
+        <AppText variant="title">Enjoying Learn?</AppText>
+        <AppText variant="caption">Share it with a friend who’s learning English.</AppText>
+        <OutlineButton
+          label="Share the app"
+          icon="share-variant"
+          onPress={async () => {
+            if ((await shareApp()) === 'failed') Alert.alert('Couldn’t open sharing on this phone.');
+          }}
+        />
       </View>
 
       <AppText variant="label" style={styles.section}>
@@ -111,6 +124,7 @@ const styles = StyleSheet.create({
     borderColor: colors.divider,
     backgroundColor: colors.surface,
   },
+  shareCard: { marginTop: space.lg },
   track: { height: 8, borderRadius: 4, backgroundColor: colors.divider, overflow: 'hidden' },
   fill: { height: '100%', borderRadius: 4, backgroundColor: colors.pathTeal },
   section: { fontFamily: fonts.sansMedium, color: colors.inkMuted, marginTop: space.xl, marginBottom: space.sm },
