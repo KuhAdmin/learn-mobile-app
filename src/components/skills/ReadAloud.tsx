@@ -5,7 +5,8 @@
  * to practise: each with the right pronunciation (the phone's own voice, expo-speech) and, where the recogniser
  * gives word timings, the learner's own.
  *
- * Without speech to text (Expo Go, no recogniser, permission refused) the step says so and isn't scored.
+ * Without speech to text (Expo Go, no recogniser, permission refused) the step says so and isn't scored. On an
+ * Android phone without Google's on-device English model it offers the one-time download (`ModelTip`).
  */
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import { useAudioPlayer } from 'expo-audio';
@@ -25,12 +26,10 @@ import {
   type WordResult,
 } from '@/skills/reading';
 import type { TaskOutcome } from '@/skills/score';
-import { speechAvailable, useSpeech, type WordTiming } from '@/skills/speech';
+import { downloadEnglishModel, speechAvailable, useSpeech, useSpeechEngine, type WordTiming } from '@/skills/speech';
 import { borderWidth, colors, fonts, radii, space } from '@/theme/tokens';
 
 import { preparePlayback } from './Audio';
-
-const PAUSE_MS = 3000;
 
 function say(text: string, rate = 0.8) {
   Speech.stop();
@@ -68,7 +67,7 @@ export function ReadAloud(props: ReadAloudProps) {
 function Reader({ title, text, onOutcome, onUnavailable }: ReadAloudProps & { onUnavailable: () => void }) {
   const words = useMemo(() => readingWords(text), [text]);
   const hints = useMemo(() => [...new Set(words.map((w) => w.text.toLowerCase()))], [words]);
-  const speech = useSpeech(hints, { continuous: true, pauseMs: PAUSE_MS });
+  const speech = useSpeech(hints, { continuous: true });
   const { status, transcript } = speech;
   const listening = status === 'listening';
   const done = status === 'done';
@@ -113,6 +112,37 @@ function Reader({ title, text, onOutcome, onUnavailable }: ReadAloudProps & { on
       {!listening ? (
         <OutlineButton label="Hear the passage" icon="volume-high" onPress={() => say(text, 0.9)} />
       ) : null}
+      {!listening ? <ModelTip /> : null}
+    </View>
+  );
+}
+
+/**
+ * Android without Google's on-device English model: reading aloud still works with the phone's default engine,
+ * but the on-device one follows a long reading far more reliably, so offer the one-time download.
+ */
+function ModelTip() {
+  const engine = useSpeechEngine();
+  const [message, setMessage] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  if (!engine?.canDownload) return null;
+  return (
+    <View style={styles.tip}>
+      <AppText variant="caption">
+        {message ?? 'If the reading stops early or misses words, download the English speech model for this phone (one time).'}
+      </AppText>
+      {message ? null : (
+        <OutlineButton
+          label={busy ? 'Starting the download…' : 'Download English speech model'}
+          icon="download"
+          onPress={async () => {
+            if (busy) return;
+            setBusy(true);
+            setMessage(await downloadEnglishModel());
+            setBusy(false);
+          }}
+        />
+      )}
     </View>
   );
 }
@@ -255,6 +285,7 @@ function SmallButton({ icon, label, onPress }: { icon: 'volume-high' | 'account-
 
 const styles = StyleSheet.create({
   stack: { gap: space.md },
+  tip: { gap: space.sm, paddingTop: space.sm, borderTopWidth: borderWidth, borderTopColor: colors.divider },
   fill: { flex: 1 },
   box: {
     backgroundColor: colors.surface,

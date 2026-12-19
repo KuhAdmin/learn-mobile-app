@@ -116,6 +116,8 @@ Schema 1.0 lessons (`1.1.1.EP001`) have no learning dimensions, only a final qui
    - The learner reads the unit's Read passage aloud. Each word is highlighted as it's heard. Skipped or unclear words are passed over, never blocking the highlight.
    - A 3-second pause ends the reading. The learner then gets a ✓/✗ (90% of words read right) and "Words to practise": what was missed or misheard, with the right pronunciation in the phone's voice (expo-speech) and the learner's own clip where the recogniser gives word timings.
    - Without speech to text, the step says so and isn't scored.
+   - Listening rules live in `src/skills/listening.ts` (pure, tested); `src/skills/speech.ts` applies them. The pause is measured in the learner's voice (microphone level), not in the recogniser's text, which arrives in bursts. Where the phone reports no level, it's 6 s without new text.
+   - On Android, Google's on-device engine is used when it has English. Otherwise the phone's default is used, and Read aloud offers the one-time model download. A new attempt waits for the last session to close, and a "busy" start is retried once.
 
 ## Learner state
 
